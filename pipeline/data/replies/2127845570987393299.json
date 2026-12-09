@@ -1,0 +1,179 @@
+{
+  "options": {
+    "tweet": "2127845570987393299"
+  },
+  "results": [
+    {
+      "id": "2127854505945452719",
+      "text": "@KMbappe @larazon_es Enfadarse con el Xokas ✅\n\nGanar títulos ❌",
+      "full_text": "@KMbappe @larazon_es Enfadarse con el Xokas ✅\n\nGanar títulos ❌",
+      "created_at": "Tue Dec 01 19:57:02 +0000 2026",
+      "lang": "es",
+      "user_id": "1508428585459228676",
+      "username": "soyclubi",
+      "user_name": "Clubi",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/1588273432373989377/Pl4m73uH_normal.jpg",
+      "user_description": "Creador de contenido de música • Instagram: elclubi • PROMOCIONES DM o clubicontacto@gmail.com 📩",
+      "user_location": "Madrid",
+      "user_url": "https://t.co/v9UyUFc2Ev",
+      "user_followers_count": 39510,
+      "user_following_count": 993,
+      "user_tweet_count": 26599,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Mon Mar 28 13:02:18 +0000 2022",
+      "favorite_count": 38490,
+      "retweet_count": 555,
+      "reply_count": 68,
+      "quote_count": 11,
+      "view_count": "1223784",
+      "bookmark_count": 123,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": false,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2127297695798689868",
+      "in_reply_to_status_id": "2127845570987393299",
+      "in_reply_to_user_id": "1725137533",
+      "in_reply_to_screen_name": "KMbappe",
+      "display_text_range": [
+        21,
+        62
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "1725137533",
+          "username": "KMbappe",
+          "name": "Kylian Mbappé",
+          "indices": [
+            0,
+            8
+          ]
+        },
+        {
+          "id": "112694236",
+          "username": "larazon_es",
+          "name": "La Razón",
+          "indices": [
+            9,
+            20
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": null,
+      "editable_until_msecs": null,
+      "edits_remaining": null,
+      "is_edit_eligible": null,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1508428585459228676",
+        "handle": "soyclubi",
+        "name": "Clubi",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1588273432373989377/Pl4m73uH_normal.jpg",
+        "description": "Creador de contenido de música • Instagram: elclubi • PROMOCIONES DM o clubicontacto@gmail.com 📩",
+        "location": "Madrid"
+      },
+      "like_count": 38490,
+      "url": "https://x.com/soyclubi/status/2127854505945452719"
+    },
+    {
+      "id": "2127846822030770350",
+      "text": "@KMbappe @larazon_es PERSONNE NE TOUCHERA LA PREMIERE DAME DE FRANCE",
+      "full_text": "@KMbappe @larazon_es PERSONNE NE TOUCHERA LA PREMIERE DAME DE FRANCE",
+      "created_at": "Tue Dec 01 19:26:30 +0000 2026",
+      "lang": "fr",
+      "user_id": "1803867158960603136",
+      "username": "mohvsplf",
+      "user_name": "𝐌𝐇 🇨🇷",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2124588812466614272/3shIBf6l_normal.jpg",
+      "user_description": "🇩🇿🌪️\n@PSG_inside\nUn train de vie pas très passionnant et un peu casse-couilles desfois.",
+      "user_location": "",
+      "user_url": null,
+      "user_followers_count": 730,
+      "user_following_count": 826,
+      "user_tweet_count": 6343,
+      "user_verified": false,
+      "user_is_blue_verified": false,
+      "user_created_at": "Thu Jun 20 19:07:24 +0000 2024",
+      "favorite_count": 81252,
+      "retweet_count": 1353,
+      "reply_count": 40,
+      "quote_count": 43,
+      "view_count": "2613180",
+      "bookmark_count": 335,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": false,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2127297695798689868",
+      "in_reply_to_status_id": "2127845570987393299",
+      "in_reply_to_user_id": "1725137533",
+      "in_reply_to_screen_name": "KMbappe",
+      "display_text_range": [
+        21,
+        68
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "1725137533",
+          "username": "KMbappe",
+          "name": "Kylian Mbappé",
+          "indices": [
+            0,
+            8
+          ]
+        },
+        {
+          "id": "112694236",
+          "username": "larazon_es",
+          "name": "La Razón",
+          "indices": [
+            9,
+            20
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": null,
+      "editable_until_msecs": null,
+      "edits_remaining": null,
+      "is_edit_eligible": null,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1803867158960603136",
+        "handle": "mohvsplf",
+        "name": "𝐌𝐇 🇨🇷",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2124588812466614272/3shIBf6l_normal.jpg",
+        "description": "🇩🇿🌪️\n@PSG_inside\nUn train de vie pas très passionnant et un peu casse-couilles desfois.",
+        "location": ""
+      },
+      "like_count": 81252,
+      "url": "https://x.com/mohvsplf/status/2127846822030770350"
+    }
+  ]
+}

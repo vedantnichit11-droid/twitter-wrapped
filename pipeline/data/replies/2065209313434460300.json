@@ -1,0 +1,3721 @@
+{
+  "object": "run",
+  "id": "run_gvowbpbvwzarnke7uqiqyext2y",
+  "created_at": "2026-12-09T08:39:57.958Z",
+  "livemode": true,
+  "source": "x",
+  "operation": "replies/list",
+  "version": "1.8.0",
+  "schema_url": "https://api.lobstr.io/v2/catalog/x/replies/list",
+  "options": {
+    "tweet": "2065209313434460300",
+    "account": "acc_sn5rsg64pfebdhrsn7kblkzp2i"
+  },
+  "fields": null,
+  "limit": null,
+  "status": "succeeded",
+  "count": 36,
+  "has_more": true,
+  "next": {
+    "source": "x",
+    "operation": "replies/list",
+    "options": {
+      "tweet": "2065209313434460300",
+      "account": "acc_sn5rsg64pfebdhrsn7kblkzp2i",
+      "cursor": "cur_o3rz742eon7cwhlhq2sr6poqjmxzpigi4boq"
+    }
+  },
+  "cost": {
+    "credits": 1
+  },
+  "balance": {
+    "credits": 32
+  },
+  "duration_ms": 2941,
+  "request_id": "req_fnt6ho6w7jbf3liymtrram7uci",
+  "results": [
+    {
+      "object": "tweet",
+      "id": "2065232747069862264",
+      "position": 1,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ScottPresler/status/2065232747069862264",
+      "text": "Dear Senator Cornyn, \n\nI approached you respectfully at the airport, extending my hand & introducing myself. \n\nWe were at the ticket gate with literally dozens of witnesses — passengers inches away. \n\nDespite a quib reply back from you, I kept things professional & focused on the SAVE America Act.\n\nWhile I respect that you say you want to ensure wins this November, I speak for millions when I say that voters will be more likely to vote upon the passage of the SAVE America Act. \n\nVoters see what’s happening in California & wonder why our Senate isn’t doing everything in its power to secure our elections. \n\nDid you know that former Congresswoman Michelle Steel (R-CA) lost by 653 votes in 2024? Did you know that former Congressman John Duarte (R-CA) lost by 187 votes? \n\nI have no doubt that the SAVE America Act would have prevented these losses. \n\nWhy are we normalizing an expectation for California to count votes for weeks after Election Day — like Spencer Pratt’s election. \n\nIn North Carolina, the State Board of Elections found 34,000 dead voters on the voter rolls — fact-check me. (CC: Senator Tillis) \n\nHow can Americans have confidence in our elections & how are Americans going to be inspired to vote if you don’t legislate as the majority? \n\nLast — & I mean this with the utmost of respect — for the $150 million that was spent on the Texas Senate primary/runoff,\n\nwe could have built massive voter registration/get out the vote operations in every single swing state.\n\nWhile I understand it might be difficult to contemplate an American citizen doing this work because it’s the right thing to do, I’m proud to say that I don’t take PAC $ — not even from my own organization. \n\nI can’t be bought, which frustrates the political establishment.\n\nMy one singular mission is doing right by the American people and delivering legislative wins that the popular vote delivered in 2024. \n\nI’m on the way to the Texas GOP Convention to help ensure all of our Republican candidates win this November — I hope you’ll do the same.\n\nI hope you’ll do the right thing & encourage your colleagues to pass the SAVE America Act — let’s win big.",
+      "language": "en",
+      "created_at": "2026-06-12T00:40:31Z",
+      "reply_count": 1359,
+      "retweet_count": 7591,
+      "quote_count": 256,
+      "like_count": 46772,
+      "bookmark_count": 424,
+      "view_count": 1224775,
+      "author": {
+        "id": "931286316",
+        "handle": "ScottPresler",
+        "name": "ThePersistence",
+        "url": "https://x.com/ScottPresler",
+        "description": "I helped defeat Hillary, Kamala, & organized the Baltimore cleanup. We delivered Pennsylvania for President Trump. 👀 ➡️ @EarlyVoteAction MAGA 🤝 MAHA 🤝 BARBZ",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Make Kindness Cool Again",
+        "website_url": "http://EarlyVoteAction.com",
+        "created_at": "2012-11-07T05:23:07Z",
+        "follower_count": 2480117,
+        "following_count": 77066,
+        "tweet_count": 171424,
+        "media_count": 20698,
+        "like_count": 649268,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1321124227215491072/pIC0lG5M_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/931286316/1564355576",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2117816263926047218"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": true,
+      "edit": {
+        "tweet_ids": [
+          "2065232747069862264"
+        ],
+        "editable_until": "2026-06-12T01:40:31Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065232747069862264",
+        "conversation_id": "2065209313434460300",
+        "author_id": "931286316",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065222287029047672",
+      "position": 2,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/nicksortor/status/2065222287029047672",
+      "text": "@JohnCornyn Loser https://t.co/uciJ01UoVb",
+      "language": "en",
+      "created_at": "2026-06-11T23:58:57Z",
+      "reply_count": 137,
+      "retweet_count": 1000,
+      "quote_count": 12,
+      "like_count": 21283,
+      "bookmark_count": 36,
+      "view_count": 161889,
+      "author": {
+        "id": "2162812627",
+        "handle": "nicksortor",
+        "name": "Nick Sortor",
+        "url": "https://x.com/nicksortor",
+        "description": "On-scene covering stories MSM won’t. | Frequently seen on Fox News, Newsmax, NewsNation, Timcast, & more • Donate: https://t.co/HZRuyTRLtH • media@sortor.us",
+        "description_language": "en",
+        "description_urls": [
+          "http://sortor.us/x"
+        ],
+        "location": "Portland Jail (& DC)",
+        "website_url": "http://sortor.us/x",
+        "created_at": "2013-10-29T13:00:21Z",
+        "follower_count": 1629688,
+        "following_count": 19097,
+        "tweet_count": 63629,
+        "media_count": 18116,
+        "like_count": 108397,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Media & News"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2013475077619359745/SfN8KfMj_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2162812627/1777336098",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2127948461819465835"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2065222284135030784",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HKkkubQW4AAodnM.jpg",
+          "page_url": "https://x.com/nicksortor/status/2065222287029047672/photo/1",
+          "width": 1320,
+          "height": 828,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065222287029047672"
+        ],
+        "editable_until": "2026-06-12T00:58:57Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065222287029047672",
+        "conversation_id": "2065209313434460300",
+        "author_id": "2162812627",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065226531815805197",
+      "position": 3,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Badhombre/status/2065226531815805197",
+      "text": "@JohnCornyn How’s the job search going, bitch? https://t.co/FLNzw7EZ0f",
+      "language": "en",
+      "created_at": "2026-06-12T00:15:49Z",
+      "reply_count": 38,
+      "retweet_count": 282,
+      "quote_count": 4,
+      "like_count": 7995,
+      "bookmark_count": 12,
+      "view_count": 65670,
+      "author": {
+        "id": "1254142319646867456",
+        "handle": "Badhombre",
+        "name": "Bad Hombre",
+        "url": "https://x.com/Badhombre",
+        "description": "Political commentary. Catholic. Populist. Habitual cold brew drinker.",
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2020-04-25T20:17:05Z",
+        "follower_count": 225712,
+        "following_count": 1521,
+        "tweet_count": 49139,
+        "media_count": 13252,
+        "like_count": 172405,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1996947132167684096/7d7pDHgQ_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1254142319646867456/1761872881",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2065226526883299328",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HKkolYuXwAAexsx.jpg",
+          "page_url": "https://x.com/Badhombre/status/2065226531815805197/photo/1",
+          "width": 1179,
+          "height": 855,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065226531815805197"
+        ],
+        "editable_until": "2026-06-12T01:15:49Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065226531815805197",
+        "conversation_id": "2065209313434460300",
+        "author_id": "1254142319646867456",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065222260752081155",
+      "position": 4,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/RealSKeshel/status/2065222260752081155",
+      "text": "@JohnCornyn What a worthless and undignified loser you are.\n\nYou respond to a comment like his as if you’re a toddler? You should have been primaried out 18 years ago.",
+      "language": "en",
+      "created_at": "2026-06-11T23:58:51Z",
+      "reply_count": 53,
+      "retweet_count": 507,
+      "quote_count": 1,
+      "like_count": 7647,
+      "bookmark_count": 23,
+      "view_count": 68714,
+      "author": {
+        "id": "1620787320885592064",
+        "handle": "RealSKeshel",
+        "name": "Seth Keshel",
+        "url": "https://x.com/RealSKeshel",
+        "description": "Fmr. Army Captain, OEF Veteran\nAuthor of The American War on Election Corruption\nhttps://t.co/hC32NvRy3R",
+        "description_language": "en",
+        "description_urls": [
+          "https://www.amazon.com/American-War-Election-Corruption-Crusade/dp/B0GQM7XW15"
+        ],
+        "location": "Arizona",
+        "website_url": "http://CaptainK.US",
+        "created_at": "2023-02-01T14:13:15Z",
+        "follower_count": 113645,
+        "following_count": 876,
+        "tweet_count": 8953,
+        "media_count": 687,
+        "like_count": 3054,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Professional Services"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1620787435603902465/i4e88RyF_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1620787320885592064/1792891320",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065222260752081155"
+        ],
+        "editable_until": "2026-06-12T00:58:51Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065222260752081155",
+        "conversation_id": "2065209313434460300",
+        "author_id": "1620787320885592064",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065266317137973730",
+      "position": 5,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/DerrickEvans/status/2065266317137973730",
+      "text": "STFU, you’ve been an elected official for over 40 years with over 20 years in the US Senate.\n\nYou only practiced law for roughly 7 years and have been in elected office since 1985 but you somehow have a networth in the millions.\n\nYour entire life has been built by grifting off the backs of American tax payers.",
+      "language": "en",
+      "created_at": "2026-06-12T02:53:55Z",
+      "reply_count": 34,
+      "retweet_count": 488,
+      "quote_count": 5,
+      "like_count": 4920,
+      "bookmark_count": 15,
+      "view_count": 39834,
+      "author": {
+        "id": "1849134537827037184",
+        "handle": "DerrickEvans",
+        "name": "Derrick Evans",
+        "url": "https://x.com/DerrickEvans",
+        "description": "God is good.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "United States",
+        "website_url": null,
+        "created_at": "2024-10-23T17:03:36Z",
+        "follower_count": 865556,
+        "following_count": 2996,
+        "tweet_count": 70156,
+        "media_count": 35327,
+        "like_count": 32887,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1860547783410712576/PaJGN4EN_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1849134537827037184/1732424145",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": true,
+      "edit": {
+        "tweet_ids": [
+          "2065266317137973730"
+        ],
+        "editable_until": "2026-06-12T03:53:55Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065266317137973730",
+        "conversation_id": "2065209313434460300",
+        "author_id": "1849134537827037184",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065239540898349317",
+      "position": 6,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/realJennaEllis/status/2065239540898349317",
+      "text": "@JohnCornyn A concerned citizen approaches a U.S. senator and respectfully asks for passage of legislation to protect elections… and THAT’S your response??\n\nGood thing you lost your seat.",
+      "language": "en",
+      "created_at": "2026-06-12T01:07:31Z",
+      "reply_count": 22,
+      "retweet_count": 232,
+      "quote_count": 3,
+      "like_count": 5228,
+      "bookmark_count": 11,
+      "view_count": 36753,
+      "author": {
+        "id": "778763106289758208",
+        "handle": "realJennaEllis",
+        "name": "Jenna Ellis 🐊",
+        "url": "https://x.com/realJennaEllis",
+        "description": "A servant of Jesus Christ. Senior Policy Adviser, AFA. Radio host at @AFRnet. Constitutional Conservative. Personal account.",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Free State of Florida",
+        "website_url": "https://afr.net/podcasts/jenna-ellis-in-the-morning/",
+        "created_at": "2016-09-22T01:09:28Z",
+        "follower_count": 1131678,
+        "following_count": 2419,
+        "tweet_count": 124201,
+        "media_count": 8306,
+        "like_count": 48678,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2089548566666592256/b7mVMaYo_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/778763106289758208/1793309820",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129982474029535562"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065239540898349317"
+        ],
+        "editable_until": "2026-06-12T02:07:31Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065239540898349317",
+        "conversation_id": "2065209313434460300",
+        "author_id": "778763106289758208",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065234539929051510",
+      "position": 7,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/LarkinWilder/status/2065234539929051510",
+      "text": "@JohnCornyn A politician calling someone a grifter…. https://t.co/eTADddHH5S",
+      "language": "en",
+      "created_at": "2026-06-12T00:47:39Z",
+      "reply_count": 20,
+      "retweet_count": 64,
+      "quote_count": 1,
+      "like_count": 4590,
+      "bookmark_count": 7,
+      "view_count": 33672,
+      "author": {
+        "id": "1030489904332124161",
+        "handle": "LarkinWilder",
+        "name": "Wilder Larkin",
+        "url": "https://x.com/LarkinWilder",
+        "description": "wife, mama, incompetent homemaker",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Michigan, USA",
+        "website_url": null,
+        "created_at": "2018-08-17T16:21:53Z",
+        "follower_count": 5932,
+        "following_count": 1893,
+        "tweet_count": 51546,
+        "media_count": 6958,
+        "like_count": 60008,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2095496063453171712/J9sW1khZ_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1030489904332124161/1788440232",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2100636067271516538"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2065234534019330048",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/HKkv3doXcAA0MdV.jpg",
+          "page_url": "https://x.com/LarkinWilder/status/2065234539929051510/photo/1",
+          "width": 480,
+          "height": 470,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/HKkv3doXcAA0MdV.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065234539929051510"
+        ],
+        "editable_until": "2026-06-12T01:47:39Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065234539929051510",
+        "conversation_id": "2065209313434460300",
+        "author_id": "1030489904332124161",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065237469390385583",
+      "position": 8,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Shawn_Farash/status/2065237469390385583",
+      "text": "@JohnCornyn Loser. https://t.co/VgLmy1Fd03",
+      "language": "en",
+      "created_at": "2026-06-12T00:59:17Z",
+      "reply_count": 20,
+      "retweet_count": 168,
+      "quote_count": 2,
+      "like_count": 3904,
+      "bookmark_count": 5,
+      "view_count": 27041,
+      "author": {
+        "id": "36266589",
+        "handle": "Shawn_Farash",
+        "name": "Shawn Farash",
+        "url": "https://x.com/Shawn_Farash",
+        "description": "Host - \"Shawn Farash LIVE\" Weekdays 1pm & \"Bongino Report PM\" 3-4pm ET on radio. High Energy.  NY ➡️ TN. The media is not your friend.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Tennessee, USA",
+        "website_url": "http://www.rumble.com/SHAWN",
+        "created_at": "2009-04-29T02:55:21Z",
+        "follower_count": 449464,
+        "following_count": 4798,
+        "tweet_count": 232693,
+        "media_count": 12086,
+        "like_count": 6610,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Media Personality"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1911188184727179264/4sxXyvGU_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/36266589/1786726308",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2120258562844770431"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2065237467721080832",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HKkyiOhXoAAAe8k.jpg",
+          "page_url": "https://x.com/Shawn_Farash/status/2065237469390385583/photo/1",
+          "width": 1080,
+          "height": 1336,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065237469390385583"
+        ],
+        "editable_until": "2026-06-12T01:59:17Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065237469390385583",
+        "conversation_id": "2065209313434460300",
+        "author_id": "36266589",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065248666600739097",
+      "position": 9,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/catturd2/status/2065248666600739097",
+      "text": "@JohnCornyn @mariamcbean Cuck",
+      "language": "en",
+      "created_at": "2026-06-12T01:43:47Z",
+      "reply_count": 17,
+      "retweet_count": 89,
+      "quote_count": 1,
+      "like_count": 3894,
+      "bookmark_count": 4,
+      "view_count": 34009,
+      "author": {
+        "id": "1043185714437992449",
+        "handle": "catturd2",
+        "name": "Catturd ™",
+        "url": "https://x.com/catturd2",
+        "description": "The turd you can’t flush.\n\nCheckout our podcast here at https://t.co/2rhKwZ2jIm Monday - Friday 3-4pm ET.",
+        "description_language": "en",
+        "description_urls": [
+          "http://inthelitterbox.com"
+        ],
+        "location": null,
+        "website_url": null,
+        "created_at": "2018-09-21T17:10:30Z",
+        "follower_count": 4031914,
+        "following_count": 10905,
+        "tweet_count": 201449,
+        "media_count": 20432,
+        "like_count": 161445,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1043187066832650240/6iaOQ7xL_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1043185714437992449/1700734478",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130325669691142402"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        },
+        {
+          "id": "17443185",
+          "handle": "mariamcbean",
+          "name": "maria mcbean"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065248666600739097"
+        ],
+        "editable_until": "2026-06-12T02:43:47Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065248666600739097",
+        "conversation_id": "2065209313434460300",
+        "author_id": "1043185714437992449",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065250953989611685",
+      "position": 10,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/DLoesch/status/2065250953989611685",
+      "text": "@JohnCornyn What a disappointing response.",
+      "language": "en",
+      "created_at": "2026-06-12T01:52:52Z",
+      "reply_count": 42,
+      "retweet_count": 85,
+      "quote_count": 1,
+      "like_count": 3546,
+      "bookmark_count": 3,
+      "view_count": 23499,
+      "author": {
+        "id": "7702542",
+        "handle": "DLoesch",
+        "name": "Dana Loesch",
+        "url": "https://x.com/DLoesch",
+        "description": "*THROTTLED ACCOUNT*\nHost @DanaLoeschRadio 12-3pm ET weekdays. Author, 2A advocate. Daughter of thunder trying to live Proverbs 31:30.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Texas, USA",
+        "website_url": "https://linktr.ee/danaloesch",
+        "created_at": "2007-07-25T03:30:38Z",
+        "follower_count": 1331130,
+        "following_count": 4419,
+        "tweet_count": 182291,
+        "media_count": 8115,
+        "like_count": 157128,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Media Personality"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1706803808041381888/D81-F0_6_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/7702542/1778123442",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1087425312613384195"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065250953989611685"
+        ],
+        "editable_until": "2026-06-12T02:52:52Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065250953989611685",
+        "conversation_id": "2065209313434460300",
+        "author_id": "7702542",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065248543808323900",
+      "position": 11,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/DschlopesIsBack/status/2065248543808323900",
+      "text": "@JohnCornyn Is this you? https://t.co/Zu085G3SUe",
+      "language": "en",
+      "created_at": "2026-06-12T01:43:17Z",
+      "reply_count": 51,
+      "retweet_count": 239,
+      "quote_count": 10,
+      "like_count": 3051,
+      "bookmark_count": 14,
+      "view_count": 18289,
+      "author": {
+        "id": "1329883229189525505",
+        "handle": "DschlopesIsBack",
+        "name": "Gain of Fauci",
+        "url": "https://x.com/DschlopesIsBack",
+        "description": "Choose uncomfortable truths over comfortable lies. Sometimes satire, sometimes serious.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2020-11-20T20:24:12Z",
+        "follower_count": 339389,
+        "following_count": 1343,
+        "tweet_count": 79909,
+        "media_count": 30042,
+        "like_count": 68846,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2094348712197693440/f3zpVUVA_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1329883229189525505/1605905163",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2125071455633228181"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2065248539018407936",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HKk8mqUWMAADmBi.jpg",
+          "page_url": "https://x.com/DschlopesIsBack/status/2065248543808323900/photo/1",
+          "width": 1064,
+          "height": 501,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065248543808323900"
+        ],
+        "editable_until": "2026-06-12T02:43:17Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065248543808323900",
+        "conversation_id": "2065209313434460300",
+        "author_id": "1329883229189525505",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065224247669109231",
+      "position": 12,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/realloganallen3/status/2065224247669109231",
+      "text": "@JohnCornyn Grifter https://t.co/s4kg08cd6D",
+      "language": "no",
+      "created_at": "2026-06-12T00:06:45Z",
+      "reply_count": 20,
+      "retweet_count": 83,
+      "quote_count": 3,
+      "like_count": 2939,
+      "bookmark_count": 3,
+      "view_count": 39020,
+      "author": {
+        "id": "1324226102685032448",
+        "handle": "realloganallen3",
+        "name": "Logan Allen",
+        "url": "https://x.com/realloganallen3",
+        "description": "Catholic / America First 🇺🇸/ @ColinforKY for Congress 2028",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2020-11-05T05:44:48Z",
+        "follower_count": 11008,
+        "following_count": 145,
+        "tweet_count": 5421,
+        "media_count": 674,
+        "like_count": 21967,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2119985733658140672/jw_aoc1j_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1324226102685032448/1776987908",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2065258817739280738"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2065224244510789632",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HKkmgiOXEAAPX7N.jpg",
+          "page_url": "https://x.com/realloganallen3/status/2065224247669109231/photo/1",
+          "width": 1179,
+          "height": 989,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065224247669109231"
+        ],
+        "editable_until": "2026-06-12T01:06:45Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065224247669109231",
+        "conversation_id": "2065209313434460300",
+        "author_id": "1324226102685032448",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065245603110486316",
+      "position": 13,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/RodDMartin/status/2065245603110486316",
+      "text": "@JohnCornyn Maybe if you'd done more to pass the SAVE America Act, you wouldn't be an ex-Senator. https://t.co/iPx7UWMNPX",
+      "language": "en",
+      "created_at": "2026-06-12T01:31:36Z",
+      "reply_count": 27,
+      "retweet_count": 217,
+      "quote_count": 6,
+      "like_count": 2579,
+      "bookmark_count": 5,
+      "view_count": 17653,
+      "author": {
+        "id": "16581824",
+        "handle": "RodDMartin",
+        "name": "Rod D. Martin",
+        "url": "https://x.com/RodDMartin",
+        "description": "Founder/CEO, Martin Capital. \"Philosopher Capitalist\". Christian, Anti-Communist. Part of the team that started PayPal. SUBSCRIBE here & https://t.co/wMQ2cCDkW9",
+        "description_language": "en",
+        "description_urls": [
+          "http://RodMartin.org"
+        ],
+        "location": "Grace Hall",
+        "website_url": "http://www.RodMartin.org/p/upgrade-offer",
+        "created_at": "2008-10-03T18:50:01Z",
+        "follower_count": 285644,
+        "following_count": 1682,
+        "tweet_count": 136827,
+        "media_count": 15070,
+        "like_count": 155552,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Entrepreneur"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1682549260451999744/CyoA5jZJ_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/16581824/1794018632",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130291951907795224"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2065245587868405760",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HKk564bW0AAJwFl.jpg",
+          "page_url": "https://x.com/RodDMartin/status/2065245603110486316/photo/1",
+          "width": 1290,
+          "height": 996,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065245603110486316"
+        ],
+        "editable_until": "2026-06-12T02:31:36Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065245603110486316",
+        "conversation_id": "2065209313434460300",
+        "author_id": "16581824",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065230974397407440",
+      "position": 14,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/KylieJaneKremer/status/2065230974397407440",
+      "text": "@JohnCornyn What a wild response from a sitting United States Senators. Nothing says sore loser quite like calling an American Citizen a grifter for politely asking for the SAVE ACT to be passed.",
+      "language": "en",
+      "created_at": "2026-06-12T00:33:29Z",
+      "reply_count": 18,
+      "retweet_count": 203,
+      "quote_count": 1,
+      "like_count": 2459,
+      "bookmark_count": 5,
+      "view_count": 13780,
+      "author": {
+        "id": "25386925",
+        "handle": "KylieJaneKremer",
+        "name": "Kylie Jane Kremer",
+        "url": "https://x.com/KylieJaneKremer",
+        "description": "Humans First | Women for America First | Host of Save America Rally on J6 at WH Ellipse | Former Producer for Sean Hannity | #StopTheSteal | #MarchForTrump",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "NYC, GA & NC Y'all ✈️",
+        "website_url": "https://substack.com/@kyliejanekremer?r=2ag15w&utm_campaign=profile&utm_medium=profile-page",
+        "created_at": "2009-03-19T21:15:43Z",
+        "follower_count": 117569,
+        "following_count": 11704,
+        "tweet_count": 62016,
+        "media_count": 4066,
+        "like_count": 74485,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1861131610613047296/-sKexw2y_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/25386925/1611434773",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1340399063875895296"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065230974397407440"
+        ],
+        "editable_until": "2026-06-12T01:33:29Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065230974397407440",
+        "conversation_id": "2065209313434460300",
+        "author_id": "25386925",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065233356220998129",
+      "position": 15,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/matthewdmarsden/status/2065233356220998129",
+      "text": "@JohnCornyn He has done more for this country than you have.",
+      "language": "en",
+      "created_at": "2026-06-12T00:42:56Z",
+      "reply_count": 12,
+      "retweet_count": 63,
+      "quote_count": 1,
+      "like_count": 2438,
+      "bookmark_count": 3,
+      "view_count": 14787,
+      "author": {
+        "id": "3530136020",
+        "handle": "matthewdmarsden",
+        "name": "Matthew Marsden",
+        "url": "https://x.com/matthewdmarsden",
+        "description": "Husband. Dad. Actor. Follow me on youtube for more content! https://t.co/IQzNWvlGq5",
+        "description_language": "en",
+        "description_urls": [
+          "https://www.youtube.com/@matthewdmarsden"
+        ],
+        "location": "Texas, USA",
+        "website_url": "http://www.matthewmarsden.com",
+        "created_at": "2015-09-11T20:00:28Z",
+        "follower_count": 210073,
+        "following_count": 2173,
+        "tweet_count": 105473,
+        "media_count": 6825,
+        "like_count": 45487,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2026714887515201537/_hUQa0ps_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/3530136020/1717520224",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2050213615471370405"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065233356220998129"
+        ],
+        "editable_until": "2026-06-12T01:42:56Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065233356220998129",
+        "conversation_id": "2065209313434460300",
+        "author_id": "3530136020",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065408562184999126",
+      "position": 16,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/robbystarbuck/status/2065408562184999126",
+      "text": "@JohnCornyn Once again, voters were right about you.",
+      "language": "en",
+      "created_at": "2026-06-12T12:19:09Z",
+      "reply_count": 8,
+      "retweet_count": 72,
+      "quote_count": 2,
+      "like_count": 2400,
+      "bookmark_count": 4,
+      "view_count": 11923,
+      "author": {
+        "id": "16523905",
+        "handle": "robbystarbuck",
+        "name": "Robby Starbuck",
+        "url": "https://x.com/robbystarbuck",
+        "description": "Filmmaker/Host • Latino • America 1st • Used to Direct Stars, Now I Fight For 🇺🇸 • ❤️ @LandonStarbuck • Dad • Visiting Fellow @Heritage • https://t.co/wi7k3h80Jh",
+        "description_language": "en",
+        "description_urls": [
+          "http://TheWarOnChildren.com"
+        ],
+        "location": "Tennessee and Florida",
+        "website_url": "https://linktr.ee/RobbyStarbuck",
+        "created_at": "2008-09-30T04:41:29Z",
+        "follower_count": 857263,
+        "following_count": 11868,
+        "tweet_count": 136003,
+        "media_count": 10700,
+        "like_count": 221261,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1816876040880340992/TvtkZpdK_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/16523905/1736306466",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1980985160586625186"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065408562184999126"
+        ],
+        "editable_until": "2026-06-12T13:19:09Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065408562184999126",
+        "conversation_id": "2065209313434460300",
+        "author_id": "16523905",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065242862217052654",
+      "position": 17,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MAGAVoice/status/2065242862217052654",
+      "text": "@JohnCornyn You are a loser https://t.co/GRIuz7iBVD",
+      "language": "en",
+      "created_at": "2026-06-12T01:20:43Z",
+      "reply_count": 14,
+      "retweet_count": 97,
+      "quote_count": 0,
+      "like_count": 1986,
+      "bookmark_count": 5,
+      "view_count": 16080,
+      "author": {
+        "id": "1663701168839872512",
+        "handle": "MAGAVoice",
+        "name": "MAGA Voice",
+        "url": "https://x.com/MAGAVoice",
+        "description": "Want to take back OUR country? JOIN ME 🇺🇸 Donald Trump won🥇Proud Patriot. Pro Elon Musk",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "TURN ON NOTIFICATIONS 🔔",
+        "website_url": null,
+        "created_at": "2023-05-31T00:17:33Z",
+        "follower_count": 1497695,
+        "following_count": 544,
+        "tweet_count": 140931,
+        "media_count": 28002,
+        "like_count": 222590,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1866679989141377027/aex88zyV_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1663701168839872512/1733905728",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2048234351230656613"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2065242856965672960",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HKk3b7BaEAAc7E4.jpg",
+          "page_url": "https://x.com/MAGAVoice/status/2065242862217052654/photo/1",
+          "width": 1320,
+          "height": 421,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065242862217052654"
+        ],
+        "editable_until": "2026-06-12T02:20:43Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065242862217052654",
+        "conversation_id": "2065209313434460300",
+        "author_id": "1663701168839872512",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065359326349344885",
+      "position": 18,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/data_republican/status/2065359326349344885",
+      "text": "@JohnCornyn Perfect evidence that the voters made the right decision.",
+      "language": "en",
+      "created_at": "2026-06-12T09:03:30Z",
+      "reply_count": 16,
+      "retweet_count": 96,
+      "quote_count": 1,
+      "like_count": 1959,
+      "bookmark_count": 1,
+      "view_count": 7882,
+      "author": {
+        "id": "1364744647491284994",
+        "handle": "data_republican",
+        "name": "MOMof DataRepublican",
+        "url": "https://x.com/data_republican",
+        "description": "Conservative, Christian, Navy (retired) wife, Grandma to 4, love Florida!  Follow my daughter @DataRepublican ! A \"like\" doesn't mean I agree!",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2021-02-25T01:17:20Z",
+        "follower_count": 119543,
+        "following_count": 10222,
+        "tweet_count": 27034,
+        "media_count": 262,
+        "like_count": 209069,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1888389397629779968/ZU4YLoPf_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1364744647491284994/1739062091",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2094581444760764909"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065359326349344885"
+        ],
+        "editable_until": "2026-06-12T10:03:30Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065359326349344885",
+        "conversation_id": "2065209313434460300",
+        "author_id": "1364744647491284994",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065218708448936057",
+      "position": 19,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/gtfinchy/status/2065218708448936057",
+      "text": "Wow. Just WOW. THATS uncalled for, Senator. .@SenateGOP Mr. .@ScottPresler has done MORE for this country than you have your entire time in Congress. IF anyone is guilty of GRIFT it is you and the other RINO whiners who refuse to enact the very laws we the people elected you to enact. Just resign now & save the country more of your troublesome corruption.",
+      "language": "en",
+      "created_at": "2026-06-11T23:44:44Z",
+      "reply_count": 6,
+      "retweet_count": 131,
+      "quote_count": 2,
+      "like_count": 1968,
+      "bookmark_count": 2,
+      "view_count": 11694,
+      "author": {
+        "id": "34503401",
+        "handle": "gtfinchy",
+        "name": "Glenn Fincher",
+        "url": "https://x.com/gtfinchy",
+        "description": "Christian, geek, son, brother, husband, father 🇺🇸",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Charleston, SC",
+        "website_url": null,
+        "created_at": "2009-04-23T02:43:02Z",
+        "follower_count": 3856,
+        "following_count": 2287,
+        "tweet_count": 186558,
+        "media_count": 1019,
+        "like_count": 139939,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Entrepreneur"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1514637259206803457/_1lUIWqe_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/34503401/1602784663",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "14344823",
+          "handle": "SenateGOP",
+          "name": "Senate Republicans"
+        },
+        {
+          "id": "931286316",
+          "handle": "ScottPresler",
+          "name": "ThePersistence"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": true,
+      "edit": {
+        "tweet_ids": [
+          "2065218708448936057"
+        ],
+        "editable_until": "2026-06-12T00:44:44Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065218708448936057",
+        "conversation_id": "2065209313434460300",
+        "author_id": "34503401",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065233286507774038",
+      "position": 20,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MissyIsMaga/status/2065233286507774038",
+      "text": "@JohnCornyn @1g2r3a4n5n6y YOU WERE FIRED FOR A REASON @JohnCornyn 🖕🏻But by all means, keep projecting your failure on Scott Presler\n\nI can guarantee you’ll get a fraction of likes compared to comments EVERY TIME. https://t.co/v0MHpGxayC",
+      "language": "en",
+      "created_at": "2026-06-12T00:42:40Z",
+      "reply_count": 9,
+      "retweet_count": 133,
+      "quote_count": 3,
+      "like_count": 1622,
+      "bookmark_count": 3,
+      "view_count": 10519,
+      "author": {
+        "id": "1938198926827655169",
+        "handle": "MissyIsMaga",
+        "name": "Missy in So Cal 𝄞𝄢 🇺🇸",
+        "url": "https://x.com/MissyIsMaga",
+        "description": "🔥I’m A Riot🔥 TRUMP ✝️ 🎹 Allergic To Progressives 🤮 Followed By @MAGAVoice and all of your favorite people ✨ Worked with @LibsofTikTok and Liked By @Elon",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "California, USA",
+        "website_url": "https://www.hegetsus.com",
+        "created_at": "2025-06-26T11:33:49Z",
+        "follower_count": 55304,
+        "following_count": 27600,
+        "tweet_count": 141993,
+        "media_count": 29335,
+        "like_count": 91508,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2120031736809836545/8NZcEc7N_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1938198926827655169/1795966252",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2127394039599399019"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        },
+        {
+          "id": "258553873",
+          "handle": "1g2r3a4n5n6y",
+          "name": "diane wilson"
+        },
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2065233282921598976",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HKkuuo7bEAAlXZI.jpg",
+          "page_url": "https://x.com/MissyIsMaga/status/2065233286507774038/photo/1",
+          "width": 866,
+          "height": 1354,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065233286507774038"
+        ],
+        "editable_until": "2026-06-12T01:42:40Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065233286507774038",
+        "conversation_id": "2065209313434460300",
+        "author_id": "1938198926827655169",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065237119304384830",
+      "position": 21,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/k_ovfefe2/status/2065237119304384830",
+      "text": "@JohnCornyn Lol perfect example of why you just got thrown out of office by your constituents.\n\nAbsolute garbage human being.",
+      "language": "en",
+      "created_at": "2026-06-12T00:57:54Z",
+      "reply_count": 10,
+      "retweet_count": 92,
+      "quote_count": 0,
+      "like_count": 1655,
+      "bookmark_count": 3,
+      "view_count": 7872,
+      "author": {
+        "id": "1228353000390975489",
+        "handle": "k_ovfefe2",
+        "name": "Whale Psychiatrist ™️",
+        "url": "https://x.com/k_ovfefe2",
+        "description": "Politics, sarcasm & bad memes. Obnoxiously American. Mildly spicy. Trump Maximalist. Bonus dog content.\nJesus is Lord!",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Digging in the meme mines",
+        "website_url": null,
+        "created_at": "2020-02-14T16:19:23Z",
+        "follower_count": 81636,
+        "following_count": 89,
+        "tweet_count": 177081,
+        "media_count": 25326,
+        "like_count": 665288,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1987591844075548673/z2OkjOKJ_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1228353000390975489/1787518284",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2111198406085644717"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065237119304384830"
+        ],
+        "editable_until": "2026-06-12T01:57:54Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065237119304384830",
+        "conversation_id": "2065209313434460300",
+        "author_id": "1228353000390975489",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065240499510751681",
+      "position": 22,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MichelleMaxwell/status/2065240499510751681",
+      "text": "@JohnCornyn This is a despicable response. The American People have a right to have our voices heard. No wonder you lost. Did you teach your children or grandchildren to treat people this way?",
+      "language": "en",
+      "created_at": "2026-06-12T01:11:20Z",
+      "reply_count": 6,
+      "retweet_count": 144,
+      "quote_count": 1,
+      "like_count": 1568,
+      "bookmark_count": 6,
+      "view_count": 7608,
+      "author": {
+        "id": "25947313",
+        "handle": "MichelleMaxwell",
+        "name": "Michelle Maxwell ™",
+        "url": "https://x.com/MichelleMaxwell",
+        "description": "Proud Virginia Constitutional Conservative,1A, 2A Proud MAGA Trump Supporter, Wife, Mom, Mimi, Author, BRCA2 Previvor, Ran For Local Office and Won 🇺🇸HTTR🏈",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Richmond, VA",
+        "website_url": null,
+        "created_at": "2009-03-23T03:45:52Z",
+        "follower_count": 367530,
+        "following_count": 61987,
+        "tweet_count": 166034,
+        "media_count": 11444,
+        "like_count": 700971,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Author"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1644807573449605128/iunEtg0I_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/25947313/1699549613",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065240499510751681"
+        ],
+        "editable_until": "2026-06-12T02:11:20Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065240499510751681",
+        "conversation_id": "2065209313434460300",
+        "author_id": "25947313",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065224351348109815",
+      "position": 23,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/TickleTexts/status/2065224351348109815",
+      "text": "@JohnCornyn “Make him show the true liberal bitterness within!” https://t.co/JH3N57QMRy",
+      "language": "en",
+      "created_at": "2026-06-12T00:07:10Z",
+      "reply_count": 7,
+      "retweet_count": 23,
+      "quote_count": 0,
+      "like_count": 1768,
+      "bookmark_count": 3,
+      "view_count": 16883,
+      "author": {
+        "id": "2696582767",
+        "handle": "TickleTexts",
+        "name": "Tickle",
+        "url": "https://x.com/TickleTexts",
+        "description": "Delivering unfiltered academic & political commentary. Cursed with awareness. TwitX Historian. Not blocked by any one of value",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Houston, Texas, USA",
+        "website_url": "http://DHS.gov",
+        "created_at": "2014-07-31T20:30:44Z",
+        "follower_count": 36659,
+        "following_count": 9996,
+        "tweet_count": 104038,
+        "media_count": 16309,
+        "like_count": 270808,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Writer"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2028633436882186241/vz6ZZSFK_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2696582767/1675152540",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1638383015993790464"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2065224348651114497",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HKkmmmLWUAEgZj5.jpg",
+          "page_url": "https://x.com/TickleTexts/status/2065224351348109815/photo/1",
+          "width": 992,
+          "height": 560,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065224351348109815"
+        ],
+        "editable_until": "2026-06-12T01:07:10Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065224351348109815",
+        "conversation_id": "2065209313434460300",
+        "author_id": "2696582767",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065314710132838702",
+      "position": 24,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/IfindRetards/status/2065314710132838702",
+      "text": "@JohnCornyn Retard",
+      "language": "en",
+      "created_at": "2026-06-12T06:06:13Z",
+      "reply_count": 9,
+      "retweet_count": 23,
+      "quote_count": 1,
+      "like_count": 1686,
+      "bookmark_count": 4,
+      "view_count": 10851,
+      "author": {
+        "id": "1872569731829604352",
+        "handle": "IfindRetards",
+        "name": "Retard Finder",
+        "url": "https://x.com/IfindRetards",
+        "description": "I find retards and their posts on X.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Coming for you ",
+        "website_url": null,
+        "created_at": "2024-12-27T09:06:42Z",
+        "follower_count": 940765,
+        "following_count": 913,
+        "tweet_count": 13768,
+        "media_count": 2983,
+        "like_count": 101710,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2113216140654837760/_xwN4A2N_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1872569731829604352/1789160659",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130031157031186869"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065314710132838702"
+        ],
+        "editable_until": "2026-06-12T07:06:13Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065314710132838702",
+        "conversation_id": "2065209313434460300",
+        "author_id": "1872569731829604352",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065230307654017326",
+      "position": 25,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/CL4WS_OUT/status/2065230307654017326",
+      "text": "He’s not a grifter. He has worked very hard for the Republican Party and helped get so many people registered to vote. Scott Presler played a HUGE part in getting President Trump elected. Scott speaks for so many Americans including myself who want to see the Save America Act passed. But you resort to name calling. Shame on you.",
+      "language": "en",
+      "created_at": "2026-06-12T00:30:50Z",
+      "reply_count": 36,
+      "retweet_count": 243,
+      "quote_count": 1,
+      "like_count": 1205,
+      "bookmark_count": 6,
+      "view_count": 11988,
+      "author": {
+        "id": "1497443418154442753",
+        "handle": "CL4WS_OUT",
+        "name": "𝕿𝖍𝖊 𝕷𝖎𝖔𝖓𝖊𝖘𝖘™️",
+        "url": "https://x.com/CL4WS_OUT",
+        "description": "P͙a͙t͙r͙i͙o͙t͙ S͙e͙r͙a͙🇺🇸 #Conservative, Southern, Sassy #Trump2024 #MAGA 1A 2A #AmericaFirst ⚔️𝕱𝖎𝖊𝖗𝖈𝖊 𝖆𝖓𝖉 𝕱𝖊𝖆𝖗𝖑𝖊𝖘𝖘⚔️ No DM’s‼️",
+        "description_language": null,
+        "description_urls": [],
+        "location": "The Savanna",
+        "website_url": null,
+        "created_at": "2022-02-26T05:29:05Z",
+        "follower_count": 237748,
+        "following_count": 58229,
+        "tweet_count": 531827,
+        "media_count": 8242,
+        "like_count": 93104,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1596596466621075457/-09VDJA7_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1497443418154442753/1786558795",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1671852408694030336"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": true,
+      "edit": {
+        "tweet_ids": [
+          "2065230307654017326"
+        ],
+        "editable_until": "2026-06-12T01:30:50Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065230307654017326",
+        "conversation_id": "2065209313434460300",
+        "author_id": "1497443418154442753",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065241528532877533",
+      "position": 26,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ChiefEngineerCE/status/2065241528532877533",
+      "text": "@JohnCornyn Grifters dont work their asses off like @ScottPresler does for the American people. \n\nIn fact, by definition it's someone who tricks people out of their money for selfish reasons. \n\nLet's look at your career, shall we?",
+      "language": "en",
+      "created_at": "2026-06-12T01:15:25Z",
+      "reply_count": 8,
+      "retweet_count": 90,
+      "quote_count": 1,
+      "like_count": 1384,
+      "bookmark_count": 3,
+      "view_count": 12595,
+      "author": {
+        "id": "21159645",
+        "handle": "ChiefEngineerCE",
+        "name": "Chief_Engineer",
+        "url": "https://x.com/ChiefEngineerCE",
+        "description": "Engineer (ChE,ME,IT,MBA,PMP) CTO, USN-Inventor- Christian, Dad, Husband, Patriot Gen-X\n*Amazon Associate. I earn from qualifying purchases.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Florida ",
+        "website_url": null,
+        "created_at": "2009-02-18T02:16:54Z",
+        "follower_count": 40514,
+        "following_count": 39037,
+        "tweet_count": 81182,
+        "media_count": 5915,
+        "like_count": 207435,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Science & Technology"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2045917978949222400/fJ0b2JGK_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/21159645/1776619796",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2046079409723969805"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        },
+        {
+          "id": "931286316",
+          "handle": "ScottPresler",
+          "name": "ThePersistence"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065241528532877533"
+        ],
+        "editable_until": "2026-06-12T02:15:25Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065241528532877533",
+        "conversation_id": "2065209313434460300",
+        "author_id": "21159645",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065232394362175709",
+      "position": 27,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Beardvet/status/2065232394362175709",
+      "text": "@JohnCornyn You should be immediately censured, you fckn clown",
+      "language": "en",
+      "created_at": "2026-06-12T00:39:07Z",
+      "reply_count": 7,
+      "retweet_count": 53,
+      "quote_count": 1,
+      "like_count": 1471,
+      "bookmark_count": 2,
+      "view_count": 6975,
+      "author": {
+        "id": "916114570833551360",
+        "handle": "Beardvet",
+        "name": "Beard Vet",
+        "url": "https://x.com/Beardvet",
+        "description": "Est. 2017 Coffee and Beards. USMC 0811 C 1/10, DAV Lifetime Member. World Champion Best Coffee Award",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Omaha, NE",
+        "website_url": "http://Beardvet.com",
+        "created_at": "2017-10-06T01:35:09Z",
+        "follower_count": 232594,
+        "following_count": 19358,
+        "tweet_count": 225680,
+        "media_count": 13709,
+        "like_count": 728530,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1612878895920947203/cGgJkr8e_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/916114570833551360/1673386615",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1946390538711609557"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065232394362175709"
+        ],
+        "editable_until": "2026-06-12T01:39:07Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065232394362175709",
+        "conversation_id": "2065209313434460300",
+        "author_id": "916114570833551360",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065229372341014842",
+      "position": 28,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MattZimmerman26/status/2065229372341014842",
+      "text": "@JohnCornyn The only griftor is you Cornyn. You don't want the Save america act to pass because you hate Donald Trump and his agenda. \n\nThat's why Texas rejected you and elected Ken Paxton in the primary. \n\nScott Presler wants this passed just like the rest of us 78 million of us.",
+      "language": "en",
+      "created_at": "2026-06-12T00:27:07Z",
+      "reply_count": 2,
+      "retweet_count": 130,
+      "quote_count": 1,
+      "like_count": 1302,
+      "bookmark_count": 2,
+      "view_count": 6515,
+      "author": {
+        "id": "1358152315505700867",
+        "handle": "MattZimmerman26",
+        "name": "Matthew Zimmerman 🇺🇸",
+        "url": "https://x.com/MattZimmerman26",
+        "description": "✝️ 🇺🇸 \nSent 11,580 letters to PA for @EarlyVoteAction\n🚪WI for Trump for TF47\n🚪for @AFPWI to help get out the votes for Tom Tiffany on 11.3.26 for R Governor",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "WI, USA Subscribe for $3 ",
+        "website_url": "http://poppinzsgourmetpopcorn.com",
+        "created_at": "2021-02-06T20:35:38Z",
+        "follower_count": 30014,
+        "following_count": 8030,
+        "tweet_count": 106719,
+        "media_count": 6060,
+        "like_count": 391887,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1725552748651802624/Xty1aLTh_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1358152315505700867/1760564772",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129340351118737793"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065229372341014842"
+        ],
+        "editable_until": "2026-06-12T01:27:07Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065229372341014842",
+        "conversation_id": "2065209313434460300",
+        "author_id": "1358152315505700867",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065214136267718831",
+      "position": 29,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/jennybethm/status/2065214136267718831",
+      "text": "@JohnCornyn I’ve traveled w/ @ScottPresler standing for the Save America Act. I’ve rarely seen a national leader who cares so deeply about grassroots. He’s crisscrossing the country, recruiting, training, &amp; activating people. I know bc I’ve been w/ him doing the same. \n\nHe’s not grifting.",
+      "language": "en",
+      "created_at": "2026-06-11T23:26:34Z",
+      "reply_count": 15,
+      "retweet_count": 138,
+      "quote_count": 2,
+      "like_count": 1292,
+      "bookmark_count": 2,
+      "view_count": 11808,
+      "author": {
+        "id": "6742412",
+        "handle": "jennybethm",
+        "name": "Jenny Beth Martin",
+        "url": "https://x.com/jennybethm",
+        "description": "Christian • Conservative • Author. Co-Founder, Tea Party Patriots. @TPPatriots",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Atlanta, Ga",
+        "website_url": "https://linktr.ee/jennybethm",
+        "created_at": "2007-06-11T14:32:10Z",
+        "follower_count": 110375,
+        "following_count": 12090,
+        "tweet_count": 31625,
+        "media_count": 2549,
+        "like_count": 18572,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Nonprofits & Activism"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1495736792523411458/AJZqUpnv_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/6742412/1454815211",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130362037049987512"
+        ],
+        "affiliation": {
+          "name": "Tea Party Patriots",
+          "url": "https://twitter.com/TPPatriots",
+          "badge_url": "https://pbs.twimg.com/profile_images/1919768828638101504/hCusyE-s_bigger.jpg",
+          "type": "business_label",
+          "detail": null,
+          "account": null
+        }
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        },
+        {
+          "id": "931286316",
+          "handle": "ScottPresler",
+          "name": "ThePersistence"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065214136267718831"
+        ],
+        "editable_until": "2026-06-12T00:26:34Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065214136267718831",
+        "conversation_id": "2065209313434460300",
+        "author_id": "6742412",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065214079904391591",
+      "position": 30,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Kent_MAGA_Clark/status/2065214079904391591",
+      "text": "@JohnCornyn Wow! @ScottPresler is a patriot. He is consistently on the ground kicking ass for the Republican party and you call him a grifter? \n\nThis is why you lost Senator. You lost touch with real conservatives. \n\nShame shame shame on you.",
+      "language": "en",
+      "created_at": "2026-06-11T23:26:21Z",
+      "reply_count": 7,
+      "retweet_count": 83,
+      "quote_count": 2,
+      "like_count": 1583,
+      "bookmark_count": 2,
+      "view_count": 11246,
+      "author": {
+        "id": "1601266695699668992",
+        "handle": "Kent_MAGA_Clark",
+        "name": "Kent Clark",
+        "url": "https://x.com/Kent_MAGA_Clark",
+        "description": "🇺🇸 🇺🇸 🇺🇸 AMERICA FIRST, MAGA, Republican, Christian, Proud American 🇺🇸🇺🇸🇺🇸",
+        "description_language": null,
+        "description_urls": [],
+        "location": "USA",
+        "website_url": null,
+        "created_at": "2022-12-09T17:26:01Z",
+        "follower_count": 4518,
+        "following_count": 3633,
+        "tweet_count": 17469,
+        "media_count": 2734,
+        "like_count": 28680,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2118812319559880704/EeF6V2Yc_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1601266695699668992/1746493237",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        },
+        {
+          "id": "931286316",
+          "handle": "ScottPresler",
+          "name": "ThePersistence"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065214079904391591"
+        ],
+        "editable_until": "2026-06-12T00:26:21Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065214079904391591",
+        "conversation_id": "2065209313434460300",
+        "author_id": "1601266695699668992",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065224346264584635",
+      "position": 31,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/RobAdkerson1791/status/2065224346264584635",
+      "text": "You sir have presided over massive un-Constitutional growth of the Federal behemoth for over 23 years, and you have the audacity to call @ScottPresler a grifter? \n\nYou are the epitome of everything that is wrong with Washington and everything the American people are sick and tired of. \n\nYou had the opportunity to respect the will of your constituents, but you forgot about them long ago, and you have now squandered that opportunity. \n\nQuit while you’re behind.",
+      "language": "en",
+      "created_at": "2026-06-12T00:07:08Z",
+      "reply_count": 9,
+      "retweet_count": 90,
+      "quote_count": 2,
+      "like_count": 1452,
+      "bookmark_count": 3,
+      "view_count": 18191,
+      "author": {
+        "id": "1820216600324136960",
+        "handle": "RobAdkerson1791",
+        "name": "Rob Adkerson",
+        "url": "https://x.com/RobAdkerson1791",
+        "description": "Former Chief of Staff to a GOP Member of Congress\nConstitutional conservative. Freedom over party.\n\nLinkTree: https://t.co/iMP1kHWpoV",
+        "description_language": "en",
+        "description_urls": [
+          "https://linktr.ee/RobAdkerson1791"
+        ],
+        "location": null,
+        "website_url": null,
+        "created_at": "2024-08-04T21:54:27Z",
+        "follower_count": 4442,
+        "following_count": 553,
+        "tweet_count": 1826,
+        "media_count": 399,
+        "like_count": 2380,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Nonprofits & Activism"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2094854173455953920/JdUYbl_4_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1820216600324136960/1781996570",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "931286316",
+          "handle": "ScottPresler",
+          "name": "ThePersistence"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": true,
+      "edit": {
+        "tweet_ids": [
+          "2065224346264584635"
+        ],
+        "editable_until": "2026-06-12T01:07:08Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065224346264584635",
+        "conversation_id": "2065209313434460300",
+        "author_id": "1820216600324136960",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065282450440306819",
+      "position": 32,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/alx/status/2065282450440306819",
+      "text": "@JohnCornyn And this is why you lost.",
+      "language": "en",
+      "created_at": "2026-06-12T03:58:01Z",
+      "reply_count": 2,
+      "retweet_count": 17,
+      "quote_count": 0,
+      "like_count": 1285,
+      "bookmark_count": 4,
+      "view_count": 7323,
+      "author": {
+        "id": "534023",
+        "handle": "alx",
+        "name": "ALX 🇺🇸",
+        "url": "https://x.com/alx",
+        "description": "American Supremacist.",
+        "description_language": null,
+        "description_urls": [],
+        "location": "𝙊𝙉𝙇𝙄𝙉𝙀",
+        "website_url": "http://ALXTheLord.com",
+        "created_at": "2007-01-04T12:21:45Z",
+        "follower_count": 1039251,
+        "following_count": 5108,
+        "tweet_count": 84004,
+        "media_count": 25501,
+        "like_count": 138090,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Producer"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2126188954571468800/wRC5sljM_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/534023/1722926026",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1656728955448356864"
+        ],
+        "affiliation": {
+          "name": "The Benny Show",
+          "url": "https://twitter.com/TheBennyShow",
+          "badge_url": "https://pbs.twimg.com/profile_images/1696524738288615424/IveIyink_bigger.jpg",
+          "type": "business_label",
+          "detail": null,
+          "account": null
+        }
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065282450440306819"
+        ],
+        "editable_until": "2026-06-12T04:58:01Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065282450440306819",
+        "conversation_id": "2065209313434460300",
+        "author_id": "534023",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065420717122888066",
+      "position": 33,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/__0HOUR_/status/2065420717122888066",
+      "text": "@JohnCornyn Somebody is salty they lost their cushy job.\n\nGuess you should've worked for your voters, not against them.",
+      "language": "en",
+      "created_at": "2026-06-12T13:07:27Z",
+      "reply_count": 3,
+      "retweet_count": 33,
+      "quote_count": 0,
+      "like_count": 1115,
+      "bookmark_count": 2,
+      "view_count": 5481,
+      "author": {
+        "id": "4627222575",
+        "handle": "__0HOUR_",
+        "name": "0HOUR",
+        "url": "https://x.com/__0HOUR_",
+        "description": "cheese burger 🍔 playing games on streams.\n😭🥷\n\nhttps://t.co/YHA1J0tDZs",
+        "description_language": "en",
+        "description_urls": [
+          "https://buymeacoffee.com/0hour"
+        ],
+        "location": "USA",
+        "website_url": "http://0HOUR1.COM",
+        "created_at": "2015-12-28T01:28:06Z",
+        "follower_count": 365469,
+        "following_count": 1069,
+        "tweet_count": 99608,
+        "media_count": 38172,
+        "like_count": 26513,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Social Media Influencer"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2130360638518198272/N_f8Lexw_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/4627222575/1796752928",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129943486623613240"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065420717122888066"
+        ],
+        "editable_until": "2026-06-12T14:07:27Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065420717122888066",
+        "conversation_id": "2065209313434460300",
+        "author_id": "4627222575",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065416110950772791",
+      "position": 34,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/amuse/status/2065416110950772791",
+      "text": "@JohnCornyn This is the reason you lost every county in Texas except for two despite spending more money than any other Senate candidate in history. Why slander Scott?",
+      "language": "en",
+      "created_at": "2026-06-12T12:49:09Z",
+      "reply_count": 10,
+      "retweet_count": 80,
+      "quote_count": 0,
+      "like_count": 1012,
+      "bookmark_count": 3,
+      "view_count": 5523,
+      "author": {
+        "id": "4239551",
+        "handle": "amuse",
+        "name": "@amuse",
+        "url": "https://x.com/amuse",
+        "description": "Independent Publisher & Political Commentator | Subscriber Only DMs",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "United States of America",
+        "website_url": "https://amuseonx.com/",
+        "created_at": "2007-04-11T20:34:15Z",
+        "follower_count": 681386,
+        "following_count": 529,
+        "tweet_count": 128373,
+        "media_count": 55698,
+        "like_count": 335383,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Media & News Company"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2018713704775204864/-U2Ynl9y_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/4239551/1796696970",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130069521843241081"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065416110950772791"
+        ],
+        "editable_until": "2026-06-12T13:49:09Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065416110950772791",
+        "conversation_id": "2065209313434460300",
+        "author_id": "4239551",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065228981146628429",
+      "position": 35,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/LeftismForU/status/2065228981146628429",
+      "text": "@JohnCornyn Didn't you just lose an election because voters were pissed off with you not doing the type of stuff that Scott Presler asked of you?",
+      "language": "en",
+      "created_at": "2026-06-12T00:25:33Z",
+      "reply_count": 4,
+      "retweet_count": 29,
+      "quote_count": 1,
+      "like_count": 1097,
+      "bookmark_count": 2,
+      "view_count": 7254,
+      "author": {
+        "id": "1429709351305060353",
+        "handle": "LeftismForU",
+        "name": "Leftism",
+        "url": "https://x.com/LeftismForU",
+        "description": "Exposing Leftism |\nExposing Leftists |\nExposing Fake Republicans |\nSome Commentary & Opinions |\nSometimes I Post Memes & Satire",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "United States",
+        "website_url": null,
+        "created_at": "2021-08-23T07:37:38Z",
+        "follower_count": 226022,
+        "following_count": 655,
+        "tweet_count": 59930,
+        "media_count": 7848,
+        "like_count": 132317,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1429716338872889345/-oGKHvTk_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1429709351305060353/1678060162",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2117789685724361115"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065228981146628429"
+        ],
+        "editable_until": "2026-06-12T01:25:33Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065228981146628429",
+        "conversation_id": "2065209313434460300",
+        "author_id": "1429709351305060353",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2065231205348385247",
+      "position": 36,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/VetWarrior76/status/2065231205348385247",
+      "text": "@JohnCornyn Oh, FUCK YOU! @ScottPresler has done more for the Republican Party than you ever have. https://t.co/TF3WxNQafV",
+      "language": "en",
+      "created_at": "2026-06-12T00:34:24Z",
+      "reply_count": 4,
+      "retweet_count": 31,
+      "quote_count": 0,
+      "like_count": 1217,
+      "bookmark_count": 1,
+      "view_count": 6265,
+      "author": {
+        "id": "1672587247970054145",
+        "handle": "VetWarrior76",
+        "name": "𝕿𝖍𝖊 𝕮𝖚𝖑𝖙𝖚𝖗𝖊 𝖂𝖆𝖗𝖗𝖎𝖔𝖗 🇺🇸🇮🇪🇬🇧",
+        "url": "https://x.com/VetWarrior76",
+        "description": "A proud, God-fearing veteran dedicated to combatting cultural Marxism at every turn. #Conservetarian #Liberty #Sowell #CriticalThinking #Christ",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Virginia",
+        "website_url": "https://www.hoover.org/profiles/thomas-sowell",
+        "created_at": "2023-06-24T12:47:41Z",
+        "follower_count": 8342,
+        "following_count": 6867,
+        "tweet_count": 122434,
+        "media_count": 16033,
+        "like_count": 176556,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2126009014894854144/4oE2i6Lk_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1672587247970054145/1786214898",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130015035879567674"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2065209313434460300",
+        "user_id": "13218102",
+        "handle": "JohnCornyn"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "13218102",
+          "handle": "JohnCornyn",
+          "name": "Senator John Cornyn"
+        },
+        {
+          "id": "931286316",
+          "handle": "ScottPresler",
+          "name": "ThePersistence"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2065231202966024192",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HKks1kfXsAA1Xj-.jpg",
+          "page_url": "https://x.com/VetWarrior76/status/2065231205348385247/photo/1",
+          "width": 738,
+          "height": 738,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2065231205348385247"
+        ],
+        "editable_until": "2026-06-12T01:34:24Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2065231205348385247",
+        "conversation_id": "2065209313434460300",
+        "author_id": "1672587247970054145",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2065209313434460300",
+      "observed_at": "2026-12-09T08:39:57Z"
+    }
+  ]
+}

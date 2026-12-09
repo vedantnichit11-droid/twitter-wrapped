@@ -1,0 +1,3558 @@
+{
+  "object": "run",
+  "id": "run_gqoicmm645h5diccnnchygnycm",
+  "created_at": "2026-12-09T08:34:53.101Z",
+  "livemode": true,
+  "source": "x",
+  "operation": "replies/list",
+  "version": "1.8.0",
+  "schema_url": "https://api.lobstr.io/v2/catalog/x/replies/list",
+  "options": {
+    "tweet": "2044019355214623200",
+    "account": "acc_sn5rsg64pfebdhrsn7kblkzp2i"
+  },
+  "fields": null,
+  "limit": null,
+  "status": "succeeded",
+  "count": 34,
+  "has_more": true,
+  "next": {
+    "source": "x",
+    "operation": "replies/list",
+    "options": {
+      "tweet": "2044019355214623200",
+      "account": "acc_sn5rsg64pfebdhrsn7kblkzp2i",
+      "cursor": "cur_ert5rh544kh3qg6fvyl4m6qfhlrj6fpdbaxq"
+    }
+  },
+  "cost": {
+    "credits": 1
+  },
+  "balance": {
+    "credits": 44
+  },
+  "duration_ms": 2724,
+  "request_id": "req_bmjg5tuwhnbnpnei4nzljlawpi",
+  "results": [
+    {
+      "object": "tweet",
+      "id": "2044191070985081106",
+      "position": 1,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/fishnmagician1/status/2044191070985081106",
+      "text": "@Oceanbreeze473 NO SCANDALS?????\nNo Cheating?????\n\nLMAO!!!\nYou gotta be a fucking moron!!",
+      "language": "en",
+      "created_at": "2026-04-14T23:08:25Z",
+      "reply_count": 63,
+      "retweet_count": 18,
+      "quote_count": 1,
+      "like_count": 1676,
+      "bookmark_count": 2,
+      "view_count": 46805,
+      "author": {
+        "id": "1526274665236267008",
+        "handle": "fishnmagician1",
+        "name": "Hank W",
+        "url": "https://x.com/fishnmagician1",
+        "description": "Constitutional Conservative -Democrats are the true Fascists - MAGA! MAHA! ‼️No DMs‼️I block all fake Elons",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2022-05-16T18:53:47Z",
+        "follower_count": 8002,
+        "following_count": 8245,
+        "tweet_count": 23734,
+        "media_count": 187,
+        "like_count": 21270,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1703910242059268096/GHJ_PSue_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1526274665236267008/1721170020",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044191070985081106"
+        ],
+        "editable_until": "2026-04-15T00:08:25Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044191070985081106",
+        "conversation_id": "2044019355214623200",
+        "author_id": "1526274665236267008",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044192018679681379",
+      "position": 2,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Oceanbreeze473/status/2044192018679681379",
+      "text": "@fishnmagician1 You are so stupid. It’s sarcasm, now stop drinking.",
+      "language": "en",
+      "created_at": "2026-04-14T23:12:11Z",
+      "reply_count": 199,
+      "retweet_count": 15,
+      "quote_count": 2,
+      "like_count": 1381,
+      "bookmark_count": 2,
+      "view_count": 45976,
+      "author": {
+        "id": "1720640029",
+        "handle": "Oceanbreeze473",
+        "name": "SweetMarie",
+        "url": "https://x.com/Oceanbreeze473",
+        "description": "A political enthusiast with a sharp tongue and a quickwit, Sarcastic Trump lover, Canadian girl/with American family,Texas is my second home.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2013-09-01T23:58:10Z",
+        "follower_count": 78252,
+        "following_count": 57561,
+        "tweet_count": 53453,
+        "media_count": 18887,
+        "like_count": 71452,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2072817025315934208/7MmZxQv7_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1720640029/1783032999",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044191070985081106",
+        "user_id": "1526274665236267008",
+        "handle": "fishnmagician1"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1526274665236267008",
+          "handle": "fishnmagician1",
+          "name": "Hank W"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044192018679681379"
+        ],
+        "editable_until": "2026-04-15T00:12:11Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044192018679681379",
+        "conversation_id": "2044019355214623200",
+        "author_id": "1720640029",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044045131209122132",
+      "position": 3,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/springej971/status/2044045131209122132",
+      "text": "@Oceanbreeze473 https://t.co/wiOAlJpvLY",
+      "language": "qme",
+      "created_at": "2026-04-14T13:28:30Z",
+      "reply_count": 117,
+      "retweet_count": 41,
+      "quote_count": 9,
+      "like_count": 1734,
+      "bookmark_count": 9,
+      "view_count": 54628,
+      "author": {
+        "id": "440527661",
+        "handle": "springej971",
+        "name": "Jason Springer",
+        "url": "https://x.com/springej971",
+        "description": "I am an unapologetic conservative. Red neck GEN X’er with an attitude and a silly streak. IFB and support like minded folks. 🚫ZERO TOLERANCE FOR LIB BS.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Oklahoma, USA",
+        "website_url": null,
+        "created_at": "2011-12-19T03:28:42Z",
+        "follower_count": 17647,
+        "following_count": 15525,
+        "tweet_count": 29333,
+        "media_count": 11643,
+        "like_count": 21587,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2014716722553495552/0xU1td9o_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/440527661/1732798126",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2030041089831219318"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2044045123382849539",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HF3oNbwasAMXeqH.jpg",
+          "page_url": "https://x.com/springej971/status/2044045131209122132/photo/1",
+          "width": 188,
+          "height": 221,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044045131209122132"
+        ],
+        "editable_until": "2026-04-14T14:28:30Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044045131209122132",
+        "conversation_id": "2044019355214623200",
+        "author_id": "440527661",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044060932179972499",
+      "position": 4,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/StevenWils52680/status/2044060932179972499",
+      "text": "@Oceanbreeze473 https://t.co/PW36GHHPYg",
+      "language": "qme",
+      "created_at": "2026-04-14T14:31:17Z",
+      "reply_count": 28,
+      "retweet_count": 55,
+      "quote_count": 2,
+      "like_count": 922,
+      "bookmark_count": 5,
+      "view_count": 27032,
+      "author": {
+        "id": "1802503216233320448",
+        "handle": "StevenWils52680",
+        "name": "Steve Wilson",
+        "url": "https://x.com/StevenWils52680",
+        "description": "🇺🇸🇺🇸MAGA🇺🇸🇺🇸",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Boston, MA",
+        "website_url": null,
+        "created_at": "2024-06-17T00:48:10Z",
+        "follower_count": 905,
+        "following_count": 307,
+        "tweet_count": 10265,
+        "media_count": 2388,
+        "like_count": 4186,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2050543507396345857/LVQICSFY_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1802503216233320448/1759621592",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2044060929600442368",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HF32legW0AAIfJd.jpg",
+          "page_url": "https://x.com/StevenWils52680/status/2044060932179972499/photo/1",
+          "width": 1242,
+          "height": 1058,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044060932179972499"
+        ],
+        "editable_until": "2026-04-14T15:31:17Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044060932179972499",
+        "conversation_id": "2044019355214623200",
+        "author_id": "1802503216233320448",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044039239315161343",
+      "position": 5,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/mutanttoad/status/2044039239315161343",
+      "text": "@Oceanbreeze473 https://t.co/RAg2PANls9",
+      "language": "qme",
+      "created_at": "2026-04-14T13:05:05Z",
+      "reply_count": 56,
+      "retweet_count": 13,
+      "quote_count": 0,
+      "like_count": 942,
+      "bookmark_count": 3,
+      "view_count": 25772,
+      "author": {
+        "id": "303904447",
+        "handle": "mutanttoad",
+        "name": "Toad Qui Est Mutant",
+        "url": "https://x.com/mutanttoad",
+        "description": "Dad, engineer, cottage dweller,business owner, emmy winner, jack of all trades-master of none.  I do stupid TV shit.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Your mom’s bedroom ",
+        "website_url": null,
+        "created_at": "2011-05-23T16:19:21Z",
+        "follower_count": 3968,
+        "following_count": 2767,
+        "tweet_count": 5046,
+        "media_count": 535,
+        "like_count": 108307,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1831810462322733056/_tOfs4Vx_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/303904447/1762107015",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2044039236249116672",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HF3i2weW4AAsbjR.jpg",
+          "page_url": "https://x.com/mutanttoad/status/2044039239315161343/photo/1",
+          "width": 936,
+          "height": 1246,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044039239315161343"
+        ],
+        "editable_until": "2026-04-14T14:05:05Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044039239315161343",
+        "conversation_id": "2044019355214623200",
+        "author_id": "303904447",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044159173533806868",
+      "position": 6,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/_jenkings/status/2044159173533806868",
+      "text": "@Oceanbreeze473 lmfao you really believe that? thats crazy 😂😂😂😂",
+      "language": "en",
+      "created_at": "2026-04-14T21:01:40Z",
+      "reply_count": 12,
+      "retweet_count": 23,
+      "quote_count": 0,
+      "like_count": 535,
+      "bookmark_count": 3,
+      "view_count": 3456,
+      "author": {
+        "id": "1926844752453832706",
+        "handle": "_jenkings",
+        "name": "jen",
+        "url": "https://x.com/_jenkings",
+        "description": "serious comedian. free speech\nNYS certified sexual assault forensic examiner",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "New York, NY",
+        "website_url": "https://www.patreon.com/jenniferkings",
+        "created_at": "2025-05-26T03:36:14Z",
+        "follower_count": 26961,
+        "following_count": 234,
+        "tweet_count": 2686,
+        "media_count": 512,
+        "like_count": 5910,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1969857544295190529/e3AwQ4A-_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1926844752453832706/1777389965",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2042986840773329326"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044159173533806868"
+        ],
+        "editable_until": "2026-04-14T22:01:40Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044159173533806868",
+        "conversation_id": "2044019355214623200",
+        "author_id": "1926844752453832706",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044081341730263378",
+      "position": 7,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/KaAa99473538/status/2044081341730263378",
+      "text": "@Oceanbreeze473 https://t.co/CTITT9crfP",
+      "language": "qme",
+      "created_at": "2026-04-14T15:52:23Z",
+      "reply_count": 43,
+      "retweet_count": 133,
+      "quote_count": 8,
+      "like_count": 556,
+      "bookmark_count": 30,
+      "view_count": 27488,
+      "author": {
+        "id": "1545456497051705346",
+        "handle": "KaAa99473538",
+        "name": "The Truth doesn't change. You change.",
+        "url": "https://x.com/KaAa99473538",
+        "description": "Truth without love is cold.\nLove without Truth is Hell.\n\nFind Truth.  Trust Truth. Trust Jesus Christ.\n\nTrust in Jesus Christ/God, and you are forgiven.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Heaven",
+        "website_url": null,
+        "created_at": "2022-07-08T17:15:33Z",
+        "follower_count": 960,
+        "following_count": 100,
+        "tweet_count": 72447,
+        "media_count": 16845,
+        "like_count": 34575,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Entrepreneur"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1731709694614327300/VgIlad21_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1545456497051705346/1779707819",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2004912233621729442"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2044081337897029632",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HF4JJZVbkAAJ86I.jpg",
+          "page_url": "https://x.com/KaAa99473538/status/2044081341730263378/photo/1",
+          "width": 500,
+          "height": 446,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044081341730263378"
+        ],
+        "editable_until": "2026-04-14T16:52:23Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044081341730263378",
+        "conversation_id": "2044019355214623200",
+        "author_id": "1545456497051705346",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044109773000360025",
+      "position": 8,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ToonDazza/status/2044109773000360025",
+      "text": "@Oceanbreeze473 Just a load of jizz on his secretary’s dress.",
+      "language": "en",
+      "created_at": "2026-04-14T17:45:22Z",
+      "reply_count": 14,
+      "retweet_count": 10,
+      "quote_count": 0,
+      "like_count": 427,
+      "bookmark_count": 0,
+      "view_count": 5901,
+      "author": {
+        "id": "1683470103487168512",
+        "handle": "ToonDazza",
+        "name": "The Jackal…",
+        "url": "https://x.com/ToonDazza",
+        "description": "Anti Islamist. Proud Armed Forces Veteran. Anti Woke. Anti FBPE. Hate Islam, Hate the Left and all they stand for. Veterans before immigrants. #VoteRestore",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Blighty",
+        "website_url": null,
+        "created_at": "2023-07-24T13:32:13Z",
+        "follower_count": 113383,
+        "following_count": 21235,
+        "tweet_count": 24158,
+        "media_count": 4867,
+        "like_count": 48148,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1983935116431810561/NT_zSbuW_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1683470103487168512/1743520110",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1755315105405833434"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044109773000360025"
+        ],
+        "editable_until": "2026-04-14T18:45:22Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044109773000360025",
+        "conversation_id": "2044019355214623200",
+        "author_id": "1683470103487168512",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044106615494730121",
+      "position": 9,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/OracleSpeaksUSA/status/2044106615494730121",
+      "text": "@Oceanbreeze473 https://t.co/fMaYLO9MTD",
+      "language": "qme",
+      "created_at": "2026-04-14T17:32:49Z",
+      "reply_count": 52,
+      "retweet_count": 14,
+      "quote_count": 3,
+      "like_count": 603,
+      "bookmark_count": 4,
+      "view_count": 21275,
+      "author": {
+        "id": "17152522",
+        "handle": "OracleSpeaksUSA",
+        "name": "OracleSpeaks",
+        "url": "https://x.com/OracleSpeaksUSA",
+        "description": "Student of life, fiscal conservative, social moderate, ethical vegan since January 1, 2010.  Learn the truth by clicking here https://t.co/6QHtV7aD0G",
+        "description_language": "en",
+        "description_urls": [
+          "https://shorturl.at/kGX46"
+        ],
+        "location": "Great State of Texas",
+        "website_url": null,
+        "created_at": "2008-11-04T10:05:35Z",
+        "follower_count": 1116,
+        "following_count": 1679,
+        "tweet_count": 45042,
+        "media_count": 9540,
+        "like_count": 46034,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1929557012100038656/vURNgXmu_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/17152522/1748626591",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2044106596519710720",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HF4gHpCXEAACPpO.jpg",
+          "page_url": "https://x.com/OracleSpeaksUSA/status/2044106615494730121/photo/1",
+          "width": 679,
+          "height": 499,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044106615494730121"
+        ],
+        "editable_until": "2026-04-14T18:32:49Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044106615494730121",
+        "conversation_id": "2044019355214623200",
+        "author_id": "17152522",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044059524584124433",
+      "position": 10,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/FAFOretards/status/2044059524584124433",
+      "text": "@Oceanbreeze473 https://t.co/SNiS1WXug7",
+      "language": "qme",
+      "created_at": "2026-04-14T14:25:42Z",
+      "reply_count": 9,
+      "retweet_count": 4,
+      "quote_count": 0,
+      "like_count": 553,
+      "bookmark_count": 4,
+      "view_count": 17332,
+      "author": {
+        "id": "2015196368432734208",
+        "handle": "FAFOretards",
+        "name": "FAFOretards 🇺🇸🇨🇦",
+        "url": "https://x.com/FAFOretards",
+        "description": "Bio-stalking because my tweets hurt your feelings? Pathetic. Go touch grass, snowflake retard. FAFO complete 🖕",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "in your head",
+        "website_url": null,
+        "created_at": "2026-01-24T22:54:01Z",
+        "follower_count": 5622,
+        "following_count": 5740,
+        "tweet_count": 10186,
+        "media_count": 3474,
+        "like_count": 9265,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2051039109078986752/WCIpWBQ__normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2015196368432734208/1784136561",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2067043209109254574"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2044059523069919232",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HF31TmxWQAA6AJR.jpg",
+          "page_url": "https://x.com/FAFOretards/status/2044059524584124433/photo/1",
+          "width": 612,
+          "height": 458,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044059524584124433"
+        ],
+        "editable_until": "2026-04-14T15:25:42Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044059524584124433",
+        "conversation_id": "2044019355214623200",
+        "author_id": "2015196368432734208",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044130910900019406",
+      "position": 11,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/CshotdocCollins/status/2044130910900019406",
+      "text": "@Oceanbreeze473 https://t.co/Bv1auxJgCk",
+      "language": "qme",
+      "created_at": "2026-04-14T19:09:21Z",
+      "reply_count": 13,
+      "retweet_count": 13,
+      "quote_count": 1,
+      "like_count": 537,
+      "bookmark_count": 3,
+      "view_count": 11920,
+      "author": {
+        "id": "917419128624963584",
+        "handle": "CshotdocCollins",
+        "name": "Ronnie Collins",
+        "url": "https://x.com/CshotdocCollins",
+        "description": "just a well read and internationally experienced Retired Senior Citizen and please NO DM’s",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Maryland, USA",
+        "website_url": null,
+        "created_at": "2017-10-09T15:58:59Z",
+        "follower_count": 749,
+        "following_count": 665,
+        "tweet_count": 61211,
+        "media_count": 30108,
+        "like_count": 20714,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1971252047023325184/V_NMpz-F_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2120494975678890448"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2044130906643042304",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HF42OrTbEAAuV5s.jpg",
+          "page_url": "https://x.com/CshotdocCollins/status/2044130910900019406/photo/1",
+          "width": 676,
+          "height": 680,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044130910900019406"
+        ],
+        "editable_until": "2026-04-14T20:09:21Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044130910900019406",
+        "conversation_id": "2044019355214623200",
+        "author_id": "917419128624963584",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044053895912071261",
+      "position": 12,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/mgwhite66/status/2044053895912071261",
+      "text": "@Oceanbreeze473 https://t.co/Zih3GSRFEP",
+      "language": "qme",
+      "created_at": "2026-04-14T14:03:20Z",
+      "reply_count": 2,
+      "retweet_count": 28,
+      "quote_count": 1,
+      "like_count": 431,
+      "bookmark_count": 1,
+      "view_count": 12807,
+      "author": {
+        "id": "1876299803325345792",
+        "handle": "mgwhite66",
+        "name": "harrytheK",
+        "url": "https://x.com/mgwhite66",
+        "description": "Telling the truth through memes....or not",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "USA",
+        "website_url": null,
+        "created_at": "2025-01-06T16:09:05Z",
+        "follower_count": 2913,
+        "following_count": 3991,
+        "tweet_count": 29306,
+        "media_count": 18536,
+        "like_count": 71885,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1876300390590722049/dFPRtj9Z_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1876299803325345792/1739017637",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2044053885455941632",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HF3wLdBbwAAhjIX.jpg",
+          "page_url": "https://x.com/mgwhite66/status/2044053895912071261/photo/1",
+          "width": 235,
+          "height": 240,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044053895912071261"
+        ],
+        "editable_until": "2026-04-14T15:03:20Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044053895912071261",
+        "conversation_id": "2044019355214623200",
+        "author_id": "1876299803325345792",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044087220877860891",
+      "position": 13,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/BruceSa5507277/status/2044087220877860891",
+      "text": "@Oceanbreeze473 They are SO special 😆 https://t.co/IN5AUqf4Nr",
+      "language": "en",
+      "created_at": "2026-04-14T16:15:45Z",
+      "reply_count": 13,
+      "retweet_count": 28,
+      "quote_count": 3,
+      "like_count": 430,
+      "bookmark_count": 5,
+      "view_count": 12721,
+      "author": {
+        "id": "1598018995386449937",
+        "handle": "BruceSa5507277",
+        "name": "Bruce Saunders ⚓️",
+        "url": "https://x.com/BruceSa5507277",
+        "description": "Happily Married retired LEO USNAVY VietNam Vet. Trump supporter 🇺🇸MAGA Patriot 🇮🇱 supporter 🚫Porn Crypto DM’s will get you blocked. IFB Patriots",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Idaho",
+        "website_url": null,
+        "created_at": "2022-11-30T18:21:47Z",
+        "follower_count": 9559,
+        "following_count": 9098,
+        "tweet_count": 63092,
+        "media_count": 5349,
+        "like_count": 100790,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1857614414297575425/xR8QjpbQ_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1598018995386449937/1681917282",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1687846708645187584"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2044087215899222016",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HF4OfimXIAA4--F.jpg",
+          "page_url": "https://x.com/BruceSa5507277/status/2044087220877860891/photo/1",
+          "width": 1017,
+          "height": 1206,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044087220877860891"
+        ],
+        "editable_until": "2026-04-14T17:15:45Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044087220877860891",
+        "conversation_id": "2044019355214623200",
+        "author_id": "1598018995386449937",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044095007259312421",
+      "position": 14,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/RealSmileyMan/status/2044095007259312421",
+      "text": "@Oceanbreeze473 https://t.co/nPW9yAy1cp",
+      "language": "qme",
+      "created_at": "2026-04-14T16:46:41Z",
+      "reply_count": 5,
+      "retweet_count": 21,
+      "quote_count": 0,
+      "like_count": 384,
+      "bookmark_count": 0,
+      "view_count": 13146,
+      "author": {
+        "id": "75799557",
+        "handle": "RealSmileyMan",
+        "name": "Smiley",
+        "url": "https://x.com/RealSmileyMan",
+        "description": "Watching America become the Movie Ideocracy",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2009-09-20T14:46:38Z",
+        "follower_count": 290,
+        "following_count": 382,
+        "tweet_count": 6695,
+        "media_count": 5031,
+        "like_count": 12932,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2032886320985419777/PtgO7GnR_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/75799557/1770416416",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2128092786838626603"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2044094995905568768",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HF4VkZYa4AAHe2p.jpg",
+          "page_url": "https://x.com/RealSmileyMan/status/2044095007259312421/photo/1",
+          "width": 1284,
+          "height": 1498,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044095007259312421"
+        ],
+        "editable_until": "2026-04-14T17:46:41Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044095007259312421",
+        "conversation_id": "2044019355214623200",
+        "author_id": "75799557",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044095530465104171",
+      "position": 15,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Richard4m/status/2044095530465104171",
+      "text": "@Oceanbreeze473 No but seriously! How sarcastic are you today? https://t.co/FvqACJJ1ea",
+      "language": "en",
+      "created_at": "2026-04-14T16:48:46Z",
+      "reply_count": 2,
+      "retweet_count": 5,
+      "quote_count": 0,
+      "like_count": 179,
+      "bookmark_count": 2,
+      "view_count": 3622,
+      "author": {
+        "id": "1337422884",
+        "handle": "Richard4m",
+        "name": "Richard M Masliah B, Sc. LLL. LLB.",
+        "url": "https://x.com/Richard4m",
+        "description": "RT by @realDonaldTrump FB @MarioNawfal 💎@DineshDsouza @RudyGiuliani @RogerJStoneJr @lauraLoomer @DrEliDavid 💎 @TaraBull @GuntherEagleman @Erin_Molan 🇺🇸 🇮🇱",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Palm Beach, FL",
+        "website_url": null,
+        "created_at": "2013-04-08T19:37:19Z",
+        "follower_count": 44610,
+        "following_count": 13836,
+        "tweet_count": 492276,
+        "media_count": 121917,
+        "like_count": 794752,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Professional Services"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1757492045432737792/ozVt2KXf_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1337422884/1680575218",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2044095527160078337",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HF4WDUdXYAEvPKM.jpg",
+          "page_url": "https://x.com/Richard4m/status/2044095530465104171/photo/1",
+          "width": 1080,
+          "height": 1191,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044095530465104171"
+        ],
+        "editable_until": "2026-04-14T17:48:46Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044095530465104171",
+        "conversation_id": "2044019355214623200",
+        "author_id": "1337422884",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044156848119361632",
+      "position": 16,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Fynnderella1/status/2044156848119361632",
+      "text": "@Oceanbreeze473 The key to a long-standing marriage is to allow your hubs to r*pe other women. @atensnut",
+      "language": "en",
+      "created_at": "2026-04-14T20:52:25Z",
+      "reply_count": 4,
+      "retweet_count": 1,
+      "quote_count": 0,
+      "like_count": 84,
+      "bookmark_count": 0,
+      "view_count": 1885,
+      "author": {
+        "id": "1396494923243851785",
+        "handle": "Fynnderella1",
+        "name": "Dr. Lynn Fynn-derella (ret) 🐭",
+        "url": "https://x.com/Fynnderella1",
+        "description": "Accurate about origin, low virulence, & treatment since Feb 2020 and public health for decades. BANNED until 1/15/2023! 🩺 Treat Early! Posts are my opinion. 🩸",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Fled NYC",
+        "website_url": "https://imahealth.org/",
+        "created_at": "2021-05-23T15:55:27Z",
+        "follower_count": 221896,
+        "following_count": 3419,
+        "tweet_count": 171268,
+        "media_count": 13859,
+        "like_count": 341202,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2116925685834928128/uWFgKAOX_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1396494923243851785/1747509441",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129403369349615992"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        },
+        {
+          "id": "22677397",
+          "handle": "atensnut",
+          "name": "Juanita Broaddrick"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044156848119361632"
+        ],
+        "editable_until": "2026-04-14T21:52:25Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044156848119361632",
+        "conversation_id": "2044019355214623200",
+        "author_id": "1396494923243851785",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044251770529186083",
+      "position": 17,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/AreOhEssEyeEe/status/2044251770529186083",
+      "text": "@Oceanbreeze473 True love is staying with your husband even after he leaves splooge all over his interns dress.",
+      "language": "en",
+      "created_at": "2026-04-15T03:09:37Z",
+      "reply_count": 13,
+      "retweet_count": 2,
+      "quote_count": 0,
+      "like_count": 75,
+      "bookmark_count": 0,
+      "view_count": 1635,
+      "author": {
+        "id": "466145821",
+        "handle": "AreOhEssEyeEe",
+        "name": "🇨🇦Unacceptable Canadian Girl🇨🇦",
+        "url": "https://x.com/AreOhEssEyeEe",
+        "description": "Creator. Maker. Artist. Conspiracy Realist. Lover of intuition and ancient wisdom. Sarcastic AF. Podcaster & Host of @AliceFallingPod",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Planet Earth",
+        "website_url": "http://buymeacoffee.com/UnacceptableCG",
+        "created_at": "2012-01-17T03:22:11Z",
+        "follower_count": 148709,
+        "following_count": 23242,
+        "tweet_count": 74122,
+        "media_count": 6950,
+        "like_count": 216165,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Podcaster"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2098784067143491594/h2lmhdtk_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/466145821/1768490741",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2123012026700112038"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044251770529186083"
+        ],
+        "editable_until": "2026-04-15T04:09:37Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044251770529186083",
+        "conversation_id": "2044019355214623200",
+        "author_id": "466145821",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044151275609063545",
+      "position": 18,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Penny_FL13/status/2044151275609063545",
+      "text": "@Oceanbreeze473 You missed this lovely lady.",
+      "language": "en",
+      "created_at": "2026-04-14T20:30:17Z",
+      "reply_count": 0,
+      "retweet_count": 6,
+      "quote_count": 0,
+      "like_count": 61,
+      "bookmark_count": 0,
+      "view_count": 2087,
+      "author": {
+        "id": "1512250270591373315",
+        "handle": "Penny_FL13",
+        "name": "Penny Lane",
+        "url": "https://x.com/Penny_FL13",
+        "description": "CFO/VP RN AmericaFirst… Strong supporter of strengthening the immune system. Food is your medicine. Always get a 2nd opinion",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2022-04-08T02:06:23Z",
+        "follower_count": 73855,
+        "following_count": 56302,
+        "tweet_count": 44955,
+        "media_count": 1990,
+        "like_count": 88157,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2083225777743523840/1u2wEyEs_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1512250270591373315/1793723637",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1604311598125940737"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": true,
+      "quoted_tweet": {
+        "object": "tweet",
+        "id": "2044094992516284787",
+        "url": "https://x.com/atensnut/status/2044094992516284787",
+        "text": "Speaking as a rape victim of a powerful man,  I am hoping the victims of Eric Swalwell receive the justice they deserve.  \n\nThe pain and memories never go away especially when you never receive justice.   \n\nI pray for these ladies.  It is not an easy road ahead.  God bless you.",
+        "language": "en",
+        "created_at": "2026-04-14T16:46:38Z",
+        "reply_count": 295,
+        "retweet_count": 1268,
+        "quote_count": 24,
+        "like_count": 10820,
+        "bookmark_count": 20,
+        "view_count": 63185,
+        "author": {
+          "id": "22677397",
+          "handle": "atensnut",
+          "name": "Juanita Broaddrick",
+          "url": "https://x.com/atensnut",
+          "description": "Author, \"You'd Better Put Some Ice On That\" retired RN & business owner, Speaker. 🇺🇸🇺🇸",
+          "description_language": "en",
+          "description_urls": [],
+          "location": "Fort Smith, Arkansas",
+          "website_url": null,
+          "created_at": "2009-03-03T20:52:40Z",
+          "follower_count": 2007059,
+          "following_count": 13805,
+          "tweet_count": 149781,
+          "media_count": 25567,
+          "like_count": 241885,
+          "is_blue_verified": true,
+          "is_verified": false,
+          "verified_type": null,
+          "is_protected": false,
+          "is_possibly_sensitive": false,
+          "professional": null,
+          "avatar_url": "https://pbs.twimg.com/profile_images/1312545540694069250/uFTgY5Zb_normal.jpg",
+          "banner_url": "https://pbs.twimg.com/profile_banners/22677397/1591842735",
+          "avatar_shape": "circle",
+          "pinned_tweet_ids": [
+            "1972032007082594575"
+          ],
+          "affiliation": null
+        },
+        "in_reply_to": null,
+        "reply_policy": null,
+        "is_quote": false,
+        "quoted_tweet": null,
+        "urls": [],
+        "hashtags": [],
+        "symbols": [],
+        "smart_tags": [],
+        "mentions": [],
+        "timestamps": [],
+        "media": [],
+        "card": null,
+        "article": null,
+        "place": null,
+        "community_note": null,
+        "community_id": null,
+        "grok_conversation": null,
+        "posted_with": null,
+        "is_paid_promotion": null,
+        "has_ai_generated_media": null,
+        "is_possibly_sensitive": null,
+        "is_long": false,
+        "edit": {
+          "tweet_ids": [
+            "2044094992516284787"
+          ],
+          "editable_until": "2026-04-14T17:46:38Z",
+          "edits_remaining": 5
+        },
+        "ids": {
+          "tweet_id": "2044094992516284787",
+          "conversation_id": "2044094992516284787",
+          "author_id": "22677397",
+          "quoted_tweet_id": null
+        }
+      },
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044151275609063545"
+        ],
+        "editable_until": "2026-04-14T21:30:17Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044151275609063545",
+        "conversation_id": "2044019355214623200",
+        "author_id": "1512250270591373315",
+        "quoted_tweet_id": "2044094992516284787"
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044058982067909103",
+      "position": 19,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Jayde8700/status/2044058982067909103",
+      "text": "@Oceanbreeze473 So just to be clearl, believe all women except when it comes to Bill Clinton?\n\nGot it.",
+      "language": "en",
+      "created_at": "2026-04-14T14:23:32Z",
+      "reply_count": 2,
+      "retweet_count": 1,
+      "quote_count": 0,
+      "like_count": 64,
+      "bookmark_count": 0,
+      "view_count": 1571,
+      "author": {
+        "id": "1494797103264002048",
+        "handle": "Jayde8700",
+        "name": "Jayde",
+        "url": "https://x.com/Jayde8700",
+        "description": "\"Well done is better than well said”\n\n🎅🧑‍🎄🎄",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "In your head",
+        "website_url": "http://Liar.com",
+        "created_at": "2022-02-18T22:14:20Z",
+        "follower_count": 46976,
+        "following_count": 531,
+        "tweet_count": 23527,
+        "media_count": 822,
+        "like_count": 34424,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2124889056211607552/4irlOtxf_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1494797103264002048/1795448087",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1795168881121583505"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044058982067909103"
+        ],
+        "editable_until": "2026-04-14T15:23:32Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044058982067909103",
+        "conversation_id": "2044019355214623200",
+        "author_id": "1494797103264002048",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044071193888669959",
+      "position": 20,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/eveforamerica/status/2044071193888669959",
+      "text": "@Oceanbreeze473 So true, Marie. They have been my role model for many years.",
+      "language": "en",
+      "created_at": "2026-04-14T15:12:04Z",
+      "reply_count": 147,
+      "retweet_count": 0,
+      "quote_count": 1,
+      "like_count": 45,
+      "bookmark_count": 1,
+      "view_count": 25024,
+      "author": {
+        "id": "735794046396977153",
+        "handle": "eveforamerica",
+        "name": "eve",
+        "url": "https://x.com/eveforamerica",
+        "description": "❤️🤍💙CALM DOWN❤️🤍💙\nGO TO THE GYM💪🏻\nMAGA🇺🇸",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "small town",
+        "website_url": null,
+        "created_at": "2016-05-26T11:25:45Z",
+        "follower_count": 190657,
+        "following_count": 63454,
+        "tweet_count": 180402,
+        "media_count": 18115,
+        "like_count": 257920,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1602254729983053826/-34GXIZg_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/735794046396977153/1789269128",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2060414754309427554"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044071193888669959"
+        ],
+        "editable_until": "2026-04-14T16:12:04Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044071193888669959",
+        "conversation_id": "2044019355214623200",
+        "author_id": "735794046396977153",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044137209452777785",
+      "position": 21,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/RicciGeri/status/2044137209452777785",
+      "text": "@Oceanbreeze473 LOL ... is this a joke.   He's been screwing round for years... he held a young intern (a few years older than his daughter) under his oval office desk as hostage for sexual gratification.  Hillary is an enabler...",
+      "language": "en",
+      "created_at": "2026-04-14T19:34:23Z",
+      "reply_count": 3,
+      "retweet_count": 1,
+      "quote_count": 0,
+      "like_count": 29,
+      "bookmark_count": 0,
+      "view_count": 958,
+      "author": {
+        "id": "4846230078",
+        "handle": "RicciGeri",
+        "name": "Geri Ricci",
+        "url": "https://x.com/RicciGeri",
+        "description": "Purveyor of Facts, Protector of Constitution and Rule of Law",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "USA",
+        "website_url": null,
+        "created_at": "2016-02-01T21:40:57Z",
+        "follower_count": 52585,
+        "following_count": 32980,
+        "tweet_count": 291367,
+        "media_count": 9407,
+        "like_count": 415131,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2008260178387312641/p2uf5CH7_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/4846230078/1791249174",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1483597529778462720"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044137209452777785"
+        ],
+        "editable_until": "2026-04-14T20:34:23Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044137209452777785",
+        "conversation_id": "2044019355214623200",
+        "author_id": "4846230078",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044194681832255987",
+      "position": 22,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/sakamachi21KN/status/2044194681832255987",
+      "text": "@Oceanbreeze473 大嘘だ！",
+      "language": "ja",
+      "created_at": "2026-04-14T23:22:46Z",
+      "reply_count": 0,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 29,
+      "bookmark_count": 0,
+      "view_count": 713,
+      "author": {
+        "id": "275665302",
+        "handle": "sakamachi21KN",
+        "name": "小林源文＠12/13コミティア",
+        "url": "https://x.com/sakamachi21KN",
+        "description": "１９５１年福島生まれ東京育ちの漫画家。２４歳でデビューしキャリア半世紀のロートル。新生「コンバットコミック」を出版しており、最近はプラモのパッケージも描いてます。",
+        "description_language": "ja",
+        "description_urls": [],
+        "location": "東京都新宿区神楽坂",
+        "website_url": "http://www.genbun.net/",
+        "created_at": "2011-04-01T18:57:29Z",
+        "follower_count": 31706,
+        "following_count": 2613,
+        "tweet_count": 36691,
+        "media_count": 4238,
+        "like_count": 21930,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Media & News Company"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2091605217/____normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/275665302/1667056423",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1374892371175870465"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044194681832255987"
+        ],
+        "editable_until": "2026-04-15T00:22:46Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044194681832255987",
+        "conversation_id": "2044019355214623200",
+        "author_id": "275665302",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044205103519830426",
+      "position": 23,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Bellamari8mazz/status/2044205103519830426",
+      "text": "@Oceanbreeze473 Are you serious 🧐 No scandals? How fast we forget !",
+      "language": "en",
+      "created_at": "2026-04-15T00:04:10Z",
+      "reply_count": 2,
+      "retweet_count": 1,
+      "quote_count": 0,
+      "like_count": 21,
+      "bookmark_count": 0,
+      "view_count": 461,
+      "author": {
+        "id": "1344064760132853761",
+        "handle": "Bellamari8mazz",
+        "name": "🇺🇸BellaLovesUSA🍊🇺🇸",
+        "url": "https://x.com/Bellamari8mazz",
+        "description": "conservative 🍊🇺🇸🇺🇸🇺🇸🇺🇸🚫Porn🚫DM🚫🇺🇸👉🧚‍♂️🇺🇸Trump2024🙌🇺🇸 Freedom, Family, God and Country 🇺🇸",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2020-12-29T23:37:34Z",
+        "follower_count": 133016,
+        "following_count": 105824,
+        "tweet_count": 225910,
+        "media_count": 42354,
+        "like_count": 135613,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2038089670681120768/FzELhZot_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1344064760132853761/1696279362",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1418404735481155585"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044205103519830426"
+        ],
+        "editable_until": "2026-04-15T01:04:10Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044205103519830426",
+        "conversation_id": "2044019355214623200",
+        "author_id": "1344064760132853761",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044166144337293733",
+      "position": 24,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ListenToLewko/status/2044166144337293733",
+      "text": "@Oceanbreeze473 https://t.co/8EzS22i6Y4",
+      "language": "qme",
+      "created_at": "2026-04-14T21:29:22Z",
+      "reply_count": 0,
+      "retweet_count": 2,
+      "quote_count": 0,
+      "like_count": 19,
+      "bookmark_count": 0,
+      "view_count": 1006,
+      "author": {
+        "id": "1485566394876203010",
+        "handle": "ListenToLewko",
+        "name": "Daniel",
+        "url": "https://x.com/ListenToLewko",
+        "description": "Broadcaster. Security Expert. Humorous takes on the collapse of our society. (Click view more).",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Australia",
+        "website_url": null,
+        "created_at": "2022-01-24T10:53:51Z",
+        "follower_count": 22692,
+        "following_count": 6682,
+        "tweet_count": 51062,
+        "media_count": 8949,
+        "like_count": 70181,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2096888396136493056/RAiMp5Cf_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1485566394876203010/1692782586",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2077529643851055224"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2044166129615327232",
+          "type": "video",
+          "url": "https://pbs.twimg.com/ext_tw_video_thumb/2044166129615327232/pu/img/ndEuSC9sOdte1aj5.jpg",
+          "page_url": "https://x.com/VoteLewko/status/2044166144337293733/video/1",
+          "width": 976,
+          "height": 720,
+          "alt_text": null,
+          "duration_ms": 14954,
+          "video_url": "https://video.twimg.com/ext_tw_video/2044166129615327232/pu/vid/avc1/976x720/J2AqV_65xUqr8C4q.mp4?tag=19",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044166144337293733"
+        ],
+        "editable_until": "2026-04-14T22:29:22Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044166144337293733",
+        "conversation_id": "2044019355214623200",
+        "author_id": "1485566394876203010",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044338912869405156",
+      "position": 25,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/mtmalinen/status/2044338912869405156",
+      "text": "@Oceanbreeze473 😂👌",
+      "language": "qme",
+      "created_at": "2026-04-15T08:55:53Z",
+      "reply_count": 1,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 20,
+      "bookmark_count": 0,
+      "view_count": 683,
+      "author": {
+        "id": "2433648180",
+        "handle": "mtmalinen",
+        "name": "Tuomas Malinen",
+        "url": "https://x.com/mtmalinen",
+        "description": "Economist (PhD), forecaster, entrepreneur, Associate Professor, Chairman. Expert of financial crises and geopolitics. MACA.",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Helsinki, Suomi",
+        "website_url": "https://mtmalinen.substack.com/",
+        "created_at": "2014-04-08T13:56:00Z",
+        "follower_count": 93607,
+        "following_count": 6438,
+        "tweet_count": 87455,
+        "media_count": 3479,
+        "like_count": 172133,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Entrepreneur"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2010336589558185984/C0dk4KHR_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2433648180/1790871340",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2128873885793698159"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044338912869405156"
+        ],
+        "editable_until": "2026-04-15T09:55:53Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044338912869405156",
+        "conversation_id": "2044019355214623200",
+        "author_id": "2433648180",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044294931900989950",
+      "position": 26,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Truthtellerftm/status/2044294931900989950",
+      "text": "@Oceanbreeze473 You’re a serious person?",
+      "language": "en",
+      "created_at": "2026-04-15T06:01:07Z",
+      "reply_count": 0,
+      "retweet_count": 1,
+      "quote_count": 1,
+      "like_count": 16,
+      "bookmark_count": 1,
+      "view_count": 617,
+      "author": {
+        "id": "1470610924100734976",
+        "handle": "Truthtellerftm",
+        "name": "Truth_teller 🇷🇺",
+        "url": "https://x.com/Truthtellerftm",
+        "description": "Retweets are not endorsements! buy me a coffee: https://t.co/S2AofRD6HS @Truthtellerftm on substack. btc: 13CoSW9K5dHq1yQUNTWyDqcU9YRP4wWSBp",
+        "description_language": "en",
+        "description_urls": [
+          "https://coff.ee/truthtellerftm"
+        ],
+        "location": null,
+        "website_url": "https://substack.com/@truthtellerftm?r=33um10&utm_medium=ios",
+        "created_at": "2021-12-14T04:25:59Z",
+        "follower_count": 171625,
+        "following_count": 2720,
+        "tweet_count": 75865,
+        "media_count": 27984,
+        "like_count": 46006,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1788127630996201474/kITDtHy__normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1470610924100734976/1715157835",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1935357908080111824"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": true,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044294931900989950"
+        ],
+        "editable_until": "2026-04-15T07:01:07Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044294931900989950",
+        "conversation_id": "2044019355214623200",
+        "author_id": "1470610924100734976",
+        "quoted_tweet_id": "1991668654724055423"
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044093522354287077",
+      "position": 27,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/JimSTruthBTold/status/2044093522354287077",
+      "text": "@Oceanbreeze473 😂😂😂😂",
+      "language": "qme",
+      "created_at": "2026-04-14T16:40:47Z",
+      "reply_count": 0,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 17,
+      "bookmark_count": 0,
+      "view_count": 350,
+      "author": {
+        "id": "946476448373645312",
+        "handle": "JimSTruthBTold",
+        "name": "Proud American",
+        "url": "https://x.com/JimSTruthBTold",
+        "description": "Pro-America | Conservative | Anti-Woke",
+        "description_language": null,
+        "description_urls": [],
+        "location": "United States",
+        "website_url": null,
+        "created_at": "2017-12-28T20:22:24Z",
+        "follower_count": 64277,
+        "following_count": 43980,
+        "tweet_count": 39326,
+        "media_count": 1352,
+        "like_count": 69612,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1980091471672844288/JJmIG3vX_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/946476448373645312/1673043099",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2010407659816571106"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044093522354287077"
+        ],
+        "editable_until": "2026-04-14T17:40:47Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044093522354287077",
+        "conversation_id": "2044019355214623200",
+        "author_id": "946476448373645312",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044152867640975660",
+      "position": 28,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/PhilipIngMBE/status/2044152867640975660",
+      "text": "@Oceanbreeze473 🤣🤣🤣🤣🤣🤣🤣",
+      "language": "qme",
+      "created_at": "2026-04-14T20:36:36Z",
+      "reply_count": 1,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 15,
+      "bookmark_count": 0,
+      "view_count": 323,
+      "author": {
+        "id": "2485046408",
+        "handle": "PhilipIngMBE",
+        "name": "Philip Ingram MBE 🇬🇧🇮🇪🇺🇦",
+        "url": "https://x.com/PhilipIngMBE",
+        "description": "Presenter, Ex Mil spook & planner (took over countries) - writer & broadcaster - novelist - PTSD & Cancer survivor - Times Radio, The Sun and Talk",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "I try to stay on Planet Earth",
+        "website_url": "http://greyharemedia.com",
+        "created_at": "2014-05-09T08:47:54Z",
+        "follower_count": 18631,
+        "following_count": 10071,
+        "tweet_count": 113951,
+        "media_count": 4865,
+        "like_count": 91937,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Media & News Company"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2120856835137691648/1wEhIq6o_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2485046408/1492014822",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044152867640975660"
+        ],
+        "editable_until": "2026-04-14T21:36:36Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044152867640975660",
+        "conversation_id": "2044019355214623200",
+        "author_id": "2485046408",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044139716434378894",
+      "position": 29,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/CrisCalonje/status/2044139716434378894",
+      "text": "@Oceanbreeze473 https://t.co/vMQ2EXl952",
+      "language": "qme",
+      "created_at": "2026-04-14T19:44:21Z",
+      "reply_count": 3,
+      "retweet_count": 1,
+      "quote_count": 0,
+      "like_count": 16,
+      "bookmark_count": 0,
+      "view_count": 276,
+      "author": {
+        "id": "1193908437362577408",
+        "handle": "CrisCalonje",
+        "name": "Cristina Esteban Calonje",
+        "url": "https://x.com/CrisCalonje",
+        "description": "#ProVida.",
+        "description_language": "qht",
+        "description_urls": [],
+        "location": "Mallorca.",
+        "website_url": null,
+        "created_at": "2019-11-11T15:08:59Z",
+        "follower_count": 25850,
+        "following_count": 2861,
+        "tweet_count": 17359,
+        "media_count": 990,
+        "like_count": 45239,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1683260202911514627/_KI2hELi_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1193908437362577408/1796018731",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1851987289452228860"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2044139708888780800",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/HF4-PCOWEAA6Dr8.jpg",
+          "page_url": "https://x.com/CrisCalonje/status/2044139716434378894/photo/1",
+          "width": 498,
+          "height": 332,
+          "alt_text": "Monica Lewinsky Yes GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/HF4-PCOWEAA6Dr8.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044139716434378894"
+        ],
+        "editable_until": "2026-04-14T20:44:21Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044139716434378894",
+        "conversation_id": "2044019355214623200",
+        "author_id": "1193908437362577408",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044068785125241124",
+      "position": 30,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/drinkonsaturday/status/2044068785125241124",
+      "text": "@Oceanbreeze473 @Pat72852006 What a great troll.",
+      "language": "en",
+      "created_at": "2026-04-14T15:02:29Z",
+      "reply_count": 1,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 14,
+      "bookmark_count": 0,
+      "view_count": 481,
+      "author": {
+        "id": "1311053973890232321",
+        "handle": "drinkonsaturday",
+        "name": "🚫👁️Drinks on Saturday🇺🇸",
+        "url": "https://x.com/drinkonsaturday",
+        "description": "Genuine Podcasters. American Gentlemen. Come have a drink with us, and let's rationally discuss it. For recipes, to guest, or have your music feat'd hit us up!",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "The Ol' Interwebs",
+        "website_url": "https://birbcafe.com/ref/DrinksonSaturday/",
+        "created_at": "2020-09-29T21:25:58Z",
+        "follower_count": 117395,
+        "following_count": 9960,
+        "tweet_count": 171275,
+        "media_count": 8936,
+        "like_count": 159520,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2110766747087462400/D53-Li4H_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1311053973890232321/1774199896",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129187782589579488"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        },
+        {
+          "id": "1587982245771751424",
+          "handle": "Pat72852006",
+          "name": "Pat"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044068785125241124"
+        ],
+        "editable_until": "2026-04-14T16:02:29Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044068785125241124",
+        "conversation_id": "2044019355214623200",
+        "author_id": "1311053973890232321",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044144086295224482",
+      "position": 31,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/johannesmkx/status/2044144086295224482",
+      "text": "@Oceanbreeze473 They haven't been together for decades",
+      "language": "en",
+      "created_at": "2026-04-14T20:01:43Z",
+      "reply_count": 0,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 13,
+      "bookmark_count": 0,
+      "view_count": 501,
+      "author": {
+        "id": "1548273016143982594",
+        "handle": "johannesmkx",
+        "name": "Johannes M. Koenraadt",
+        "url": "https://x.com/johannesmkx",
+        "description": "Author, composer, philosopher. Civil rights activist persecuted by the Dutch government.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Europe",
+        "website_url": "https://linktr.ee/johannesmk",
+        "created_at": "2022-07-16T11:47:21Z",
+        "follower_count": 40447,
+        "following_count": 761,
+        "tweet_count": 13398,
+        "media_count": 2336,
+        "like_count": 23397,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2100210546389696512/6rwbd5Cg_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1548273016143982594/1789627745",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2117283010991051063"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044144086295224482"
+        ],
+        "editable_until": "2026-04-14T21:01:43Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044144086295224482",
+        "conversation_id": "2044019355214623200",
+        "author_id": "1548273016143982594",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044096936735629741",
+      "position": 32,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/JtShaggy/status/2044096936735629741",
+      "text": "@Oceanbreeze473 😂😂😂😂💀🙌",
+      "language": "qme",
+      "created_at": "2026-04-14T16:54:21Z",
+      "reply_count": 0,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 12,
+      "bookmark_count": 0,
+      "view_count": 610,
+      "author": {
+        "id": "1106351399347073024",
+        "handle": "JtShaggy",
+        "name": "Shaggy JTS 🇺🇸",
+        "url": "https://x.com/JtShaggy",
+        "description": "get busy living or get busy dying. damn right!! #MAGA, #Trump2028!! The US will never be a socialist country!! pure 🩸 ultra MAGA for life..",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "St Louis, MO",
+        "website_url": null,
+        "created_at": "2019-03-15T00:28:23Z",
+        "follower_count": 168321,
+        "following_count": 45381,
+        "tweet_count": 62403,
+        "media_count": 5153,
+        "like_count": 280452,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1385046416725319686/0mVau5Xr_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1106351399347073024/1585496929",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044096936735629741"
+        ],
+        "editable_until": "2026-04-14T17:54:21Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044096936735629741",
+        "conversation_id": "2044019355214623200",
+        "author_id": "1106351399347073024",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044066831728562331",
+      "position": 33,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/One_Way_Home/status/2044066831728562331",
+      "text": "@Oceanbreeze473 😭😭😭 https://t.co/hpiqKObQZQ",
+      "language": "qme",
+      "created_at": "2026-04-14T14:54:44Z",
+      "reply_count": 0,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 12,
+      "bookmark_count": 0,
+      "view_count": 209,
+      "author": {
+        "id": "1697311819201708032",
+        "handle": "One_Way_Home",
+        "name": "Dweller",
+        "url": "https://x.com/One_Way_Home",
+        "description": "Nostalgia clips, faith-driven truth, healthy sarcasm and content that hits. Political leanings strictly based on Biblical principles. Romans 10:9-10",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Philadelphia, PA",
+        "website_url": null,
+        "created_at": "2023-08-31T18:15:32Z",
+        "follower_count": 42240,
+        "following_count": 14635,
+        "tweet_count": 226489,
+        "media_count": 10569,
+        "like_count": 229872,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2125382993917210624/nTwP7oJd_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1697311819201708032/1794875469",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2128232767456682138"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2044066824556556289",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/HF378m7asAEeg60.jpg",
+          "page_url": "https://x.com/One_Way_Home/status/2044066831728562331/photo/1",
+          "width": 498,
+          "height": 398,
+          "alt_text": "Gotcha Wink GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/HF378m7asAEeg60.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044066831728562331"
+        ],
+        "editable_until": "2026-04-14T15:54:44Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044066831728562331",
+        "conversation_id": "2044019355214623200",
+        "author_id": "1697311819201708032",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2044153799644790951",
+      "position": 34,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/DanielBaldwin/status/2044153799644790951",
+      "text": "@Oceanbreeze473 LOL",
+      "language": "und",
+      "created_at": "2026-04-14T20:40:19Z",
+      "reply_count": 1,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 9,
+      "bookmark_count": 0,
+      "view_count": 362,
+      "author": {
+        "id": "50567219",
+        "handle": "DanielBaldwin",
+        "name": "DANIEL BALDWIN",
+        "url": "https://x.com/DanielBaldwin",
+        "description": "I Love The LORD! Married to my angel D’Asia, Award Winning Hollywood Actor, Director and Producer. Father & one of those Baldwin guys",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Milton Georgia ",
+        "website_url": "http://www.facebook.com/DanielLeroyBaldwin",
+        "created_at": "2009-06-25T06:05:43Z",
+        "follower_count": 32279,
+        "following_count": 973,
+        "tweet_count": 23079,
+        "media_count": 1216,
+        "like_count": 3989,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1373398596645658627/JXsLC2eY_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/50567219/1404912238",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2044019355214623200",
+        "user_id": "1720640029",
+        "handle": "Oceanbreeze473"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1720640029",
+          "handle": "Oceanbreeze473",
+          "name": "SweetMarie"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2044153799644790951"
+        ],
+        "editable_until": "2026-04-14T21:40:19Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2044153799644790951",
+        "conversation_id": "2044019355214623200",
+        "author_id": "50567219",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2044019355214623200",
+      "observed_at": "2026-12-09T08:34:53Z"
+    }
+  ]
+}

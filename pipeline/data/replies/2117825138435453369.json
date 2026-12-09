@@ -1,0 +1,3614 @@
+{
+  "object": "run",
+  "id": "run_35pwyakes5e4dmvu62ouarwjau",
+  "created_at": "2026-12-09T08:39:31.668Z",
+  "livemode": true,
+  "source": "x",
+  "operation": "replies/list",
+  "version": "1.8.0",
+  "schema_url": "https://api.lobstr.io/v2/catalog/x/replies/list",
+  "options": {
+    "tweet": "2117825138435453369",
+    "account": "acc_sn5rsg64pfebdhrsn7kblkzp2i"
+  },
+  "fields": null,
+  "limit": null,
+  "status": "succeeded",
+  "count": 35,
+  "has_more": true,
+  "next": {
+    "source": "x",
+    "operation": "replies/list",
+    "options": {
+      "tweet": "2117825138435453369",
+      "account": "acc_sn5rsg64pfebdhrsn7kblkzp2i",
+      "cursor": "cur_5c7lqd64pdwhqre7nivtnwrwyctkd5gruyya"
+    }
+  },
+  "cost": {
+    "credits": 1
+  },
+  "balance": {
+    "credits": 39
+  },
+  "duration_ms": 3587,
+  "request_id": "req_amklnoivrfardgnlahgkop4zby",
+  "results": [
+    {
+      "object": "tweet",
+      "id": "2117828358809825386",
+      "position": 1,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/barbarismcrit/status/2117828358809825386",
+      "text": "@LauraLoomer @87films You’re going to be the first sharia arrest we make",
+      "language": "en",
+      "created_at": "2026-11-04T03:56:42Z",
+      "reply_count": 227,
+      "retweet_count": 1920,
+      "quote_count": 108,
+      "like_count": 113846,
+      "bookmark_count": 1103,
+      "view_count": 1490149,
+      "author": {
+        "id": "731928797604241408",
+        "handle": "barbarismcrit",
+        "name": "barbarism critic",
+        "url": "https://x.com/barbarismcrit",
+        "description": "It is no measure of health to be well adjusted to a profoundly sick society.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2016-05-15T19:26:38Z",
+        "follower_count": 59603,
+        "following_count": 2767,
+        "tweet_count": 98185,
+        "media_count": 8650,
+        "like_count": 536964,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1989399953555271680/YN5_lSkP_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/731928797604241408/1743202078",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        },
+        {
+          "id": "16979745",
+          "handle": "87films",
+          "name": "arash a آرش"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117828358809825386"
+        ],
+        "editable_until": "2026-11-04T04:56:42Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117828358809825386",
+        "conversation_id": "2117825138435453369",
+        "author_id": "731928797604241408",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117827933603791174",
+      "position": 2,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MargBarAmerica/status/2117827933603791174",
+      "text": "@LauraLoomer Inshallah",
+      "language": "in",
+      "created_at": "2026-11-04T03:55:01Z",
+      "reply_count": 49,
+      "retweet_count": 613,
+      "quote_count": 6,
+      "like_count": 69715,
+      "bookmark_count": 295,
+      "view_count": 954428,
+      "author": {
+        "id": "17109158",
+        "handle": "MargBarAmerica",
+        "name": "Mohammad",
+        "url": "https://x.com/MargBarAmerica",
+        "description": "listening to “halcyon digest” ig: margaritabaramerica",
+        "description_language": null,
+        "description_urls": [],
+        "location": "margarita bar america",
+        "website_url": "https://linktr.ee/autisticgains",
+        "created_at": "2008-11-02T02:35:02Z",
+        "follower_count": 85914,
+        "following_count": 1683,
+        "tweet_count": 15359,
+        "media_count": 580,
+        "like_count": 414544,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1380015902901608450/5d-4Yp8s_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/17109158/1572151146",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2093832695809720616"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117827933603791174"
+        ],
+        "editable_until": "2026-11-04T04:55:01Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117827933603791174",
+        "conversation_id": "2117825138435453369",
+        "author_id": "17109158",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117881264954872088",
+      "position": 3,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/wabisa01/status/2117881264954872088",
+      "text": "@LauraLoomer https://t.co/RMvwTCNa3O",
+      "language": "qme",
+      "created_at": "2026-11-04T07:26:56Z",
+      "reply_count": 68,
+      "retweet_count": 1123,
+      "quote_count": 37,
+      "like_count": 63832,
+      "bookmark_count": 2217,
+      "view_count": 1178869,
+      "author": {
+        "id": "1177332867472461827",
+        "handle": "wabisa01",
+        "name": "فهد المعلا الوابصي",
+        "url": "https://x.com/wabisa01",
+        "description": "فهد بن فريج المعلا الوابصي البلوي",
+        "description_language": "ar",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2019-09-26T21:23:45Z",
+        "follower_count": 377,
+        "following_count": 344,
+        "tweet_count": 353,
+        "media_count": 81,
+        "like_count": 4293,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2055185816029192192/U5QMs-3g_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1177332867472461827/1575799398",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2065447766218735667"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2117881244075601920",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2117881244075601920/img/XLb_xDGz5Sq7bdpc.jpg",
+          "page_url": "https://x.com/wabisa01/status/2117881264954872088/video/1",
+          "width": 906,
+          "height": 480,
+          "alt_text": null,
+          "duration_ms": 4712,
+          "video_url": "https://video.twimg.com/amplify_video/2117881244075601920/vid/avc1/906x480/EgDB1-nPEHf7A5S9.mp4?tag=29",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117881264954872088"
+        ],
+        "editable_until": "2026-11-04T08:26:56Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117881264954872088",
+        "conversation_id": "2117825138435453369",
+        "author_id": "1177332867472461827",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117831069307211847",
+      "position": 4,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/JJaber/status/2117831069307211847",
+      "text": "@LauraLoomer Don’t worry, Laura. Nobody’s asking you to learn Arabic. Just try learning how to coexist with people who speak it. It’s a much shorter lesson.",
+      "language": "en",
+      "created_at": "2026-11-04T04:07:28Z",
+      "reply_count": 219,
+      "retweet_count": 620,
+      "quote_count": 15,
+      "like_count": 36295,
+      "bookmark_count": 245,
+      "view_count": 819966,
+      "author": {
+        "id": "25376085",
+        "handle": "JJaber",
+        "name": "Joumana Jaber",
+        "url": "https://x.com/JJaber",
+        "description": "Media Adverising",
+        "description_language": null,
+        "description_urls": [],
+        "location": "New York",
+        "website_url": null,
+        "created_at": "2009-03-19T20:20:05Z",
+        "follower_count": 747,
+        "following_count": 361,
+        "tweet_count": 3894,
+        "media_count": 418,
+        "like_count": 3568,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2038043093660811264/jolXLkNn_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/25376085/1775784131",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117831069307211847"
+        ],
+        "editable_until": "2026-11-04T05:07:28Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117831069307211847",
+        "conversation_id": "2117825138435453369",
+        "author_id": "25376085",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117870305368551486",
+      "position": 5,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/erenfromtargets/status/2117870305368551486",
+      "text": "@LauraLoomer https://t.co/Suu4VmMNZ9",
+      "language": "qme",
+      "created_at": "2026-11-04T06:43:23Z",
+      "reply_count": 123,
+      "retweet_count": 946,
+      "quote_count": 76,
+      "like_count": 18653,
+      "bookmark_count": 1685,
+      "view_count": 496522,
+      "author": {
+        "id": "217577887",
+        "handle": "erenfromtargets",
+        "name": "Eren⸆⸉ 💋",
+        "url": "https://x.com/erenfromtargets",
+        "description": "never had a problem with gay ppl until i joined twitter",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "unemployment office ",
+        "website_url": null,
+        "created_at": "2010-11-19T22:35:19Z",
+        "follower_count": 65051,
+        "following_count": 30737,
+        "tweet_count": 26373,
+        "media_count": 9078,
+        "like_count": 112321,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Community"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2129314330386505728/iVAfK9Fi_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/217577887/1796723174",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2117868274356568064",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2117868274356568064/img/UoV0HpV-BUdIPwqR.jpg",
+          "page_url": "https://x.com/erenfromtargets/status/2117868308489994440/video/1",
+          "width": 1872,
+          "height": 1080,
+          "alt_text": null,
+          "duration_ms": 14930,
+          "video_url": "https://video.twimg.com/amplify_video/2117868274356568064/vid/avc1/1872x1080/8Lvvb8kRhuAYHitL.mp4?tag=29",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117870305368551486"
+        ],
+        "editable_until": "2026-11-04T07:43:23Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117870305368551486",
+        "conversation_id": "2117825138435453369",
+        "author_id": "217577887",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117903096672137719",
+      "position": 6,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/owenjonesjourno/status/2117903096672137719",
+      "text": "@LauraLoomer معدل ذكائك أقل من معدل ذكاء السمكة الذهبية العادية",
+      "language": "ar",
+      "created_at": "2026-11-04T08:53:41Z",
+      "reply_count": 80,
+      "retweet_count": 222,
+      "quote_count": 11,
+      "like_count": 13838,
+      "bookmark_count": 95,
+      "view_count": 383206,
+      "author": {
+        "id": "65045121",
+        "handle": "owenjonesjourno",
+        "name": "Owen Jones",
+        "url": "https://x.com/owenjonesjourno",
+        "description": "Order my new book The Fall Of The West: How They Really Lost It: https://t.co/w0hY71eco8\n(he / him)",
+        "description_language": "en",
+        "description_urls": [
+          "https://www.penguin.co.uk/books/468587"
+        ],
+        "location": "London via Stockport, baby",
+        "website_url": "http://owenjones.news/support",
+        "created_at": "2009-08-12T14:09:35Z",
+        "follower_count": 1085534,
+        "following_count": 6250,
+        "tweet_count": 137713,
+        "media_count": 12911,
+        "like_count": 67095,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Media & News Company"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2101602082268585985/CC8bhDSB_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/65045121/1737475795",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2101729335178612834"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117903096672137719"
+        ],
+        "editable_until": "2026-11-04T09:53:41Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117903096672137719",
+        "conversation_id": "2117825138435453369",
+        "author_id": "65045121",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117826829067133212",
+      "position": 7,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MikeWilnau/status/2117826829067133212",
+      "text": "@LauraLoomer As long as we don’t have to learn Arabic numbers",
+      "language": "en",
+      "created_at": "2026-11-04T03:50:38Z",
+      "reply_count": 125,
+      "retweet_count": 114,
+      "quote_count": 10,
+      "like_count": 12802,
+      "bookmark_count": 88,
+      "view_count": 461745,
+      "author": {
+        "id": "1831875114142429185",
+        "handle": "MikeWilnau",
+        "name": "Mike Wilnau",
+        "url": "https://x.com/MikeWilnau",
+        "description": "Restorationism over Conservatism",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Florida, USA",
+        "website_url": null,
+        "created_at": "2024-09-06T02:01:02Z",
+        "follower_count": 8245,
+        "following_count": 2702,
+        "tweet_count": 9748,
+        "media_count": 408,
+        "like_count": 133662,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2118937860376023040/cmacqoNw_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1831875114142429185/1781567621",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2025783633341022568"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117826829067133212"
+        ],
+        "editable_until": "2026-11-04T04:50:38Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117826829067133212",
+        "conversation_id": "2117825138435453369",
+        "author_id": "1831875114142429185",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117827084110160129",
+      "position": 8,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/BlocRebelion/status/2117827084110160129",
+      "text": "@LauraLoomer Meet Laiba Larry Loomer.\n\nShawarma Law will be imposed.  😭😅 https://t.co/kgBBJ0UTui",
+      "language": "en",
+      "created_at": "2026-11-04T03:51:38Z",
+      "reply_count": 182,
+      "retweet_count": 122,
+      "quote_count": 14,
+      "like_count": 10330,
+      "bookmark_count": 125,
+      "view_count": 289027,
+      "author": {
+        "id": "985009692098355201",
+        "handle": "BlocRebelion",
+        "name": "Breaking T ☕️ 🇵🇰",
+        "url": "https://x.com/BlocRebelion",
+        "description": "Politically Incorrect | Views are my own | Triggering snowflakes | RT's aren't endorsements |  📈",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2018-04-14T04:19:45Z",
+        "follower_count": 478,
+        "following_count": 457,
+        "tweet_count": 5933,
+        "media_count": 2799,
+        "like_count": 25086,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1932558362392031232/ZxEGboMs_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/985009692098355201/1750018131",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2117827084110160129"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2117827067022565377",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HWQIfymWYAE03aa.jpg",
+          "page_url": "https://x.com/BlocRebelion/status/2117827084110160129/photo/1",
+          "width": 1144,
+          "height": 1375,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117827084110160129"
+        ],
+        "editable_until": "2026-11-04T04:51:38Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117827084110160129",
+        "conversation_id": "2117825138435453369",
+        "author_id": "985009692098355201",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117866579962864105",
+      "position": 9,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/LohkiO19/status/2117866579962864105",
+      "text": "@LauraLoomer Allahu Akbar https://t.co/2DlYk2Wow7",
+      "language": "in",
+      "created_at": "2026-11-04T06:28:35Z",
+      "reply_count": 13,
+      "retweet_count": 214,
+      "quote_count": 3,
+      "like_count": 10784,
+      "bookmark_count": 433,
+      "view_count": 323716,
+      "author": {
+        "id": "1921984818809880576",
+        "handle": "LohkiO19",
+        "name": "LohkiO19 ✝️",
+        "url": "https://x.com/LohkiO19",
+        "description": "Eye for an eye.",
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2025-05-12T17:44:44Z",
+        "follower_count": 417,
+        "following_count": 22,
+        "tweet_count": 32352,
+        "media_count": 5928,
+        "like_count": 87758,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1922004423628197888/8Vspx1yf_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1921984818809880576/1752968160",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129971059046973481"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2117866568743030784",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2117866568743030784/img/oB19ssvQT0wApkj0.jpg",
+          "page_url": "https://x.com/LohkiO19/status/2117866579962864105/video/1",
+          "width": 720,
+          "height": 1280,
+          "alt_text": null,
+          "duration_ms": 1543,
+          "video_url": "https://video.twimg.com/amplify_video/2117866568743030784/vid/avc1/720x1280/k9aiHjSvmgRTJ6cZ.mp4?tag=29",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117866579962864105"
+        ],
+        "editable_until": "2026-11-04T07:28:35Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117866579962864105",
+        "conversation_id": "2117825138435453369",
+        "author_id": "1921984818809880576",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117843697048195152",
+      "position": 10,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Therealjohnrp/status/2117843697048195152",
+      "text": "@LauraLoomer https://t.co/DV2SOZAhMQ",
+      "language": "qme",
+      "created_at": "2026-11-04T04:57:39Z",
+      "reply_count": 36,
+      "retweet_count": 293,
+      "quote_count": 3,
+      "like_count": 9104,
+      "bookmark_count": 171,
+      "view_count": 278862,
+      "author": {
+        "id": "824822951816069120",
+        "handle": "Therealjohnrp",
+        "name": "Pete Snootajudge",
+        "url": "https://x.com/Therealjohnrp",
+        "description": "it's a big club and you aren't in it.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "St Louis, MO",
+        "website_url": null,
+        "created_at": "2017-01-27T03:34:51Z",
+        "follower_count": 974,
+        "following_count": 1128,
+        "tweet_count": 41175,
+        "media_count": 8762,
+        "like_count": 123553,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1598026552180150281/wos4j0Z-_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/824822951816069120/1732215651",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2031845594512167021"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2117843690936786944",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HWQXnbgW4AANbxX.jpg",
+          "page_url": "https://x.com/Therealjohnrp/status/2117843697048195152/photo/1",
+          "width": 1181,
+          "height": 1200,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117843697048195152"
+        ],
+        "editable_until": "2026-11-04T05:57:39Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117843697048195152",
+        "conversation_id": "2117825138435453369",
+        "author_id": "824822951816069120",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117851399392579717",
+      "position": 11,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/florintruth/status/2117851399392579717",
+      "text": "@LauraLoomer https://t.co/Rf2fWD0WDy",
+      "language": "qme",
+      "created_at": "2026-11-04T05:28:16Z",
+      "reply_count": 3,
+      "retweet_count": 128,
+      "quote_count": 0,
+      "like_count": 6921,
+      "bookmark_count": 73,
+      "view_count": 144373,
+      "author": {
+        "id": "908454082351742977",
+        "handle": "florintruth",
+        "name": "Flopop",
+        "url": "https://x.com/florintruth",
+        "description": null,
+        "description_language": "und",
+        "description_urls": [],
+        "location": "USA ",
+        "website_url": null,
+        "created_at": "2017-09-14T22:15:06Z",
+        "follower_count": 14663,
+        "following_count": 4521,
+        "tweet_count": 80080,
+        "media_count": 30072,
+        "like_count": 84423,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1749521553786855428/r3K1Apkw_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/908454082351742977/1679249673",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1929956168975429968"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2117851395756040194",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HWQen6MaoAIcEjS.jpg",
+          "page_url": "https://x.com/florintruth/status/2117851399392579717/photo/1",
+          "width": 740,
+          "height": 900,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117851399392579717"
+        ],
+        "editable_until": "2026-11-04T06:28:16Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117851399392579717",
+        "conversation_id": "2117825138435453369",
+        "author_id": "908454082351742977",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117835707087777970",
+      "position": 12,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/TrueAnonPod/status/2117835707087777970",
+      "text": "@LauraLoomer It’s over. https://t.co/zMx7pr8xOc",
+      "language": "en",
+      "created_at": "2026-11-04T04:25:54Z",
+      "reply_count": 25,
+      "retweet_count": 168,
+      "quote_count": 5,
+      "like_count": 5582,
+      "bookmark_count": 141,
+      "view_count": 132244,
+      "author": {
+        "id": "1151947743188774912",
+        "handle": "TrueAnonPod",
+        "name": "TrueAnon",
+        "url": "https://x.com/TrueAnonPod",
+        "description": "A show about your enemies made by your friends\n @Liz_Franczak Brace Belden @yungchomsky\n https://t.co/fs72hdMBv3 \n ace/aro",
+        "description_language": "en",
+        "description_urls": [
+          "http://www.trueanon.com"
+        ],
+        "location": "#1 Podcast in Heaven",
+        "website_url": "https://www.patreon.com/TrueAnonPod",
+        "created_at": "2019-07-18T20:11:58Z",
+        "follower_count": 187257,
+        "following_count": 20,
+        "tweet_count": 29560,
+        "media_count": 4235,
+        "like_count": 15019,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1440377518163312646/Uifm67Op_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1151947743188774912/1632246970",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130342833680974171"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2117835702754852864",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HWQQWdNXwAAQ9Yq.jpg",
+          "page_url": "https://x.com/TrueAnonPod/status/2117835707087777970/photo/1",
+          "width": 1600,
+          "height": 1232,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117835707087777970"
+        ],
+        "editable_until": "2026-11-04T05:25:54Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117835707087777970",
+        "conversation_id": "2117825138435453369",
+        "author_id": "1151947743188774912",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117971397397905429",
+      "position": 13,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/xIsraelExposedx/status/2117971397397905429",
+      "text": "@LauraLoomer I'm learning Arabic just to spite people like you",
+      "language": "en",
+      "created_at": "2026-11-04T13:25:05Z",
+      "reply_count": 15,
+      "retweet_count": 70,
+      "quote_count": 2,
+      "like_count": 4407,
+      "bookmark_count": 37,
+      "view_count": 68107,
+      "author": {
+        "id": "1841113170229776389",
+        "handle": "xIsraelExposedx",
+        "name": "Israel Exposed",
+        "url": "https://x.com/xIsraelExposedx",
+        "description": "We archive & publish Israeli war crimes / Check our website & highlights for published stuff / Send us footage on telegram: https://t.co/bvcis3b9GT",
+        "description_language": "en",
+        "description_urls": [
+          "https://t.me/+p_Ufon9FBOY0Y2Q0"
+        ],
+        "location": null,
+        "website_url": "http://www.ArchiveGenocide.com",
+        "created_at": "2024-10-01T13:49:32Z",
+        "follower_count": 432472,
+        "following_count": 1435,
+        "tweet_count": 57852,
+        "media_count": 7900,
+        "like_count": 186551,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1934687762717831168/Izevufjc_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1841113170229776389/1750209090",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2072719034475294966"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117971397397905429"
+        ],
+        "editable_until": "2026-11-04T14:25:05Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117971397397905429",
+        "conversation_id": "2117825138435453369",
+        "author_id": "1841113170229776389",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117868957965115407",
+      "position": 14,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Sedaddi/status/2117868957965115407",
+      "text": "@LauraLoomer You are absolutely right, Laura. \n\nأنتِ محقة تماماً يا لورا. https://t.co/iUJDhnzS18",
+      "language": "und",
+      "created_at": "2026-11-04T06:38:02Z",
+      "reply_count": 38,
+      "retweet_count": 185,
+      "quote_count": 27,
+      "like_count": 4094,
+      "bookmark_count": 805,
+      "view_count": 279966,
+      "author": {
+        "id": "730800178555453440",
+        "handle": "Sedaddi",
+        "name": "Clark Sedadi",
+        "url": "https://x.com/Sedaddi",
+        "description": "Şair, grafiker veya piyanist olmak isterken esnaf oldum. Bu da günahlarımın kefareti olur inşallah. #Gazeteci",
+        "description_language": "tr",
+        "description_urls": [],
+        "location": "İstanbul, Türkiye",
+        "website_url": null,
+        "created_at": "2016-05-12T16:41:54Z",
+        "follower_count": 96329,
+        "following_count": 853,
+        "tweet_count": 25926,
+        "media_count": 3491,
+        "like_count": 33132,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2075293752185286656/pL2hk4iq_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/730800178555453440/1521500081",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2117868940621660161",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2117868940621660161/img/ckeH0mptrWguJuGF.jpg",
+          "page_url": "https://x.com/Sedaddi/status/2117868957965115407/video/1",
+          "width": 638,
+          "height": 360,
+          "alt_text": null,
+          "duration_ms": 27189,
+          "video_url": "https://video.twimg.com/amplify_video/2117868940621660161/vid/avc1/638x360/vHAq8BqhjPEuUo11.mp4?tag=29",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117868957965115407"
+        ],
+        "editable_until": "2026-11-04T07:38:02Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117868957965115407",
+        "conversation_id": "2117825138435453369",
+        "author_id": "730800178555453440",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117952145911877849",
+      "position": 15,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Hussain77z/status/2117952145911877849",
+      "text": "@LauraLoomer I’m learning Arabic 🤣🤣🤣 https://t.co/dLQBLYJold",
+      "language": "en",
+      "created_at": "2026-11-04T12:08:35Z",
+      "reply_count": 28,
+      "retweet_count": 165,
+      "quote_count": 10,
+      "like_count": 3666,
+      "bookmark_count": 590,
+      "view_count": 462253,
+      "author": {
+        "id": "1934693197621366784",
+        "handle": "Hussain77z",
+        "name": "HJ",
+        "url": "https://x.com/Hussain77z",
+        "description": "ماجستير تحليل كمي في المالية،مهتم بالأسواق والبيانات",
+        "description_language": "ar",
+        "description_urls": [],
+        "location": "KSA - Arizona Tempe",
+        "website_url": null,
+        "created_at": "2025-06-16T19:23:20Z",
+        "follower_count": 60,
+        "following_count": 195,
+        "tweet_count": 2046,
+        "media_count": 283,
+        "like_count": 27675,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2080340591188103168/NX2GyAcr_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2117952084389908480",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2117952084389908480/img/kU0WFAsRTjjOrEFD.jpg",
+          "page_url": "https://x.com/Hussain018901/status/2117952145911877849/video/1",
+          "width": 720,
+          "height": 1280,
+          "alt_text": null,
+          "duration_ms": 25773,
+          "video_url": "https://video.twimg.com/amplify_video/2117952084389908480/vid/avc1/720x1280/IGOtaeOpDNpMJa5G.mp4?tag=29",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117952145911877849"
+        ],
+        "editable_until": "2026-11-04T13:08:35Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117952145911877849",
+        "conversation_id": "2117825138435453369",
+        "author_id": "1934693197621366784",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117832291116318941",
+      "position": 16,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/destinykid_18/status/2117832291116318941",
+      "text": "@LauraLoomer Run to Israel while there is still time for traitors like you!",
+      "language": "en",
+      "created_at": "2026-11-04T04:12:20Z",
+      "reply_count": 8,
+      "retweet_count": 43,
+      "quote_count": 1,
+      "like_count": 3725,
+      "bookmark_count": 10,
+      "view_count": 63885,
+      "author": {
+        "id": "1464331053704032257",
+        "handle": "destinykid_18",
+        "name": "Destiny Kid",
+        "url": "https://x.com/destinykid_18",
+        "description": "Stock 📈| Crypto | Real Estate 🏡| Cars 🚗| Like analyzing on chain data | Tweets are my personal opinion and not financial advice📈",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Earth",
+        "website_url": "http://www.fealogix.com",
+        "created_at": "2021-11-26T20:32:02Z",
+        "follower_count": 229,
+        "following_count": 14,
+        "tweet_count": 9058,
+        "media_count": 789,
+        "like_count": 29558,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Education"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1939490281373462528/MjiAIa04_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1464331053704032257/1641999779",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117832291116318941"
+        ],
+        "editable_until": "2026-11-04T05:12:20Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117832291116318941",
+        "conversation_id": "2117825138435453369",
+        "author_id": "1464331053704032257",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117877604904771817",
+      "position": 17,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ShaykhSulaiman/status/2117877604904771817",
+      "text": "@LauraLoomer Inshallah",
+      "language": "in",
+      "created_at": "2026-11-04T07:12:23Z",
+      "reply_count": 14,
+      "retweet_count": 39,
+      "quote_count": 0,
+      "like_count": 2844,
+      "bookmark_count": 10,
+      "view_count": 70690,
+      "author": {
+        "id": "1291128494",
+        "handle": "ShaykhSulaiman",
+        "name": "Sulaiman Ahmed",
+        "url": "https://x.com/ShaykhSulaiman",
+        "description": "https://t.co/ABkdy31HR4",
+        "description_language": null,
+        "description_urls": [
+          "http://moralresistance.org/store"
+        ],
+        "location": "UK",
+        "website_url": "https://linktr.ee/sulaimanunfiltered",
+        "created_at": "2013-03-23T11:00:39Z",
+        "follower_count": 842545,
+        "following_count": 944,
+        "tweet_count": 107662,
+        "media_count": 71317,
+        "like_count": 75404,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Journalist"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1700278076557385728/oU_L6-Vs_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1291128494/1760017459",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117877604904771817"
+        ],
+        "editable_until": "2026-11-04T08:12:23Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117877604904771817",
+        "conversation_id": "2117825138435453369",
+        "author_id": "1291128494",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117827874539680091",
+      "position": 18,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/9mmScorpion/status/2117827874539680091",
+      "text": "@LauraLoomer If you can write 1-10, you’ve already mastered the numbers. Dumb bitch.",
+      "language": "en",
+      "created_at": "2026-11-04T03:54:47Z",
+      "reply_count": 11,
+      "retweet_count": 29,
+      "quote_count": 2,
+      "like_count": 2598,
+      "bookmark_count": 20,
+      "view_count": 149933,
+      "author": {
+        "id": "1711898544175493121",
+        "handle": "9mmScorpion",
+        "name": "Tony Montana",
+        "url": "https://x.com/9mmScorpion",
+        "description": "Qatar, if you’re reading this, my BayBal in bio • Other social medias in website • https://t.co/SEWpCvOVAb",
+        "description_language": "en",
+        "description_urls": [
+          "http://buymeacoffee.com/9mmScorpion"
+        ],
+        "location": "Outer Space",
+        "website_url": "https://linktr.ee/9mmscorpion",
+        "created_at": "2023-10-11T00:16:45Z",
+        "follower_count": 22369,
+        "following_count": 965,
+        "tweet_count": 16205,
+        "media_count": 2547,
+        "like_count": 162826,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1741940355413524480/P9sRgU2C_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1711898544175493121/1793145561",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2085149234416976204"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117827874539680091"
+        ],
+        "editable_until": "2026-11-04T04:54:47Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117827874539680091",
+        "conversation_id": "2117825138435453369",
+        "author_id": "1711898544175493121",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117857192363864420",
+      "position": 19,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ShollywoodS/status/2117857192363864420",
+      "text": "@LauraLoomer MAGA just learning English would be helpful for America.",
+      "language": "en",
+      "created_at": "2026-11-04T05:51:17Z",
+      "reply_count": 29,
+      "retweet_count": 57,
+      "quote_count": 1,
+      "like_count": 2113,
+      "bookmark_count": 12,
+      "view_count": 42091,
+      "author": {
+        "id": "405339627",
+        "handle": "ShollywoodS",
+        "name": "Steve Hollywood",
+        "url": "https://x.com/ShollywoodS",
+        "description": "Irish/Italian. SDSU Baseball, Journalism. Cal Poly SLO, MBA. Built and sold a magazine group. Retired. Proud dad. Dodger fan. No DMs.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Folsom CA",
+        "website_url": null,
+        "created_at": "2011-11-05T05:28:14Z",
+        "follower_count": 3356,
+        "following_count": 3229,
+        "tweet_count": 67429,
+        "media_count": 4425,
+        "like_count": 12010,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Entrepreneur"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2101751796264046592/y0hRMjjJ_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/405339627/1777490115",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1884458629992214880"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117857192363864420"
+        ],
+        "editable_until": "2026-11-04T06:51:17Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117857192363864420",
+        "conversation_id": "2117825138435453369",
+        "author_id": "405339627",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117934333801455851",
+      "position": 20,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/RmSalih/status/2117934333801455851",
+      "text": "@LauraLoomer نعم، ينبغي للجميع أن يتعلّموا اللغة العربية، ملكة اللغات كلّها، وأغنى اللغات جميعًا، لغة القرآن الكريم العظيم.\n\nالله أكبر ولله الحمد.",
+      "language": "ar",
+      "created_at": "2026-11-04T10:57:49Z",
+      "reply_count": 20,
+      "retweet_count": 40,
+      "quote_count": 2,
+      "like_count": 1859,
+      "bookmark_count": 40,
+      "view_count": 127869,
+      "author": {
+        "id": "943233589",
+        "handle": "RmSalih",
+        "name": "Roshan M Salih",
+        "url": "https://x.com/RmSalih",
+        "description": "Muslim journalist. Editor of 5Pillars (https://t.co/nusxHSnBdH). Book: Confessions of a Muslim Journalist https://t.co/Ibv4K87WhP Views are my own",
+        "description_language": "en",
+        "description_urls": [
+          "http://5pillarsuk.com",
+          "https://tinyurl.com/1exgj28i"
+        ],
+        "location": "UK",
+        "website_url": "http://www.5pillarsuk.com",
+        "created_at": "2012-11-12T10:22:07Z",
+        "follower_count": 58069,
+        "following_count": 2202,
+        "tweet_count": 41321,
+        "media_count": 1313,
+        "like_count": 6654,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Media Personality"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1686939126644228096/XbFpgYPp_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/943233589/1696804296",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117934333801455851"
+        ],
+        "editable_until": "2026-11-04T11:57:49Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117934333801455851",
+        "conversation_id": "2117825138435453369",
+        "author_id": "943233589",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117903253350617483",
+      "position": 21,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Septic_Sauce/status/2117903253350617483",
+      "text": "@LauraLoomer Laura Loomer in 2027 https://t.co/aCEH5BWSe4",
+      "language": "en",
+      "created_at": "2026-11-04T08:54:18Z",
+      "reply_count": 17,
+      "retweet_count": 42,
+      "quote_count": 1,
+      "like_count": 2115,
+      "bookmark_count": 29,
+      "view_count": 44171,
+      "author": {
+        "id": "899887970",
+        "handle": "Septic_Sauce",
+        "name": "Gaz",
+        "url": "https://x.com/Septic_Sauce",
+        "description": "YouTube: https://t.co/49AqRI8N16\nWebsite: https://t.co/te43dEGYRo\nInsider Gaming Contributor",
+        "description_language": "en",
+        "description_urls": [
+          "http://youtube.com/@septic-sauce",
+          "https://septicsauce.com/"
+        ],
+        "location": "London",
+        "website_url": null,
+        "created_at": "2012-10-23T13:21:54Z",
+        "follower_count": 16342,
+        "following_count": 555,
+        "tweet_count": 46970,
+        "media_count": 10233,
+        "like_count": 211905,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Gamer"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1766123226730565632/ki8416L6_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/899887970/1709911566",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2117903227945357312",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HWRNw8JWEAAGp8B.jpg",
+          "page_url": "https://x.com/Septic_Sauce/status/2117903253350617483/photo/1",
+          "width": 1024,
+          "height": 1536,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117903253350617483"
+        ],
+        "editable_until": "2026-11-04T09:54:18Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117903253350617483",
+        "conversation_id": "2117825138435453369",
+        "author_id": "899887970",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117915304114454648",
+      "position": 22,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/RamAbdu/status/2117915304114454648",
+      "text": "@LauraLoomer متطرفة وعنصرية معبأة بالكراهية",
+      "language": "ar",
+      "created_at": "2026-11-04T09:42:12Z",
+      "reply_count": 2,
+      "retweet_count": 22,
+      "quote_count": 0,
+      "like_count": 1679,
+      "bookmark_count": 12,
+      "view_count": 51560,
+      "author": {
+        "id": "147962810",
+        "handle": "RamAbdu",
+        "name": "Ramy Abdu| رامي عبده",
+        "url": "https://x.com/RamAbdu",
+        "description": "Assist. Prof of Law & Finance. Chairman @EuroMedHR. Views expressed here are personal أستاذ مساعد في القانون والتمويل. مؤسس ورئيس المرصد الأورومتوسطي",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Gaza",
+        "website_url": "http://ramyabdu.com",
+        "created_at": "2010-05-25T13:52:48Z",
+        "follower_count": 212047,
+        "following_count": 106,
+        "tweet_count": 102111,
+        "media_count": 21924,
+        "like_count": 45647,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1724324994908405760/h3HPK2uE_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/147962810/1565292144",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117915304114454648"
+        ],
+        "editable_until": "2026-11-04T10:42:12Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117915304114454648",
+        "conversation_id": "2117825138435453369",
+        "author_id": "147962810",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117835896322232371",
+      "position": 23,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Ahmed_yemen_new/status/2117835896322232371",
+      "text": "@LauraLoomer Just learn how to say  \" Salam alaykum\" , i think it will be enough \n\n😭🤣 I like your crying",
+      "language": "en",
+      "created_at": "2026-11-04T04:26:39Z",
+      "reply_count": 9,
+      "retweet_count": 35,
+      "quote_count": 0,
+      "like_count": 1460,
+      "bookmark_count": 10,
+      "view_count": 53181,
+      "author": {
+        "id": "2047801739844231168",
+        "handle": "Ahmed_yemen_new",
+        "name": "Ahmed 🇾🇪 Zaid",
+        "url": "https://x.com/Ahmed_yemen_new",
+        "description": "What makes you a better person is your actions ...A Yemeni man who cares about others 🇾🇪🇵🇸",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://www.instagram.com/ahmed_hassan_za?igsh=MXgyZzVxMGI3ejRmZw==",
+        "created_at": "2026-04-24T22:16:06Z",
+        "follower_count": 30497,
+        "following_count": 1391,
+        "tweet_count": 4551,
+        "media_count": 422,
+        "like_count": 7521,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Social Media Influencer"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2117974818071146496/eWse6s2h_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2047801739844231168/1779132193",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2113491018758959493"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117835896322232371"
+        ],
+        "editable_until": "2026-11-04T05:26:39Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117835896322232371",
+        "conversation_id": "2117825138435453369",
+        "author_id": "2047801739844231168",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117956980476375474",
+      "position": 24,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/queen_fan0/status/2117956980476375474",
+      "text": "@LauraLoomer Next we need to take the billboard 100 with the Arabic music : https://t.co/dYEHr1fZtb",
+      "language": "en",
+      "created_at": "2026-11-04T12:27:48Z",
+      "reply_count": 7,
+      "retweet_count": 70,
+      "quote_count": 3,
+      "like_count": 2076,
+      "bookmark_count": 290,
+      "view_count": 84321,
+      "author": {
+        "id": "1590153633236193283",
+        "handle": "queen_fan0",
+        "name": "RAP LEGEND",
+        "url": "https://x.com/queen_fan0",
+        "description": null,
+        "description_language": null,
+        "description_urls": [],
+        "location": "in your mind",
+        "website_url": null,
+        "created_at": "2022-11-09T01:25:58Z",
+        "follower_count": 7912,
+        "following_count": 253,
+        "tweet_count": 114903,
+        "media_count": 26114,
+        "like_count": 113742,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2097878892975640576/CDQ4rxtd_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1590153633236193283/1789008290",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2125305175657140484"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [
+        {
+          "url": "https://x.com/cvv8_/status/2115727857267909013/video/1",
+          "display": "x.com/cvv8_/status/2…",
+          "short_url": "https://t.co/dYEHr1fZtb"
+        }
+      ],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117956980476375474"
+        ],
+        "editable_until": "2026-11-04T13:27:48Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117956980476375474",
+        "conversation_id": "2117825138435453369",
+        "author_id": "1590153633236193283",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2118009464628334992",
+      "position": 25,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/zah1680/status/2118009464628334992",
+      "text": "@LauraLoomer بالتأكيد https://t.co/oWEtsLZaWp",
+      "language": "ar",
+      "created_at": "2026-11-04T15:56:21Z",
+      "reply_count": 16,
+      "retweet_count": 60,
+      "quote_count": 6,
+      "like_count": 1587,
+      "bookmark_count": 123,
+      "view_count": 96402,
+      "author": {
+        "id": "1780614019289677824",
+        "handle": "zah1680",
+        "name": "فَـرِيدَة",
+        "url": "https://x.com/zah1680",
+        "description": "صفحة دعوية تهدف إلى نشر الوعي الديني والتذكير بالله",
+        "description_language": "ar",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2024-04-17T15:07:38Z",
+        "follower_count": 18228,
+        "following_count": 4780,
+        "tweet_count": 17596,
+        "media_count": 1247,
+        "like_count": 33220,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2068282938123313152/bFElXhX9_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1780614019289677824/1725815317",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2117474330334404723"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2118008927623266306",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2118008927623266306/img/tUJ-haQ9GR4SczDJ.jpg",
+          "page_url": "https://x.com/zah1680/status/2118009464628334992/video/1",
+          "width": 1080,
+          "height": 1920,
+          "alt_text": null,
+          "duration_ms": 19535,
+          "video_url": "https://video.twimg.com/amplify_video/2118008927623266306/vid/avc1/1080x1920/t2aPiVCQlWTVlHd7.mp4?tag=29",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2118009464628334992"
+        ],
+        "editable_until": "2026-11-04T16:56:21Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2118009464628334992",
+        "conversation_id": "2117825138435453369",
+        "author_id": "1780614019289677824",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117832216625754291",
+      "position": 26,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/taliaotg/status/2117832216625754291",
+      "text": "@LauraLoomer Alhamdulillah!",
+      "language": "in",
+      "created_at": "2026-11-04T04:12:02Z",
+      "reply_count": 4,
+      "retweet_count": 17,
+      "quote_count": 0,
+      "like_count": 1118,
+      "bookmark_count": 2,
+      "view_count": 39191,
+      "author": {
+        "id": "1382013875168669705",
+        "handle": "taliaotg",
+        "name": "Talia Jane",
+        "url": "https://x.com/taliaotg",
+        "description": "indie reporter covering protests & social movements 🌻 @iwwfju 🌻 tips: taliajane@protonmail.com 🌻 https://t.co/9nZQBWbPRS🌻 be good; i love you ❤️‍🔥🖤",
+        "description_language": "en",
+        "description_urls": [
+          "http://paypal.me/taliajane"
+        ],
+        "location": "nyc",
+        "website_url": "https://taliajane.com",
+        "created_at": "2021-04-13T16:52:50Z",
+        "follower_count": 68498,
+        "following_count": 813,
+        "tweet_count": 86168,
+        "media_count": 9970,
+        "like_count": 12994,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1730346394332897280/fNC4ig08_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1382013875168669705/1682375274",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1767556898050445324"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117832216625754291"
+        ],
+        "editable_until": "2026-11-04T05:12:02Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117832216625754291",
+        "conversation_id": "2117825138435453369",
+        "author_id": "1382013875168669705",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117868138687500341",
+      "position": 27,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Dima_Khatib/status/2117868138687500341",
+      "text": "@LauraLoomer You can start by learning an important word to congratulate Abdul: Mabrouk",
+      "language": "en",
+      "created_at": "2026-11-04T06:34:47Z",
+      "reply_count": 5,
+      "retweet_count": 19,
+      "quote_count": 0,
+      "like_count": 1013,
+      "bookmark_count": 8,
+      "view_count": 27441,
+      "author": {
+        "id": "201712702",
+        "handle": "Dima_Khatib",
+        "name": "Dima Khatib",
+        "url": "https://x.com/Dima_Khatib",
+        "description": "Triple 🇵🇸🇸🇾🇻🇪 journalist. Mostly all things Palestine, Latin America-Israel, especially Venezuela",
+        "description_language": null,
+        "description_urls": [],
+        "location": "La Luna ",
+        "website_url": null,
+        "created_at": "2010-10-12T13:20:38Z",
+        "follower_count": 376162,
+        "following_count": 3322,
+        "tweet_count": 134701,
+        "media_count": 3019,
+        "like_count": 7949,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Journalist"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1991259182364868608/wkYmoiSr_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/201712702/1652475036",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2072474452533649461"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117868138687500341"
+        ],
+        "editable_until": "2026-11-04T07:34:47Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117868138687500341",
+        "conversation_id": "2117825138435453369",
+        "author_id": "201712702",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117863705392337021",
+      "position": 28,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/BrianKarem/status/2117863705392337021",
+      "text": "@LauraLoomer Better chance of that than you learning any humility or common sense.",
+      "language": "en",
+      "created_at": "2026-11-04T06:17:10Z",
+      "reply_count": 4,
+      "retweet_count": 20,
+      "quote_count": 0,
+      "like_count": 992,
+      "bookmark_count": 5,
+      "view_count": 27033,
+      "author": {
+        "id": "21001599",
+        "handle": "BrianKarem",
+        "name": "Brian J. Karem",
+        "url": "https://x.com/BrianKarem",
+        "description": "Husband/Dad/Gdad /WH columnist/author/dog lover/singer \nHost @jatqpodcast \nAuthor \"Free The Press\" https://t.co/QdiW0rO2oW\n\"Just gimme some truth,\"-John Lennon.",
+        "description_language": "en",
+        "description_urls": [
+          "http://amzn.to/3pfAKZ3"
+        ],
+        "location": "Washington D.C.",
+        "website_url": "http://www.Justaskthequestion.com",
+        "created_at": "2009-02-16T16:51:12Z",
+        "follower_count": 348137,
+        "following_count": 2224,
+        "tweet_count": 44468,
+        "media_count": 4932,
+        "like_count": 121427,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Journalist"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1392917924080463880/Z94wm9fj_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/21001599/1628968525",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1348356072965369856"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117863705392337021"
+        ],
+        "editable_until": "2026-11-04T07:17:10Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117863705392337021",
+        "conversation_id": "2117825138435453369",
+        "author_id": "21001599",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117826892422320272",
+      "position": 29,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/IbrahimHusak/status/2117826892422320272",
+      "text": "@LauraLoomer Keep rage tweeting this is ABSOLUTELY hilarious 😂",
+      "language": "en",
+      "created_at": "2026-11-04T03:50:53Z",
+      "reply_count": 4,
+      "retweet_count": 7,
+      "quote_count": 0,
+      "like_count": 1197,
+      "bookmark_count": 1,
+      "view_count": 52018,
+      "author": {
+        "id": "1248117092370526209",
+        "handle": "IbrahimHusak",
+        "name": "Ibrahim",
+        "url": "https://x.com/IbrahimHusak",
+        "description": "Not Left, Not Right\nNot Blue, Not Red\nFor the People, With the People",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2020-04-09T05:14:48Z",
+        "follower_count": 137,
+        "following_count": 765,
+        "tweet_count": 363,
+        "media_count": 15,
+        "like_count": 2041,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2112672246628061184/Zockn_CC_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1248117092370526209/1793931659",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2112689752583381348"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117826892422320272"
+        ],
+        "editable_until": "2026-11-04T04:50:53Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117826892422320272",
+        "conversation_id": "2117825138435453369",
+        "author_id": "1248117092370526209",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117892089451278764",
+      "position": 30,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/BelalElbukhary/status/2117892089451278764",
+      "text": "@LauraLoomer https://t.co/uzyA1Q2ZIo",
+      "language": "qme",
+      "created_at": "2026-11-04T08:09:57Z",
+      "reply_count": 8,
+      "retweet_count": 41,
+      "quote_count": 12,
+      "like_count": 820,
+      "bookmark_count": 214,
+      "view_count": 261039,
+      "author": {
+        "id": "1128054429591195648",
+        "handle": "BelalElbukhary",
+        "name": "بلال البخاري",
+        "url": "https://x.com/BelalElbukhary",
+        "description": "إنسان، لستُ في طوري الأخير | أعمل بالإعلام",
+        "description_language": "ar",
+        "description_urls": [],
+        "location": "US",
+        "website_url": null,
+        "created_at": "2019-05-13T21:48:29Z",
+        "follower_count": 111144,
+        "following_count": 1405,
+        "tweet_count": 19991,
+        "media_count": 2118,
+        "like_count": 37666,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2071938968648605696/vi7UYvTx_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1128054429591195648/1653688301",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1907108938220208504"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2117891925558611968",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2117891925558611968/img/RdnkMfs2X6DuEm0j.jpg",
+          "page_url": "https://x.com/BelalElbukhary/status/2117892089451278764/video/1",
+          "width": 1920,
+          "height": 1080,
+          "alt_text": null,
+          "duration_ms": 73973,
+          "video_url": "https://video.twimg.com/amplify_video/2117891925558611968/vid/avc1/1920x1080/OnhLx8-XtY06t4Ek.mp4?tag=29",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117892089451278764"
+        ],
+        "editable_until": "2026-11-04T09:09:57Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117892089451278764",
+        "conversation_id": "2117825138435453369",
+        "author_id": "1128054429591195648",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117966306905374922",
+      "position": 31,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ianbremmer/status/2117966306905374922",
+      "text": "@LauraLoomer assume you mean numerals.",
+      "language": "en",
+      "created_at": "2026-11-04T13:04:52Z",
+      "reply_count": 17,
+      "retweet_count": 8,
+      "quote_count": 3,
+      "like_count": 818,
+      "bookmark_count": 2,
+      "view_count": 29606,
+      "author": {
+        "id": "60783724",
+        "handle": "ianbremmer",
+        "name": "ian bremmer",
+        "url": "https://x.com/ianbremmer",
+        "description": "@eurasiagroup & @gzeromedia. political scientist, author. if you lived here, you'd be home now.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "http://bit.ly/commencementbremmer2025",
+        "created_at": "2009-07-28T02:23:28Z",
+        "follower_count": 1490736,
+        "following_count": 1891,
+        "tweet_count": 103384,
+        "media_count": 30715,
+        "like_count": 19140,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1669005424467628033/Unv6Q_Va_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/60783724/1774987293",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "801590659291480068"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117966306905374922"
+        ],
+        "editable_until": "2026-11-04T14:04:52Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117966306905374922",
+        "conversation_id": "2117825138435453369",
+        "author_id": "60783724",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117922463468384608",
+      "position": 32,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/JADEtearoom/status/2117922463468384608",
+      "text": "@LauraLoomer here’s a lesson in arabic for free &lt;3 https://t.co/SwcKXh4lhB",
+      "language": "en",
+      "created_at": "2026-11-04T10:10:39Z",
+      "reply_count": 1,
+      "retweet_count": 38,
+      "quote_count": 1,
+      "like_count": 964,
+      "bookmark_count": 187,
+      "view_count": 71793,
+      "author": {
+        "id": "1429937402253037570",
+        "handle": "JADEtearoom",
+        "name": "FAN ACCOUNT | JADE tea room ☕️",
+        "url": "https://x.com/JADEtearoom",
+        "description": "All of the JADE tea, with a drop of Little Mix and a spoonful of Perrie and Leigh-Anne ☕️ (Fan account. Not affiliated with JADE. Taking anonymous tips via DM.)",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "UK",
+        "website_url": "https://forms.gle/U4RdV6cSZVgbUXB37",
+        "created_at": "2021-08-23T22:43:46Z",
+        "follower_count": 25408,
+        "following_count": 488,
+        "tweet_count": 35460,
+        "media_count": 14728,
+        "like_count": 68657,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1815295915395092480/KgP_gVFz_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1429937402253037570/1721635111",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2127456462016253963"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2117921986999377920",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2117921986999377920/img/3DBqPvNBQT9G2oXc.jpg",
+          "page_url": "https://x.com/LMteaMedia/status/2117922040594284681/video/1",
+          "width": 1280,
+          "height": 718,
+          "alt_text": null,
+          "duration_ms": 26566,
+          "video_url": "https://video.twimg.com/amplify_video/2117921986999377920/vid/avc1/1280x718/tOf6YzOs-kbvl6_T.mp4?tag=29",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117922463468384608"
+        ],
+        "editable_until": "2026-11-04T11:10:39Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117922463468384608",
+        "conversation_id": "2117825138435453369",
+        "author_id": "1429937402253037570",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117844680578945026",
+      "position": 33,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Trey_Explainer/status/2117844680578945026",
+      "text": "@LauraLoomer Hell yeah I am",
+      "language": "en",
+      "created_at": "2026-11-04T05:01:34Z",
+      "reply_count": 1,
+      "retweet_count": 4,
+      "quote_count": 0,
+      "like_count": 739,
+      "bookmark_count": 1,
+      "view_count": 26652,
+      "author": {
+        "id": "3320767796",
+        "handle": "Trey_Explainer",
+        "name": "Trey the Explainer",
+        "url": "https://x.com/Trey_Explainer",
+        "description": "A Q-Grade Internet Celebrity who explains history and science by day & thirst traps by night (sometimes nsfw). Official Steel Ball Run Completionist 🏇 ⚨",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "http://www.youtube.com/c/TREYtheExplainer",
+        "created_at": "2015-08-20T01:21:19Z",
+        "follower_count": 108751,
+        "following_count": 1476,
+        "tweet_count": 43880,
+        "media_count": 15590,
+        "like_count": 213206,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1546322269080797186/P0hzCAss_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/3320767796/1648429287",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2032531639960539546"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117844680578945026"
+        ],
+        "editable_until": "2026-11-04T06:01:34Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117844680578945026",
+        "conversation_id": "2117825138435453369",
+        "author_id": "3320767796",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117827933708423561",
+      "position": 34,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/LucifersTweetz/status/2117827933708423561",
+      "text": "@LauraLoomer It'll never happen in this country grow up.",
+      "language": "en",
+      "created_at": "2026-11-04T03:55:01Z",
+      "reply_count": 9,
+      "retweet_count": 11,
+      "quote_count": 0,
+      "like_count": 672,
+      "bookmark_count": 4,
+      "view_count": 17664,
+      "author": {
+        "id": "1146857235156480002",
+        "handle": "LucifersTweetz",
+        "name": "𝕷𝖚𝖈𝖎𝖋𝖊𝖗",
+        "url": "https://x.com/LucifersTweetz",
+        "description": "𝕷𝖎𝖌𝖍𝖙𝖇𝖗𝖎𝖓𝖌𝖊𝖗-𝕬𝖈𝖈𝖚𝖘𝖊𝖗-𝕽𝖚𝖑𝖊𝖗 𝖔𝖋 𝖂𝖎𝖙 𝖆𝖓𝖉 𝕳𝖊𝖑𝖑--𝕹𝖔𝖙 𝕰𝖛𝖎𝖑, 𝕵𝖚𝖘𝖙 𝕸𝖎𝖘𝖚𝖓𝖉𝖊𝖗𝖘𝖙𝖔𝖔𝖉.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Behind you",
+        "website_url": null,
+        "created_at": "2019-07-04T19:04:07Z",
+        "follower_count": 90248,
+        "following_count": 3167,
+        "tweet_count": 59028,
+        "media_count": 5538,
+        "like_count": 135865,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Adult Entertainment Club"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1997555193131528192/xJixgetC_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1146857235156480002/1776928103",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2072028576090566755"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117827933708423561"
+        ],
+        "editable_until": "2026-11-04T04:55:01Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117827933708423561",
+        "conversation_id": "2117825138435453369",
+        "author_id": "1146857235156480002",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2117982045284790341",
+      "position": 35,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/soufi_samer/status/2117982045284790341",
+      "text": "@LauraLoomer https://t.co/dB0jhyJSk6",
+      "language": "qme",
+      "created_at": "2026-11-04T14:07:24Z",
+      "reply_count": 11,
+      "retweet_count": 50,
+      "quote_count": 10,
+      "like_count": 914,
+      "bookmark_count": 231,
+      "view_count": 100215,
+      "author": {
+        "id": "3486550522",
+        "handle": "soufi_samer",
+        "name": "Alexander Soufi",
+        "url": "https://x.com/soufi_samer",
+        "description": "Geopolitical analyst | Arab world perspective | أكتب ما لا يُقال",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Newark, DE",
+        "website_url": null,
+        "created_at": "2015-08-30T02:27:05Z",
+        "follower_count": 66,
+        "following_count": 283,
+        "tweet_count": 3468,
+        "media_count": 349,
+        "like_count": 15759,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2039832558180147200/Ddpjqaqp_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2040041529029390714"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2117825138435453369",
+        "user_id": "537709549",
+        "handle": "LauraLoomer"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "537709549",
+          "handle": "LauraLoomer",
+          "name": "Laura Loomer"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2117982014410305536",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2117982014410305536/img/Ut0h9MtE443iZjHT.jpg",
+          "page_url": "https://x.com/soufi_samer/status/2117982045284790341/video/1",
+          "width": 792,
+          "height": 1280,
+          "alt_text": null,
+          "duration_ms": 27566,
+          "video_url": "https://video.twimg.com/amplify_video/2117982014410305536/vid/avc1/792x1280/yuUKPEKleplCAszO.mp4?tag=29",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2117982045284790341"
+        ],
+        "editable_until": "2026-11-04T15:07:24Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2117982045284790341",
+        "conversation_id": "2117825138435453369",
+        "author_id": "3486550522",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2117825138435453369",
+      "observed_at": "2026-12-09T08:39:31Z"
+    }
+  ]
+}

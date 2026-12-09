@@ -1,0 +1,3875 @@
+{
+  "object": "run",
+  "id": "run_qettqstx2jd5fd5zw6tjgb6lxy",
+  "created_at": "2026-12-08T20:29:21.356Z",
+  "livemode": true,
+  "source": "x",
+  "operation": "replies/list",
+  "version": "1.8.0",
+  "schema_url": "https://api.lobstr.io/v2/catalog/x/replies/list",
+  "options": {
+    "tweet": "2113720887052497277",
+    "account": "acc_i2fxcfmezjbahia746bmd3cpx4"
+  },
+  "fields": null,
+  "limit": null,
+  "status": "succeeded",
+  "count": 36,
+  "has_more": true,
+  "next": {
+    "source": "x",
+    "operation": "replies/list",
+    "options": {
+      "tweet": "2113720887052497277",
+      "account": "acc_i2fxcfmezjbahia746bmd3cpx4",
+      "cursor": "cur_derjj6ypz7rdaml6wlsv6i7abjuwrsh2viya"
+    }
+  },
+  "cost": {
+    "credits": 1
+  },
+  "balance": {
+    "credits": 8
+  },
+  "duration_ms": 3361,
+  "request_id": "req_7u25enes6fcn5jvwdfuig437oq",
+  "results": [
+    {
+      "object": "tweet",
+      "id": "2113751598123925549",
+      "position": 1,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/NickJFreitas/status/2113751598123925549",
+      "text": "@SenSanders You mean heat during the summer…well Gosh…if only there were some sort of machine, some kind of contraption that could make the air cooler…",
+      "language": "en",
+      "created_at": "2026-10-23T21:57:07Z",
+      "reply_count": 123,
+      "retweet_count": 314,
+      "quote_count": 4,
+      "like_count": 14743,
+      "bookmark_count": 39,
+      "view_count": 118216,
+      "author": {
+        "id": "2720054437",
+        "handle": "NickJFreitas",
+        "name": "Nick Freitas",
+        "url": "https://x.com/NickJFreitas",
+        "description": "Christian | Husband | Father | Green Beret Combat Veteran | Former VA Delegate | I defend #Liberty🇺🇸",
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2014-08-09T19:50:19Z",
+        "follower_count": 483370,
+        "following_count": 1380,
+        "tweet_count": 18431,
+        "media_count": 2159,
+        "like_count": 40486,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1571163770994532360/uVbrv9YK_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2720054437/1776196643",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113751598123925549"
+        ],
+        "editable_until": "2026-10-23T22:57:07Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113751598123925549",
+        "conversation_id": "2113720887052497277",
+        "author_id": "2720054437",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113726051331526889",
+      "position": 2,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/JJeffrey100/status/2113726051331526889",
+      "text": "@SenSanders Europeans rejecting air conditioning killed those people. Happens every year. Has happened since the dawn of time. \n\nStop gaslighting. You're embarrassing us globally.",
+      "language": "en",
+      "created_at": "2026-10-23T20:15:36Z",
+      "reply_count": 45,
+      "retweet_count": 126,
+      "quote_count": 2,
+      "like_count": 10159,
+      "bookmark_count": 22,
+      "view_count": 98195,
+      "author": {
+        "id": "1443244488990855182",
+        "handle": "JJeffrey100",
+        "name": "Hey Jay",
+        "url": "https://x.com/JJeffrey100",
+        "description": "If men were angels, no government would be necessary. If angels were to govern men, neither external nor internal controls on government would be necessary.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Chicago, IL",
+        "website_url": "https://www.pawschicago.org/how-to-help/donate",
+        "created_at": "2021-09-29T16:01:29Z",
+        "follower_count": 2484,
+        "following_count": 1872,
+        "tweet_count": 61133,
+        "media_count": 2658,
+        "like_count": 55068,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2057617027112517632/Zh__KlIt_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1443244488990855182/1779408673",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2120592190229410051"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113726051331526889"
+        ],
+        "editable_until": "2026-10-23T21:15:36Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113726051331526889",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1443244488990855182",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113737423163130346",
+      "position": 3,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/CHI2COL/status/2113737423163130346",
+      "text": "@SenSanders Going green killed 32,000 people in europe this summer.",
+      "language": "en",
+      "created_at": "2026-10-23T21:00:47Z",
+      "reply_count": 14,
+      "retweet_count": 66,
+      "quote_count": 3,
+      "like_count": 5080,
+      "bookmark_count": 7,
+      "view_count": 62737,
+      "author": {
+        "id": "208863441",
+        "handle": "CHI2COL",
+        "name": "Womack",
+        "url": "https://x.com/CHI2COL",
+        "description": "Chicago-Colorado-Scottsdale - World War 11 Veteran -  Based - Lover of Pucks and Golf - Golden Era Hip-Hop Aficionado - Comedy Writer -",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2010-10-28T02:28:52Z",
+        "follower_count": 3304,
+        "following_count": 3504,
+        "tweet_count": 243306,
+        "media_count": 31399,
+        "like_count": 110585,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1799325311814815744/X0HhhXNX_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/208863441/1540567227",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1829400637307560075"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113737423163130346"
+        ],
+        "editable_until": "2026-10-23T22:00:47Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113737423163130346",
+        "conversation_id": "2113720887052497277",
+        "author_id": "208863441",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113813710716191205",
+      "position": 4,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Shawn_Farash/status/2113813710716191205",
+      "text": "@SenSanders No, heat killed 32k Europeans. Heat happens all the time. It gets hot every summer. \n\nAnd if Europeans were smart enough to use air conditioning they wouldn't be dead.\n\nThis climate change hoax is dead.",
+      "language": "en",
+      "created_at": "2026-10-24T02:03:56Z",
+      "reply_count": 47,
+      "retweet_count": 195,
+      "quote_count": 4,
+      "like_count": 4236,
+      "bookmark_count": 8,
+      "view_count": 36115,
+      "author": {
+        "id": "36266589",
+        "handle": "Shawn_Farash",
+        "name": "Shawn Farash",
+        "url": "https://x.com/Shawn_Farash",
+        "description": "Host - \"Shawn Farash LIVE\" Weekdays 1pm & \"Bongino Report PM\" 3-4pm ET on radio. High Energy.  NY ➡️ TN. The media is not your friend.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Tennessee, USA",
+        "website_url": "http://www.rumble.com/SHAWN",
+        "created_at": "2009-04-29T02:55:21Z",
+        "follower_count": 449476,
+        "following_count": 4796,
+        "tweet_count": 232673,
+        "media_count": 12086,
+        "like_count": 6600,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Media Personality"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1911188184727179264/4sxXyvGU_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/36266589/1786726308",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2120258562844770431"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113813710716191205"
+        ],
+        "editable_until": "2026-10-24T03:03:56Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113813710716191205",
+        "conversation_id": "2113720887052497277",
+        "author_id": "36266589",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113726361605218515",
+      "position": 5,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/300_guns/status/2113726361605218515",
+      "text": "@SenSanders https://t.co/4haGvPxoN1",
+      "language": "qme",
+      "created_at": "2026-10-23T20:16:50Z",
+      "reply_count": 39,
+      "retweet_count": 250,
+      "quote_count": 9,
+      "like_count": 4416,
+      "bookmark_count": 28,
+      "view_count": 69885,
+      "author": {
+        "id": "1207391863143116801",
+        "handle": "300_guns",
+        "name": "300 Guns",
+        "url": "https://x.com/300_guns",
+        "description": "Meme Dealer.\nI also love America, dogs, and long naps!",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2019-12-18T20:07:19Z",
+        "follower_count": 6737,
+        "following_count": 993,
+        "tweet_count": 9399,
+        "media_count": 8336,
+        "like_count": 3230,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Content Creator"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2047322754769137664/PcFz9NJ9_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1207391863143116801/1739238431",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2113726354482982912",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HVV2659W8AAZP8j.jpg",
+          "page_url": "https://x.com/300_guns/status/2113726361605218515/photo/1",
+          "width": 1284,
+          "height": 1549,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113726361605218515"
+        ],
+        "editable_until": "2026-10-23T21:16:50Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113726361605218515",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1207391863143116801",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113728236383515123",
+      "position": 6,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/doge_eth_gov/status/2113728236383515123",
+      "text": "@SenSanders You mean banning air conditioners killed 32,000+ people?",
+      "language": "en",
+      "created_at": "2026-10-23T20:24:17Z",
+      "reply_count": 16,
+      "retweet_count": 44,
+      "quote_count": 0,
+      "like_count": 3689,
+      "bookmark_count": 4,
+      "view_count": 38109,
+      "author": {
+        "id": "1828874235718291456",
+        "handle": "doge_eth_gov",
+        "name": "D.O.G.E. Memecoin",
+        "url": "https://x.com/doge_eth_gov",
+        "description": "Billions flowing out of Washington and into memecoins. Not affiliated w/ @doge. See our linktree to buy👇🏼",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "USA",
+        "website_url": "https://linktr.ee/dogegov",
+        "created_at": "2024-08-28T19:16:18Z",
+        "follower_count": 120276,
+        "following_count": 769,
+        "tweet_count": 15085,
+        "media_count": 4767,
+        "like_count": 26052,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1828877231067996160/HsQD5zgz_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1828874235718291456/1738803022",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2125280860232646686"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113728236383515123"
+        ],
+        "editable_until": "2026-10-23T21:24:17Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113728236383515123",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1828874235718291456",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113785558359212502",
+      "position": 7,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Not_the_Bee/status/2113785558359212502",
+      "text": "@SenSanders lol oh my lawdy you people are so insanely stupid",
+      "language": "en",
+      "created_at": "2026-10-24T00:12:04Z",
+      "reply_count": 10,
+      "retweet_count": 31,
+      "quote_count": 0,
+      "like_count": 3092,
+      "bookmark_count": 5,
+      "view_count": 26664,
+      "author": {
+        "id": "1299007622968901637",
+        "handle": "Not_the_Bee",
+        "name": "Not the Bee",
+        "url": "https://x.com/Not_the_Bee",
+        "description": "What a time to 🐝 alive.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://notthebee.com/",
+        "created_at": "2020-08-27T15:35:37Z",
+        "follower_count": 550576,
+        "following_count": 720,
+        "tweet_count": 46706,
+        "media_count": 2675,
+        "like_count": 15301,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1299007907623825411/Vo7e-cEQ_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1299007622968901637/1711223114",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": {
+          "name": "The Babylon Bee",
+          "url": "https://twitter.com/TheBabylonBee",
+          "badge_url": "https://pbs.twimg.com/profile_images/1400100770624720898/-HC7kL5x_bigger.jpg",
+          "type": "business_label",
+          "detail": null,
+          "account": null
+        }
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113785558359212502"
+        ],
+        "editable_until": "2026-10-24T01:12:04Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113785558359212502",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1299007622968901637",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113765040327152101",
+      "position": 8,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/catturd2/status/2113765040327152101",
+      "text": "@SenSanders https://t.co/vJH7VA5m6z",
+      "language": "qme",
+      "created_at": "2026-10-23T22:50:32Z",
+      "reply_count": 11,
+      "retweet_count": 61,
+      "quote_count": 1,
+      "like_count": 2332,
+      "bookmark_count": 6,
+      "view_count": 31836,
+      "author": {
+        "id": "1043185714437992449",
+        "handle": "catturd2",
+        "name": "Catturd ™",
+        "url": "https://x.com/catturd2",
+        "description": "The turd you can’t flush.\n\nCheckout our podcast here at https://t.co/2rhKwZ2jIm Monday - Friday 3-4pm ET.",
+        "description_language": "en",
+        "description_urls": [
+          "http://inthelitterbox.com"
+        ],
+        "location": null,
+        "website_url": null,
+        "created_at": "2018-09-21T17:10:30Z",
+        "follower_count": 4032513,
+        "following_count": 10906,
+        "tweet_count": 201447,
+        "media_count": 20432,
+        "like_count": 161446,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1043187066832650240/6iaOQ7xL_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1043185714437992449/1700734478",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130325669691142402"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2113765033318473728",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/HVWaGT2W4AAjC0F.jpg",
+          "page_url": "https://x.com/catturd2/status/2113765040327152101/photo/1",
+          "width": 480,
+          "height": 480,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/HVWaGT2W4AAjC0F.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113765040327152101"
+        ],
+        "editable_until": "2026-10-23T23:50:32Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113765040327152101",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1043185714437992449",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113851009357549622",
+      "position": 9,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/BasedMikeLee/status/2113851009357549622",
+      "text": "@SenSanders Democrats currently claim they want to make petroleum more affordable.\n\nWhat they really want is to ban it.",
+      "language": "en",
+      "created_at": "2026-10-24T04:32:08Z",
+      "reply_count": 15,
+      "retweet_count": 102,
+      "quote_count": 0,
+      "like_count": 1967,
+      "bookmark_count": 4,
+      "view_count": 12153,
+      "author": {
+        "id": "1551266822460162051",
+        "handle": "BasedMikeLee",
+        "name": "Mike Lee",
+        "url": "https://x.com/BasedMikeLee",
+        "description": "Pass the SAVE America Act—now!",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2022-07-24T18:03:46Z",
+        "follower_count": 696935,
+        "following_count": 4089,
+        "tweet_count": 59214,
+        "media_count": 4665,
+        "like_count": 53677,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2097379040512643072/TUWueQG8_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129257293615395314"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113851009357549622"
+        ],
+        "editable_until": "2026-10-24T05:32:08Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113851009357549622",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1551266822460162051",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113755422062428634",
+      "position": 10,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/mazemoore/status/2113755422062428634",
+      "text": "@SenSanders OMG that's hysterical Bernie! 😂",
+      "language": "en",
+      "created_at": "2026-10-23T22:12:18Z",
+      "reply_count": 4,
+      "retweet_count": 10,
+      "quote_count": 0,
+      "like_count": 1474,
+      "bookmark_count": 1,
+      "view_count": 21901,
+      "author": {
+        "id": "1394680198705123329",
+        "handle": "mazemoore",
+        "name": "MAZE",
+        "url": "https://x.com/mazemoore",
+        "description": "I do video. Proud dad. Proud American.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2021-05-18T15:44:18Z",
+        "follower_count": 589535,
+        "following_count": 20465,
+        "tweet_count": 55471,
+        "media_count": 10035,
+        "like_count": 244856,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1615800151750152208/qeY0l05r_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1394680198705123329/1674071752",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129392666844504310"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113755422062428634"
+        ],
+        "editable_until": "2026-10-23T23:12:18Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113755422062428634",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1394680198705123329",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113744452775010812",
+      "position": 11,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Hunter9898/status/2113744452775010812",
+      "text": "@SenSanders NO AC from the EU killed them, just like you would do to us. \nGet off my county USA USA https://t.co/HtBX1M5VHK",
+      "language": "en",
+      "created_at": "2026-10-23T21:28:43Z",
+      "reply_count": 8,
+      "retweet_count": 37,
+      "quote_count": 0,
+      "like_count": 1397,
+      "bookmark_count": 2,
+      "view_count": 15728,
+      "author": {
+        "id": "1621264302844813312",
+        "handle": "Hunter9898",
+        "name": "Just Jeanne",
+        "url": "https://x.com/Hunter9898",
+        "description": "Raised right woman of mixed heritage. \nTrump MAHA IFB Patriots  Christian,\nNO porn, NO sales, NO dating \nNo DM 's unless I know you\nMAHA MAGA",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "USA",
+        "website_url": null,
+        "created_at": "2023-02-02T21:54:29Z",
+        "follower_count": 15857,
+        "following_count": 15659,
+        "tweet_count": 17826,
+        "media_count": 1648,
+        "like_count": 513404,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Entertainment & Recreation"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1844087602170744832/_i_Cfzwq_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1621264302844813312/1728499544",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1869644802146574447"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2113744395396927488",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HVWHVBmbUAANCJy.jpg",
+          "page_url": "https://x.com/Hunter9898/status/2113744452775010812/photo/1",
+          "width": 729,
+          "height": 900,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113744452775010812"
+        ],
+        "editable_until": "2026-10-23T22:28:43Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113744452775010812",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1621264302844813312",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113768056816328748",
+      "position": 12,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/jimmy_dore/status/2113768056816328748",
+      "text": "@SenSanders Nice Ratio!",
+      "language": "en",
+      "created_at": "2026-10-23T23:02:31Z",
+      "reply_count": 7,
+      "retweet_count": 11,
+      "quote_count": 0,
+      "like_count": 999,
+      "bookmark_count": 2,
+      "view_count": 12548,
+      "author": {
+        "id": "98992586",
+        "handle": "jimmy_dore",
+        "name": "Jimmy Dore",
+        "url": "https://x.com/jimmy_dore",
+        "description": "Tour: https://t.co/0EvFPCAWq7 My show https://t.co/vU0FN5Npky, Stand Up https://t.co/lYWunjjmw8 Podcast https://t.co/ifaVHHqvrd Book https://t.co/zdHM2ncpCD",
+        "description_language": "en",
+        "description_urls": [
+          "http://jimmydore.com/events/list/",
+          "http://bit.ly/22AHYDV",
+          "http://tinyurl.com/yckmup9z",
+          "http://apple.co/1P9cd0x",
+          "http://amzn.to/1Hx9l66"
+        ],
+        "location": "Hollywood, CA",
+        "website_url": "http://www.jimmydore.com",
+        "created_at": "2009-12-24T00:39:30Z",
+        "follower_count": 732915,
+        "following_count": 2294,
+        "tweet_count": 54035,
+        "media_count": 7963,
+        "like_count": 162093,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Media & News Company"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1652407482843820032/fXE1Gwfu_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/98992586/1796071403",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1768690546502160782"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113768056816328748"
+        ],
+        "editable_until": "2026-10-24T00:02:31Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113768056816328748",
+        "conversation_id": "2113720887052497277",
+        "author_id": "98992586",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113788753588400336",
+      "position": 13,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/TheAliceSmith/status/2113788753588400336",
+      "text": "@SenSanders I’m European and I’d be surprised if heat stroke killed 32 this summers never mind 32 thousand! Where in the NYT did you get these preposterous numbers? Is this a parody account? It has to be.",
+      "language": "en",
+      "created_at": "2026-10-24T00:24:45Z",
+      "reply_count": 14,
+      "retweet_count": 27,
+      "quote_count": 2,
+      "like_count": 737,
+      "bookmark_count": 1,
+      "view_count": 12424,
+      "author": {
+        "id": "4296903437",
+        "handle": "TheAliceSmith",
+        "name": "Alice Smith",
+        "url": "https://x.com/TheAliceSmith",
+        "description": "Who is Alice Smith? The great-great-great-granddaughter of Adam Smith. Follow me on my adventures down the capitalist rabbit hole! 2+2=4",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "United Kingdom",
+        "website_url": null,
+        "created_at": "2015-11-27T14:08:38Z",
+        "follower_count": 119317,
+        "following_count": 3064,
+        "tweet_count": 200195,
+        "media_count": 6355,
+        "like_count": 211583,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1270261256054812673/L2aMmq5v_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/4296903437/1448634189",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "967904985039233024"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113788753588400336"
+        ],
+        "editable_until": "2026-10-24T01:24:45Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113788753588400336",
+        "conversation_id": "2113720887052497277",
+        "author_id": "4296903437",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113737631758704687",
+      "position": 14,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/CHI2COL/status/2113737631758704687",
+      "text": "@SenSanders Every hour you fly private, 5 globalists die from climate change.",
+      "language": "en",
+      "created_at": "2026-10-23T21:01:37Z",
+      "reply_count": 10,
+      "retweet_count": 11,
+      "quote_count": 0,
+      "like_count": 981,
+      "bookmark_count": 2,
+      "view_count": 20599,
+      "author": {
+        "id": "208863441",
+        "handle": "CHI2COL",
+        "name": "Womack",
+        "url": "https://x.com/CHI2COL",
+        "description": "Chicago-Colorado-Scottsdale - World War 11 Veteran -  Based - Lover of Pucks and Golf - Golden Era Hip-Hop Aficionado - Comedy Writer -",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2010-10-28T02:28:52Z",
+        "follower_count": 3304,
+        "following_count": 3504,
+        "tweet_count": 243306,
+        "media_count": 31399,
+        "like_count": 110585,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1799325311814815744/X0HhhXNX_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/208863441/1540567227",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1829400637307560075"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113737631758704687"
+        ],
+        "editable_until": "2026-10-23T22:01:37Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113737631758704687",
+        "conversation_id": "2113720887052497277",
+        "author_id": "208863441",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113896212080521527",
+      "position": 15,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/F0XYOU/status/2113896212080521527",
+      "text": "@SenSanders LMAO https://t.co/59ncFlkdRp",
+      "language": "ht",
+      "created_at": "2026-10-24T07:31:45Z",
+      "reply_count": 19,
+      "retweet_count": 34,
+      "quote_count": 2,
+      "like_count": 694,
+      "bookmark_count": 7,
+      "view_count": 10890,
+      "author": {
+        "id": "1733170017947066368",
+        "handle": "F0XYOU",
+        "name": "FO𝕏 YOU",
+        "url": "https://x.com/F0XYOU",
+        "description": "Meme creator · Original video memes/SI/Photo edits · Patriot · Sometimes serious, mostly not.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2023-12-08T17:02:00Z",
+        "follower_count": 24538,
+        "following_count": 6625,
+        "tweet_count": 115664,
+        "media_count": 68059,
+        "like_count": 393961,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2126227310466781184/WavmXi_D_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1733170017947066368/1714978037",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2103514614948589846"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2113896209903714304",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HVYRZytbAAAmY9U.jpg",
+          "page_url": "https://x.com/F0XYOU/status/2113896212080521527/photo/1",
+          "width": 1091,
+          "height": 1264,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113896212080521527"
+        ],
+        "editable_until": "2026-10-24T08:31:45Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113896212080521527",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1733170017947066368",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113726355154321704",
+      "position": 16,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/kdawgf1/status/2113726355154321704",
+      "text": "@SenSanders 🤣🤣🤣🤣🤣 April Fool, are you joking? Bernie Gore Jr https://t.co/X381qUyc3j",
+      "language": "en",
+      "created_at": "2026-10-23T20:16:48Z",
+      "reply_count": 11,
+      "retweet_count": 33,
+      "quote_count": 1,
+      "like_count": 886,
+      "bookmark_count": 9,
+      "view_count": 13605,
+      "author": {
+        "id": "1519452268931682304",
+        "handle": "kdawgf1",
+        "name": "KJ",
+        "url": "https://x.com/kdawgf1",
+        "description": "Dominate the Day!",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2022-04-27T23:03:56Z",
+        "follower_count": 1383,
+        "following_count": 416,
+        "tweet_count": 38323,
+        "media_count": 11096,
+        "like_count": 72121,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1891600403722272768/EjFx698Y_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1519452268931682304/1792374183",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2113726352608407552",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HVV26y-bMAAOxdF.jpg",
+          "page_url": "https://x.com/kdawgf1/status/2113726355154321704/photo/1",
+          "width": 447,
+          "height": 413,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113726355154321704"
+        ],
+        "editable_until": "2026-10-23T21:16:48Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113726355154321704",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1519452268931682304",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113730493963509984",
+      "position": 17,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/alanjheckman/status/2113730493963509984",
+      "text": "@SenSanders Heat related deaths were because they have no air conditioning because they are moving away from fossil fuels and they have socialized health care.    These deaths were caused by socialists like you.",
+      "language": "en",
+      "created_at": "2026-10-23T20:33:15Z",
+      "reply_count": 4,
+      "retweet_count": 40,
+      "quote_count": 0,
+      "like_count": 900,
+      "bookmark_count": 4,
+      "view_count": 9850,
+      "author": {
+        "id": "213777846",
+        "handle": "alanjheckman",
+        "name": "Alan Heckman",
+        "url": "https://x.com/alanjheckman",
+        "description": null,
+        "description_language": "und",
+        "description_urls": [],
+        "location": "Livermore, CA",
+        "website_url": null,
+        "created_at": "2010-11-09T19:39:39Z",
+        "follower_count": 684,
+        "following_count": 543,
+        "tweet_count": 2694,
+        "media_count": 126,
+        "like_count": 9560,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1003498236231860224/bvBaZfRk_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113730493963509984"
+        ],
+        "editable_until": "2026-10-23T21:33:15Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113730493963509984",
+        "conversation_id": "2113720887052497277",
+        "author_id": "213777846",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113755869305541046",
+      "position": 18,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/CptAncapistan/status/2113755869305541046",
+      "text": "@SenSanders There is no climate crisis.\n\nYou’re just a commie who wants to make us poorer.\n\nA warmer climate is good for life.",
+      "language": "en",
+      "created_at": "2026-10-23T22:14:05Z",
+      "reply_count": 5,
+      "retweet_count": 7,
+      "quote_count": 0,
+      "like_count": 734,
+      "bookmark_count": 1,
+      "view_count": 7321,
+      "author": {
+        "id": "1347650475500462080",
+        "handle": "CptAncapistan",
+        "name": "Captain Ⓐncapistan",
+        "url": "https://x.com/CptAncapistan",
+        "description": "Video game programmer. Raising 2 kids with @MrsAncapistan. Austrian economics, Dawgs, Astros. Inflation is theft. War is murder. Taxation is slavery.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://mises.org/library/what-has-government-done-our-money",
+        "created_at": "2021-01-08T21:04:59Z",
+        "follower_count": 17103,
+        "following_count": 1419,
+        "tweet_count": 73367,
+        "media_count": 7046,
+        "like_count": 188426,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1486458481108529153/4Shsd0J__normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1347650475500462080/1649859571",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1667490551023673345"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113755869305541046"
+        ],
+        "editable_until": "2026-10-23T23:14:05Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113755869305541046",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1347650475500462080",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113759756137705636",
+      "position": 19,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/jjverdi/status/2113759756137705636",
+      "text": "@SenSanders Climate change hasn’t killed anyone because there is no climate crisis",
+      "language": "en",
+      "created_at": "2026-10-23T22:29:32Z",
+      "reply_count": 8,
+      "retweet_count": 14,
+      "quote_count": 0,
+      "like_count": 685,
+      "bookmark_count": 1,
+      "view_count": 7335,
+      "author": {
+        "id": "735549649",
+        "handle": "jjverdi",
+        "name": "Jim Verdi",
+        "url": "https://x.com/jjverdi",
+        "description": "Producer of The Vince Show - Best Selling Author: The Dan Bongino Show Survival Guide - Award winning Pitmaster @poorjims #Mets #Cowboys #NYRangers",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Texas, USA",
+        "website_url": null,
+        "created_at": "2012-08-03T21:11:43Z",
+        "follower_count": 41890,
+        "following_count": 3081,
+        "tweet_count": 50132,
+        "media_count": 3519,
+        "like_count": 35383,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Media & News Company"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1901138414029656065/8LXLJ__-_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/735549649/1751749591",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2111148427467964547"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113759756137705636"
+        ],
+        "editable_until": "2026-10-23T23:29:32Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113759756137705636",
+        "conversation_id": "2113720887052497277",
+        "author_id": "735549649",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113750534666813537",
+      "position": 20,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ClimateWarrior7/status/2113750534666813537",
+      "text": "@SenSanders I live in Europe and we're dropping like flies because of climate change. I'm thinking of just digging my own grave, getting in it, and waiting for climate change to take me.",
+      "language": "en",
+      "created_at": "2026-10-23T21:52:53Z",
+      "reply_count": 130,
+      "retweet_count": 16,
+      "quote_count": 3,
+      "like_count": 644,
+      "bookmark_count": 3,
+      "view_count": 17528,
+      "author": {
+        "id": "1247050305273028609",
+        "handle": "ClimateWarrior7",
+        "name": "Climate Warrior🐬 #ClimateJustice🇵🇸🏳️‍⚧️🏳️‍🌈",
+        "url": "https://x.com/ClimateWarrior7",
+        "description": "Chris de Villiers, fighting for climate and gender justice. #FBPE\nEuropean. Transpalestinian. Neurodivergent.\nPronouns: clam/clamself\n\nSave the island of Ydorap",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Tuscany(spiritually Palestine)",
+        "website_url": null,
+        "created_at": "2020-04-06T06:35:54Z",
+        "follower_count": 48084,
+        "following_count": 4304,
+        "tweet_count": 114712,
+        "media_count": 11098,
+        "like_count": 334089,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1973118399199772672/MJvmzT6m_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1247050305273028609/1586890009",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1275730965843894278"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113750534666813537"
+        ],
+        "editable_until": "2026-10-23T22:52:53Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113750534666813537",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1247050305273028609",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113739671024841142",
+      "position": 21,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/LRhodes768/status/2113739671024841142",
+      "text": "@SenSanders Lack of AC killed those people. The \"climate change\" of which you speak is called summer. https://t.co/wTYnDsEuKE",
+      "language": "en",
+      "created_at": "2026-10-23T21:09:43Z",
+      "reply_count": 3,
+      "retweet_count": 20,
+      "quote_count": 0,
+      "like_count": 844,
+      "bookmark_count": 6,
+      "view_count": 15993,
+      "author": {
+        "id": "1587052862235983873",
+        "handle": "LRhodes768",
+        "name": "Leland Rhodes",
+        "url": "https://x.com/LRhodes768",
+        "description": "#TheDilleyShow \nMAGA ♥️🇺🇸\nAmateur Lincoln historian, New Salem & Springfield yrs.",
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2022-10-31T12:05:43Z",
+        "follower_count": 2154,
+        "following_count": 642,
+        "tweet_count": 71147,
+        "media_count": 11998,
+        "like_count": 280201,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1587053198925348865/3lfsY-px_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1587052862235983873/1696041150",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2000063438823866488"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2113739664523735041",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HVWDBpuXMAEAK_5.jpg",
+          "page_url": "https://x.com/LRhodes768/status/2113739671024841142/photo/1",
+          "width": 810,
+          "height": 970,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113739671024841142"
+        ],
+        "editable_until": "2026-10-23T22:09:43Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113739671024841142",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1587052862235983873",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113763627010609524",
+      "position": 22,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/31Kelleher/status/2113763627010609524",
+      "text": "@SenSanders Give it a break Bernie. How did you come up \"Climate change killed 32,000\"? Talk about Bs, which you are the King of. https://t.co/W7fqauq7G2",
+      "language": "en",
+      "created_at": "2026-10-23T22:44:55Z",
+      "reply_count": 6,
+      "retweet_count": 31,
+      "quote_count": 1,
+      "like_count": 721,
+      "bookmark_count": 4,
+      "view_count": 8588,
+      "author": {
+        "id": "1586051105074675712",
+        "handle": "31Kelleher",
+        "name": "31Kelleher",
+        "url": "https://x.com/31Kelleher",
+        "description": "Any photo attached to my comment(s) is AI generated, unless otherwise stated.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Colorado",
+        "website_url": null,
+        "created_at": "2022-10-28T17:43:57Z",
+        "follower_count": 864,
+        "following_count": 71,
+        "tweet_count": 34020,
+        "media_count": 13489,
+        "like_count": 4745,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1876834419853389824/KiTvj3a2_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1586051105074675712/1736307113",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2113763620874252288",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HVWY0GFacAAoVYe.jpg",
+          "page_url": "https://x.com/31Kelleher/status/2113763627010609524/photo/1",
+          "width": 672,
+          "height": 680,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        },
+        {
+          "id": "2113763620815519744",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HVWY0F3aQAAcduE.jpg",
+          "page_url": "https://x.com/31Kelleher/status/2113763627010609524/photo/2",
+          "width": 1024,
+          "height": 768,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        },
+        {
+          "id": "2113763620844949504",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HVWY0F-bUAADJT-.jpg",
+          "page_url": "https://x.com/31Kelleher/status/2113763627010609524/photo/3",
+          "width": 720,
+          "height": 960,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        },
+        {
+          "id": "2113763620844949505",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HVWY0F-bUAEwV7g.jpg",
+          "page_url": "https://x.com/31Kelleher/status/2113763627010609524/photo/4",
+          "width": 720,
+          "height": 960,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113763627010609524"
+        ],
+        "editable_until": "2026-10-23T23:44:55Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113763627010609524",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1586051105074675712",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113722808215937534",
+      "position": 23,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Nancey_Peloser/status/2113722808215937534",
+      "text": "@SenSanders Nobody should take a word you say seriously! NOT ONE WORD! https://t.co/dcRj0mdPqm",
+      "language": "en",
+      "created_at": "2026-10-23T20:02:43Z",
+      "reply_count": 9,
+      "retweet_count": 63,
+      "quote_count": 2,
+      "like_count": 612,
+      "bookmark_count": 31,
+      "view_count": 15136,
+      "author": {
+        "id": "1838418764536356864",
+        "handle": "Nancey_Peloser",
+        "name": "Nancey Peloser",
+        "url": "https://x.com/Nancey_Peloser",
+        "description": "Nancey Peloser 🏛️💰 | Official Sleeper Agent of the Swamp\nInsider Trader. Champagne Socialist. Speaker of the House Portfolio.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Online",
+        "website_url": null,
+        "created_at": "2024-09-24T03:22:52Z",
+        "follower_count": 6084,
+        "following_count": 5087,
+        "tweet_count": 14185,
+        "media_count": 5766,
+        "like_count": 1024,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Entertainment & Recreation"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2075776504584359936/CClwjJ_2_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1838418764536356864/1783738740",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2128892047784562862"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2113722788326567937",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2113722788326567937/img/MkWqTfEXnczzkhKK.jpg",
+          "page_url": "https://x.com/Nancey_Peloser/status/2113722808215937534/video/1",
+          "width": 992,
+          "height": 1260,
+          "alt_text": null,
+          "duration_ms": 19063,
+          "video_url": "https://video.twimg.com/amplify_video/2113722788326567937/vid/avc1/992x1260/fg6HhpauTJk1zSXh.mp4?tag=29",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113722808215937534"
+        ],
+        "editable_until": "2026-10-23T21:02:43Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113722808215937534",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1838418764536356864",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113755055287349747",
+      "position": 24,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/capeandcowell/status/2113755055287349747",
+      "text": "@SenSanders Is climate change in the room with you? Are you safe?",
+      "language": "en",
+      "created_at": "2026-10-23T22:10:51Z",
+      "reply_count": 4,
+      "retweet_count": 14,
+      "quote_count": 0,
+      "like_count": 442,
+      "bookmark_count": 0,
+      "view_count": 9444,
+      "author": {
+        "id": "731055107530444800",
+        "handle": "capeandcowell",
+        "name": "The Dank Knight 🦇",
+        "url": "https://x.com/capeandcowell",
+        "description": "Your mom likes my tweets. Preferred pronouns (Bat/Man) No DM’s.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2016-05-13T09:34:54Z",
+        "follower_count": 66488,
+        "following_count": 1494,
+        "tweet_count": 161886,
+        "media_count": 14034,
+        "like_count": 317324,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1475238882522316802/2GgVGnvM_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/731055107530444800/1775664840",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1956194229534814471"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113755055287349747"
+        ],
+        "editable_until": "2026-10-23T23:10:51Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113755055287349747",
+        "conversation_id": "2113720887052497277",
+        "author_id": "731055107530444800",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113795344794525729",
+      "position": 25,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/13Revelation22/status/2113795344794525729",
+      "text": "@SenSanders Climate change.. biggest grift ever https://t.co/McvQQvuLLR",
+      "language": "en",
+      "created_at": "2026-10-24T00:50:57Z",
+      "reply_count": 4,
+      "retweet_count": 47,
+      "quote_count": 0,
+      "like_count": 517,
+      "bookmark_count": 3,
+      "view_count": 3458,
+      "author": {
+        "id": "1587871546978320384",
+        "handle": "13Revelation22",
+        "name": "ImTHATBitch",
+        "url": "https://x.com/13Revelation22",
+        "description": "🚫DMS 🚫porn. I’d rather see good memes and nature videos than argue about today’s rage bait so keep it. must love dogs or stay off my profile.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Chicago, IL",
+        "website_url": null,
+        "created_at": "2022-11-02T18:18:05Z",
+        "follower_count": 9857,
+        "following_count": 7192,
+        "tweet_count": 263360,
+        "media_count": 16441,
+        "like_count": 440528,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1832056070287597568/LYPGQSuf_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1587871546978320384/1790019243",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2016020216132534532"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2113795335310946304",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HVW1qHkWMAAlIeo.jpg",
+          "page_url": "https://x.com/13Revelation22/status/2113795344794525729/photo/1",
+          "width": 750,
+          "height": 869,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113795344794525729"
+        ],
+        "editable_until": "2026-10-24T01:50:57Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113795344794525729",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1587871546978320384",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113739198486475080",
+      "position": 26,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/johnrackham82/status/2113739198486475080",
+      "text": "@SenSanders Climate change haha. \n\nIt's called weather, you lazy communist bum!",
+      "language": "en",
+      "created_at": "2026-10-23T21:07:50Z",
+      "reply_count": 4,
+      "retweet_count": 12,
+      "quote_count": 0,
+      "like_count": 405,
+      "bookmark_count": 0,
+      "view_count": 4990,
+      "author": {
+        "id": "1552067520575799298",
+        "handle": "johnrackham82",
+        "name": "American Warrior for Christ",
+        "url": "https://x.com/johnrackham82",
+        "description": "✝️God ❤️Family 🇺🇸Country. 🏴‍☠️Frogman🩸Forgiven Sinner. #JesusSaves #CommunismKills John 3:16, 8:32, 14:6 Eph 5:11, 6:12 Acts 5:29 Gal 4:16 Oppressors Beware",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "America",
+        "website_url": null,
+        "created_at": "2022-07-26T23:05:42Z",
+        "follower_count": 166136,
+        "following_count": 15684,
+        "tweet_count": 94071,
+        "media_count": 9355,
+        "like_count": 28408,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1975780417950351360/1RfXUwg9_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1552067520575799298/1775358840",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1594461340835319808"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113739198486475080"
+        ],
+        "editable_until": "2026-10-23T22:07:50Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113739198486475080",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1552067520575799298",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113733425672950189",
+      "position": 27,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/WEdwarda/status/2113733425672950189",
+      "text": "@SenSanders Fuck off Bernie.  https://t.co/Qq3vq2FmGq",
+      "language": "en",
+      "created_at": "2026-10-23T20:44:54Z",
+      "reply_count": 8,
+      "retweet_count": 41,
+      "quote_count": 0,
+      "like_count": 347,
+      "bookmark_count": 12,
+      "view_count": 5432,
+      "author": {
+        "id": "2902031256",
+        "handle": "WEdwarda",
+        "name": "Ava- I Love My USA! 🇺🇸",
+        "url": "https://x.com/WEdwarda",
+        "description": "USMC family. Married into USMC family. Mom of 3. Business Owner. Back the blue 💙 Military ❤️ 🇺🇸🇮🇱✝️ 3x Proud Trump voter🇺🇸",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Louisiana",
+        "website_url": "http://page.is/i-love-my-u-s-a",
+        "created_at": "2014-11-16T21:26:05Z",
+        "follower_count": 72988,
+        "following_count": 16055,
+        "tweet_count": 149040,
+        "media_count": 39787,
+        "like_count": 130158,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2114922272049741824/562-6g88_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2902031256/1770923379",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1859019172132647269"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2113722788326567937",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2113722788326567937/img/MkWqTfEXnczzkhKK.jpg",
+          "page_url": "https://x.com/Nancey_Peloser/status/2113722808215937534/video/1",
+          "width": 992,
+          "height": 1260,
+          "alt_text": null,
+          "duration_ms": 19063,
+          "video_url": "https://video.twimg.com/amplify_video/2113722788326567937/vid/avc1/992x1260/fg6HhpauTJk1zSXh.mp4?tag=29",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113733425672950189"
+        ],
+        "editable_until": "2026-10-23T21:44:54Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113733425672950189",
+        "conversation_id": "2113720887052497277",
+        "author_id": "2902031256",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113736061985882449",
+      "position": 28,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/SowellFood/status/2113736061985882449",
+      "text": "@SenSanders And you also hate nuclear energy, which means you really don't believe in \"climate change.\" 🤡 https://t.co/hnvH54j0gc",
+      "language": "en",
+      "created_at": "2026-10-23T20:55:23Z",
+      "reply_count": 18,
+      "retweet_count": 18,
+      "quote_count": 0,
+      "like_count": 563,
+      "bookmark_count": 1,
+      "view_count": 9199,
+      "author": {
+        "id": "1356418604196052993",
+        "handle": "SowellFood",
+        "name": "SowellFood",
+        "url": "https://x.com/SowellFood",
+        "description": "@ThomasSowell's wisdom is good for your soul",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "USA",
+        "website_url": null,
+        "created_at": "2021-02-02T01:46:41Z",
+        "follower_count": 888,
+        "following_count": 2366,
+        "tweet_count": 82518,
+        "media_count": 1618,
+        "like_count": 44200,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1966719922287112193/njH0Ms2P_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1356418604196052993/1790999869",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2012561534392942810"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2113736043879165952",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HVV_u5xbcAAPFbh.jpg",
+          "page_url": "https://x.com/SowellFood/status/2113736061985882449/photo/1",
+          "width": 1152,
+          "height": 436,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113736061985882449"
+        ],
+        "editable_until": "2026-10-23T21:55:23Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113736061985882449",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1356418604196052993",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113751321488802047",
+      "position": 29,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/SonofLiberty357/status/2113751321488802047",
+      "text": "@SenSanders https://t.co/MElnYSbQMP",
+      "language": "qme",
+      "created_at": "2026-10-23T21:56:01Z",
+      "reply_count": 4,
+      "retweet_count": 12,
+      "quote_count": 1,
+      "like_count": 379,
+      "bookmark_count": 3,
+      "view_count": 6136,
+      "author": {
+        "id": "72882689",
+        "handle": "SonofLiberty357",
+        "name": "SonofLiberty357",
+        "url": "https://x.com/SonofLiberty357",
+        "description": "American. Iron therapy is the best therapy. Still have a good right cross. Still a good shot. That’s all you need to know.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Texas",
+        "website_url": null,
+        "created_at": "2009-09-09T15:50:55Z",
+        "follower_count": 73669,
+        "following_count": 42177,
+        "tweet_count": 731245,
+        "media_count": 119443,
+        "like_count": 91859,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1968470204922335235/zO7ibWFy_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/72882689/1793831073",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130274409382547906"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2113751314383413249",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HVWNnw1WoAENJ5n.jpg",
+          "page_url": "https://x.com/SonofLiberty357/status/2113751321488802047/photo/1",
+          "width": 602,
+          "height": 527,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113751321488802047"
+        ],
+        "editable_until": "2026-10-23T22:56:01Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113751321488802047",
+        "conversation_id": "2113720887052497277",
+        "author_id": "72882689",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113802402566472030",
+      "position": 30,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MatthewWielicki/status/2113802402566472030",
+      "text": "@SenSanders 👇",
+      "language": "qme",
+      "created_at": "2026-10-24T01:18:59Z",
+      "reply_count": 5,
+      "retweet_count": 20,
+      "quote_count": 0,
+      "like_count": 293,
+      "bookmark_count": 2,
+      "view_count": 3208,
+      "author": {
+        "id": "1324336290159071232",
+        "handle": "MatthewWielicki",
+        "name": "Dr. Matthew M. Wielicki",
+        "url": "https://x.com/MatthewWielicki",
+        "description": "Director - United States Global Change Research Program (@usgcrp), husband, father, Polish immigrant, https://t.co/oHJwRZwFmu (Personal account not official)",
+        "description_language": "en",
+        "description_urls": [
+          "http://IrrationalFear.com"
+        ],
+        "location": "United States",
+        "website_url": "http://www.irrationalfear.com",
+        "created_at": "2020-11-05T13:02:49Z",
+        "follower_count": 100237,
+        "following_count": 2347,
+        "tweet_count": 66057,
+        "media_count": 15091,
+        "like_count": 36691,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Science & Technology"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2087337768959750144/Lrz4MFFb_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1324336290159071232/1776959257",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2075657972198592666"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": true,
+      "quoted_tweet": {
+        "object": "tweet",
+        "id": "2113617917136748863",
+        "url": "https://x.com/MatthewWielicki/status/2113617917136748863",
+        "text": "Europe's biggest temperature-related killer isn't heat. It's COLD.\n\n🇪🇺 363,809 cold-related deaths annually.\n🔥 43,729 heat-related deaths.\n\nThat's 8.3 TIMES more deaths from cold.\n\nYet European governments keep pushing expensive energy policies in the name of fighting warming.\n\nWhen affordable heating can be a matter of life and death, energy policy isn't just climate policy. It's public health policy.",
+        "language": "en",
+        "created_at": "2026-10-23T13:05:55Z",
+        "reply_count": 24,
+        "retweet_count": 97,
+        "quote_count": 16,
+        "like_count": 264,
+        "bookmark_count": 28,
+        "view_count": 9081,
+        "author": {
+          "id": "1324336290159071232",
+          "handle": "MatthewWielicki",
+          "name": "Dr. Matthew M. Wielicki",
+          "url": "https://x.com/MatthewWielicki",
+          "description": "Director - United States Global Change Research Program (@usgcrp), husband, father, Polish immigrant, https://t.co/oHJwRZwFmu (Personal account not official)",
+          "description_language": "en",
+          "description_urls": [
+            "http://IrrationalFear.com"
+          ],
+          "location": "United States",
+          "website_url": "http://www.irrationalfear.com",
+          "created_at": "2020-11-05T13:02:49Z",
+          "follower_count": 100237,
+          "following_count": 2347,
+          "tweet_count": 66057,
+          "media_count": 15091,
+          "like_count": 36691,
+          "is_blue_verified": true,
+          "is_verified": false,
+          "verified_type": null,
+          "is_protected": false,
+          "is_possibly_sensitive": false,
+          "professional": {
+            "type": "creator",
+            "categories": [
+              "Science & Technology"
+            ]
+          },
+          "avatar_url": "https://pbs.twimg.com/profile_images/2087337768959750144/Lrz4MFFb_normal.jpg",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1324336290159071232/1776959257",
+          "avatar_shape": "circle",
+          "pinned_tweet_ids": [
+            "2075657972198592666"
+          ],
+          "affiliation": null
+        },
+        "in_reply_to": null,
+        "reply_policy": null,
+        "is_quote": true,
+        "quoted_tweet": {
+          "object": "tweet",
+          "id": "2113524577758322899",
+          "url": "https://x.com/volcaholic1/status/2113524577758322899",
+          "text": "Deniers: \"Climate change isn't real.\"  \n\nThe heat: kills more than 50,000 people in Europe in a single summer. \n\nThe study: blames human-caused climate change for most of it. \n\nThe politicians: \"Let's drill more gas!\" \n\nDeniers, fossil fuel profiteers, the politicians who sold us out, and the media that keeps burying it.... \n\nThis one's on you  🤬",
+          "language": "en",
+          "created_at": "2026-10-23T06:55:01Z",
+          "reply_count": 99,
+          "retweet_count": 168,
+          "quote_count": 9,
+          "like_count": 739,
+          "bookmark_count": 12,
+          "view_count": 19884,
+          "author": {
+            "id": "1394637195533856770",
+            "handle": "volcaholic1",
+            "name": "Volcaholic 🌋",
+            "url": "https://x.com/volcaholic1",
+            "description": "Volcanic eruptions, extreme weather, disasters, \nbreaking news and anything I find amusing & interesting. \n\n👇🥰👇  Please support my work",
+            "description_language": "en",
+            "description_urls": [],
+            "location": null,
+            "website_url": "http://ko-fi.com/volcaholic",
+            "created_at": "2021-05-18T12:53:32Z",
+            "follower_count": 207136,
+            "following_count": 3707,
+            "tweet_count": 66563,
+            "media_count": 22619,
+            "like_count": 249035,
+            "is_blue_verified": true,
+            "is_verified": false,
+            "verified_type": null,
+            "is_protected": false,
+            "is_possibly_sensitive": false,
+            "professional": null,
+            "avatar_url": "https://pbs.twimg.com/profile_images/1771625056663117824/WX9tD-J__normal.jpg",
+            "banner_url": "https://pbs.twimg.com/profile_banners/1394637195533856770/1711303983",
+            "avatar_shape": "circle",
+            "pinned_tweet_ids": [
+              "2130215510100889890"
+            ],
+            "affiliation": null
+          },
+          "in_reply_to": null,
+          "reply_policy": null,
+          "is_quote": false,
+          "quoted_tweet": null,
+          "urls": [],
+          "hashtags": [],
+          "symbols": [],
+          "smart_tags": [],
+          "mentions": [],
+          "timestamps": [],
+          "media": [],
+          "card": null,
+          "article": null,
+          "place": null,
+          "community_note": null,
+          "community_id": null,
+          "grok_conversation": null,
+          "posted_with": null,
+          "is_paid_promotion": null,
+          "has_ai_generated_media": null,
+          "is_possibly_sensitive": null,
+          "is_long": true,
+          "edit": {
+            "tweet_ids": [
+              "2113524577758322899"
+            ],
+            "editable_until": "2026-10-23T07:55:01Z",
+            "edits_remaining": 5
+          },
+          "ids": {
+            "tweet_id": "2113524577758322899",
+            "conversation_id": "2113524577758322899",
+            "author_id": "1394637195533856770",
+            "quoted_tweet_id": null
+          }
+        },
+        "urls": [],
+        "hashtags": [],
+        "symbols": [],
+        "smart_tags": [],
+        "mentions": [],
+        "timestamps": [],
+        "media": [
+          {
+            "id": "2113617912439185408",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HVUUSv3XIAAKCGQ.jpg",
+            "page_url": "https://x.com/MatthewWielicki/status/2113617917136748863/photo/1",
+            "width": 1080,
+            "height": 764,
+            "alt_text": null,
+            "duration_ms": null,
+            "video_url": null,
+            "view_count": null
+          }
+        ],
+        "card": null,
+        "article": null,
+        "place": null,
+        "community_note": null,
+        "community_id": null,
+        "grok_conversation": null,
+        "posted_with": null,
+        "is_paid_promotion": null,
+        "has_ai_generated_media": null,
+        "is_possibly_sensitive": false,
+        "is_long": true,
+        "edit": {
+          "tweet_ids": [
+            "2113617917136748863"
+          ],
+          "editable_until": "2026-10-23T14:05:55Z",
+          "edits_remaining": 5
+        },
+        "ids": {
+          "tweet_id": "2113617917136748863",
+          "conversation_id": "2113617917136748863",
+          "author_id": "1324336290159071232",
+          "quoted_tweet_id": "2113524577758322899"
+        }
+      },
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113802402566472030"
+        ],
+        "editable_until": "2026-10-24T02:18:59Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113802402566472030",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1324336290159071232",
+        "quoted_tweet_id": "2113617917136748863"
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113763637043290385",
+      "position": 31,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/RockChartrand/status/2113763637043290385",
+      "text": "What Bernie conveniently ignores is that human beings survive extreme climates largely because of affordable, reliable energy, overwhelmingly supplied by fossil fuels.\n\nAir conditioning, heating, modern agriculture, transportation, and infrastructure save countless lives.\n\nYet Bernie champions policies that would restrict the very energy sources that make these protections possible.\n\nThe goal of climate catastrophists increasingly seems less about making the planet livable for human beings than protecting the planet from human beings.\n\nThe irony is that Bernie himself has lived nearly 85 years in a civilization made possible in no small part by the fossil fuels he now demonizes.\n\nHuman flourishing should be the standard, not an untouched planet purchased at humanity's expense.",
+      "language": "en",
+      "created_at": "2026-10-23T22:44:57Z",
+      "reply_count": 6,
+      "retweet_count": 19,
+      "quote_count": 0,
+      "like_count": 262,
+      "bookmark_count": 8,
+      "view_count": 7206,
+      "author": {
+        "id": "1060661430008115200",
+        "handle": "RockChartrand",
+        "name": "Rock Chartrand",
+        "url": "https://x.com/RockChartrand",
+        "description": "I spend most of my time on X trying to save authoritarians from themselves.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Canada",
+        "website_url": "https://rockchartrand.substack.com",
+        "created_at": "2018-11-08T22:32:45Z",
+        "follower_count": 21401,
+        "following_count": 1596,
+        "tweet_count": 75472,
+        "media_count": 3051,
+        "like_count": 54004,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Entrepreneur"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2065508881518768128/yOHIEm3d_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1060661430008115200/1796530670",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129319181149425953"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": true,
+      "edit": {
+        "tweet_ids": [
+          "2113763637043290385"
+        ],
+        "editable_until": "2026-10-23T23:44:57Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113763637043290385",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1060661430008115200",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113750275660153160",
+      "position": 32,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/phxtri/status/2113750275660153160",
+      "text": "Checked your numbers, Bernie. The 32,000 comes from a real study, Imperial College researchers in Nature Health. But nobody counted 32,000 bodies. They modeled 854 cities, estimated 50,391 heat deaths this summer, then used a statistical counterfactual to attribute 32,619 of them to warming. No death certificate lists climate change as the cause, and about half the estimated dead were 85 or older. That is an estimate, and you posted it as a body count.",
+      "language": "en",
+      "created_at": "2026-10-23T21:51:51Z",
+      "reply_count": 20,
+      "retweet_count": 30,
+      "quote_count": 1,
+      "like_count": 384,
+      "bookmark_count": 22,
+      "view_count": 28328,
+      "author": {
+        "id": "17905862",
+        "handle": "phxtri",
+        "name": "Brandon Sullivan",
+        "url": "https://x.com/phxtri",
+        "description": "I am a husband, dad, triathlete, computer guy, retired cop and former Chicagoan now living in the Valley of the Sun.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Phoenix, AZ",
+        "website_url": "https://phxtri.com",
+        "created_at": "2008-12-05T19:47:04Z",
+        "follower_count": 244,
+        "following_count": 60,
+        "tweet_count": 5308,
+        "media_count": 569,
+        "like_count": 18,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1971343879925530626/k6BBsKIw_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/17905862/1758840435",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": true,
+      "edit": {
+        "tweet_ids": [
+          "2113750275660153160"
+        ],
+        "editable_until": "2026-10-23T22:51:51Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113750275660153160",
+        "conversation_id": "2113720887052497277",
+        "author_id": "17905862",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113740858512064934",
+      "position": 33,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/HamiltonAnais/status/2113740858512064934",
+      "text": "@SenSanders No. What killed 32.000 people was lack of air conditioning because Europe banned it because of carbon emissions. \nSo they would rather die than buy an air conditioner to save lives.\nStop poisoning crowd with your dogshit garbage climate change 💩💩💩",
+      "language": "en",
+      "created_at": "2026-10-23T21:14:26Z",
+      "reply_count": 1,
+      "retweet_count": 21,
+      "quote_count": 0,
+      "like_count": 425,
+      "bookmark_count": 1,
+      "view_count": 3741,
+      "author": {
+        "id": "1525964739360264192",
+        "handle": "HamiltonAnais",
+        "name": "Anaïs",
+        "url": "https://x.com/HamiltonAnais",
+        "description": "🌹🌞🌻♏️ Ridiculous. Many things in life are so ridiculous.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2022-05-15T22:22:17Z",
+        "follower_count": 1943,
+        "following_count": 4097,
+        "tweet_count": 125579,
+        "media_count": 9794,
+        "like_count": 33987,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1870634927848378368/vAJP-RYH_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1525964739360264192/1750874958",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113740858512064934"
+        ],
+        "editable_until": "2026-10-23T22:14:26Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113740858512064934",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1525964739360264192",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113746389993926873",
+      "position": 34,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/dissidentwest/status/2113746389993926873",
+      "text": "@SenSanders Lmao refusing to live in the 21st century and install air conditioning did that ackshually.",
+      "language": "en",
+      "created_at": "2026-10-23T21:36:25Z",
+      "reply_count": 0,
+      "retweet_count": 1,
+      "quote_count": 0,
+      "like_count": 186,
+      "bookmark_count": 0,
+      "view_count": 4010,
+      "author": {
+        "id": "1699096191114391553",
+        "handle": "dissidentwest",
+        "name": "Dissident West",
+        "url": "https://x.com/dissidentwest",
+        "description": "Shitposter Extraordinaire | Blue Collar-Maxxing | I post therefore I am",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "The Roman Empire ",
+        "website_url": null,
+        "created_at": "2023-09-05T16:24:50Z",
+        "follower_count": 57252,
+        "following_count": 652,
+        "tweet_count": 40414,
+        "media_count": 3069,
+        "like_count": 59548,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2082241024588709888/YWojJZki_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1699096191114391553/1694038603",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1987724964712382555"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113746389993926873"
+        ],
+        "editable_until": "2026-10-23T22:36:25Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113746389993926873",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1699096191114391553",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113748897029833075",
+      "position": 35,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Doku_HL_SDalt/status/2113748897029833075",
+      "text": "@SenSanders Idiots like you bitch about climate change then want to get rid of nuclear power and air conditioning.\n\nGet bent and fuck off communist dipshit. https://t.co/aow922rV2k",
+      "language": "en",
+      "created_at": "2026-10-23T21:46:23Z",
+      "reply_count": 7,
+      "retweet_count": 27,
+      "quote_count": 0,
+      "like_count": 366,
+      "bookmark_count": 5,
+      "view_count": 4201,
+      "author": {
+        "id": "2018612997871095808",
+        "handle": "Doku_HL_SDalt",
+        "name": "Doku_HL_SD new account MMTLP ARMY",
+        "url": "https://x.com/Doku_HL_SDalt",
+        "description": "locked out of my old account. NFA. Unapologetically American. We are the news now. We aren't going away. #1A #2A #MMTLPARMY 🇺🇸🍻🇺🇸",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "The Circus Show, Earth.",
+        "website_url": null,
+        "created_at": "2026-02-03T09:10:29Z",
+        "follower_count": 1275,
+        "following_count": 1329,
+        "tweet_count": 44096,
+        "media_count": 1158,
+        "like_count": 56429,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2091923815370461185/1u0XNGUS_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2018612997871095808/1771529370",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2113748893598953472",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HVWLa2tXMAA-4JB.jpg",
+          "page_url": "https://x.com/Doku_HL_SDalt/status/2113748897029833075/photo/1",
+          "width": 715,
+          "height": 900,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113748897029833075"
+        ],
+        "editable_until": "2026-10-23T22:46:23Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113748897029833075",
+        "conversation_id": "2113720887052497277",
+        "author_id": "2018612997871095808",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2113764279589491036",
+      "position": 36,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/TheMagelk/status/2113764279589491036",
+      "text": "@SenSanders Socialism has killed 100s of millions.",
+      "language": "en",
+      "created_at": "2026-10-23T22:47:30Z",
+      "reply_count": 1,
+      "retweet_count": 8,
+      "quote_count": 0,
+      "like_count": 129,
+      "bookmark_count": 1,
+      "view_count": 1216,
+      "author": {
+        "id": "1407386094077947909",
+        "handle": "TheMagelk",
+        "name": "The Only James Magelk",
+        "url": "https://x.com/TheMagelk",
+        "description": "You could smell the Whiskey burnin down Copperhead Road!\n  #MAGA \nNo DMs     GO WILD!!!!!!    Unvaccinated!!\n Magelk/ @Magelk on Truth \nUSARMY 1984-1988",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "AMERICA",
+        "website_url": null,
+        "created_at": "2021-06-22T17:13:09Z",
+        "follower_count": 49155,
+        "following_count": 35921,
+        "tweet_count": 125174,
+        "media_count": 17080,
+        "like_count": 203096,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2047419319823319041/2F9DI69I_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1407386094077947909/1776977781",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1824118929142227191"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2113720887052497277",
+        "user_id": "29442313",
+        "handle": "SenSanders"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "29442313",
+          "handle": "SenSanders",
+          "name": "Sen. Bernie Sanders"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2113764279589491036"
+        ],
+        "editable_until": "2026-10-23T23:47:30Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2113764279589491036",
+        "conversation_id": "2113720887052497277",
+        "author_id": "1407386094077947909",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2113720887052497277",
+      "observed_at": "2026-12-08T20:29:21Z"
+    }
+  ]
+}

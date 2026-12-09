@@ -1,0 +1,1241 @@
+{
+  "meta": {
+    "year": 2026,
+    "generated_at": "2026-12-09T12:00:00Z",
+    "total_tweets_analyzed": 18432,
+    "countries_covered": 8,
+    "most_viral_month": "2026-01"
+  },
+  "tweets": [
+    {
+      "id": "2001000000000000001",
+      "url": "",
+      "created_at": "2026-01-04T21:14:00Z",
+      "month": "2026-01",
+      "author": {
+        "name": "Dave After Dark",
+        "handle": "@dave_afterdark",
+        "avatar_url": null,
+        "bio": "Local man, three appliances.",
+        "profile_location": "Austin, TX"
+      },
+      "text": "the dishwasher has a 3-hour delay setting. who is out here planning their dishes three hours in advance. what are you doing that is more important than the dishes. be honest.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 2410882,
+        "reposts": 184320,
+        "replies": 41200,
+        "quotes": 23100,
+        "views": 88420000
+      },
+      "language": "en",
+      "country_code": "US",
+      "country_confidence": "high",
+      "topics": [
+        "home appliances",
+        "domestic life",
+        "time management"
+      ],
+      "award_tags": [
+        "most_viral"
+      ],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "A nation of people with forty-five minutes of free time a day, all of them furious that a machine offers them more of it. The dishwasher did not ask to be part of this conversation."
+    },
+    {
+      "id": "2001000000000000002",
+      "url": "",
+      "created_at": "2026-01-11T15:02:00Z",
+      "month": "2026-01",
+      "author": {
+        "name": "Rohan",
+        "handle": "@rohan_types",
+        "avatar_url": null,
+        "bio": "Will type a paragraph about one over.",
+        "profile_location": "Mumbai"
+      },
+      "text": "india won the toss and chose to bat and then batted like they had chosen to apologize",
+      "media_urls": [],
+      "metrics": {
+        "likes": 512400,
+        "reposts": 58300,
+        "replies": 18400,
+        "quotes": 9200,
+        "views": 14200000
+      },
+      "language": "en",
+      "country_code": "IN",
+      "country_confidence": "high",
+      "topics": [
+        "cricket",
+        "sports",
+        "Indian cricket team"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "The most reliable Indian tradition is turning a strong start into a group therapy session by the 14th over. At least the memes are world-class."
+    },
+    {
+      "id": "2001000000000000003",
+      "url": "",
+      "created_at": "2026-02-02T09:41:00Z",
+      "month": "2026-02",
+      "author": {
+        "name": "Yuki",
+        "handle": "@yuki_1999",
+        "avatar_url": null,
+        "bio": "Anime and mild despair.",
+        "profile_location": "Tokyo"
+      },
+      "text": "新作アニメの第一話、OPが完璧すぎて本編が始まった瞬間に少し悲しくなった。この後どうやって越えるの.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 688120,
+        "reposts": 91200,
+        "replies": 12800,
+        "quotes": 7400,
+        "views": 21400000
+      },
+      "language": "ja",
+      "country_code": "JP",
+      "country_confidence": "high",
+      "topics": [
+        "anime",
+        "music",
+        "opening themes"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "Peak performance in the first ninety seconds, then eleven episodes of trying to find the feeling again. Very relatable, just not for the reason they intended."
+    },
+    {
+      "id": "2001000000000000004",
+      "url": "",
+      "created_at": "2026-02-08T22:30:00Z",
+      "month": "2026-02",
+      "author": {
+        "name": "Lucas Ferreira",
+        "handle": "@lucasfut",
+        "avatar_url": null,
+        "bio": "Waiting for the next World Cup since 2014.",
+        "profile_location": "São Paulo"
+      },
+      "text": "bruno fernandes pointing at the sky after scoring a penalty in the 94th minute against a team with nine men is the most european thing i have ever seen",
+      "media_urls": [],
+      "metrics": {
+        "likes": 431900,
+        "reposts": 40200,
+        "replies": 15300,
+        "quotes": 6100,
+        "views": 9800000
+      },
+      "language": "pt",
+      "country_code": "BR",
+      "country_confidence": "high",
+      "topics": [
+        "football",
+        "Premier League",
+        "penalties"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "Brazilians will watch any league, any time, just to have a strong opinion about it. This is not a hobby, it is a public service."
+    },
+    {
+      "id": "2001000000000000005",
+      "url": "",
+      "created_at": "2026-02-19T08:12:00Z",
+      "month": "2026-02",
+      "author": {
+        "name": "Niall",
+        "handle": "@niall_writes",
+        "avatar_url": null,
+        "bio": "Writing about weather, poorly.",
+        "profile_location": "Manchester"
+      },
+      "text": "the sun came out for eleven minutes today and the entire country behaved like a dog seeing snow for the first time",
+      "media_urls": [],
+      "metrics": {
+        "likes": 224800,
+        "reposts": 31800,
+        "replies": 5400,
+        "quotes": 2100,
+        "views": 6100000
+      },
+      "language": "en",
+      "country_code": "GB",
+      "country_confidence": "high",
+      "topics": [
+        "weather",
+        "UK life",
+        "sunlight"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "Eleven minutes of sunlight and the country declared a collective mental health breakthrough. The bar was already underground, and yet."
+    },
+    {
+      "id": "2001000000000000006",
+      "url": "",
+      "created_at": "2026-03-03T13:20:00Z",
+      "month": "2026-03",
+      "author": {
+        "name": "Priya in Ops",
+        "handle": "@corporate_girlie",
+        "avatar_url": null,
+        "bio": "Professional email forwarder.",
+        "profile_location": "New York"
+      },
+      "text": "my manager scheduled a meeting to discuss why we have too many meetings and then scheduled the follow-up during the meeting. we are not going to make it as a species.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 918300,
+        "reposts": 112400,
+        "replies": 22600,
+        "quotes": 14100,
+        "views": 31200000
+      },
+      "language": "en",
+      "country_code": "US",
+      "country_confidence": "high",
+      "topics": [
+        "work",
+        "corporate culture",
+        "meetings"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [
+        "professional_yapper"
+      ],
+      "editorial_roast": "The follow-up meeting will produce an action item to reduce meeting load, which will require a steering committee. Nobody will attend."
+    },
+    {
+      "id": "2001000000000000007",
+      "url": "",
+      "created_at": "2026-03-09T18:45:00Z",
+      "month": "2026-03",
+      "author": {
+        "name": "Tom Whitfield",
+        "handle": "@tom_says_stuff",
+        "avatar_url": null,
+        "bio": "Opinions rented by the hour.",
+        "profile_location": "London"
+      },
+      "text": "remote work was a mistake and deep down everyone knows it. the office was never about productivity, it was about being seen pretending to be productive.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 540200,
+        "reposts": 38900,
+        "replies": 87400,
+        "quotes": 16200,
+        "views": 24800000
+      },
+      "language": "en",
+      "country_code": "GB",
+      "country_confidence": "high",
+      "topics": [
+        "remote work",
+        "office culture",
+        "productivity"
+      ],
+      "award_tags": [
+        "most_controversial"
+      ],
+      "hall_of_shame_tags": [
+        "worst_take",
+        "main_character"
+      ],
+      "editorial_roast": "A man who has never once been seen in an office arguing that offices are where the real work happens. The replies are doing the work he could not."
+    },
+    {
+      "id": "2001000000000000008",
+      "url": "",
+      "created_at": "2026-03-16T11:05:00Z",
+      "month": "2026-03",
+      "author": {
+        "name": "Adaeze",
+        "handle": "@adaeze_codes",
+        "avatar_url": null,
+        "bio": "Building things that mostly build.",
+        "profile_location": "Lagos"
+      },
+      "text": "the wifi went out and my entire personality went with it. i sat in the dark for twenty minutes like a victorian child waiting for news from the war.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 189400,
+        "reposts": 12400,
+        "replies": 3800,
+        "quotes": 1200,
+        "views": 4700000
+      },
+      "language": "en",
+      "country_code": "NG",
+      "country_confidence": "high",
+      "topics": [
+        "internet",
+        "tech",
+        "Lagos"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "Two hours without connectivity and we rediscover that the human spirit was never built for silence. The Victorians had books. We have buffering."
+    },
+    {
+      "id": "2001000000000000009",
+      "url": "",
+      "created_at": "2026-04-01T20:10:00Z",
+      "month": "2026-04",
+      "author": {
+        "name": "Pablo Mesa",
+        "handle": "@pablo_mesa",
+        "avatar_url": null,
+        "bio": "Ham. Opinions.",
+        "profile_location": "Madrid"
+      },
+      "text": "he traído jamón a la playa y la arena ha ganado. esto es lo que querían los romanos cuando inventaron la carretera.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 302700,
+        "reposts": 28900,
+        "replies": 7600,
+        "quotes": 3400,
+        "views": 7900000
+      },
+      "language": "es",
+      "country_code": "ES",
+      "country_confidence": "high",
+      "topics": [
+        "food",
+        "beach",
+        "Spain"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "Bringing cured pork to a sand-based environment and then blaming the sand. The Romans built roads specifically to avoid this."
+    },
+    {
+      "id": "2001000000000000010",
+      "url": "",
+      "created_at": "2026-04-07T04:55:00Z",
+      "month": "2026-04",
+      "author": {
+        "name": "Putri Rahayu",
+        "handle": "@putri_rahayu",
+        "avatar_url": null,
+        "bio": "Ojek online enjoyer.",
+        "profile_location": "Jakarta"
+      },
+      "text": "macet 3 jam cuma untuk beli es teh, dan es tehnya tumpah di jalan. hidup ini memang ujian.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 276500,
+        "reposts": 41200,
+        "replies": 9100,
+        "quotes": 2800,
+        "views": 8600000
+      },
+      "language": "in",
+      "country_code": "ID",
+      "country_confidence": "high",
+      "topics": [
+        "traffic",
+        "food",
+        "Jakarta"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "Three hours of traffic for a drink that then exits the vehicle without permission. Jakarta has a way of making every small errand feel like a moral trial."
+    },
+    {
+      "id": "2001000000000000011",
+      "url": "",
+      "created_at": "2026-04-21T17:30:00Z",
+      "month": "2026-04",
+      "author": {
+        "name": "Karan",
+        "handle": "@karan__speaks",
+        "avatar_url": null,
+        "bio": "One film per day, minimum.",
+        "profile_location": "Delhi"
+      },
+      "text": "the trailer had exactly one good shot and it was the logo at the end. two hours forty minutes for a logo.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 344100,
+        "reposts": 29800,
+        "replies": 12000,
+        "quotes": 5200,
+        "views": 10200000
+      },
+      "language": "en",
+      "country_code": "IN",
+      "country_confidence": "high",
+      "topics": [
+        "Bollywood",
+        "movies",
+        "trailers"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "The studio spent the marketing budget on the logo and the rest on a release date. Somehow the sequel is already greenlit."
+    },
+    {
+      "id": "2001000000000000012",
+      "url": "",
+      "created_at": "2026-05-05T14:02:00Z",
+      "month": "2026-05",
+      "author": {
+        "name": "Beanworks",
+        "handle": "@beanworks",
+        "avatar_url": null,
+        "bio": "We sell mugs. That is the whole thing.",
+        "profile_location": "Portland, OR"
+      },
+      "text": "we hear you. our 'monday' mug was never meant to be a commentary on the workforce. we are pausing the campaign and reflecting on our role in the conversation.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 764800,
+        "reposts": 98400,
+        "replies": 112600,
+        "quotes": 34800,
+        "views": 42100000
+      },
+      "language": "en",
+      "country_code": "US",
+      "country_confidence": "high",
+      "topics": [
+        "brand accounts",
+        "corporate apologies",
+        "mugs"
+      ],
+      "award_tags": [
+        "biggest_meltdown"
+      ],
+      "hall_of_shame_tags": [
+        "main_character",
+        "professional_yapper"
+      ],
+      "editorial_roast": "A mug company issued a statement of principle about a mug. The apology has more words than the product has uses, and both are dishwasher safe."
+    },
+    {
+      "id": "2001000000000000013",
+      "url": "",
+      "created_at": "2026-05-12T09:18:00Z",
+      "month": "2026-05",
+      "author": {
+        "name": "Amelia Rose",
+        "handle": "@amelia_rose",
+        "avatar_url": null,
+        "bio": "London renter, professional.",
+        "profile_location": "London"
+      },
+      "text": "my landlord raised the rent by 18% and sent a card that said 'thank you for being part of our journey'. our journey. i am not part of the journey. i am the road.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 412300,
+        "reposts": 63400,
+        "replies": 8900,
+        "quotes": 4700,
+        "views": 11900000
+      },
+      "language": "en",
+      "country_code": "GB",
+      "country_confidence": "high",
+      "topics": [
+        "housing",
+        "rent",
+        "London"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "The greeting card was the most expensive part of the transaction for the landlord, emotionally speaking. The road remains unpaved."
+    },
+    {
+      "id": "2001000000000000014",
+      "url": "",
+      "created_at": "2026-05-24T02:40:00Z",
+      "month": "2026-05",
+      "author": {
+        "name": "Taro",
+        "handle": "@taro_manga",
+        "avatar_url": null,
+        "bio": "Manga, deadlines, regret.",
+        "profile_location": "Osaka"
+      },
+      "text": "漫画家が「今週は体調不良で休載します」と謝っている横で、読者が「大丈夫です！」と返している。これが本来のインターネットだと思う。",
+      "media_urls": [],
+      "metrics": {
+        "likes": 356900,
+        "reposts": 52100,
+        "replies": 6200,
+        "quotes": 1900,
+        "views": 9400000
+      },
+      "language": "ja",
+      "country_code": "JP",
+      "country_confidence": "high",
+      "topics": [
+        "manga",
+        "creators",
+        "internet kindness"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "The rare corner of the internet where people behave like the author is a person and not a content dispenser. It should not be newsworthy, yet here we are."
+    },
+    {
+      "id": "2001000000000000015",
+      "url": "",
+      "created_at": "2026-05-30T23:12:00Z",
+      "month": "2026-05",
+      "author": {
+        "name": "Bia Guedes",
+        "handle": "@biaguedes",
+        "avatar_url": null,
+        "bio": "Carnival is a personality.",
+        "profile_location": "Rio de Janeiro"
+      },
+      "text": "sexta-feira 23h e o bloco ainda não acabou. segunda-feira eu vou existir de novo, mas por enquanto eu sou apenas um instrumento de percussão com documentos.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 298600,
+        "reposts": 35500,
+        "replies": 5100,
+        "quotes": 1600,
+        "views": 7200000
+      },
+      "language": "pt",
+      "country_code": "BR",
+      "country_confidence": "high",
+      "topics": [
+        "carnival",
+        "music",
+        "Rio de Janeiro"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "A person legally required to become a percussion instrument every Friday night. Monday will arrive and find them entirely unprepared, as tradition demands."
+    },
+    {
+      "id": "2001000000000000016",
+      "url": "",
+      "created_at": "2026-06-06T16:20:00Z",
+      "month": "2026-06",
+      "author": {
+        "name": "Chidi Okoro",
+        "handle": "@chidi_okoro",
+        "avatar_url": null,
+        "bio": "Comedian, allegedly.",
+        "profile_location": "Abuja"
+      },
+      "text": "my aunt asked when i'm getting married and i said 'when the economy apologizes' and now there is a family meeting. i have been invited. i am the agenda.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 622500,
+        "reposts": 87300,
+        "replies": 14200,
+        "quotes": 8900,
+        "views": 19400000
+      },
+      "language": "en",
+      "country_code": "NG",
+      "country_confidence": "high",
+      "topics": [
+        "family",
+        "marriage",
+        "economy"
+      ],
+      "award_tags": [
+        "funniest"
+      ],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "The family meeting will last four hours and conclude that the problem is his attitude. The economy will not attend, but will be blamed anyway."
+    },
+    {
+      "id": "2001000000000000017",
+      "url": "",
+      "created_at": "2026-06-14T19:00:00Z",
+      "month": "2026-06",
+      "author": {
+        "name": "Mikey",
+        "handle": "@mikey_numbers",
+        "avatar_url": null,
+        "bio": "Spreadsheet influencer.",
+        "profile_location": "Chicago"
+      },
+      "text": "asked the AI to summarize a three-page document and it gave me four pages and a warning about medical advice. i have never felt more employed.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 880400,
+        "reposts": 106300,
+        "replies": 19800,
+        "quotes": 12300,
+        "views": 28300000
+      },
+      "language": "en",
+      "country_code": "US",
+      "country_confidence": "high",
+      "topics": [
+        "AI",
+        "work",
+        "productivity"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [
+        "confidently_incorrect"
+      ],
+      "editorial_roast": "The machine expanded three pages into four and then refused to answer on liability grounds. Honestly, that is a promotion."
+    },
+    {
+      "id": "2001000000000000018",
+      "url": "",
+      "created_at": "2026-06-22T10:35:00Z",
+      "month": "2026-06",
+      "author": {
+        "name": "Sneha",
+        "handle": "@sneha_reads",
+        "avatar_url": null,
+        "bio": "Currently between books.",
+        "profile_location": "Bengaluru"
+      },
+      "text": "bought 11 books this month and read 2. at this point the bookshelf is not storage, it is a vision board for a person i am not becoming.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 405700,
+        "reposts": 44200,
+        "replies": 11800,
+        "quotes": 3900,
+        "views": 10800000
+      },
+      "language": "en",
+      "country_code": "IN",
+      "country_confidence": "high",
+      "topics": [
+        "books",
+        "reading",
+        "TBR pile"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "Nine unread books purchased as evidence of an interior life. The shelf is doing the reading, and it is doing it beautifully."
+    },
+    {
+      "id": "2001000000000000019",
+      "url": "",
+      "created_at": "2026-07-02T07:25:00Z",
+      "month": "2026-07",
+      "author": {
+        "name": "Bagus Pratama",
+        "handle": "@bagus_pratama",
+        "avatar_url": null,
+        "bio": "Food, mostly.",
+        "profile_location": "Bandung"
+      },
+      "text": "harga nasi goreng naik lagi tapi porsinya tetap sama. ini bukan inflasi, ini seni kontemporer.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 318200,
+        "reposts": 38700,
+        "replies": 9600,
+        "quotes": 2400,
+        "views": 8300000
+      },
+      "language": "in",
+      "country_code": "ID",
+      "country_confidence": "high",
+      "topics": [
+        "food",
+        "inflation",
+        "Indonesia"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "The portion has not changed because the portion is a philosophical concept now. The price is real, the fried rice is a memory."
+    },
+    {
+      "id": "2001000000000000020",
+      "url": "",
+      "created_at": "2026-07-09T17:50:00Z",
+      "month": "2026-07",
+      "author": {
+        "name": "Oliver Green",
+        "handle": "@oliver_green",
+        "avatar_url": null,
+        "bio": "Trains, delayed.",
+        "profile_location": "Leeds"
+      },
+      "text": "the train is delayed because of 'congestion'. the train is cancelled because of 'congestion'. i am standing on platform 4 because of congestion.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 267900,
+        "reposts": 33100,
+        "replies": 7200,
+        "quotes": 2100,
+        "views": 6910000
+      },
+      "language": "en",
+      "country_code": "GB",
+      "country_confidence": "high",
+      "topics": [
+        "trains",
+        "commuting",
+        "UK railways"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "The railway has invented a word that explains everything and resolves nothing. Platform 4 is now a lifestyle."
+    },
+    {
+      "id": "2001000000000000021",
+      "url": "",
+      "created_at": "2026-07-15T12:05:00Z",
+      "month": "2026-07",
+      "author": {
+        "name": "Carmen",
+        "handle": "@carmen_vlc",
+        "avatar_url": null,
+        "bio": "Valenciana, literal.",
+        "profile_location": "Valencia"
+      },
+      "text": "he dicho 'bueno' en una reunión de trabajo en inglés y tres personas han asentido. no sé qué he aprobado pero espero que sea legal.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 455300,
+        "reposts": 51200,
+        "replies": 9800,
+        "quotes": 7100,
+        "views": 13500000
+      },
+      "language": "es",
+      "country_code": "ES",
+      "country_confidence": "high",
+      "topics": [
+        "language",
+        "work",
+        "English"
+      ],
+      "award_tags": [
+        "most_embarrassing"
+      ],
+      "hall_of_shame_tags": [
+        "confidently_incorrect"
+      ],
+      "editorial_roast": "Three colleagues nodded at a word that translates to roughly 'well, then'. Whatever was approved is now binding in at least two time zones."
+    },
+    {
+      "id": "2001000000000000022",
+      "url": "",
+      "created_at": "2026-07-28T03:30:00Z",
+      "month": "2026-07",
+      "author": {
+        "name": "Rafa Silva",
+        "handle": "@rafa_silva",
+        "avatar_url": null,
+        "bio": "One playlist, no skips.",
+        "profile_location": "Recife"
+      },
+      "text": "descobri que o vizinho escuta o mesmo álbum que eu, na mesma ordem, todo dia. ou ele é meu fã ou eu sou o fã dele. de qualquer forma, já somos família.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 376800,
+        "reposts": 44100,
+        "replies": 6800,
+        "quotes": 2900,
+        "views": 9700000
+      },
+      "language": "pt",
+      "country_code": "BR",
+      "country_confidence": "high",
+      "topics": [
+        "music",
+        "neighbors",
+        "albums"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "Two people in adjacent apartments listening to the same album on the same schedule and neither will ever knock on the door. Beautiful, in a deeply inefficient way."
+    },
+    {
+      "id": "2001000000000000023",
+      "url": "",
+      "created_at": "2026-08-01T01:10:00Z",
+      "month": "2026-08",
+      "author": {
+        "name": "Jess",
+        "handle": "@jess_la",
+        "avatar_url": null,
+        "bio": "Formerly offline.",
+        "profile_location": "Los Angeles"
+      },
+      "text": "went to the grocery store without headphones and heard two separate men say 'well, that's the thing' within four minutes. we are all running the same script.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 1120600,
+        "reposts": 141200,
+        "replies": 26700,
+        "quotes": 18900,
+        "views": 46200000
+      },
+      "language": "en",
+      "country_code": "US",
+      "country_confidence": "high",
+      "topics": [
+        "everyday life",
+        "small talk",
+        "grocery stores"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "Two men, one phrase, no original thoughts between them. The grocery store is a theater and everyone is performing the same understudy role."
+    },
+    {
+      "id": "2001000000000000024",
+      "url": "",
+      "created_at": "2026-08-13T22:15:00Z",
+      "month": "2026-08",
+      "author": {
+        "name": "Hanako",
+        "handle": "@hanako_daily",
+        "avatar_url": null,
+        "bio": "Office worker, part-time human.",
+        "profile_location": "Yokohama"
+      },
+      "text": "会議で「念のため共有です」と言われた資料が30ページあった。念のため、の重さについて真剣に考えるべきだと思う。",
+      "media_urls": [],
+      "metrics": {
+        "likes": 289400,
+        "reposts": 36100,
+        "replies": 7300,
+        "quotes": 2600,
+        "views": 7400000
+      },
+      "language": "ja",
+      "country_code": "JP",
+      "country_confidence": "high",
+      "topics": [
+        "work",
+        "meetings",
+        "office culture"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [
+        "professional_yapper"
+      ],
+      "editorial_roast": "Thirty pages shared 'just in case' is not a precaution, it is a threat. The meeting could have been a sentence and the sentence could have been an email."
+    },
+    {
+      "id": "2001000000000000025",
+      "url": "",
+      "created_at": "2026-09-04T08:00:00Z",
+      "month": "2026-09",
+      "author": {
+        "name": "Arjun",
+        "handle": "@arjun_tweets",
+        "avatar_url": null,
+        "bio": "Not falling for it again.",
+        "profile_location": "Pune"
+      },
+      "text": "the scam caller asked for my OTP and i said 'sir this is a library' and he hung up. i have never won anything before. i would like to thank my parents.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 512900,
+        "reposts": 71500,
+        "replies": 12600,
+        "quotes": 8300,
+        "views": 16100000
+      },
+      "language": "en",
+      "country_code": "IN",
+      "country_confidence": "high",
+      "topics": [
+        "scams",
+        "phone calls",
+        "everyday life"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "A scammer was defeated by a reference he did not understand and a confidence he did not expect. The library remains undefeated."
+    },
+    {
+      "id": "2001000000000000026",
+      "url": "",
+      "created_at": "2026-09-19T20:40:00Z",
+      "month": "2026-09",
+      "author": {
+        "name": "Tunde Bello",
+        "handle": "@tunde_b",
+        "avatar_url": null,
+        "bio": "Generator technician.",
+        "profile_location": "Ibadan"
+      },
+      "text": "nepa took the light for 4 hours so i went outside to touch grass and the grass had no power either. this country is a group project and i'm doing all the work.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 233100,
+        "reposts": 27400,
+        "replies": 6400,
+        "quotes": 1900,
+        "views": 5800000
+      },
+      "language": "en",
+      "country_code": "NG",
+      "country_confidence": "high",
+      "topics": [
+        "power grid",
+        "Nigeria",
+        "infrastructure"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [
+        "absurd_argument"
+      ],
+      "editorial_roast": "The grass, too, is load-shedding. A national group project in which the group has not met, but the work is due."
+    },
+    {
+      "id": "2001000000000000027",
+      "url": "",
+      "created_at": "2026-10-02T09:00:00Z",
+      "month": "2026-10",
+      "author": {
+        "name": "Harriet Jones",
+        "handle": "@harriet_jones",
+        "avatar_url": null,
+        "bio": "Local historian of tea.",
+        "profile_location": "Bristol"
+      },
+      "text": "unpopular opinion: tea is overrated. it tastes like a warm spoon and the entire nation has agreed to pretend otherwise. i will not be taking questions.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 198400,
+        "reposts": 22400,
+        "replies": 61200,
+        "quotes": 4100,
+        "views": 14700000
+      },
+      "language": "en",
+      "country_code": "GB",
+      "country_confidence": "high",
+      "topics": [
+        "tea",
+        "UK culture",
+        "hot takes"
+      ],
+      "award_tags": [
+        "biggest_ratio"
+      ],
+      "hall_of_shame_tags": [
+        "worst_take",
+        "confidently_incorrect"
+      ],
+      "editorial_roast": "A historian of tea has concluded that tea tastes like a spoon. The resulting ratio suggests the nation has strong feelings about spoons."
+    },
+    {
+      "id": "2001000000000000028",
+      "url": "",
+      "created_at": "2026-10-17T18:20:00Z",
+      "month": "2026-10",
+      "author": {
+        "name": "Camila Rocha",
+        "handle": "@camila_rs",
+        "avatar_url": null,
+        "bio": "Beach-based.",
+        "profile_location": "Florianópolis"
+      },
+      "text": "praia lotada, sol de 38 graus, e o vendedor de milho passou três vezes. esse homem é a única infraestrutura que funciona neste país.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 341700,
+        "reposts": 41900,
+        "replies": 6200,
+        "quotes": 2800,
+        "views": 8900000
+      },
+      "language": "pt",
+      "country_code": "BR",
+      "country_confidence": "high",
+      "topics": [
+        "beach",
+        "summer",
+        "Brazil"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "The corn vendor is the only functioning institution on a beach at 38 degrees. He should be given a cabinet post."
+    },
+    {
+      "id": "2001000000000000029",
+      "url": "",
+      "created_at": "2026-11-06T21:45:00Z",
+      "month": "2026-11",
+      "author": {
+        "name": "Javier Navarro",
+        "handle": "@javier_nav",
+        "avatar_url": null,
+        "bio": "Season ticket holder, emotional.",
+        "profile_location": "Seville"
+      },
+      "text": "el árbitro añadió ocho minutos y jugamos siete. no pido justicia, pido coherencia. la coherencia ya la perdimos en la primera parte.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 226500,
+        "reposts": 26100,
+        "replies": 7900,
+        "quotes": 2300,
+        "views": 5600000
+      },
+      "language": "es",
+      "country_code": "ES",
+      "country_confidence": "high",
+      "topics": [
+        "football",
+        "referees",
+        "La Liga"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [],
+      "editorial_roast": "Eight minutes were added, seven were played, and a nation requested coherence from a referee. Coherence left during the first half and took the water bottles."
+    },
+    {
+      "id": "2001000000000000030",
+      "url": "",
+      "created_at": "2026-12-01T16:30:00Z",
+      "month": "2026-12",
+      "author": {
+        "name": "Morgan K",
+        "handle": "@morgan_k",
+        "avatar_url": null,
+        "bio": "Annual review, unpaid.",
+        "profile_location": "Seattle"
+      },
+      "text": "my 2026 wrapped is going to say i engaged with 4,000 posts about the same topic and learned nothing. spotify could never capture that level of commitment.",
+      "media_urls": [],
+      "metrics": {
+        "likes": 967200,
+        "reposts": 118400,
+        "replies": 21400,
+        "quotes": 15700,
+        "views": 35400000
+      },
+      "language": "en",
+      "country_code": "US",
+      "country_confidence": "high",
+      "topics": [
+        "social media",
+        "year in review",
+        "online discourse"
+      ],
+      "award_tags": [],
+      "hall_of_shame_tags": [
+        "main_character"
+      ],
+      "editorial_roast": "Four thousand posts, zero lessons, one recurring argument with a stranger who has since changed their avatar. Spotify's wrapped could never."
+    }
+  ],
+  "monthly_summaries": [
+    {
+      "month": "2026-01",
+      "summary": "The year opened with a dishwasher and a cricket collapse. Both were debated as if civilization depended on them, because that is what January is for.",
+      "tweet_count": 2,
+      "trend_tags": [
+        "domestic appliances",
+        "cricket",
+        "new year"
+      ]
+    },
+    {
+      "month": "2026-02",
+      "summary": "February was mostly people in cold countries describing the sun like a rare bird. Football gave everyone a second language in which to complain.",
+      "tweet_count": 3,
+      "trend_tags": [
+        "weather",
+        "football",
+        "anime"
+      ]
+    },
+    {
+      "month": "2026-03",
+      "summary": "A productivity discourse broke out and everyone participated by not working. Somewhere a follow-up meeting is still being scheduled.",
+      "tweet_count": 3,
+      "trend_tags": [
+        "work",
+        "remote work",
+        "office culture"
+      ]
+    },
+    {
+      "month": "2026-04",
+      "summary": "Food, films, and traffic. Three universal subjects, all of them ruined on the way home.",
+      "tweet_count": 3,
+      "trend_tags": [
+        "movies",
+        "food",
+        "traffic"
+      ]
+    },
+    {
+      "month": "2026-05",
+      "summary": "Brand accounts learned the word 'reflecting' and landlords discovered greeting cards. Rent and mugs both got more expensive.",
+      "tweet_count": 4,
+      "trend_tags": [
+        "brand meltdown",
+        "rent",
+        "carnival"
+      ]
+    },
+    {
+      "month": "2026-06",
+      "summary": "AI summarization filled the month while reading piles and family meetings filled the rest. The economy was invited but did not attend.",
+      "tweet_count": 3,
+      "trend_tags": [
+        "AI",
+        "books",
+        "family"
+      ]
+    },
+    {
+      "month": "2026-07",
+      "summary": "Summer gave us inflation, delayed trains, and a linguistic incident in a meeting that may still be legally binding.",
+      "tweet_count": 4,
+      "trend_tags": [
+        "inflation",
+        "trains",
+        "language"
+      ]
+    },
+    {
+      "month": "2026-08",
+      "summary": "Two men in a grocery store demonstrated that originality is dead. Japan responded with a thirty-page document shared just in case.",
+      "tweet_count": 2,
+      "trend_tags": [
+        "small talk",
+        "work",
+        "office culture"
+      ]
+    },
+    {
+      "month": "2026-09",
+      "summary": "Scams were fought with improv, and the power grid was declared a group project. Nobody submitted their portion.",
+      "tweet_count": 2,
+      "trend_tags": [
+        "scams",
+        "infrastructure",
+        "Nigeria"
+      ]
+    },
+    {
+      "month": "2026-10",
+      "summary": "The tea discourse produced the year's largest ratio, which is the closest the UK gets to a constitutional crisis.",
+      "tweet_count": 2,
+      "trend_tags": [
+        "tea",
+        "hot takes",
+        "beach"
+      ]
+    },
+    {
+      "month": "2026-11",
+      "summary": "Football added eight minutes and played seven. Coherence was not available for comment.",
+      "tweet_count": 1,
+      "trend_tags": [
+        "football",
+        "referees"
+      ]
+    },
+    {
+      "month": "2026-12",
+      "summary": "The year ends with people reviewing their own online behavior in public. The reviews are not positive, but the engagement is excellent.",
+      "tweet_count": 1,
+      "trend_tags": [
+        "year in review",
+        "social media"
+      ]
+    }
+  ],
+  "country_recaps": [
+    {
+      "country_code": "US",
+      "summary": "America spent the year optimistic about appliances, meetings, and artificial intelligence, three things that do not work.",
+      "tweet_count": 6,
+      "trend_tags": [
+        "work",
+        "AI",
+        "appliances",
+        "brands"
+      ]
+    },
+    {
+      "country_code": "IN",
+      "summary": "India oscillated between cricket grief, unread books, and narrowly winning fights with phone scammers.",
+      "tweet_count": 4,
+      "trend_tags": [
+        "cricket",
+        "books",
+        "scams",
+        "Bollywood"
+      ]
+    },
+    {
+      "country_code": "GB",
+      "summary": "Britain argued about tea, weather, trains, and work, in that order, and scheduled a follow-up for all four.",
+      "tweet_count": 5,
+      "trend_tags": [
+        "tea",
+        "weather",
+        "trains",
+        "remote work"
+      ]
+    },
+    {
+      "country_code": "BR",
+      "summary": "Brazil committed fully to football, carnival, and beach commerce. The corn vendor is the only infrastructure that delivered.",
+      "tweet_count": 4,
+      "trend_tags": [
+        "football",
+        "carnival",
+        "beach",
+        "music"
+      ]
+    },
+    {
+      "country_code": "JP",
+      "summary": "Japan produced the year's most wholesome internet and its most terrifying thirty-page meeting document.",
+      "tweet_count": 4,
+      "trend_tags": [
+        "anime",
+        "manga",
+        "work",
+        "kindness"
+      ]
+    },
+    {
+      "country_code": "ID",
+      "summary": "Indonesia measured inflation in fried rice and traffic in hours per iced tea. Both were found lacking.",
+      "tweet_count": 2,
+      "trend_tags": [
+        "traffic",
+        "food",
+        "inflation"
+      ]
+    },
+    {
+      "country_code": "NG",
+      "summary": "Nigeria hosted a family intervention and a national power outage, one of which was better attended.",
+      "tweet_count": 3,
+      "trend_tags": [
+        "family",
+        "infrastructure",
+        "tech"
+      ]
+    },
+    {
+      "country_code": "ES",
+      "summary": "Spain experienced ham on the beach, one legally binding 'bueno', and a referee controversy with no available coherence.",
+      "tweet_count": 3,
+      "trend_tags": [
+        "food",
+        "language",
+        "football"
+      ]
+    }
+  ]
+}

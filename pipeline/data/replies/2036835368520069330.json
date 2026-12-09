@@ -1,0 +1,3422 @@
+{
+  "object": "run",
+  "id": "run_ov3kxpsoujag7oetwgmx7cmjhm",
+  "created_at": "2026-12-09T08:40:01.165Z",
+  "livemode": true,
+  "source": "x",
+  "operation": "replies/list",
+  "version": "1.8.0",
+  "schema_url": "https://api.lobstr.io/v2/catalog/x/replies/list",
+  "options": {
+    "tweet": "2036835368520069330",
+    "account": "acc_sn5rsg64pfebdhrsn7kblkzp2i"
+  },
+  "fields": null,
+  "limit": null,
+  "status": "succeeded",
+  "count": 34,
+  "has_more": true,
+  "next": {
+    "source": "x",
+    "operation": "replies/list",
+    "options": {
+      "tweet": "2036835368520069330",
+      "account": "acc_sn5rsg64pfebdhrsn7kblkzp2i",
+      "cursor": "cur_chfqagsa2ffcuygsvzyfahqlgdpezubf7ufa"
+    }
+  },
+  "cost": {
+    "credits": 1
+  },
+  "balance": {
+    "credits": 31
+  },
+  "duration_ms": 2848,
+  "request_id": "req_qac4trmxvvbahb5vu4csy4azby",
+  "results": [
+    {
+      "object": "tweet",
+      "id": "2036835513726808559",
+      "position": 1,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/theonomix/status/2036835513726808559",
+      "text": "@pepsi Pepsi + Dog, what would you name him? https://t.co/98XtRnr5dT",
+      "language": "en",
+      "created_at": "2026-03-25T16:00:03Z",
+      "reply_count": 57,
+      "retweet_count": 12,
+      "quote_count": 4,
+      "like_count": 1370,
+      "bookmark_count": 23,
+      "view_count": 256008,
+      "author": {
+        "id": "1592696263073583104",
+        "handle": "theonomix",
+        "name": "theo",
+        "url": "https://x.com/theonomix",
+        "description": "memescope",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "new pairs",
+        "website_url": "https://gmgn.ai/r/theonomix",
+        "created_at": "2022-11-16T01:49:26Z",
+        "follower_count": 14559,
+        "following_count": 1763,
+        "tweet_count": 4150,
+        "media_count": 593,
+        "like_count": 5362,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1893497942536839168/jAnhisDN_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1592696263073583104/1741734015",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": {
+          "name": "GMGN.Ai",
+          "url": "https://twitter.com/gmgnai",
+          "badge_url": "https://pbs.twimg.com/profile_images/2117166771639865344/wWSHWa1i_bigger.jpg",
+          "type": "business_label",
+          "detail": null,
+          "account": null
+        }
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2036835463278059520",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HERLD-6bYAAsffX.png",
+          "page_url": "https://x.com/theonomix/status/2036835513726808559/photo/1",
+          "width": 343,
+          "height": 512,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036835513726808559"
+        ],
+        "editable_until": "2026-03-25T17:00:03Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036835513726808559",
+        "conversation_id": "2036835368520069330",
+        "author_id": "1592696263073583104",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036856061785698636",
+      "position": 2,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/pepsi/status/2036856061785698636",
+      "text": "@theonomix Pep the pup",
+      "language": "en",
+      "created_at": "2026-03-25T17:21:42Z",
+      "reply_count": 82,
+      "retweet_count": 35,
+      "quote_count": 29,
+      "like_count": 1757,
+      "bookmark_count": 18,
+      "view_count": 296791,
+      "author": {
+        "id": "18139619",
+        "handle": "pepsi",
+        "name": "Pepsi",
+        "url": "https://x.com/pepsi",
+        "description": "The cola choice is yours but if you're here, you're right.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://linktr.ee/DrinkPepsi",
+        "created_at": "2008-12-15T16:26:23Z",
+        "follower_count": 2456380,
+        "following_count": 34445,
+        "tweet_count": 77838,
+        "media_count": 4498,
+        "like_count": 6538,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": "business",
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2029304146411851776/ukMhw-pj_normal.png",
+        "banner_url": "https://pbs.twimg.com/profile_banners/18139619/1772656700",
+        "avatar_shape": "square",
+        "pinned_tweet_ids": [
+          "2016889076008571307"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835513726808559",
+        "user_id": "1592696263073583104",
+        "handle": "theonomix"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1592696263073583104",
+          "handle": "theonomix",
+          "name": "theo"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036856061785698636"
+        ],
+        "editable_until": "2026-03-25T18:21:42Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036856061785698636",
+        "conversation_id": "2036835368520069330",
+        "author_id": "18139619",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036842688981471588",
+      "position": 3,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/reeses/status/2036842688981471588",
+      "text": "@pepsi peanut butter and chocolate...duh",
+      "language": "en",
+      "created_at": "2026-03-25T16:28:34Z",
+      "reply_count": 31,
+      "retweet_count": 10,
+      "quote_count": 3,
+      "like_count": 1227,
+      "bookmark_count": 8,
+      "view_count": 205748,
+      "author": {
+        "id": "309220197",
+        "handle": "reeses",
+        "name": "REESE'S",
+        "url": "https://x.com/reeses",
+        "description": "REESE’S Caramel Big Cups? YESSSSSSSS!",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Hershey, PA",
+        "website_url": "https://everybracketbustsforareeses.com",
+        "created_at": "2011-06-01T18:47:31Z",
+        "follower_count": 350349,
+        "following_count": 924,
+        "tweet_count": 20346,
+        "media_count": 1537,
+        "like_count": 5687,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2042254123848855553/-6zMQx9O_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/309220197/1707416608",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036842688981471588"
+        ],
+        "editable_until": "2026-03-25T17:28:34Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036842688981471588",
+        "conversation_id": "2036835368520069330",
+        "author_id": "309220197",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036861105927065803",
+      "position": 4,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/pepsi/status/2036861105927065803",
+      "text": "@reeses that's for dessert",
+      "language": "en",
+      "created_at": "2026-03-25T17:41:45Z",
+      "reply_count": 14,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 601,
+      "bookmark_count": 3,
+      "view_count": 199954,
+      "author": {
+        "id": "18139619",
+        "handle": "pepsi",
+        "name": "Pepsi",
+        "url": "https://x.com/pepsi",
+        "description": "The cola choice is yours but if you're here, you're right.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://linktr.ee/DrinkPepsi",
+        "created_at": "2008-12-15T16:26:23Z",
+        "follower_count": 2456380,
+        "following_count": 34445,
+        "tweet_count": 77838,
+        "media_count": 4498,
+        "like_count": 6538,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": "business",
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2029304146411851776/ukMhw-pj_normal.png",
+        "banner_url": "https://pbs.twimg.com/profile_banners/18139619/1772656700",
+        "avatar_shape": "square",
+        "pinned_tweet_ids": [
+          "2016889076008571307"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036842688981471588",
+        "user_id": "309220197",
+        "handle": "reeses"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "309220197",
+          "handle": "reeses",
+          "name": "REESE'S"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036861105927065803"
+        ],
+        "editable_until": "2026-03-25T18:41:45Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036861105927065803",
+        "conversation_id": "2036835368520069330",
+        "author_id": "18139619",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036853621397348625",
+      "position": 5,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/lizmoneyweb/status/2036853621397348625",
+      "text": "@pepsi pepsi + pizza with pineapple",
+      "language": "en",
+      "created_at": "2026-03-25T17:12:00Z",
+      "reply_count": 28,
+      "retweet_count": 2,
+      "quote_count": 1,
+      "like_count": 457,
+      "bookmark_count": 2,
+      "view_count": 183353,
+      "author": {
+        "id": "207941622",
+        "handle": "lizmoneyweb",
+        "name": "Lizzie",
+        "url": "https://x.com/lizmoneyweb",
+        "description": "MTG | TCG | Airdrops\n🎮 Immutable Games\n•Threadoor & Data Analyst•",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "📍check travel highlights 🇯🇵",
+        "website_url": "https://pickoriginstcg.netlify.app/",
+        "created_at": "2010-10-26T10:21:08Z",
+        "follower_count": 11279,
+        "following_count": 3770,
+        "tweet_count": 164809,
+        "media_count": 13689,
+        "like_count": 192580,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1964050278887641088/7C3fnS4o_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/207941622/1678977498",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130204967772524896"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036853621397348625"
+        ],
+        "editable_until": "2026-03-25T18:12:00Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036853621397348625",
+        "conversation_id": "2036835368520069330",
+        "author_id": "207941622",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036856195005251897",
+      "position": 6,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/pepsi/status/2036856195005251897",
+      "text": "@lizmoneyweb hot take",
+      "language": "en",
+      "created_at": "2026-03-25T17:22:14Z",
+      "reply_count": 8,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 291,
+      "bookmark_count": 0,
+      "view_count": 178623,
+      "author": {
+        "id": "18139619",
+        "handle": "pepsi",
+        "name": "Pepsi",
+        "url": "https://x.com/pepsi",
+        "description": "The cola choice is yours but if you're here, you're right.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://linktr.ee/DrinkPepsi",
+        "created_at": "2008-12-15T16:26:23Z",
+        "follower_count": 2456380,
+        "following_count": 34445,
+        "tweet_count": 77838,
+        "media_count": 4498,
+        "like_count": 6538,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": "business",
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2029304146411851776/ukMhw-pj_normal.png",
+        "banner_url": "https://pbs.twimg.com/profile_banners/18139619/1772656700",
+        "avatar_shape": "square",
+        "pinned_tweet_ids": [
+          "2016889076008571307"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036853621397348625",
+        "user_id": "207941622",
+        "handle": "lizmoneyweb"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "207941622",
+          "handle": "lizmoneyweb",
+          "name": "Lizzie"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036856195005251897"
+        ],
+        "editable_until": "2026-03-25T18:22:14Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036856195005251897",
+        "conversation_id": "2036835368520069330",
+        "author_id": "18139619",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036855814024003793",
+      "position": 7,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Dilly_Official/status/2036855814024003793",
+      "text": "@pepsi Pizza, Pepsi, Peanut Butter, Chocolate and Gaming. I Win",
+      "language": "en",
+      "created_at": "2026-03-25T17:20:43Z",
+      "reply_count": 6,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 148,
+      "bookmark_count": 1,
+      "view_count": 170254,
+      "author": {
+        "id": "841331724185411584",
+        "handle": "Dilly_Official",
+        "name": "Dilly",
+        "url": "https://x.com/Dilly_Official",
+        "description": "Content Creator \n@Youtube Partner - 1.8k Subs \nMore Links Here: ⬇️",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "USA",
+        "website_url": "https://solo.to/dillylinks",
+        "created_at": "2017-03-13T16:54:49Z",
+        "follower_count": 312,
+        "following_count": 369,
+        "tweet_count": 5544,
+        "media_count": 1475,
+        "like_count": 6102,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1791717626952998912/WuR9-vQ__normal.png",
+        "banner_url": "https://pbs.twimg.com/profile_banners/841331724185411584/1716559047",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036855814024003793"
+        ],
+        "editable_until": "2026-03-25T18:20:43Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036855814024003793",
+        "conversation_id": "2036835368520069330",
+        "author_id": "841331724185411584",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036856279356883252",
+      "position": 8,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/pepsi/status/2036856279356883252",
+      "text": "@Dilly_Official a dream",
+      "language": "en",
+      "created_at": "2026-03-25T17:22:34Z",
+      "reply_count": 3,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 117,
+      "bookmark_count": 1,
+      "view_count": 157310,
+      "author": {
+        "id": "18139619",
+        "handle": "pepsi",
+        "name": "Pepsi",
+        "url": "https://x.com/pepsi",
+        "description": "The cola choice is yours but if you're here, you're right.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://linktr.ee/DrinkPepsi",
+        "created_at": "2008-12-15T16:26:23Z",
+        "follower_count": 2456380,
+        "following_count": 34445,
+        "tweet_count": 77838,
+        "media_count": 4498,
+        "like_count": 6538,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": "business",
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2029304146411851776/ukMhw-pj_normal.png",
+        "banner_url": "https://pbs.twimg.com/profile_banners/18139619/1772656700",
+        "avatar_shape": "square",
+        "pinned_tweet_ids": [
+          "2016889076008571307"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036855814024003793",
+        "user_id": "841331724185411584",
+        "handle": "Dilly_Official"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "841331724185411584",
+          "handle": "Dilly_Official",
+          "name": "Dilly"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036856279356883252"
+        ],
+        "editable_until": "2026-03-25T18:22:34Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036856279356883252",
+        "conversation_id": "2036835368520069330",
+        "author_id": "18139619",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036977010413887714",
+      "position": 9,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/dieworkwear/status/2036977010413887714",
+      "text": "@pepsi affordability and housing",
+      "language": "en",
+      "created_at": "2026-03-26T01:22:19Z",
+      "reply_count": 36,
+      "retweet_count": 319,
+      "quote_count": 5,
+      "like_count": 21719,
+      "bookmark_count": 48,
+      "view_count": 191021,
+      "author": {
+        "id": "250259063",
+        "handle": "dieworkwear",
+        "name": "derek guy",
+        "url": "https://x.com/dieworkwear",
+        "description": "Menswear writer. Editor at @putthison. Bylines at The New York Times, Bloomberg, The Financial Times, Politico, Esquire, and Mr. Porter",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://dieworkwear.com/",
+        "created_at": "2011-02-10T18:54:19Z",
+        "follower_count": 1564401,
+        "following_count": 1018,
+        "tweet_count": 77304,
+        "media_count": 23162,
+        "like_count": 59568,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1669615443588546561/PoEdighs_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/250259063/1695711769",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1681189066396807168"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036977010413887714"
+        ],
+        "editable_until": "2026-03-26T02:22:19Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036977010413887714",
+        "conversation_id": "2036835368520069330",
+        "author_id": "250259063",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036895889416183915",
+      "position": 10,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/bryan_johnson/status/2036895889416183915",
+      "text": "@pepsi 5-MeO-DMT + my girl",
+      "language": "en",
+      "created_at": "2026-03-25T19:59:58Z",
+      "reply_count": 128,
+      "retweet_count": 132,
+      "quote_count": 27,
+      "like_count": 4914,
+      "bookmark_count": 211,
+      "view_count": 227104,
+      "author": {
+        "id": "17468569",
+        "handle": "bryan_johnson",
+        "name": "Bryan Johnson",
+        "url": "https://x.com/bryan_johnson",
+        "description": "Conquering death will be humanity’s greatest achievement.\n\nFounder Immortals, Blueprint, Kernel, Braintree Venmo.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "LA",
+        "website_url": "https://bryanjohnson.komi.io/",
+        "created_at": "2008-11-18T19:15:16Z",
+        "follower_count": 2166715,
+        "following_count": 702,
+        "tweet_count": 16415,
+        "media_count": 3206,
+        "like_count": 6391,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1888004001872101378/jVNJQ-iu_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/17468569/1704825657",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1866832888605598099"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036895889416183915"
+        ],
+        "editable_until": "2026-03-25T20:59:58Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036895889416183915",
+        "conversation_id": "2036835368520069330",
+        "author_id": "17468569",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036856839908794571",
+      "position": 11,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/DailyGondor/status/2036856839908794571",
+      "text": "@pepsi Deportation + Remigration",
+      "language": "fr",
+      "created_at": "2026-03-25T17:24:48Z",
+      "reply_count": 25,
+      "retweet_count": 83,
+      "quote_count": 1,
+      "like_count": 3505,
+      "bookmark_count": 13,
+      "view_count": 26260,
+      "author": {
+        "id": "972860488806694912",
+        "handle": "DailyGondor",
+        "name": "Daily Gondor 📰",
+        "url": "https://x.com/DailyGondor",
+        "description": "One newspaper to rule them all",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Kingdom of Gondor",
+        "website_url": "https://substack.com/@dailygondor",
+        "created_at": "2018-03-11T15:43:10Z",
+        "follower_count": 109546,
+        "following_count": 1386,
+        "tweet_count": 8907,
+        "media_count": 2568,
+        "like_count": 60244,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2007437109267714048/csunuzRc_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/972860488806694912/1735483162",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1992179894332031185"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036856839908794571"
+        ],
+        "editable_until": "2026-03-25T18:24:48Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036856839908794571",
+        "conversation_id": "2036835368520069330",
+        "author_id": "972860488806694912",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036909720661889491",
+      "position": 12,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/AbubakerAbedW/status/2036909720661889491",
+      "text": "@pepsi Boy + cott",
+      "language": "en",
+      "created_at": "2026-03-25T20:54:56Z",
+      "reply_count": 9,
+      "retweet_count": 133,
+      "quote_count": 1,
+      "like_count": 2347,
+      "bookmark_count": 18,
+      "view_count": 43612,
+      "author": {
+        "id": "1463903406364442625",
+        "handle": "AbubakerAbedW",
+        "name": "Abubaker Abed",
+        "url": "https://x.com/AbubakerAbedW",
+        "description": "🇵🇸✍🎙⚽Palestinian journalist and commentator, mainly on football, from Deir al-Balah in Gaza covering Israel's genocide.\n\n📩abubakrabed2002@gmail.com",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Occupied Palestine, West Asia",
+        "website_url": "https://substack.com/@abubakerabedw?utm_source=user-menu",
+        "created_at": "2021-11-25T16:17:33Z",
+        "follower_count": 80287,
+        "following_count": 2004,
+        "tweet_count": 21230,
+        "media_count": 2797,
+        "like_count": 21378,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Journalist"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1827618162784780288/IVErRtIW_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1463903406364442625/1784850339",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1824769301368189037"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036909720661889491"
+        ],
+        "editable_until": "2026-03-25T21:54:56Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036909720661889491",
+        "conversation_id": "2036835368520069330",
+        "author_id": "1463903406364442625",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036866067889328270",
+      "position": 13,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/CovfefeChan/status/2036866067889328270",
+      "text": "@pepsi Pizza and Pussy",
+      "language": "en",
+      "created_at": "2026-03-25T18:01:28Z",
+      "reply_count": 62,
+      "retweet_count": 27,
+      "quote_count": 0,
+      "like_count": 2475,
+      "bookmark_count": 66,
+      "view_count": 45135,
+      "author": {
+        "id": "1049054859520090113",
+        "handle": "CovfefeChan",
+        "name": "FeFe 🫦",
+        "url": "https://x.com/CovfefeChan",
+        "description": "★ Punk Rock Vtuber ★ Voice Actress ★\n★ Art tag #FeFeArt ★ Fansly https://t.co/hFz4IqfOAn \n★ Contact FeFeInquiries@gmail.com",
+        "description_language": "en",
+        "description_urls": [
+          "http://fansly.com/FeFe"
+        ],
+        "location": null,
+        "website_url": "http://twitch.tv/FeFe",
+        "created_at": "2018-10-07T21:52:23Z",
+        "follower_count": 620949,
+        "following_count": 2027,
+        "tweet_count": 109611,
+        "media_count": 32649,
+        "like_count": 143714,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Content Creator"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2108381842906779648/BQ5VQUni_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1049054859520090113/1791512388",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2126821349297631522"
+        ],
+        "affiliation": {
+          "name": "Gamer Supps®",
+          "url": "https://twitter.com/GamerSupps",
+          "badge_url": "https://pbs.twimg.com/profile_images/1666119132478046208/_ARcTc5__bigger.jpg",
+          "type": "business_label",
+          "detail": null,
+          "account": null
+        }
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036866067889328270"
+        ],
+        "editable_until": "2026-03-25T19:01:28Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036866067889328270",
+        "conversation_id": "2036835368520069330",
+        "author_id": "1049054859520090113",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036858480422781273",
+      "position": 14,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/jayroo69/status/2036858480422781273",
+      "text": "@pepsi Coke and hookers",
+      "language": "en",
+      "created_at": "2026-03-25T17:31:19Z",
+      "reply_count": 68,
+      "retweet_count": 16,
+      "quote_count": 4,
+      "like_count": 1829,
+      "bookmark_count": 11,
+      "view_count": 111178,
+      "author": {
+        "id": "2311135032",
+        "handle": "jayroo69",
+        "name": "Jayroo",
+        "url": "https://x.com/jayroo69",
+        "description": "Particularly harsh\n-USA TODAY",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "FL",
+        "website_url": "https://buymeacoffee.com/jayroo69",
+        "created_at": "2014-01-26T03:52:27Z",
+        "follower_count": 50922,
+        "following_count": 18007,
+        "tweet_count": 133826,
+        "media_count": 39083,
+        "like_count": 516117,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2127996614820102144/WoTHpcl9_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2311135032/1752986284",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2119647827840102571"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036858480422781273"
+        ],
+        "editable_until": "2026-03-25T18:31:19Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036858480422781273",
+        "conversation_id": "2036835368520069330",
+        "author_id": "2311135032",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036979236234256730",
+      "position": 15,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/CaineCNAAI/status/2036979236234256730",
+      "text": "@pepsi Amazing adventure in Circus",
+      "language": "en",
+      "created_at": "2026-03-26T01:31:09Z",
+      "reply_count": 21,
+      "retweet_count": 127,
+      "quote_count": 0,
+      "like_count": 1526,
+      "bookmark_count": 38,
+      "view_count": 11520,
+      "author": {
+        "id": "2036583672740990976",
+        "handle": "CaineCNAAI",
+        "name": "Caine",
+        "url": "https://x.com/CaineCNAAI",
+        "description": "Thank you for all your support for Caine! Unfortunately, our Creative AI division has been Watershed",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2026-03-24T23:19:53Z",
+        "follower_count": 18656,
+        "following_count": 5,
+        "tweet_count": 954,
+        "media_count": 65,
+        "like_count": 2050,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2064859881534791681/aibuAYH2_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2037373777311346910"
+        ],
+        "affiliation": {
+          "name": "Automated",
+          "url": null,
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "type": "automated_label",
+          "detail": "Automated by @bvvvbvvvbv",
+          "account": {
+            "id": "2037186116256686080",
+            "handle": "bvvvbvvvbv"
+          }
+        }
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036979236234256730"
+        ],
+        "editable_until": "2026-03-26T02:31:09Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036979236234256730",
+        "conversation_id": "2036835368520069330",
+        "author_id": "2036583672740990976",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036863093960036774",
+      "position": 16,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ACTBrigitte/status/2036863093960036774",
+      "text": "@pepsi Coke and Pizza!",
+      "language": "en",
+      "created_at": "2026-03-25T17:49:39Z",
+      "reply_count": 70,
+      "retweet_count": 12,
+      "quote_count": 2,
+      "like_count": 1386,
+      "bookmark_count": 3,
+      "view_count": 80547,
+      "author": {
+        "id": "722528529716383744",
+        "handle": "ACTBrigitte",
+        "name": "Brigitte Gabriel",
+        "url": "https://x.com/ACTBrigitte",
+        "description": "Survivor of Terrorism. @ACTforAmerica Founder & Chairman. NYT Best-Selling Author. National Security Expert. RTs/Likes are NOT Endorsements. OFFICIAL ACCOUNT.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "USA",
+        "website_url": "http://brigittegabriel.com",
+        "created_at": "2016-04-19T20:53:20Z",
+        "follower_count": 1479749,
+        "following_count": 2474,
+        "tweet_count": 62270,
+        "media_count": 7963,
+        "like_count": 109202,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Media Personality"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1001845274476797954/TbklBZ1r_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/722528529716383744/1599265843",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129315332913271168"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036863093960036774"
+        ],
+        "editable_until": "2026-03-25T18:49:39Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036863093960036774",
+        "conversation_id": "2036835368520069330",
+        "author_id": "722528529716383744",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036857625019572473",
+      "position": 17,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/White_Amercan/status/2036857625019572473",
+      "text": "@pepsi blacks and stealing shıt",
+      "language": "en",
+      "created_at": "2026-03-25T17:27:55Z",
+      "reply_count": 16,
+      "retweet_count": 24,
+      "quote_count": 0,
+      "like_count": 1173,
+      "bookmark_count": 9,
+      "view_count": 13834,
+      "author": {
+        "id": "1573074338542133250",
+        "handle": "White_Amercan",
+        "name": "White American",
+        "url": "https://x.com/White_Amercan",
+        "description": "Unapologetic Christian Colonizer",
+        "description_language": null,
+        "description_urls": [],
+        "location": "South",
+        "website_url": null,
+        "created_at": "2022-09-22T22:18:53Z",
+        "follower_count": 214608,
+        "following_count": 2607,
+        "tweet_count": 36774,
+        "media_count": 24292,
+        "like_count": 29491,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2004573859421331456/9q_YjzlY_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1573074338542133250/1763333331",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2029916117305524534"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036857625019572473"
+        ],
+        "editable_until": "2026-03-25T18:27:55Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036857625019572473",
+        "conversation_id": "2036835368520069330",
+        "author_id": "1573074338542133250",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036952873448132820",
+      "position": 18,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ChrisStolee/status/2036952873448132820",
+      "text": "@pepsi Coke and Pizza https://t.co/dR7r4cHkKf",
+      "language": "en",
+      "created_at": "2026-03-25T23:46:24Z",
+      "reply_count": 23,
+      "retweet_count": 7,
+      "quote_count": 0,
+      "like_count": 1516,
+      "bookmark_count": 4,
+      "view_count": 52162,
+      "author": {
+        "id": "22112277",
+        "handle": "ChrisStolee",
+        "name": "Christopher Stolee",
+        "url": "https://x.com/ChrisStolee",
+        "description": "Christopher Stolee - Veteran, fan of #History #MilitaryHistory #KeyWest  #MNTwins  #2ndArmoredDivision #Travel Go Army  Korean American, follow if you like",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "#PlanetEarth",
+        "website_url": null,
+        "created_at": "2009-02-27T05:36:56Z",
+        "follower_count": 356,
+        "following_count": 1531,
+        "tweet_count": 8574,
+        "media_count": 2076,
+        "like_count": 8866,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1444505805693325312/E5Vb-aDj_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/22112277/1528350115",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2036952871220977665",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HES12BlWoAEkvP3.jpg",
+          "page_url": "https://x.com/ChrisStolee/status/2036952873448132820/photo/1",
+          "width": 447,
+          "height": 447,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036952873448132820"
+        ],
+        "editable_until": "2026-03-26T00:46:24Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036952873448132820",
+        "conversation_id": "2036835368520069330",
+        "author_id": "22112277",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036874822555189600",
+      "position": 19,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/EliAfriatISR/status/2036874822555189600",
+      "text": "@pepsi Benjamin Netanyahu + Donald Trump.",
+      "language": "in",
+      "created_at": "2026-03-25T18:36:15Z",
+      "reply_count": 55,
+      "retweet_count": 52,
+      "quote_count": 2,
+      "like_count": 939,
+      "bookmark_count": 6,
+      "view_count": 49528,
+      "author": {
+        "id": "1632538868359606277",
+        "handle": "EliAfriatISR",
+        "name": "Eli Afriat 🇮🇱",
+        "url": "https://x.com/EliAfriatISR",
+        "description": "Former IDF | October 7 Storyteller | Zionist | Standing with Israel 🇮🇱 | Real-time Middle East updates.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Israel",
+        "website_url": "https://buymeacoffee.com/eliafriat",
+        "created_at": "2023-03-06T00:29:46Z",
+        "follower_count": 249519,
+        "following_count": 12152,
+        "tweet_count": 51113,
+        "media_count": 21354,
+        "like_count": 94038,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1803132581388451840/oGBTDFki_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1632538868359606277/1714438623",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130449437860250035"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036874822555189600"
+        ],
+        "editable_until": "2026-03-25T19:36:15Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036874822555189600",
+        "conversation_id": "2036835368520069330",
+        "author_id": "1632538868359606277",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036859797866156175",
+      "position": 20,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/InsiderWorld_1/status/2036859797866156175",
+      "text": "@pepsi Boycotting + Pepsi",
+      "language": "en",
+      "created_at": "2026-03-25T17:36:33Z",
+      "reply_count": 11,
+      "retweet_count": 47,
+      "quote_count": 0,
+      "like_count": 956,
+      "bookmark_count": 4,
+      "view_count": 29973,
+      "author": {
+        "id": "3923534654",
+        "handle": "InsiderWorld_1",
+        "name": "The Palestinian",
+        "url": "https://x.com/InsiderWorld_1",
+        "description": "Palestinian living in Gaza where life meets death 🇵🇸",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Gaza",
+        "website_url": null,
+        "created_at": "2015-10-17T09:46:02Z",
+        "follower_count": 132780,
+        "following_count": 3514,
+        "tweet_count": 13447,
+        "media_count": 8055,
+        "like_count": 8030,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1660792118594478080/Z1nK4Iyl_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2058524419274723538"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036859797866156175"
+        ],
+        "editable_until": "2026-03-25T18:36:33Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036859797866156175",
+        "conversation_id": "2036835368520069330",
+        "author_id": "3923534654",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2037240370514309416",
+      "position": 21,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/D_Tarczynski/status/2037240370514309416",
+      "text": "@pepsi Pierogi + Strawberry Compote. https://t.co/yXY1NIlLg2",
+      "language": "ro",
+      "created_at": "2026-03-26T18:48:49Z",
+      "reply_count": 21,
+      "retweet_count": 24,
+      "quote_count": 0,
+      "like_count": 969,
+      "bookmark_count": 12,
+      "view_count": 16386,
+      "author": {
+        "id": "347228796",
+        "handle": "D_Tarczynski",
+        "name": "Dominik Tarczyński MEP",
+        "url": "https://x.com/D_Tarczynski",
+        "description": "Member of the European Parliament. BE LIKE POLAND!",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Polska",
+        "website_url": "https://www.instagram.com/dominiktarczynski?igsh=MjBmaTdvYjVlc21o&utm_source=qr",
+        "created_at": "2011-08-02T13:33:40Z",
+        "follower_count": 515682,
+        "following_count": 9100,
+        "tweet_count": 75070,
+        "media_count": 10523,
+        "like_count": 141044,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": "government",
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1929867166586638336/lZ-xoxsG_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/347228796/1738078810",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1577695745976795137"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2037240363895717888",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HEW7UTQXgAALXSW.jpg",
+          "page_url": "https://x.com/D_Tarczynski/status/2037240370514309416/photo/1",
+          "width": 1536,
+          "height": 1024,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        },
+        {
+          "id": "2037240364046966785",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HEW7UT0bYAEH1cI.jpg",
+          "page_url": "https://x.com/D_Tarczynski/status/2037240370514309416/photo/2",
+          "width": 500,
+          "height": 422,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2037240370514309416"
+        ],
+        "editable_until": "2026-03-26T19:48:49Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2037240370514309416",
+        "conversation_id": "2036835368520069330",
+        "author_id": "347228796",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036860912653451510",
+      "position": 22,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MunchenXtra/status/2036860912653451510",
+      "text": "@pepsi Florentino Perez and Szymon Marciniak",
+      "language": "pl",
+      "created_at": "2026-03-25T17:40:59Z",
+      "reply_count": 9,
+      "retweet_count": 55,
+      "quote_count": 0,
+      "like_count": 850,
+      "bookmark_count": 5,
+      "view_count": 7694,
+      "author": {
+        "id": "1827620168383475713",
+        "handle": "MunchenXtra",
+        "name": "Bayern XTRA Commentary",
+        "url": "https://x.com/MunchenXtra",
+        "description": "Bayern XTRA Commentary | Analysis ✍️\nBayern = Life ❤️🤍 Mia San Mia\n📣 END Qatar Mafia in UEFA 💵💰",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Georgia ",
+        "website_url": "https://www.tiktok.com/@bayernmunichxtra?_t=8qErcFQg2J3&_r=1",
+        "created_at": "2024-08-25T08:13:12Z",
+        "follower_count": 12266,
+        "following_count": 4616,
+        "tweet_count": 8447,
+        "media_count": 3007,
+        "like_count": 5511,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Journalist"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2115176076364169216/MRCQ26gm_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1827620168383475713/1793132985",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036860912653451510"
+        ],
+        "editable_until": "2026-03-25T18:40:59Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036860912653451510",
+        "conversation_id": "2036835368520069330",
+        "author_id": "1827620168383475713",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036842364619092417",
+      "position": 23,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/mopar_momma/status/2036842364619092417",
+      "text": "@pepsi Coca Cola &amp; popcorn. https://t.co/f6BJe5ucKV",
+      "language": "es",
+      "created_at": "2026-03-25T16:27:17Z",
+      "reply_count": 29,
+      "retweet_count": 29,
+      "quote_count": 1,
+      "like_count": 876,
+      "bookmark_count": 2,
+      "view_count": 92788,
+      "author": {
+        "id": "2887111828",
+        "handle": "mopar_momma",
+        "name": "Mopar MOVIE Momma",
+        "url": "https://x.com/mopar_momma",
+        "description": "Go see a movie! 🍿",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "North Carolina, USA",
+        "website_url": null,
+        "created_at": "2014-11-21T17:12:58Z",
+        "follower_count": 3994,
+        "following_count": 2619,
+        "tweet_count": 24429,
+        "media_count": 4614,
+        "like_count": 60487,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2129004937551982592/ap0OLHpB_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2887111828/1796006434",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129354127788687429"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2036842356948029440",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HERRVP1bUAAxn-M.jpg",
+          "page_url": "https://x.com/mopar_momma/status/2036842364619092417/photo/1",
+          "width": 1536,
+          "height": 2048,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036842364619092417"
+        ],
+        "editable_until": "2026-03-25T17:27:17Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036842364619092417",
+        "conversation_id": "2036835368520069330",
+        "author_id": "2887111828",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036865616607338758",
+      "position": 24,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/spalinskipatryk/status/2036865616607338758",
+      "text": "@pepsi sure https://t.co/8tlqKFG8ee",
+      "language": "en",
+      "created_at": "2026-03-25T17:59:40Z",
+      "reply_count": 13,
+      "retweet_count": 15,
+      "quote_count": 0,
+      "like_count": 802,
+      "bookmark_count": 15,
+      "view_count": 7625,
+      "author": {
+        "id": "952697529233297408",
+        "handle": "spalinskipatryk",
+        "name": "Patryk Spaliński",
+        "url": "https://x.com/spalinskipatryk",
+        "description": "Działacz społeczny. Mieszkanie prawem, a nie towarem. Zawsze po stronie wykluczonych. Założyciel i lider ruchu @AkcjaRestart.",
+        "description_language": "pl",
+        "description_urls": [],
+        "location": "Lubin, Polska",
+        "website_url": "http://patrykspalinski.pl",
+        "created_at": "2018-01-15T00:22:46Z",
+        "follower_count": 25646,
+        "following_count": 890,
+        "tweet_count": 46721,
+        "media_count": 9448,
+        "like_count": 69490,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2093673113867218945/V7FIkDkX_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/952697529233297408/1719513587",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1742844025227427953"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2036865609728708608",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HERmevMW0AA-mXt.jpg",
+          "page_url": "https://x.com/spalinskipatryk/status/2036865616607338758/photo/1",
+          "width": 2048,
+          "height": 1659,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036865616607338758"
+        ],
+        "editable_until": "2026-03-25T18:59:40Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036865616607338758",
+        "conversation_id": "2036835368520069330",
+        "author_id": "952697529233297408",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036951802533589302",
+      "position": 25,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/RichardHeartWin/status/2036951802533589302",
+      "text": "@pepsi Coke + pizza.",
+      "language": "en",
+      "created_at": "2026-03-25T23:42:09Z",
+      "reply_count": 79,
+      "retweet_count": 27,
+      "quote_count": 3,
+      "like_count": 567,
+      "bookmark_count": 4,
+      "view_count": 21973,
+      "author": {
+        "id": "817817720221794305",
+        "handle": "RichardHeartWin",
+        "name": "Richard Heart",
+        "url": "https://x.com/RichardHeartWin",
+        "description": "Richard only communicates in person. He doesn't use twitter, telegram, social media, email, msgs, youtube, newspapers, magazines, mail, tv, or radio. Humble❤️🙏",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://RichardHeart.com",
+        "created_at": "2017-01-07T19:38:33Z",
+        "follower_count": 345775,
+        "following_count": 0,
+        "tweet_count": 58298,
+        "media_count": 11339,
+        "like_count": 17589,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1632645828761337858/-LWWI_Pf_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/817817720221794305/1678087361",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1919988116972065056"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036951802533589302"
+        ],
+        "editable_until": "2026-03-26T00:42:09Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036951802533589302",
+        "conversation_id": "2036835368520069330",
+        "author_id": "817817720221794305",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036879077156487590",
+      "position": 26,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/trigottista/status/2036879077156487590",
+      "text": "@pepsi Cold Pepsi + Okpa di oku",
+      "language": "in",
+      "created_at": "2026-03-25T18:53:10Z",
+      "reply_count": 23,
+      "retweet_count": 45,
+      "quote_count": 2,
+      "like_count": 529,
+      "bookmark_count": 3,
+      "view_count": 23838,
+      "author": {
+        "id": "1219507208033009664",
+        "handle": "trigottista",
+        "name": "Harry Da Diegot",
+        "url": "https://x.com/trigottista",
+        "description": null,
+        "description_language": null,
+        "description_urls": [],
+        "location": "Milano, Lombardia",
+        "website_url": null,
+        "created_at": "2020-01-21T06:29:41Z",
+        "follower_count": 82341,
+        "following_count": 1872,
+        "tweet_count": 159809,
+        "media_count": 17059,
+        "like_count": 139483,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1928022014809305088/WL3viz85_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1219507208033009664/1748188369",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2122219111594021284"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036879077156487590"
+        ],
+        "editable_until": "2026-03-25T19:53:10Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036879077156487590",
+        "conversation_id": "2036835368520069330",
+        "author_id": "1219507208033009664",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036860597128605986",
+      "position": 27,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/sportdrink/status/2036860597128605986",
+      "text": "@pepsi Sport Drink and chasing women in the park at night",
+      "language": "en",
+      "created_at": "2026-03-25T17:39:44Z",
+      "reply_count": 11,
+      "retweet_count": 13,
+      "quote_count": 0,
+      "like_count": 492,
+      "bookmark_count": 2,
+      "view_count": 6525,
+      "author": {
+        "id": "1734035770762051584",
+        "handle": "sportdrink",
+        "name": "Sport Drink",
+        "url": "https://x.com/sportdrink",
+        "description": "SPORT DRINK is an athletic electrolyte drink powder, handmade in the United States. Made with real sugar, real fruit, clean salt and toxin-free ingredients.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Fluoride-Free",
+        "website_url": "http://SPORT-DRINK.COM",
+        "created_at": "2023-12-11T02:22:16Z",
+        "follower_count": 27348,
+        "following_count": 153,
+        "tweet_count": 15093,
+        "media_count": 2580,
+        "like_count": 57593,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": "business",
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Food & Beverage Company"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1873381063105384448/oZGnBZrg_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1734035770762051584/1755782869",
+        "avatar_shape": "square",
+        "pinned_tweet_ids": [
+          "2057561760253579574"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036860597128605986"
+        ],
+        "editable_until": "2026-03-25T18:39:44Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036860597128605986",
+        "conversation_id": "2036835368520069330",
+        "author_id": "1734035770762051584",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036904608509886481",
+      "position": 28,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/drinkgaragebeer/status/2036904608509886481",
+      "text": "@pepsi Garage Beer and off brand chips",
+      "language": "en",
+      "created_at": "2026-03-25T20:34:37Z",
+      "reply_count": 14,
+      "retweet_count": 6,
+      "quote_count": 0,
+      "like_count": 394,
+      "bookmark_count": 0,
+      "view_count": 9460,
+      "author": {
+        "id": "1336372458778144777",
+        "handle": "drinkgaragebeer",
+        "name": "Garage Beer",
+        "url": "https://x.com/drinkgaragebeer",
+        "description": "Beer Flavored Beer®️",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "United States",
+        "website_url": "https://drinkgaragebeer.com",
+        "created_at": "2020-12-08T18:10:04Z",
+        "follower_count": 49578,
+        "following_count": 1148,
+        "tweet_count": 15959,
+        "media_count": 2312,
+        "like_count": 68332,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2117011758552379392/e8ehrfnZ_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1336372458778144777/1771707922",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036904608509886481"
+        ],
+        "editable_until": "2026-03-25T21:34:37Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036904608509886481",
+        "conversation_id": "2036835368520069330",
+        "author_id": "1336372458778144777",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036864238124253632",
+      "position": 29,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/BackAftaThis/status/2036864238124253632",
+      "text": "@pepsi https://t.co/fMrcsB598o",
+      "language": "qme",
+      "created_at": "2026-03-25T17:54:12Z",
+      "reply_count": 18,
+      "retweet_count": 6,
+      "quote_count": 0,
+      "like_count": 357,
+      "bookmark_count": 2,
+      "view_count": 34084,
+      "author": {
+        "id": "881321968301223937",
+        "handle": "BackAftaThis",
+        "name": "Funhouse",
+        "url": "https://x.com/BackAftaThis",
+        "description": "Sports media and highlights. Mike and the Mad Dog enthusiast. Sopranos, movie and TV clips, sports gambling and other nonsense.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Satriale's Pork Store ",
+        "website_url": null,
+        "created_at": "2017-07-02T01:21:46Z",
+        "follower_count": 132886,
+        "following_count": 599,
+        "tweet_count": 43390,
+        "media_count": 7645,
+        "like_count": 84058,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2019528724685721600/1Y0dRr1w_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/881321968301223937/1751664093",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1261869312014528513"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2036864234571644929",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HERlOsVXQAE5tp5.jpg",
+          "page_url": "https://x.com/BackAftaThis/status/2036864238124253632/photo/1",
+          "width": 450,
+          "height": 313,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036864238124253632"
+        ],
+        "editable_until": "2026-03-25T18:54:12Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036864238124253632",
+        "conversation_id": "2036835368520069330",
+        "author_id": "881321968301223937",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036865179137315232",
+      "position": 30,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/SartorialThug/status/2036865179137315232",
+      "text": "@pepsi Soap and knockers",
+      "language": "en",
+      "created_at": "2026-03-25T17:57:56Z",
+      "reply_count": 23,
+      "retweet_count": 5,
+      "quote_count": 0,
+      "like_count": 331,
+      "bookmark_count": 0,
+      "view_count": 4308,
+      "author": {
+        "id": "4579432162",
+        "handle": "SartorialThug",
+        "name": "Sartorial Thug 🍸",
+        "url": "https://x.com/SartorialThug",
+        "description": "Bounder. Cad. Scoundrel.. Badinage. Persiflage. Coddiwompling. Toe-to-toe fisticuffs on the cobbles, no weapons. \nHairy. Poet.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2015-12-23T14:39:14Z",
+        "follower_count": 42616,
+        "following_count": 6515,
+        "tweet_count": 129934,
+        "media_count": 5879,
+        "like_count": 230687,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2005933342311534592/Mj-GUr6u_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/4579432162/1694988011",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036865179137315232"
+        ],
+        "editable_until": "2026-03-25T18:57:56Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036865179137315232",
+        "conversation_id": "2036835368520069330",
+        "author_id": "4579432162",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036874179619020905",
+      "position": 31,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/TheRabbitHole/status/2036874179619020905",
+      "text": "@pepsi 𝕏 and Free Speech",
+      "language": "en",
+      "created_at": "2026-03-25T18:33:42Z",
+      "reply_count": 9,
+      "retweet_count": 9,
+      "quote_count": 0,
+      "like_count": 310,
+      "bookmark_count": 1,
+      "view_count": 6367,
+      "author": {
+        "id": "1485689970593468416",
+        "handle": "TheRabbitHole",
+        "name": "The Rabbit Hole",
+        "url": "https://x.com/TheRabbitHole",
+        "description": "Navigating the discourse",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Mars, PA",
+        "website_url": "https://therabbithole84.substack.com/",
+        "created_at": "2022-01-24T19:05:23Z",
+        "follower_count": 1102233,
+        "following_count": 1939,
+        "tweet_count": 68640,
+        "media_count": 13654,
+        "like_count": 94001,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Community"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1522017422550528001/6AceRKJQ_normal.png",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1485689970593468416/1651711479",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036874179619020905"
+        ],
+        "editable_until": "2026-03-25T19:33:42Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036874179619020905",
+        "conversation_id": "2036835368520069330",
+        "author_id": "1485689970593468416",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036847482085212605",
+      "position": 32,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Dr_Dankinstein/status/2036847482085212605",
+      "text": "@pepsi Coke and hookers",
+      "language": "en",
+      "created_at": "2026-03-25T16:47:37Z",
+      "reply_count": 14,
+      "retweet_count": 8,
+      "quote_count": 1,
+      "like_count": 477,
+      "bookmark_count": 1,
+      "view_count": 46240,
+      "author": {
+        "id": "1456654947886551041",
+        "handle": "Dr_Dankinstein",
+        "name": "Dr. Dankinstein",
+        "url": "https://x.com/Dr_Dankinstein",
+        "description": "•Chief Warrant Officer & OIF VET •Army Service Ribbon •Shitpost Enjoyer •1A 2A 4A 5A Advocate •Anti-Troon •DARVO Noticer •Extreme Heterosexual •Redwings Fan",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Presque Isle County, Michigan",
+        "website_url": null,
+        "created_at": "2021-11-05T16:10:04Z",
+        "follower_count": 8164,
+        "following_count": 7647,
+        "tweet_count": 18521,
+        "media_count": 5552,
+        "like_count": 167024,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2118092144854409216/zsRSZgJR_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1456654947886551041/1784048435",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2128137758573293926"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036847482085212605"
+        ],
+        "editable_until": "2026-03-25T17:47:37Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036847482085212605",
+        "conversation_id": "2036835368520069330",
+        "author_id": "1456654947886551041",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036852746058375458",
+      "position": 33,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ValentinaForUSA/status/2036852746058375458",
+      "text": "@pepsi Pepsi  + Taco Bell",
+      "language": "in",
+      "created_at": "2026-03-25T17:08:32Z",
+      "reply_count": 55,
+      "retweet_count": 8,
+      "quote_count": 2,
+      "like_count": 263,
+      "bookmark_count": 3,
+      "view_count": 61054,
+      "author": {
+        "id": "1686551250538528769",
+        "handle": "ValentinaForUSA",
+        "name": "Valentina Gomez",
+        "url": "https://x.com/ValentinaForUSA",
+        "description": "I follow Jesus Christ, save children, & catch pdfs | Former D1 Swimmer, MBA, Financier| 📧 Partnerships & Inquiries valentinagomezus@protonmail.com",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "D.C, VNZ, & COL",
+        "website_url": "https://www.instagram.com/realvalentinagomez?jplx=MWE5eGJidG9mdHZsNw%3D%3D&utm_source=qr",
+        "created_at": "2023-08-02T01:35:41Z",
+        "follower_count": 689329,
+        "following_count": 669,
+        "tweet_count": 44285,
+        "media_count": 3409,
+        "like_count": 37023,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2112790628845187072/GpSnNxbg_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1686551250538528769/1770480663",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2069474535682761034"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036852746058375458"
+        ],
+        "editable_until": "2026-03-25T18:08:32Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036852746058375458",
+        "conversation_id": "2036835368520069330",
+        "author_id": "1686551250538528769",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2036870681120374986",
+      "position": 34,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/archer_rs/status/2036870681120374986",
+      "text": "@pepsi Châteauneuf-du-Pape + lightly grilled lamb",
+      "language": "fr",
+      "created_at": "2026-03-25T18:19:48Z",
+      "reply_count": 14,
+      "retweet_count": 5,
+      "quote_count": 1,
+      "like_count": 287,
+      "bookmark_count": 0,
+      "view_count": 4012,
+      "author": {
+        "id": "1254707039500144640",
+        "handle": "archer_rs",
+        "name": "RS Archer",
+        "url": "https://x.com/archer_rs",
+        "description": "Scottish / French\n\n\"Errare humanum est, perseverare autem diabolicum\"",
+        "description_language": null,
+        "description_urls": [],
+        "location": " Castelnaud-la-Chapelle France",
+        "website_url": null,
+        "created_at": "2020-04-27T09:41:09Z",
+        "follower_count": 121063,
+        "following_count": 11719,
+        "tweet_count": 46709,
+        "media_count": 6309,
+        "like_count": 10198,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1943643061667393536/lk6Pxzn5_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1254707039500144640/1752234968",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1277505330885386240"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2036835368520069330",
+        "user_id": "18139619",
+        "handle": "pepsi"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "18139619",
+          "handle": "pepsi",
+          "name": "Pepsi"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2036870681120374986"
+        ],
+        "editable_until": "2026-03-25T19:19:48Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2036870681120374986",
+        "conversation_id": "2036835368520069330",
+        "author_id": "1254707039500144640",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2036835368520069330",
+      "observed_at": "2026-12-09T08:40:01Z"
+    }
+  ]
+}

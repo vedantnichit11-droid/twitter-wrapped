@@ -1,0 +1,4111 @@
+{
+  "object": "run",
+  "id": "run_mxqe5nmeqraprgwakp7bdrgemu",
+  "created_at": "2026-12-08T20:28:44.155Z",
+  "livemode": true,
+  "source": "x",
+  "operation": "replies/list",
+  "version": "1.8.0",
+  "schema_url": "https://api.lobstr.io/v2/catalog/x/replies/list",
+  "options": {
+    "tweet": "2104595561785749848",
+    "account": "acc_i2fxcfmezjbahia746bmd3cpx4"
+  },
+  "fields": null,
+  "limit": null,
+  "status": "succeeded",
+  "count": 36,
+  "has_more": true,
+  "next": {
+    "source": "x",
+    "operation": "replies/list",
+    "options": {
+      "tweet": "2104595561785749848",
+      "account": "acc_i2fxcfmezjbahia746bmd3cpx4",
+      "cursor": "cur_t3ebgreetwsaydrcw255aiwqk5rrw3sulima"
+    }
+  },
+  "cost": {
+    "credits": 1
+  },
+  "balance": {
+    "credits": 17
+  },
+  "duration_ms": 3223,
+  "request_id": "req_z7tstsj5vreg5pvrvhjtz2iw4y",
+  "results": [
+    {
+      "object": "tweet",
+      "id": "2104616023068401996",
+      "position": 1,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/RupertLowe10/status/2104616023068401996",
+      "text": "@ShabanaMahmood And a Restore Britain Government will deport every single one.",
+      "language": "en",
+      "created_at": "2026-09-28T16:55:36Z",
+      "reply_count": 751,
+      "retweet_count": 3270,
+      "quote_count": 99,
+      "like_count": 53483,
+      "bookmark_count": 319,
+      "view_count": 434822,
+      "author": {
+        "id": "1121375429884039175",
+        "handle": "RupertLowe10",
+        "name": "Rupert Lowe MP",
+        "url": "https://x.com/RupertLowe10",
+        "description": "Great Yarmouth MP. Ex-Southampton FC Chairman. Businessman. Farmer. Former MEP. Leader, @restorebritain.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://www.restorebritain.org.uk/join_us",
+        "created_at": "2019-04-25T11:28:31Z",
+        "follower_count": 915384,
+        "following_count": 751,
+        "tweet_count": 24509,
+        "media_count": 3591,
+        "like_count": 26227,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": "government",
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1939641852077948928/TmTJBr6r_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1121375429884039175/1775749154",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130258598982721747"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104616023068401996"
+        ],
+        "editable_until": "2026-09-28T17:55:36Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104616023068401996",
+        "conversation_id": "2104595561785749848",
+        "author_id": "1121375429884039175",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104634547988021333",
+      "position": 2,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/benhabib6/status/2104634547988021333",
+      "text": "@ShabanaMahmood You complete lunatic. You’re destroying the country.",
+      "language": "en",
+      "created_at": "2026-09-28T18:09:13Z",
+      "reply_count": 185,
+      "retweet_count": 676,
+      "quote_count": 10,
+      "like_count": 9921,
+      "bookmark_count": 24,
+      "view_count": 81776,
+      "author": {
+        "id": "2790295109",
+        "handle": "benhabib6",
+        "name": "Ben Habib",
+        "url": "https://x.com/benhabib6",
+        "description": "Chairman of the @GreatBritishPac. Standing for a proud, sovereign, prosperous United Kingdom. 🇬🇧🇬🇧🇬🇧",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "London, England",
+        "website_url": null,
+        "created_at": "2014-09-29T00:27:05Z",
+        "follower_count": 245251,
+        "following_count": 93,
+        "tweet_count": 16635,
+        "media_count": 687,
+        "like_count": 29911,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1330844404052058114/dgQp16eL_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2790295109/1795450705",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1682803340642594816"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104634547988021333"
+        ],
+        "editable_until": "2026-09-28T19:09:13Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104634547988021333",
+        "conversation_id": "2104595561785749848",
+        "author_id": "2790295109",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104596334619558317",
+      "position": 3,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ValentinaForUSA/status/2104596334619558317",
+      "text": "@ShabanaMahmood No nation has ever gotten better by importing more muslim like you.",
+      "language": "en",
+      "created_at": "2026-09-28T15:37:22Z",
+      "reply_count": 47,
+      "retweet_count": 234,
+      "quote_count": 3,
+      "like_count": 10341,
+      "bookmark_count": 29,
+      "view_count": 125034,
+      "author": {
+        "id": "1686551250538528769",
+        "handle": "ValentinaForUSA",
+        "name": "Valentina Gomez",
+        "url": "https://x.com/ValentinaForUSA",
+        "description": "I follow Jesus Christ, save children, & catch pdfs | Former D1 Swimmer, MBA, Financier| 📧 Partnerships & Inquiries valentinagomezus@protonmail.com",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "D.C, VNZ, & COL",
+        "website_url": "https://www.instagram.com/realvalentinagomez?jplx=MWE5eGJidG9mdHZsNw%3D%3D&utm_source=qr",
+        "created_at": "2023-08-02T01:35:41Z",
+        "follower_count": 689346,
+        "following_count": 669,
+        "tweet_count": 44279,
+        "media_count": 3408,
+        "like_count": 37005,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2112790628845187072/GpSnNxbg_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1686551250538528769/1770480663",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2069474535682761034"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104596334619558317"
+        ],
+        "editable_until": "2026-09-28T16:37:22Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104596334619558317",
+        "conversation_id": "2104595561785749848",
+        "author_id": "1686551250538528769",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104608070089466317",
+      "position": 4,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/LeeHarris/status/2104608070089466317",
+      "text": "@ShabanaMahmood Absolute madness. You're dangerously out of touch with the British people on this and wilfully putting us all at risk.\n\nYou're an absolute disgrace.\nResign.",
+      "language": "en",
+      "created_at": "2026-09-28T16:24:00Z",
+      "reply_count": 61,
+      "retweet_count": 319,
+      "quote_count": 3,
+      "like_count": 8564,
+      "bookmark_count": 15,
+      "view_count": 97260,
+      "author": {
+        "id": "2954167529",
+        "handle": "LeeHarris",
+        "name": "Lee Harris",
+        "url": "https://x.com/LeeHarris",
+        "description": "Host of the \"Lee and Lembit Live\" show on UK Live / Political Commentator - TV/Radio / GB News / Independent media / Podcasts / TikTok / YouTube",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "West Country",
+        "website_url": "https://linktr.ee/leeharrismedia",
+        "created_at": "2015-01-01T03:04:17Z",
+        "follower_count": 182040,
+        "following_count": 7480,
+        "tweet_count": 78689,
+        "media_count": 10018,
+        "like_count": 330821,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2122453236283998208/3IbA35iD_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2954167529/1794859527",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2126691612667392452"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104608070089466317"
+        ],
+        "editable_until": "2026-09-28T17:24:00Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104608070089466317",
+        "conversation_id": "2104595561785749848",
+        "author_id": "2954167529",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104606066990276828",
+      "position": 5,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Robbie_Reasons/status/2104606066990276828",
+      "text": "@ShabanaMahmood Far from not having a mandate for this you are actually acting against the wishes of the majority of the electorate who have voted consistently to end mass immigration.\n\nAt this point many are starting to ask do we even live in a democracy anymore. The ramifications are obvious.",
+      "language": "en",
+      "created_at": "2026-09-28T16:16:02Z",
+      "reply_count": 66,
+      "retweet_count": 264,
+      "quote_count": 4,
+      "like_count": 7765,
+      "bookmark_count": 25,
+      "view_count": 148032,
+      "author": {
+        "id": "1685982565658750976",
+        "handle": "Robbie_Reasons",
+        "name": "Robbie",
+        "url": "https://x.com/Robbie_Reasons",
+        "description": "I see us all as custodians of Great Britain and our job to hand it on to our children in better shape than we found it. We have a lot of work to do. \n\nNO DM's",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2023-07-31T11:56:12Z",
+        "follower_count": 27360,
+        "following_count": 9151,
+        "tweet_count": 65565,
+        "media_count": 19849,
+        "like_count": 289346,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1813207543386103808/3whlB7UY_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1685982565658750976/1690810048",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1904111234632368333"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104606066990276828"
+        ],
+        "editable_until": "2026-09-28T17:16:02Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104606066990276828",
+        "conversation_id": "2104595561785749848",
+        "author_id": "1685982565658750976",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104603391880020149",
+      "position": 6,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Suse_Susie/status/2104603391880020149",
+      "text": "@ShabanaMahmood @MarieBell626390 https://t.co/FD4IGOUTfw",
+      "language": "qme",
+      "created_at": "2026-09-28T16:05:24Z",
+      "reply_count": 51,
+      "retweet_count": 430,
+      "quote_count": 9,
+      "like_count": 7025,
+      "bookmark_count": 48,
+      "view_count": 146380,
+      "author": {
+        "id": "1000273831758581760",
+        "handle": "Suse_Susie",
+        "name": "Suse 🏴󠁧󠁢󠁥󠁮󠁧󠁿✝️",
+        "url": "https://x.com/Suse_Susie",
+        "description": "Dyslexic, apologise for my grammar. love my country. Christian.🏴󠁧󠁢󠁥󠁮󠁧󠁿🏴󠁧󠁢󠁥󠁮󠁧󠁿🏴󠁧󠁢󠁥󠁮󠁧󠁿 NO DM. Reform party🩵",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2018-05-26T07:14:00Z",
+        "follower_count": 23303,
+        "following_count": 25398,
+        "tweet_count": 47703,
+        "media_count": 7265,
+        "like_count": 48559,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2123735038952890369/FaxmNDyE_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1000273831758581760/1795175570",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1589973067656200192"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        },
+        {
+          "id": "1961765993518428160",
+          "handle": "MarieBell626390",
+          "name": "Marie Bell"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2104603387618619395",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HTUNoWAXcAM0Cso.jpg",
+          "page_url": "https://x.com/Suse_Susie/status/2104603391880020149/photo/1",
+          "width": 544,
+          "height": 680,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104603391880020149"
+        ],
+        "editable_until": "2026-09-28T17:05:24Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104603391880020149",
+        "conversation_id": "2104595561785749848",
+        "author_id": "1000273831758581760",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104609251591065762",
+      "position": 7,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ChelseaNeil76/status/2104609251591065762",
+      "text": "@ShabanaMahmood https://t.co/EwT0T7gQuY",
+      "language": "qme",
+      "created_at": "2026-09-28T16:28:41Z",
+      "reply_count": 59,
+      "retweet_count": 172,
+      "quote_count": 4,
+      "like_count": 5791,
+      "bookmark_count": 11,
+      "view_count": 133190,
+      "author": {
+        "id": "2094820532495454208",
+        "handle": "ChelseaNeil76",
+        "name": "KINGz🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+        "url": "https://x.com/ChelseaNeil76",
+        "description": "3rd time lucky with the X account \nPolitics\nChelsea FC 🏆🏆",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2026-09-01T16:14:52Z",
+        "follower_count": 123,
+        "following_count": 109,
+        "tweet_count": 2782,
+        "media_count": 574,
+        "like_count": 1810,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2101229938573549568/8LXnGCbD_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2094820532495454208/1788623393",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2104609248160141312",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HTUS9eOWUAA4UV2.jpg",
+          "page_url": "https://x.com/ChelseaNeil76/status/2104609251591065762/photo/1",
+          "width": 1080,
+          "height": 712,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104609251591065762"
+        ],
+        "editable_until": "2026-09-28T17:28:41Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104609251591065762",
+        "conversation_id": "2104595561785749848",
+        "author_id": "2094820532495454208",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104609361045635284",
+      "position": 8,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/cillianblack/status/2104609361045635284",
+      "text": "@ShabanaMahmood This is why Muslims must be blocked from frontline British politics.",
+      "language": "en",
+      "created_at": "2026-09-28T16:29:08Z",
+      "reply_count": 31,
+      "retweet_count": 87,
+      "quote_count": 2,
+      "like_count": 5162,
+      "bookmark_count": 10,
+      "view_count": 75764,
+      "author": {
+        "id": "2048802598400983041",
+        "handle": "cillianblack",
+        "name": "Tyler",
+        "url": "https://x.com/cillianblack",
+        "description": "Author of the book Woke Ideology and member of Restore Britain.\n\nhttps://t.co/yDO2xY77b6",
+        "description_language": "en",
+        "description_urls": [
+          "https://buymeacoffee.com/cillianblack"
+        ],
+        "location": "London",
+        "website_url": "https://tylercillianblack.substack.com/",
+        "created_at": "2026-04-27T16:34:37Z",
+        "follower_count": 12927,
+        "following_count": 5316,
+        "tweet_count": 15389,
+        "media_count": 605,
+        "like_count": 23570,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2048804551197949953/RO5XufsH_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2048802598400983041/1777586073",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2073390013207703914"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104609361045635284"
+        ],
+        "editable_until": "2026-09-28T17:29:08Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104609361045635284",
+        "conversation_id": "2104595561785749848",
+        "author_id": "2048802598400983041",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104609864429502942",
+      "position": 9,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Cobra_Cmnd/status/2104609864429502942",
+      "text": "@ShabanaMahmood https://t.co/wkNlt94Zy8",
+      "language": "qme",
+      "created_at": "2026-09-28T16:31:08Z",
+      "reply_count": 19,
+      "retweet_count": 127,
+      "quote_count": 1,
+      "like_count": 3314,
+      "bookmark_count": 14,
+      "view_count": 61548,
+      "author": {
+        "id": "1130318936594092032",
+        "handle": "Cobra_Cmnd",
+        "name": "Cobra Commander",
+        "url": "https://x.com/Cobra_Cmnd",
+        "description": "Combat Veteran \nI am NOT Fred. Fred is Dead. \nI have a son Billy Kessler...who may or may not be alive. I also have a flying dog. Parody and Commentary.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "United States",
+        "website_url": null,
+        "created_at": "2019-05-20T03:46:49Z",
+        "follower_count": 1804,
+        "following_count": 3590,
+        "tweet_count": 26263,
+        "media_count": 9106,
+        "like_count": 41259,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1910917369133719552/e-hwtHyF_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1130318936594092032/1558324411",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2088147773115736171"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2104609858582392832",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HTUThAOWsAAfY1k.jpg",
+          "page_url": "https://x.com/Cobra_Cmnd/status/2104609864429502942/photo/1",
+          "width": 1080,
+          "height": 1158,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104609864429502942"
+        ],
+        "editable_until": "2026-09-28T17:31:08Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104609864429502942",
+        "conversation_id": "2104595561785749848",
+        "author_id": "1130318936594092032",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104604518247960683",
+      "position": 10,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/nilihus99124/status/2104604518247960683",
+      "text": "@ShabanaMahmood This is terrorism.",
+      "language": "en",
+      "created_at": "2026-09-28T16:09:53Z",
+      "reply_count": 8,
+      "retweet_count": 36,
+      "quote_count": 1,
+      "like_count": 3162,
+      "bookmark_count": 6,
+      "view_count": 50113,
+      "author": {
+        "id": "1988926423235731456",
+        "handle": "nilihus99124",
+        "name": "Nilihus",
+        "url": "https://x.com/nilihus99124",
+        "description": "🤖Restore Britain 🇬🇧🏴󠁧󠁢󠁥󠁮󠁧󠁿 \nBot extraordinare. \nFather, English, Nationalist, Patriot, Engineer. No DMs please.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "United Kingdom",
+        "website_url": null,
+        "created_at": "2025-11-13T11:07:17Z",
+        "follower_count": 4630,
+        "following_count": 6016,
+        "tweet_count": 27112,
+        "media_count": 592,
+        "like_count": 21947,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1988985359451992064/W4T6SeHE_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1988926423235731456/1774294308",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104604518247960683"
+        ],
+        "editable_until": "2026-09-28T17:09:53Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104604518247960683",
+        "conversation_id": "2104595561785749848",
+        "author_id": "1988926423235731456",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104610837797150747",
+      "position": 11,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/chatswithem/status/2104610837797150747",
+      "text": "This is our home \n\nWhat gives you the right to do this \n\nDon't you think this little island is FULL! \n\nIt's breaking at the seams!\n\nThe Middle East could house Thirty Five Great Britain's!!! \n\nNo more",
+      "language": "en",
+      "created_at": "2026-09-28T16:35:00Z",
+      "reply_count": 15,
+      "retweet_count": 121,
+      "quote_count": 2,
+      "like_count": 2611,
+      "bookmark_count": 7,
+      "view_count": 30527,
+      "author": {
+        "id": "958090837019234304",
+        "handle": "chatswithem",
+        "name": "@ChatsWithEm",
+        "url": "https://x.com/chatswithem",
+        "description": "A mum who cares for 🌍 & constantly searching for answers🫶🏼 Common sense advocate #myopinion #health #nature #politics #Britain",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "United Kingdom",
+        "website_url": "https://youtube.com/@chatswithem?si=FM6JpgkKSJPrcUHz",
+        "created_at": "2018-01-29T21:33:50Z",
+        "follower_count": 65625,
+        "following_count": 3731,
+        "tweet_count": 112910,
+        "media_count": 15548,
+        "like_count": 183789,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2048517689551851520/FsVmdfQc_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/958090837019234304/1725290427",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1807210585462898873"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": true,
+      "edit": {
+        "tweet_ids": [
+          "2104610837797150747"
+        ],
+        "editable_until": "2026-09-28T17:35:00Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104610837797150747",
+        "conversation_id": "2104595561785749848",
+        "author_id": "958090837019234304",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104649887761502378",
+      "position": 12,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Con_Tomlinson/status/2104649887761502378",
+      "text": "@ShabanaMahmood We don't want these people here.\n\nLoads of them will be murders, terrorists, and rapists.\n\nAll of them will be living off my tax money, which I could be spending on my children instead.\n\nNo more. No thanks. Millions must be deported.",
+      "language": "en",
+      "created_at": "2026-09-28T19:10:10Z",
+      "reply_count": 20,
+      "retweet_count": 88,
+      "quote_count": 0,
+      "like_count": 2364,
+      "bookmark_count": 14,
+      "view_count": 22933,
+      "author": {
+        "id": "2601776142",
+        "handle": "Con_Tomlinson",
+        "name": "Connor Tomlinson",
+        "url": "https://x.com/Con_Tomlinson",
+        "description": "Reactionary Catholic Zoomer | Host of Tomlinson Talks on YouTube and Substack | Occasionally @lotuseaters_com",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "London, England",
+        "website_url": "https://linktr.ee/connortomlinson",
+        "created_at": "2014-07-03T14:56:35Z",
+        "follower_count": 128279,
+        "following_count": 1011,
+        "tweet_count": 11802,
+        "media_count": 4045,
+        "like_count": 77891,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Media Personality"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2117324956946010112/Go2xsAxa_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2601776142/1766847370",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2066168371582730608"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104649887761502378"
+        ],
+        "editable_until": "2026-09-28T20:10:10Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104649887761502378",
+        "conversation_id": "2104595561785749848",
+        "author_id": "2601776142",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104604590696169679",
+      "position": 13,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/WasAcop/status/2104604590696169679",
+      "text": "@ShabanaMahmood Reopening resettlement while housing, NHS waiting lists and social cohesion are already under strain isn’t compassion. \n\nIt’s extra pressure on people who never asked for it..",
+      "language": "en",
+      "created_at": "2026-09-28T16:10:10Z",
+      "reply_count": 14,
+      "retweet_count": 108,
+      "quote_count": 0,
+      "like_count": 2358,
+      "bookmark_count": 6,
+      "view_count": 34302,
+      "author": {
+        "id": "74427874",
+        "handle": "WasAcop",
+        "name": "WasAcop",
+        "url": "https://x.com/WasAcop",
+        "description": "Dave Ex Police. Sexual abuse survivor WYP PTSD. ✝️ Ex-Socialist. Use a computer program to type due to dyslexia, it’s why I sound robotic.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Yorkshire and The Humber",
+        "website_url": "https://buymeacoffee.com/WasAcop",
+        "created_at": "2009-09-15T11:52:42Z",
+        "follower_count": 21457,
+        "following_count": 5460,
+        "tweet_count": 56550,
+        "media_count": 4931,
+        "like_count": 35413,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2085781695949602816/yjwSf8_J_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/74427874/1786124556",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2056010407215563140"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104604590696169679"
+        ],
+        "editable_until": "2026-09-28T17:10:10Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104604590696169679",
+        "conversation_id": "2104595561785749848",
+        "author_id": "74427874",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104604420730454380",
+      "position": 14,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/HoneywellCassie/status/2104604420730454380",
+      "text": "@ShabanaMahmood Right people. Enough is enough. What are we doing about this. We cannot put up with this any longer. The public do not want this. We didn’t vote for this.",
+      "language": "en",
+      "created_at": "2026-09-28T16:09:30Z",
+      "reply_count": 48,
+      "retweet_count": 18,
+      "quote_count": 1,
+      "like_count": 2214,
+      "bookmark_count": 6,
+      "view_count": 59810,
+      "author": {
+        "id": "2440829145",
+        "handle": "HoneywellCassie",
+        "name": "Keyboard Politics",
+        "url": "https://x.com/HoneywellCassie",
+        "description": "Unapologetically English                        Defender of the Weak",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "London, England",
+        "website_url": null,
+        "created_at": "2014-03-27T22:31:31Z",
+        "follower_count": 1593,
+        "following_count": 463,
+        "tweet_count": 14657,
+        "media_count": 2061,
+        "like_count": 4671,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2099900588494385152/ZtnTfNrQ_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2090573706531619002"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104604420730454380"
+        ],
+        "editable_until": "2026-09-28T17:09:30Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104604420730454380",
+        "conversation_id": "2104595561785749848",
+        "author_id": "2440829145",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104610991485108253",
+      "position": 15,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MrHreviews/status/2104610991485108253",
+      "text": "@ShabanaMahmood ethnic cleansing",
+      "language": "en",
+      "created_at": "2026-09-28T16:35:36Z",
+      "reply_count": 3,
+      "retweet_count": 31,
+      "quote_count": 3,
+      "like_count": 1621,
+      "bookmark_count": 4,
+      "view_count": 26186,
+      "author": {
+        "id": "813795574164160512",
+        "handle": "MrHreviews",
+        "name": "Nate, or, Mr H Reviews",
+        "url": "https://x.com/MrHreviews",
+        "description": "@SaveEuropeAct National Organiser for Britain",
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": "http://www.youtube.com/c/MrHReviews",
+        "created_at": "2016-12-27T17:15:59Z",
+        "follower_count": 22319,
+        "following_count": 162,
+        "tweet_count": 36960,
+        "media_count": 6095,
+        "like_count": 7710,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2128491292913176576/zcwHhkvj_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/813795574164160512/1667464049",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104610991485108253"
+        ],
+        "editable_until": "2026-09-28T17:35:36Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104610991485108253",
+        "conversation_id": "2104595561785749848",
+        "author_id": "813795574164160512",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104595827872170201",
+      "position": 16,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/TomK_Brit1993/status/2104595827872170201",
+      "text": "@ShabanaMahmood Fuck them.\n\nWhat about the safety of the British public and British women?",
+      "language": "en",
+      "created_at": "2026-09-28T15:35:21Z",
+      "reply_count": 5,
+      "retweet_count": 10,
+      "quote_count": 0,
+      "like_count": 1751,
+      "bookmark_count": 1,
+      "view_count": 25818,
+      "author": {
+        "id": "2032093190053117955",
+        "handle": "TomK_Brit1993",
+        "name": "Thomas King",
+        "url": "https://x.com/TomK_Brit1993",
+        "description": "Business owner. Accustomed to quality. Selective company. Superior taste. Very little impresses me. Most things disappoint me.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "England, United Kingdom",
+        "website_url": null,
+        "created_at": "2026-03-12T13:56:11Z",
+        "follower_count": 7265,
+        "following_count": 2371,
+        "tweet_count": 25318,
+        "media_count": 2413,
+        "like_count": 30096,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2129987637150642176/r5FBjW53_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2032093190053117955/1796273598",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2123194720289538259"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104595827872170201"
+        ],
+        "editable_until": "2026-09-28T16:35:21Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104595827872170201",
+        "conversation_id": "2104595561785749848",
+        "author_id": "2032093190053117955",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104603627767677206",
+      "position": 17,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/AngieRayner007/status/2104603627767677206",
+      "text": "@ShabanaMahmood The great white replacement https://t.co/b1QE3EpCw6",
+      "language": "en",
+      "created_at": "2026-09-28T16:06:21Z",
+      "reply_count": 15,
+      "retweet_count": 146,
+      "quote_count": 3,
+      "like_count": 1057,
+      "bookmark_count": 50,
+      "view_count": 26876,
+      "author": {
+        "id": "1458964977839128576",
+        "handle": "AngieRayner007",
+        "name": "Angie Rayner 🏴󠁧󠁢󠁥󠁮󠁧󠁿 I was born first 🇬🇧",
+        "url": "https://x.com/AngieRayner007",
+        "description": "@RestoreBritain Organiser, anti WEF/globalism, ex ReformUK Newquay Cllr, stood in the GE 24, banned on Facebook. Onside with Rupert Lowe🏴󠁧󠁢󠁥󠁮󠁧󠁿 Trump🇺🇸",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Cornwall/Suffolk",
+        "website_url": "https://buymeacoffee.com/angierayner",
+        "created_at": "2021-11-12T01:09:02Z",
+        "follower_count": 6054,
+        "following_count": 3293,
+        "tweet_count": 10879,
+        "media_count": 757,
+        "like_count": 33271,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2052711919635529729/xLo53DZM_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1458964977839128576/1784160902",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2102510822568366184"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": true,
+      "quoted_tweet": {
+        "object": "tweet",
+        "id": "2102510822568366184",
+        "url": "https://x.com/AngieRayner007/status/2102510822568366184",
+        "text": "Janice Atkinson warned us in 2018 what the @UN were planning, 59 million migrants imported to REPLACE US. We never had a chance with Brexit it was all about the United Nations pact. @RupertLowe10 @andyburnham @RestoreBritain https://t.co/96u0uvGbgM",
+        "language": "en",
+        "created_at": "2026-09-22T21:30:17Z",
+        "reply_count": 202,
+        "retweet_count": 2845,
+        "quote_count": 221,
+        "like_count": 6528,
+        "bookmark_count": 2014,
+        "view_count": 303523,
+        "author": {
+          "id": "1458964977839128576",
+          "handle": "AngieRayner007",
+          "name": "Angie Rayner 🏴󠁧󠁢󠁥󠁮󠁧󠁿 I was born first 🇬🇧",
+          "url": "https://x.com/AngieRayner007",
+          "description": "@RestoreBritain Organiser, anti WEF/globalism, ex ReformUK Newquay Cllr, stood in the GE 24, banned on Facebook. Onside with Rupert Lowe🏴󠁧󠁢󠁥󠁮󠁧󠁿 Trump🇺🇸",
+          "description_language": "en",
+          "description_urls": [],
+          "location": "Cornwall/Suffolk",
+          "website_url": "https://buymeacoffee.com/angierayner",
+          "created_at": "2021-11-12T01:09:02Z",
+          "follower_count": 6054,
+          "following_count": 3293,
+          "tweet_count": 10879,
+          "media_count": 757,
+          "like_count": 33271,
+          "is_blue_verified": true,
+          "is_verified": false,
+          "verified_type": null,
+          "is_protected": false,
+          "is_possibly_sensitive": false,
+          "professional": null,
+          "avatar_url": "https://pbs.twimg.com/profile_images/2052711919635529729/xLo53DZM_normal.jpg",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1458964977839128576/1784160902",
+          "avatar_shape": "circle",
+          "pinned_tweet_ids": [
+            "2102510822568366184"
+          ],
+          "affiliation": null
+        },
+        "in_reply_to": null,
+        "reply_policy": null,
+        "is_quote": false,
+        "quoted_tweet": null,
+        "urls": [],
+        "hashtags": [],
+        "symbols": [],
+        "smart_tags": [],
+        "mentions": [
+          {
+            "id": "14159148",
+            "handle": "UN",
+            "name": "United Nations"
+          },
+          {
+            "id": "1121375429884039175",
+            "handle": "RupertLowe10",
+            "name": "Rupert Lowe MP"
+          },
+          {
+            "id": "143779403",
+            "handle": "andyburnham",
+            "name": "Andy Burnham"
+          },
+          {
+            "id": "1930183861176090624",
+            "handle": "RestoreBritain",
+            "name": "Restore Britain"
+          }
+        ],
+        "timestamps": [],
+        "media": [
+          {
+            "id": "2102509567913394176",
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2102509567913394176/img/1AmY889ezkwY1yT1.jpg",
+            "page_url": "https://x.com/AngieRayner007/status/2102510822568366184/video/1",
+            "width": 854,
+            "height": 480,
+            "alt_text": null,
+            "duration_ms": 289152,
+            "video_url": "https://video.twimg.com/amplify_video/2102509567913394176/vid/avc1/854x480/cAgS0lByPzmaq2_N.mp4?tag=29",
+            "view_count": null
+          }
+        ],
+        "card": null,
+        "article": null,
+        "place": null,
+        "community_note": null,
+        "community_id": null,
+        "grok_conversation": null,
+        "posted_with": null,
+        "is_paid_promotion": null,
+        "has_ai_generated_media": null,
+        "is_possibly_sensitive": false,
+        "is_long": false,
+        "edit": {
+          "tweet_ids": [
+            "2102510822568366184"
+          ],
+          "editable_until": "2026-09-22T22:30:17Z",
+          "edits_remaining": 5
+        },
+        "ids": {
+          "tweet_id": "2102510822568366184",
+          "conversation_id": "2102510822568366184",
+          "author_id": "1458964977839128576",
+          "quoted_tweet_id": null
+        }
+      },
+      "retweeted_tweet": null,
+      "urls": [
+        {
+          "url": "https://x.com/angierayner007/status/2102510822568366184?s=46&t=Fy22ikhsKMfJnvevdHhj2g",
+          "display": "x.com/angierayner007…",
+          "short_url": "https://t.co/b1QE3EpCw6"
+        }
+      ],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104603627767677206"
+        ],
+        "editable_until": "2026-09-28T17:06:21Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104603627767677206",
+        "conversation_id": "2104595561785749848",
+        "author_id": "1458964977839128576",
+        "quoted_tweet_id": "2102510822568366184"
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104600773623496991",
+      "position": 18,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/BagpussV/status/2104600773623496991",
+      "text": "@ShabanaMahmood Why? How does it benefit the native British?\n\nI speak for us all.  We don’t want anymore of this.",
+      "language": "en",
+      "created_at": "2026-09-28T15:55:00Z",
+      "reply_count": 12,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 1267,
+      "bookmark_count": 1,
+      "view_count": 19829,
+      "author": {
+        "id": "1938579865898188800",
+        "handle": "BagpussV",
+        "name": "Gunpowder Publishing",
+        "url": "https://x.com/BagpussV",
+        "description": "Bagpuss should not be afraid of his government. Government should be afraid of Bagpuss.”",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "London, England",
+        "website_url": "https://tinyurl.com/Civil-War-UK-Amazon",
+        "created_at": "2025-06-27T12:47:41Z",
+        "follower_count": 1080,
+        "following_count": 280,
+        "tweet_count": 9297,
+        "media_count": 2174,
+        "like_count": 92115,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Book Publisher"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1938580132127514624/uoKlpPG6_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1938579865898188800/1751028960",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1957776163960410412"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104600773623496991"
+        ],
+        "editable_until": "2026-09-28T16:55:00Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104600773623496991",
+        "conversation_id": "2104595561785749848",
+        "author_id": "1938579865898188800",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104611992690639307",
+      "position": 19,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/buc97552/status/2104611992690639307",
+      "text": "@ShabanaMahmood Yes because that cunning plan worked out so well for the Danes.",
+      "language": "en",
+      "created_at": "2026-09-28T16:39:35Z",
+      "reply_count": 10,
+      "retweet_count": 93,
+      "quote_count": 0,
+      "like_count": 1024,
+      "bookmark_count": 16,
+      "view_count": 21515,
+      "author": {
+        "id": "1912853479128788992",
+        "handle": "buc97552",
+        "name": "Driftwood",
+        "url": "https://x.com/buc97552",
+        "description": "Scottish & British Patriot | 0% Liberal | Devout Atheist | Lifelong Zionist | Animal Lover | Nautical Nomad | Possible Borderline Functioning Alcoholic",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Here there and everywhere ",
+        "website_url": null,
+        "created_at": "2025-04-17T13:00:01Z",
+        "follower_count": 13918,
+        "following_count": 4012,
+        "tweet_count": 41618,
+        "media_count": 9052,
+        "like_count": 56335,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2033994598561759233/uyHgffAk_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1912853479128788992/1786610119",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": true,
+      "quoted_tweet": {
+        "object": "tweet",
+        "id": "1919313326795891051",
+        "url": "https://x.com/jonatanpallesen/status/1919313326795891051",
+        "text": "Denmark received a number of Palestinian refugees back in 1992. It has been a disaster. \n\n64% of them have been convicted of a crime. 82% of them are on welfare. Even though many of their children aren't that old yet, 34% of them have been convicted of a crime.\n\nThe day of the October 7th attacks, before Israel had retaliated in any way, Palestinians in Denmark were demonstrating against Israel. In a survey, only 27% of Muslims in Denmark disagreed with the October 7th attack, and this number is likely even lower for Muslims of Palestinian descent.\n\nOmar Abdel Hamid El-Hussein (first picture) was a descendant of Palestinian refugees. He attempted to kill a Danish cartoonist for the sin of making a drawing (but ended up killed two others instead by accident).\n\nWasim Essam Hajres (second picture) has multiple convictions for rape and gang rape here in Denmark. It's rarely possible for Denmark to deport convicted Palestinian gang rapists and murderers because they are technically stateless.\n\nIf they have any sense, European countries should not take any Palestinian refugees.",
+        "language": "en",
+        "created_at": "2025-05-05T08:48:50Z",
+        "reply_count": 136,
+        "retweet_count": 1248,
+        "quote_count": 162,
+        "like_count": 7509,
+        "bookmark_count": 1231,
+        "view_count": 558547,
+        "author": {
+          "id": "4052598077",
+          "handle": "jonatanpallesen",
+          "name": "Jonatan Pallesen",
+          "url": "https://x.com/jonatanpallesen",
+          "description": "Analyses and visualizations. PhD in statistical genetics.\n\nWesternist. Less immigration, more births.",
+          "description_language": "en",
+          "description_urls": [],
+          "location": "Copenhagen, Denmark",
+          "website_url": "http://www.heterodoxthinking.com",
+          "created_at": "2015-10-27T10:03:52Z",
+          "follower_count": 70188,
+          "following_count": 1100,
+          "tweet_count": 32925,
+          "media_count": 5214,
+          "like_count": 32738,
+          "is_blue_verified": true,
+          "is_verified": false,
+          "verified_type": null,
+          "is_protected": false,
+          "is_possibly_sensitive": false,
+          "professional": null,
+          "avatar_url": "https://pbs.twimg.com/profile_images/2111064729498083329/yRExAhtp_normal.jpg",
+          "banner_url": "https://pbs.twimg.com/profile_banners/4052598077/1776936210",
+          "avatar_shape": "circle",
+          "pinned_tweet_ids": [],
+          "affiliation": null
+        },
+        "in_reply_to": null,
+        "reply_policy": null,
+        "is_quote": false,
+        "quoted_tweet": null,
+        "urls": [],
+        "hashtags": [],
+        "symbols": [],
+        "smart_tags": [],
+        "mentions": [],
+        "timestamps": [],
+        "media": [
+          {
+            "id": "1919313320437329920",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/GqLFS8VXsAA-lc8.png",
+            "page_url": "https://x.com/jonatanpallesen/status/1919313326795891051/photo/1",
+            "width": 620,
+            "height": 349,
+            "alt_text": null,
+            "duration_ms": null,
+            "video_url": null,
+            "view_count": null
+          },
+          {
+            "id": "1919313320034631680",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/GqLFS61XAAAcOke.png",
+            "page_url": "https://x.com/jonatanpallesen/status/1919313326795891051/photo/2",
+            "width": 527,
+            "height": 689,
+            "alt_text": null,
+            "duration_ms": null,
+            "video_url": null,
+            "view_count": null
+          }
+        ],
+        "card": null,
+        "article": null,
+        "place": null,
+        "community_note": null,
+        "community_id": null,
+        "grok_conversation": null,
+        "posted_with": null,
+        "is_paid_promotion": null,
+        "has_ai_generated_media": null,
+        "is_possibly_sensitive": false,
+        "is_long": true,
+        "edit": {
+          "tweet_ids": [
+            "1919313326795891051"
+          ],
+          "editable_until": "2025-05-05T09:48:50Z",
+          "edits_remaining": 5
+        },
+        "ids": {
+          "tweet_id": "1919313326795891051",
+          "conversation_id": "1919313326795891051",
+          "author_id": "4052598077",
+          "quoted_tweet_id": null
+        }
+      },
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104611992690639307"
+        ],
+        "editable_until": "2026-09-28T17:39:35Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104611992690639307",
+        "conversation_id": "2104595561785749848",
+        "author_id": "1912853479128788992",
+        "quoted_tweet_id": "1919313326795891051"
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104603767081730327",
+      "position": 20,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/technopopulist/status/2104603767081730327",
+      "text": "@ShabanaMahmood You’re a fraud. Totally destructive &amp; undemocratic.",
+      "language": "en",
+      "created_at": "2026-09-28T16:06:54Z",
+      "reply_count": 2,
+      "retweet_count": 7,
+      "quote_count": 0,
+      "like_count": 913,
+      "bookmark_count": 1,
+      "view_count": 8730,
+      "author": {
+        "id": "1404391139239682051",
+        "handle": "technopopulist",
+        "name": "Mike Jones",
+        "url": "https://x.com/technopopulist",
+        "description": "Against Third Worldism.\n\n✍️: https://t.co/eEyhZKzruh \n☕️: https://t.co/ohmjZRBKU4",
+        "description_language": "en",
+        "description_urls": [
+          "https://substack.com/@technopopulist",
+          "https://buymeacoffee.com/technopopulist"
+        ],
+        "location": null,
+        "website_url": null,
+        "created_at": "2021-06-14T10:52:03Z",
+        "follower_count": 33700,
+        "following_count": 875,
+        "tweet_count": 15881,
+        "media_count": 1275,
+        "like_count": 47032,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1428033237109116928/tfPqbRRN_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1404391139239682051/1659913040",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2119781859273912593"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104603767081730327"
+        ],
+        "editable_until": "2026-09-28T17:06:54Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104603767081730327",
+        "conversation_id": "2104595561785749848",
+        "author_id": "1404391139239682051",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104599676586696961",
+      "position": 21,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/gilarutrina/status/2104599676586696961",
+      "text": "This would be a comedy if it weren't so outrageous.  Here are the British people crying out for the large majority of immigration, legal as well as illegal, to be completely stopped.  And you put out this absurd plan to import even MORE unwanted and uninvited people who do not share our Judeo-Christian values, our hard won human rights and freedoms, our rich culture and will be an unsupportable drain on the badly depleted British purse.\n\nNo, no, no!  Once there is a government which actually listens to the British people and stops treating us like garbage, all these unwanted and uninvited immigrants, and many many others, will be deported.  And all those who are committing treason against the British people will face clear and impartial justice for their crimes.",
+      "language": "en",
+      "created_at": "2026-09-28T15:50:39Z",
+      "reply_count": 7,
+      "retweet_count": 48,
+      "quote_count": 0,
+      "like_count": 875,
+      "bookmark_count": 6,
+      "view_count": 16292,
+      "author": {
+        "id": "2341624766",
+        "handle": "gilarutrina",
+        "name": "Dr Gila",
+        "url": "https://x.com/gilarutrina",
+        "description": "Composer \nMusic performed worldwide \nPhD\nDefender of truth, human rights & freedom \nBritish/Israeli married to an American/Israeli\nNo DMs please\n🕎🎼🐈",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Israel",
+        "website_url": null,
+        "created_at": "2014-02-13T08:28:07Z",
+        "follower_count": 5677,
+        "following_count": 4803,
+        "tweet_count": 60463,
+        "media_count": 21104,
+        "like_count": 73139,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1937113813603508224/trUK1_37_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2341624766/1769456522",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2043302298131087679"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": true,
+      "edit": {
+        "tweet_ids": [
+          "2104599676586696961"
+        ],
+        "editable_until": "2026-09-28T16:50:39Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104599676586696961",
+        "conversation_id": "2104595561785749848",
+        "author_id": "2341624766",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104636210656182528",
+      "position": 22,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/BarristersHorse/status/2104636210656182528",
+      "text": "@ShabanaMahmood Where do Brits flee the horrors of the UK?\nAsking for a friend.",
+      "language": "en",
+      "created_at": "2026-09-28T18:15:49Z",
+      "reply_count": 13,
+      "retweet_count": 32,
+      "quote_count": 0,
+      "like_count": 685,
+      "bookmark_count": 4,
+      "view_count": 7541,
+      "author": {
+        "id": "4906451067",
+        "handle": "BarristersHorse",
+        "name": "Barrister's Horse",
+        "url": "https://x.com/BarristersHorse",
+        "description": "LLB(Hons) - all views my own, not to be taken as legal advice.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Lincolnshire",
+        "website_url": null,
+        "created_at": "2016-02-13T23:31:05Z",
+        "follower_count": 50600,
+        "following_count": 2553,
+        "tweet_count": 44599,
+        "media_count": 2352,
+        "like_count": 117039,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1187098082120536065/JRsajSBo_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130107024469905782"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104636210656182528"
+        ],
+        "editable_until": "2026-09-28T19:15:49Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104636210656182528",
+        "conversation_id": "2104595561785749848",
+        "author_id": "4906451067",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104602338119798879",
+      "position": 23,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MarieBell626390/status/2104602338119798879",
+      "text": "We do not want anymore asylum, we have Refugees city the size of Manchester. Our benefits bill is £337 Billion a year...you have no voter mandate go dump more costs on taxpayers and burden NHS.. @andyburnham either sack @ShabanaMahmood or call GE..you're not acting in British people's interest. We cant afford more dependants..see @Facts4euOrg immigration is costing British taxpayers £86 billion pounds a year...we have dinghies invaders on top..you will not keep the redwall.., @UKLabour British interests and people last",
+      "language": "en",
+      "created_at": "2026-09-28T16:01:13Z",
+      "reply_count": 5,
+      "retweet_count": 45,
+      "quote_count": 0,
+      "like_count": 841,
+      "bookmark_count": 0,
+      "view_count": 18682,
+      "author": {
+        "id": "1961765993518428160",
+        "handle": "MarieBell626390",
+        "name": "Marie Bell",
+        "url": "https://x.com/MarieBell626390",
+        "description": "My interest are politics, Archaeology, History, Cumbria England.. DM wont get a response, unless I know you..",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2025-08-30T12:24:43Z",
+        "follower_count": 305,
+        "following_count": 1195,
+        "tweet_count": 63269,
+        "media_count": 2,
+        "like_count": 44098,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1961767036448862208/RE49tDYS_normal.png",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2069752824095727858"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "143779403",
+          "handle": "andyburnham",
+          "name": "Andy Burnham"
+        },
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        },
+        {
+          "id": "846269051630424064",
+          "handle": "Facts4euOrg",
+          "name": "Brexit Facts4EU.Org"
+        },
+        {
+          "id": "14291684",
+          "handle": "UKLabour",
+          "name": "The Labour Party"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": true,
+      "edit": {
+        "tweet_ids": [
+          "2104602338119798879"
+        ],
+        "editable_until": "2026-09-28T17:01:13Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104602338119798879",
+        "conversation_id": "2104595561785749848",
+        "author_id": "1961765993518428160",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104612806507024440",
+      "position": 24,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/AwakeChristian1/status/2104612806507024440",
+      "text": "@ShabanaMahmood @kathd8821 You’re a traitor to the UK\n\nResign now\n\nWe don’t want anymore refugees, we didn’t vote for this https://t.co/NwooIp3pKU",
+      "language": "en",
+      "created_at": "2026-09-28T16:42:49Z",
+      "reply_count": 15,
+      "retweet_count": 52,
+      "quote_count": 0,
+      "like_count": 827,
+      "bookmark_count": 15,
+      "view_count": 15878,
+      "author": {
+        "id": "3052559734",
+        "handle": "AwakeChristian1",
+        "name": "Alpha",
+        "url": "https://x.com/AwakeChristian1",
+        "description": "Trust your instincts - Restore Britain 🇬🇧",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2015-02-22T11:54:51Z",
+        "follower_count": 1126,
+        "following_count": 1200,
+        "tweet_count": 2109,
+        "media_count": 195,
+        "like_count": 2411,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2027824487119425536/LavcGbyt_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/3052559734/1579871520",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2097238874225340648"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        },
+        {
+          "id": "1945498603209797632",
+          "handle": "kathd8821",
+          "name": "Kathleen Davies"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2104612801381539840",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HTUWMTAWIAAPB47.jpg",
+          "page_url": "https://x.com/AwakeChristian1/status/2104612806507024440/photo/1",
+          "width": 1320,
+          "height": 1628,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104612806507024440"
+        ],
+        "editable_until": "2026-09-28T17:42:49Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104612806507024440",
+        "conversation_id": "2104595561785749848",
+        "author_id": "3052559734",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104611548622651780",
+      "position": 25,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/calamity911/status/2104611548622651780",
+      "text": "@ShabanaMahmood What the UK will be like in 10 years, thanks to Shabana Mahmood.",
+      "language": "en",
+      "created_at": "2026-09-28T16:37:49Z",
+      "reply_count": 12,
+      "retweet_count": 87,
+      "quote_count": 1,
+      "like_count": 734,
+      "bookmark_count": 7,
+      "view_count": 13186,
+      "author": {
+        "id": "1328813218559569931",
+        "handle": "calamity911",
+        "name": "Cher 🇬🇧",
+        "url": "https://x.com/calamity911",
+        "description": "Gen X 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Restore Britain 🇬🇧 The more they try to silence me 🤐 the louder I wish to speak 🗣️Free Speech Union ✊ No DM’s",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Reality",
+        "website_url": null,
+        "created_at": "2020-11-17T21:33:43Z",
+        "follower_count": 4202,
+        "following_count": 3556,
+        "tweet_count": 137779,
+        "media_count": 4624,
+        "like_count": 267278,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1407789994115309574/R2rUQPY1_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1328813218559569931/1669762437",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": true,
+      "quoted_tweet": {
+        "object": "tweet",
+        "id": "2103938538484179204",
+        "url": "https://x.com/AkaLazarus/status/2103938538484179204",
+        "text": "Peaceful Palestinians at a Gaza funeral just a few hours ago:\n\n“In the eyes of those who dream of taking arms, the martyrs pass like eternal flags under the echo of gunfire.” https://t.co/q9DxeFoKlH",
+        "language": "en",
+        "created_at": "2026-09-26T20:03:31Z",
+        "reply_count": 202,
+        "retweet_count": 245,
+        "quote_count": 64,
+        "like_count": 663,
+        "bookmark_count": 93,
+        "view_count": 68081,
+        "author": {
+          "id": "1361053006775545858",
+          "handle": "AkaLazarus",
+          "name": "Leslie Young",
+          "url": "https://x.com/AkaLazarus",
+          "description": "We are but brief visitors on this planet. The Zionist Connector©. 🇺🇸",
+          "description_language": "en",
+          "description_urls": [],
+          "location": "Los Angeles, CA",
+          "website_url": null,
+          "created_at": "2021-02-14T20:42:04Z",
+          "follower_count": 35279,
+          "following_count": 9701,
+          "tweet_count": 95612,
+          "media_count": 9387,
+          "like_count": 331688,
+          "is_blue_verified": true,
+          "is_verified": false,
+          "verified_type": null,
+          "is_protected": false,
+          "is_possibly_sensitive": false,
+          "professional": {
+            "type": "creator",
+            "categories": [
+              "Consulting Agency"
+            ]
+          },
+          "avatar_url": "https://pbs.twimg.com/profile_images/2094844097878171648/MXIjy3B4_normal.jpg",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1361053006775545858/1790137131",
+          "avatar_shape": "circle",
+          "pinned_tweet_ids": [
+            "2128894541738684843"
+          ],
+          "affiliation": null
+        },
+        "in_reply_to": null,
+        "reply_policy": null,
+        "is_quote": false,
+        "quoted_tweet": null,
+        "urls": [],
+        "hashtags": [],
+        "symbols": [],
+        "smart_tags": [],
+        "mentions": [],
+        "timestamps": [],
+        "media": [
+          {
+            "id": "2103938466832846848",
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2103938466832846848/img/ZuZD0_IAOw3oqKVj.jpg",
+            "page_url": "https://x.com/AkaLazarus/status/2103938538484179204/video/1",
+            "width": 720,
+            "height": 1280,
+            "alt_text": null,
+            "duration_ms": 58900,
+            "video_url": "https://video.twimg.com/amplify_video/2103938466832846848/vid/avc1/720x1280/n0MA2Gw886V4qKVc.mp4?tag=29",
+            "view_count": null
+          }
+        ],
+        "card": null,
+        "article": null,
+        "place": null,
+        "community_note": null,
+        "community_id": null,
+        "grok_conversation": null,
+        "posted_with": null,
+        "is_paid_promotion": null,
+        "has_ai_generated_media": null,
+        "is_possibly_sensitive": false,
+        "is_long": false,
+        "edit": {
+          "tweet_ids": [
+            "2103938538484179204"
+          ],
+          "editable_until": "2026-09-26T21:03:31Z",
+          "edits_remaining": 5
+        },
+        "ids": {
+          "tweet_id": "2103938538484179204",
+          "conversation_id": "2103938538484179204",
+          "author_id": "1361053006775545858",
+          "quoted_tweet_id": null
+        }
+      },
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104611548622651780"
+        ],
+        "editable_until": "2026-09-28T17:37:49Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104611548622651780",
+        "conversation_id": "2104595561785749848",
+        "author_id": "1328813218559569931",
+        "quoted_tweet_id": "2103938538484179204"
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104601731019538499",
+      "position": 26,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/SPT1603/status/2104601731019538499",
+      "text": "@ShabanaMahmood , where exactly are these new arrivals going to live?\n\nWe have a housing crisis. British families are stuck in temporary accommodation, young people cannot afford a home, and councils are already under pressure. Yet you announce that resettlement will begin this year without telling the public how many people will arrive, where they will be housed or what it will cost.\n\nAfghan women and girls fleeing the Taliban deserve compassion. They also deserve an honest plan. It is fair to ask how you intend to offer them safety while your government is struggling to manage the people already seeking protection here.\n\nYou are still allowing thousands of misogynistic men from these very countries to enter our country illegally. \n\nYou cannot keep announcing commitments and expecting communities to absorb them without answers. Publish the numbers, the housing plan and the funding. Then face the public and defend your decision.",
+      "language": "en",
+      "created_at": "2026-09-28T15:58:48Z",
+      "reply_count": 15,
+      "retweet_count": 37,
+      "quote_count": 2,
+      "like_count": 750,
+      "bookmark_count": 5,
+      "view_count": 20304,
+      "author": {
+        "id": "1911409960275034112",
+        "handle": "SPT1603",
+        "name": "Siant1963",
+        "url": "https://x.com/SPT1603",
+        "description": "Army Brat. Lifelong Chelsea FC Supporter. Small Business Owner. Reform UK Member . 🩵",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Cornwall,  UK",
+        "website_url": null,
+        "created_at": "2025-04-13T13:23:51Z",
+        "follower_count": 2576,
+        "following_count": 2177,
+        "tweet_count": 10320,
+        "media_count": 1774,
+        "like_count": 30757,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2121340379706294272/YyZHE1YV_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1911409960275034112/1786348969",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2037494630325887377"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": true,
+      "edit": {
+        "tweet_ids": [
+          "2104601731019538499"
+        ],
+        "editable_until": "2026-09-28T16:58:48Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104601731019538499",
+        "conversation_id": "2104595561785749848",
+        "author_id": "1911409960275034112",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104616329227690312",
+      "position": 27,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/GLNatashaxo/status/2104616329227690312",
+      "text": "@ShabanaMahmood @Melissag0ec Are you actually fucking stupid?????",
+      "language": "en",
+      "created_at": "2026-09-28T16:56:49Z",
+      "reply_count": 14,
+      "retweet_count": 2,
+      "quote_count": 0,
+      "like_count": 819,
+      "bookmark_count": 1,
+      "view_count": 11464,
+      "author": {
+        "id": "1760042366118100992",
+        "handle": "GLNatashaxo",
+        "name": "addy nuff x",
+        "url": "https://x.com/GLNatashaxo",
+        "description": "Nationalist 🏴󠁧󠁢󠁥󠁮󠁧󠁿🤍\n\nMember of @Restorebritain.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "England, United Kingdom",
+        "website_url": null,
+        "created_at": "2024-02-20T20:43:18Z",
+        "follower_count": 15372,
+        "following_count": 5260,
+        "tweet_count": 16526,
+        "media_count": 1505,
+        "like_count": 70604,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Entertainment & Recreation"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2128275100185096192/j-cLLdRT_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1760042366118100992/1796670524",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2064449074791694728"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        },
+        {
+          "id": "1785367245218017280",
+          "handle": "Melissag0ec",
+          "name": "Lady Featherdown 💅🪶"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104616329227690312"
+        ],
+        "editable_until": "2026-09-28T17:56:49Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104616329227690312",
+        "conversation_id": "2104595561785749848",
+        "author_id": "1760042366118100992",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104631539044655163",
+      "position": 28,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/jomickane/status/2104631539044655163",
+      "text": "@ShabanaMahmood When do the British people get a better life? I presume you'll be giving these new arrivals nice homes to live in and driving lessons, help with bills, free transport, job training, free education etc etc... what about the British people that can't afford any of that???? 🤬",
+      "language": "en",
+      "created_at": "2026-09-28T17:57:15Z",
+      "reply_count": 10,
+      "retweet_count": 39,
+      "quote_count": 0,
+      "like_count": 550,
+      "bookmark_count": 5,
+      "view_count": 7951,
+      "author": {
+        "id": "2185548020",
+        "handle": "jomickane",
+        "name": "🤍𝕁𝕆🤍",
+        "url": "https://x.com/jomickane",
+        "description": "UK 🇬🇧 𝐈 𝐥𝐨𝐯𝐞 𝐦𝐲 𝟑 𝐁𝐨𝐲𝐬 𝐰𝐢𝐭𝐡 𝐚𝐥𝐥 𝐦𝐲❤️. 𝐈 𝐰𝐢𝐥𝐥 𝐥𝐨𝐯𝐞 & 𝐩𝐫𝐨𝐭𝐞𝐜𝐭 𝐭𝐡𝐞𝐦 𝐀𝐋𝐖𝐀𝐘𝐒💙🤍❤️",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "United Kingdom",
+        "website_url": "http://buymeacoffee.com/Jomickane",
+        "created_at": "2013-11-10T03:58:22Z",
+        "follower_count": 138771,
+        "following_count": 33351,
+        "tweet_count": 89978,
+        "media_count": 26223,
+        "like_count": 67842,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Researcher"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1770926094226427904/N_B4rcUk_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2185548020/1711056657",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2127582984358203471"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104631539044655163"
+        ],
+        "editable_until": "2026-09-28T18:57:15Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104631539044655163",
+        "conversation_id": "2104595561785749848",
+        "author_id": "2185548020",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104606137060639024",
+      "position": 29,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/HumbleFlow/status/2104606137060639024",
+      "text": "@ShabanaMahmood You are going to be held accountable.",
+      "language": "en",
+      "created_at": "2026-09-28T16:16:19Z",
+      "reply_count": 4,
+      "retweet_count": 4,
+      "quote_count": 0,
+      "like_count": 536,
+      "bookmark_count": 0,
+      "view_count": 5593,
+      "author": {
+        "id": "1415689922531495943",
+        "handle": "HumbleFlow",
+        "name": "Humble Flow",
+        "url": "https://x.com/HumbleFlow",
+        "description": "Substack Bestseller https://t.co/XLrH5NR8fi | Building https://t.co/Kow55gDfZB — A private book club of 60,000+ readers dedicated to the study of the Western canon.",
+        "description_language": "en",
+        "description_urls": [
+          "http://thewesternspirit.blog",
+          "http://athenaeumbooks.com"
+        ],
+        "location": "READ MY ARTICLES →",
+        "website_url": "https://thewesternspirit.substack.com/about",
+        "created_at": "2021-07-15T15:09:23Z",
+        "follower_count": 279403,
+        "following_count": 2493,
+        "tweet_count": 60371,
+        "media_count": 4217,
+        "like_count": 230633,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1933746362673152000/zhCoHGw8_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1415689922531495943/1718914860",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129688293751357931"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104606137060639024"
+        ],
+        "editable_until": "2026-09-28T17:16:19Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104606137060639024",
+        "conversation_id": "2104595561785749848",
+        "author_id": "1415689922531495943",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104599321765446111",
+      "position": 30,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Steve2685752031/status/2104599321765446111",
+      "text": "@ShabanaMahmood https://t.co/LHkTRGMqPe",
+      "language": "qme",
+      "created_at": "2026-09-28T15:49:14Z",
+      "reply_count": 2,
+      "retweet_count": 50,
+      "quote_count": 1,
+      "like_count": 629,
+      "bookmark_count": 0,
+      "view_count": 26857,
+      "author": {
+        "id": "1875864099575451648",
+        "handle": "Steve2685752031",
+        "name": "Steve",
+        "url": "https://x.com/Steve2685752031",
+        "description": null,
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2025-01-05T11:18:48Z",
+        "follower_count": 129,
+        "following_count": 161,
+        "tweet_count": 13814,
+        "media_count": 1461,
+        "like_count": 310,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1875864720776810496/uVU8ecJn_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2104599315138093056",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HTUJ7S1WIAAYH08.jpg",
+          "page_url": "https://x.com/Steve2685752031/status/2104599321765446111/photo/1",
+          "width": 1170,
+          "height": 1596,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPad",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104599321765446111"
+        ],
+        "editable_until": "2026-09-28T16:49:14Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104599321765446111",
+        "conversation_id": "2104595561785749848",
+        "author_id": "1875864099575451648",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104614386505761278",
+      "position": 31,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/A1an_M/status/2104614386505761278",
+      "text": "@ShabanaMahmood It is not the UK's job to rescue everyone in the world who is having a hard time.\nWe here in the UK are already having a hard time. Who is going to rescue us, and where can we go? This is our home.",
+      "language": "en",
+      "created_at": "2026-09-28T16:49:06Z",
+      "reply_count": 7,
+      "retweet_count": 43,
+      "quote_count": 0,
+      "like_count": 632,
+      "bookmark_count": 4,
+      "view_count": 11228,
+      "author": {
+        "id": "1518620479715790853",
+        "handle": "A1an_M",
+        "name": "Alan",
+        "url": "https://x.com/A1an_M",
+        "description": "Graduate of engineering and science. Married father of two. Expat Scot.\n\nA man o' independent mind.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2022-04-25T15:59:03Z",
+        "follower_count": 22444,
+        "following_count": 1503,
+        "tweet_count": 73219,
+        "media_count": 14102,
+        "like_count": 204552,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1546409410012086272/3ipw9ESB_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1518620479715790853/1670244174",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2119395740434731155"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104614386505761278"
+        ],
+        "editable_until": "2026-09-28T17:49:06Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104614386505761278",
+        "conversation_id": "2104595561785749848",
+        "author_id": "1518620479715790853",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104611353541656828",
+      "position": 32,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/JeremyCordite/status/2104611353541656828",
+      "text": "@ShabanaMahmood British women will be thrilled.\nhttps://t.co/Q8asOVLxw2",
+      "language": "en",
+      "created_at": "2026-09-28T16:37:03Z",
+      "reply_count": 5,
+      "retweet_count": 75,
+      "quote_count": 1,
+      "like_count": 543,
+      "bookmark_count": 6,
+      "view_count": 12928,
+      "author": {
+        "id": "861989837930409984",
+        "handle": "JeremyCordite",
+        "name": "Shrodingers Borderline Normal",
+        "url": "https://x.com/JeremyCordite",
+        "description": "Member of the Free Speech Union. \n\nOnce stopped by the police for carrying a chicken and I'm not even black. Commenting. Not related to Schrödinger the cat man.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "England",
+        "website_url": null,
+        "created_at": "2017-05-09T17:02:47Z",
+        "follower_count": 30298,
+        "following_count": 7756,
+        "tweet_count": 108851,
+        "media_count": 8591,
+        "like_count": 208195,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1020660397093933058/LkXNaysn_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/861989837930409984/1645453776",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1863489649676591369"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": true,
+      "quoted_tweet": {
+        "object": "tweet",
+        "id": "2104599707796307987",
+        "url": "https://x.com/visegrad24/status/2104599707796307987",
+        "text": "🇪🇸 An illegal Moroccan migrant in Spain said women themselves are to blame when migrants rape them, because they behave provocatively.\n\n“A woman should stay home, keep house, show respect, and not wear short skirts,” he said.\n\nThe real problem, he believed, is that Spanish authorities never told migrants rape is illegal or that for beating gay people you can be jailed.\n\n“Most people simply have no idea. They don’t know what Spanish law actually says.”",
+        "language": "en",
+        "created_at": "2026-09-28T15:50:46Z",
+        "reply_count": 197,
+        "retweet_count": 1248,
+        "quote_count": 170,
+        "like_count": 3769,
+        "bookmark_count": 472,
+        "view_count": 289066,
+        "author": {
+          "id": "1222773302441148416",
+          "handle": "visegrad24",
+          "name": "Visegrád 24",
+          "url": "https://x.com/visegrad24",
+          "description": "Curating news, politics and current affairs.",
+          "description_language": "en",
+          "description_urls": [],
+          "location": "Visegrad",
+          "website_url": "https://linktr.ee/Visegrad24",
+          "created_at": "2020-01-30T06:48:04Z",
+          "follower_count": 2125482,
+          "following_count": 2810,
+          "tweet_count": 110825,
+          "media_count": 70239,
+          "like_count": 156815,
+          "is_blue_verified": false,
+          "is_verified": false,
+          "verified_type": "business",
+          "is_protected": false,
+          "is_possibly_sensitive": false,
+          "professional": {
+            "type": "creator",
+            "categories": [
+              "Media & News Company"
+            ]
+          },
+          "avatar_url": "https://pbs.twimg.com/profile_images/1875625827674591232/OBzjRIZ4_normal.jpg",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1222773302441148416/1738927873",
+          "avatar_shape": "square",
+          "pinned_tweet_ids": [
+            "2129872120977211448"
+          ],
+          "affiliation": null
+        },
+        "in_reply_to": null,
+        "reply_policy": null,
+        "is_quote": false,
+        "quoted_tweet": null,
+        "urls": [],
+        "hashtags": [],
+        "symbols": [],
+        "smart_tags": [],
+        "mentions": [],
+        "timestamps": [],
+        "media": [
+          {
+            "id": "2104599544746897408",
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2104599544746897408/img/-AZhd8igo_W-Edi_.jpg",
+            "page_url": "https://x.com/visegrad24/status/2104599707796307987/video/1",
+            "width": 1920,
+            "height": 1080,
+            "alt_text": null,
+            "duration_ms": 137276,
+            "video_url": "https://video.twimg.com/amplify_video/2104599544746897408/vid/avc1/1920x1080/nDg5i5p_N9eu3-qK.mp4?tag=29",
+            "view_count": null
+          }
+        ],
+        "card": null,
+        "article": null,
+        "place": null,
+        "community_note": null,
+        "community_id": null,
+        "grok_conversation": null,
+        "posted_with": null,
+        "is_paid_promotion": null,
+        "has_ai_generated_media": null,
+        "is_possibly_sensitive": false,
+        "is_long": true,
+        "edit": {
+          "tweet_ids": [
+            "2104599707796307987"
+          ],
+          "editable_until": "2026-09-28T16:50:46Z",
+          "edits_remaining": 5
+        },
+        "ids": {
+          "tweet_id": "2104599707796307987",
+          "conversation_id": "2104599707796307987",
+          "author_id": "1222773302441148416",
+          "quoted_tweet_id": null
+        }
+      },
+      "retweeted_tweet": null,
+      "urls": [
+        {
+          "url": "https://x.com/visegrad24/status/2104599707796307987?s=20",
+          "display": "x.com/visegrad24/sta…",
+          "short_url": "https://t.co/Q8asOVLxw2"
+        }
+      ],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104611353541656828"
+        ],
+        "editable_until": "2026-09-28T17:37:03Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104611353541656828",
+        "conversation_id": "2104595561785749848",
+        "author_id": "861989837930409984",
+        "quoted_tweet_id": "2104599707796307987"
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104606275900408173",
+      "position": 33,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/greenflowaccess/status/2104606275900408173",
+      "text": "@ShabanaMahmood https://t.co/b1hk7Eu1ey",
+      "language": "qme",
+      "created_at": "2026-09-28T16:16:52Z",
+      "reply_count": 3,
+      "retweet_count": 11,
+      "quote_count": 0,
+      "like_count": 656,
+      "bookmark_count": 4,
+      "view_count": 10897,
+      "author": {
+        "id": "1834933866533896192",
+        "handle": "greenflowaccess",
+        "name": "ƈǟȶօ ʍɨռɨʍʊֆ",
+        "url": "https://x.com/greenflowaccess",
+        "description": "Keeping my head until this Marxism craze blows over.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "The rising Shires",
+        "website_url": null,
+        "created_at": "2024-09-14T12:36:04Z",
+        "follower_count": 610,
+        "following_count": 1861,
+        "tweet_count": 10286,
+        "media_count": 1970,
+        "like_count": 1384,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1980546292011962368/y7RVX6tA_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1834933866533896192/1796282746",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2128354014941020585"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2104606246263312384",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HTUQOvSX0AAeT4T.jpg",
+          "page_url": "https://x.com/greenflowaccess/status/2104606275900408173/photo/1",
+          "width": 1170,
+          "height": 1402,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104606275900408173"
+        ],
+        "editable_until": "2026-09-28T17:16:52Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104606275900408173",
+        "conversation_id": "2104595561785749848",
+        "author_id": "1834933866533896192",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104626002542624917",
+      "position": 34,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/canderson93/status/2104626002542624917",
+      "text": "@ShabanaMahmood #TheWarIsHERE at some point the people have to realize their only option for survival is to rid themselves of the parasites that are feeding off of them. https://t.co/ujjjk1NiHB",
+      "language": "en",
+      "created_at": "2026-09-28T17:35:15Z",
+      "reply_count": 4,
+      "retweet_count": 40,
+      "quote_count": 1,
+      "like_count": 563,
+      "bookmark_count": 3,
+      "view_count": 23982,
+      "author": {
+        "id": "39792135",
+        "handle": "canderson93",
+        "name": "The Crazzzy Conservative",
+        "url": "https://x.com/canderson93",
+        "description": "If I cant figure out how to stick “fuck” into a sentence, it doesn’t fucking belong there 😉",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Washington, USA",
+        "website_url": null,
+        "created_at": "2009-05-13T17:02:30Z",
+        "follower_count": 6557,
+        "following_count": 5937,
+        "tweet_count": 42821,
+        "media_count": 3914,
+        "like_count": 410231,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/811713329097895936/9VcFtZE5_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/39792135/1705252329",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2011888000775700595"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [
+        "TheWarIsHERE"
+      ],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2104625998516060160",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HTUiMeKaAAAKW7G.jpg",
+          "page_url": "https://x.com/canderson93/status/2104626002542624917/photo/1",
+          "width": 951,
+          "height": 917,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104626002542624917"
+        ],
+        "editable_until": "2026-09-28T18:35:15Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104626002542624917",
+        "conversation_id": "2104595561785749848",
+        "author_id": "39792135",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104624340675272746",
+      "position": 35,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/BenGrahamUK/status/2104624340675272746",
+      "text": "@ShabanaMahmood We didn't vote for this, Shabana.",
+      "language": "en",
+      "created_at": "2026-09-28T17:28:39Z",
+      "reply_count": 2,
+      "retweet_count": 9,
+      "quote_count": 0,
+      "like_count": 395,
+      "bookmark_count": 0,
+      "view_count": 3353,
+      "author": {
+        "id": "1286206818650292224",
+        "handle": "BenGrahamUK",
+        "name": "Ben Graham",
+        "url": "https://x.com/BenGrahamUK",
+        "description": "UK Politics & Current Affairs | Reform UK Member 🇬🇧 | FSU Member",
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://freespeechunion.org/join",
+        "created_at": "2020-07-23T07:49:45Z",
+        "follower_count": 33382,
+        "following_count": 2173,
+        "tweet_count": 53691,
+        "media_count": 6039,
+        "like_count": 36861,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2029289591027400705/Qcc4eTqp_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1286206818650292224/1787671676",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104624340675272746"
+        ],
+        "editable_until": "2026-09-28T18:28:39Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104624340675272746",
+        "conversation_id": "2104595561785749848",
+        "author_id": "1286206818650292224",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2104610708872655300",
+      "position": 36,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/calamity911/status/2104610708872655300",
+      "text": "@ShabanaMahmood Will any of these \"vulnerable child victims\" be arriving?",
+      "language": "en",
+      "created_at": "2026-09-28T16:34:29Z",
+      "reply_count": 5,
+      "retweet_count": 64,
+      "quote_count": 0,
+      "like_count": 478,
+      "bookmark_count": 7,
+      "view_count": 11352,
+      "author": {
+        "id": "1328813218559569931",
+        "handle": "calamity911",
+        "name": "Cher 🇬🇧",
+        "url": "https://x.com/calamity911",
+        "description": "Gen X 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Restore Britain 🇬🇧 The more they try to silence me 🤐 the louder I wish to speak 🗣️Free Speech Union ✊ No DM’s",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Reality",
+        "website_url": null,
+        "created_at": "2020-11-17T21:33:43Z",
+        "follower_count": 4202,
+        "following_count": 3556,
+        "tweet_count": 137779,
+        "media_count": 4624,
+        "like_count": 267278,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1407789994115309574/R2rUQPY1_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1328813218559569931/1669762437",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2104595561785749848",
+        "user_id": "407741330",
+        "handle": "ShabanaMahmood"
+      },
+      "reply_policy": null,
+      "is_quote": true,
+      "quoted_tweet": {
+        "object": "tweet",
+        "id": "1950361599610388576",
+        "url": "https://x.com/CaffMomREDACTED/status/1950361599610388576",
+        "text": "@PodSaveAmerica Remember how they got all of their healthy and well fed children out to dance and celebrate over the coffins of the dead Bibas babies in February? https://t.co/BCsqai1mjq",
+        "language": "en",
+        "created_at": "2025-07-30T01:03:35Z",
+        "reply_count": 7,
+        "retweet_count": 47,
+        "quote_count": 11,
+        "like_count": 269,
+        "bookmark_count": 31,
+        "view_count": 27629,
+        "author": {
+          "id": "1571946762230808579",
+          "handle": "CaffMomREDACTED",
+          "name": "ElisaNYJM",
+          "url": "https://x.com/CaffMomREDACTED",
+          "description": "I am most certainly not NOT YOUR JEWISH MOTHER, Elisa | Witness | SerialRetweeter | ProfaneButForgivenAndGrateful| Yeshua_is_Lord | 📟",
+          "description_language": "en",
+          "description_urls": [],
+          "location": "@justE0420 ",
+          "website_url": "http://www.badmom.edu",
+          "created_at": "2022-09-19T19:38:37Z",
+          "follower_count": 16952,
+          "following_count": 12615,
+          "tweet_count": 276582,
+          "media_count": 47555,
+          "like_count": 464279,
+          "is_blue_verified": true,
+          "is_verified": false,
+          "verified_type": null,
+          "is_protected": false,
+          "is_possibly_sensitive": false,
+          "professional": null,
+          "avatar_url": "https://pbs.twimg.com/profile_images/2106827177475870720/Jxxr8LoY_normal.jpg",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1571946762230808579/1721949216",
+          "avatar_shape": "circle",
+          "pinned_tweet_ids": [
+            "1583097329116061696"
+          ],
+          "affiliation": null
+        },
+        "in_reply_to": {
+          "tweet_id": "1950238045736669424",
+          "user_id": "816869611480186880",
+          "handle": "PodSaveAmerica"
+        },
+        "reply_policy": null,
+        "is_quote": false,
+        "quoted_tweet": null,
+        "urls": [],
+        "hashtags": [],
+        "symbols": [],
+        "smart_tags": [],
+        "mentions": [
+          {
+            "id": "816869611480186880",
+            "handle": "PodSaveAmerica",
+            "name": "Pod Save America"
+          }
+        ],
+        "timestamps": [],
+        "media": [
+          {
+            "id": "1950361547072540672",
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/1950361547072540672/img/K3rb-N-1gQiVtwO5.jpg",
+            "page_url": "https://x.com/CaffMomREDACTED/status/1950361599610388576/video/1",
+            "width": 480,
+            "height": 640,
+            "alt_text": null,
+            "duration_ms": 39667,
+            "video_url": "https://video.twimg.com/amplify_video/1950361547072540672/vid/avc1/480x640/rLsIaQS54RX3fyoA.mp4?tag=21",
+            "view_count": null
+          }
+        ],
+        "card": null,
+        "article": null,
+        "place": null,
+        "community_note": null,
+        "community_id": null,
+        "grok_conversation": null,
+        "posted_with": "Twitter for iPhone",
+        "is_paid_promotion": null,
+        "has_ai_generated_media": null,
+        "is_possibly_sensitive": false,
+        "is_long": false,
+        "edit": {
+          "tweet_ids": [
+            "1950361599610388576"
+          ],
+          "editable_until": "2025-07-30T02:03:35Z",
+          "edits_remaining": 5
+        },
+        "ids": {
+          "tweet_id": "1950361599610388576",
+          "conversation_id": "1950238045736669424",
+          "author_id": "1571946762230808579",
+          "quoted_tweet_id": null
+        }
+      },
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "407741330",
+          "handle": "ShabanaMahmood",
+          "name": "Shabana Mahmood MP"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2104610708872655300"
+        ],
+        "editable_until": "2026-09-28T17:34:29Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2104610708872655300",
+        "conversation_id": "2104595561785749848",
+        "author_id": "1328813218559569931",
+        "quoted_tweet_id": "1950361599610388576"
+      },
+      "source_url": "https://x.com/i/status/2104595561785749848",
+      "observed_at": "2026-12-08T20:28:44Z"
+    }
+  ]
+}

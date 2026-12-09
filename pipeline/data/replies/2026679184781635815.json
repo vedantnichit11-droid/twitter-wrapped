@@ -1,0 +1,84 @@
+{
+  "options": {
+    "tweet": "2026679184781635815"
+  },
+  "results": [
+    {
+      "id": "2026750783773979100",
+      "text": "@nikolas_dm opa, desculpa a demora! tava trabalhando, imagino que você não saiba o que é isso",
+      "full_text": "@nikolas_dm opa, desculpa a demora! tava trabalhando, imagino que você não saiba o que é isso",
+      "created_at": "Wed Feb 25 20:06:56 +0000 2026",
+      "lang": "pt",
+      "user_id": "451200058",
+      "username": "cellbit",
+      "user_name": "rafael lange",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2122924608596611072/A-KC6K-F_normal.jpg",
+      "user_description": "created Enigma of Fear / creative director 🇧🇷 @OrdemParanormal",
+      "user_location": "São Paulo, Brasil",
+      "user_url": "https://t.co/6IVOjQ038X",
+      "user_followers_count": 5621492,
+      "user_following_count": 994,
+      "user_tweet_count": 4820,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Sat Dec 31 04:48:53 +0000 2011",
+      "favorite_count": 429410,
+      "retweet_count": 73816,
+      "reply_count": 6774,
+      "quote_count": 10605,
+      "view_count": "15088200",
+      "bookmark_count": 8246,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": false,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2026679184781635815",
+      "in_reply_to_status_id": "2026679184781635815",
+      "in_reply_to_user_id": "758264276",
+      "in_reply_to_screen_name": "nikolas_dm",
+      "display_text_range": [
+        12,
+        93
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "758264276",
+          "username": "nikolas_dm",
+          "name": "Nikolas Ferreira",
+          "indices": [
+            0,
+            11
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": null,
+      "editable_until_msecs": null,
+      "edits_remaining": null,
+      "is_edit_eligible": null,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "451200058",
+        "handle": "cellbit",
+        "name": "rafael lange",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2122924608596611072/A-KC6K-F_normal.jpg",
+        "description": "created Enigma of Fear / creative director 🇧🇷 @OrdemParanormal",
+        "location": "São Paulo, Brasil"
+      },
+      "like_count": 429410,
+      "url": "https://x.com/cellbit/status/2026750783773979100"
+    }
+  ]
+}

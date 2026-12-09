@@ -1,0 +1,84 @@
+{
+  "options": {
+    "tweet": "2113976711570415975"
+  },
+  "results": [
+    {
+      "id": "2114028689025577297",
+      "text": "@nnnhn__5 子どもを傷つけてでも自分に子ども預けて出掛けた妻を罰したい、母親になった以上自分の趣味や生きがいのために俺様の時間を奪うなという夫の陰湿さが終わっていますね、、",
+      "full_text": "@nnnhn__5 子どもを傷つけてでも自分に子ども預けて出掛けた妻を罰したい、母親になった以上自分の趣味や生きがいのために俺様の時間を奪うなという夫の陰湿さが終わっていますね、、",
+      "created_at": "Sat Oct 24 16:18:10 +0000 2026",
+      "lang": "ja",
+      "user_id": "1491685190888230914",
+      "username": "f64236339",
+      "user_name": "華氏🌡",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/1995657190494158848/AlJBd8vQ_normal.jpg",
+      "user_description": "既婚子持ち｜会社員｜資産運用（1.6億）｜持続可能な社会へ",
+      "user_location": "",
+      "user_url": null,
+      "user_followers_count": 7258,
+      "user_following_count": 187,
+      "user_tweet_count": 3851,
+      "user_verified": false,
+      "user_is_blue_verified": false,
+      "user_created_at": "Thu Feb 10 08:07:31 +0000 2022",
+      "favorite_count": 41685,
+      "retweet_count": 780,
+      "reply_count": 19,
+      "quote_count": 25,
+      "view_count": "2047665",
+      "bookmark_count": 584,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": false,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2113976711570415975",
+      "in_reply_to_status_id": "2113976711570415975",
+      "in_reply_to_user_id": "1954968585325121536",
+      "in_reply_to_screen_name": "nnnhn__5",
+      "display_text_range": [
+        10,
+        90
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "1954968585325121536",
+          "username": "nnnhn__5",
+          "name": "やきん",
+          "indices": [
+            0,
+            9
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": null,
+      "editable_until_msecs": null,
+      "edits_remaining": null,
+      "is_edit_eligible": null,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1491685190888230914",
+        "handle": "f64236339",
+        "name": "華氏🌡",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1995657190494158848/AlJBd8vQ_normal.jpg",
+        "description": "既婚子持ち｜会社員｜資産運用（1.6億）｜持続可能な社会へ",
+        "location": ""
+      },
+      "like_count": 41685,
+      "url": "https://x.com/f64236339/status/2114028689025577297"
+    }
+  ]
+}

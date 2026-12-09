@@ -1,0 +1,3749 @@
+{
+  "object": "run",
+  "id": "run_q5myv3vkpfcc3n7tfi656ug4bu",
+  "created_at": "2026-12-08T20:29:12.387Z",
+  "livemode": true,
+  "source": "x",
+  "operation": "replies/list",
+  "version": "1.8.0",
+  "schema_url": "https://api.lobstr.io/v2/catalog/x/replies/list",
+  "options": {
+    "tweet": "2127492784877715604",
+    "account": "acc_i2fxcfmezjbahia746bmd3cpx4"
+  },
+  "fields": null,
+  "limit": null,
+  "status": "succeeded",
+  "count": 36,
+  "has_more": true,
+  "next": {
+    "source": "x",
+    "operation": "replies/list",
+    "options": {
+      "tweet": "2127492784877715604",
+      "account": "acc_i2fxcfmezjbahia746bmd3cpx4",
+      "cursor": "cur_ulp6dknphqnz7bunump2pyxbg6o6oiwcmlaq"
+    }
+  },
+  "cost": {
+    "credits": 1
+  },
+  "balance": {
+    "credits": 10
+  },
+  "duration_ms": 2607,
+  "request_id": "req_letwkkgz6ffybkm2izbfc6lolq",
+  "results": [
+    {
+      "object": "tweet",
+      "id": "2127507845688209436",
+      "position": 1,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/libsoftiktok/status/2127507845688209436",
+      "text": "USAID granted $56.9 million for an elections program in South Sudan in 2013. South Sudan has never held a national election since then.\n\nWe also sponsored a \"peace wrestling tournament\"\n\nAccording to US officials, South Sudan leaders were stealing the money.\n\nDemocrats keep repeating the lie that USAID was just helping sick and starving children.",
+      "language": "en",
+      "created_at": "2026-11-30T20:59:32Z",
+      "reply_count": 146,
+      "retweet_count": 2428,
+      "quote_count": 46,
+      "like_count": 35372,
+      "bookmark_count": 480,
+      "view_count": 391908,
+      "author": {
+        "id": "1326229737551912960",
+        "handle": "libsoftiktok",
+        "name": "Libs of TikTok",
+        "url": "https://x.com/libsoftiktok",
+        "description": "News you can’t see anywhere else. 📧 submissions@libsoftiktok.com. DM submissions. Bookings: Partnerships@libsoftiktok.com. ⬇️Subscribe to our newsletter",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Depths of Hell",
+        "website_url": "https://www.libsoftiktok.com",
+        "created_at": "2020-11-10T18:26:33Z",
+        "follower_count": 4708796,
+        "following_count": 1089,
+        "tweet_count": 71040,
+        "media_count": 29479,
+        "like_count": 77094,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Media & News Company"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1489097242321428482/sQSUN_M6_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1326229737551912960/1613633975",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130038960894419249"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": true,
+      "edit": {
+        "tweet_ids": [
+          "2127507845688209436"
+        ],
+        "editable_until": "2026-11-30T21:59:32Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127507845688209436",
+        "conversation_id": "2127492784877715604",
+        "author_id": "1326229737551912960",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127773322540904871",
+      "position": 2,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MattWalshBlog/status/2127773322540904871",
+      "text": "@RepJayapal Why can’t African countries ever figure out how to take care of themselves? Any theories on that, congresswoman?",
+      "language": "en",
+      "created_at": "2026-12-01T14:34:26Z",
+      "reply_count": 256,
+      "retweet_count": 689,
+      "quote_count": 9,
+      "like_count": 27509,
+      "bookmark_count": 150,
+      "view_count": 272560,
+      "author": {
+        "id": "1500129642",
+        "handle": "MattWalshBlog",
+        "name": "Matt Walsh",
+        "url": "https://x.com/MattWalshBlog",
+        "description": "Theocratic fascist, bestselling children’s author, world renowned DEI consultant",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2013-06-11T03:17:16Z",
+        "follower_count": 4066951,
+        "following_count": 612,
+        "tweet_count": 73025,
+        "media_count": 3920,
+        "like_count": 28,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2014488225310515201/MViNdHE3_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1500129642/1769126406",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130045462262710565"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127773322540904871"
+        ],
+        "editable_until": "2026-12-01T15:34:26Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127773322540904871",
+        "conversation_id": "2127492784877715604",
+        "author_id": "1500129642",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127515775741333533",
+      "position": 3,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MattMorseTV/status/2127515775741333533",
+      "text": "@RepJayapal Honestly I don't really give a shit about South Sudan",
+      "language": "en",
+      "created_at": "2026-11-30T21:31:02Z",
+      "reply_count": 62,
+      "retweet_count": 215,
+      "quote_count": 1,
+      "like_count": 26257,
+      "bookmark_count": 89,
+      "view_count": 374519,
+      "author": {
+        "id": "936026340511203329",
+        "handle": "MattMorseTV",
+        "name": "Matt Morse",
+        "url": "https://x.com/MattMorseTV",
+        "description": "Father, Husband, American Chauvinist. 🇺🇸",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Find me at:",
+        "website_url": "https://linktr.ee/MattMorseTV",
+        "created_at": "2017-11-30T00:17:24Z",
+        "follower_count": 74641,
+        "following_count": 1758,
+        "tweet_count": 8789,
+        "media_count": 1298,
+        "like_count": 34826,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2126814619306225665/6mHqACgJ_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/936026340511203329/1782009983",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2020984217790972044"
+        ],
+        "affiliation": {
+          "name": "Morse Report",
+          "url": "https://twitter.com/MorseReport",
+          "badge_url": "https://pbs.twimg.com/profile_images/2018901980056588288/xKd4huKh_bigger.jpg",
+          "type": "business_label",
+          "detail": null,
+          "account": null
+        }
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127515775741333533"
+        ],
+        "editable_until": "2026-11-30T22:31:02Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127515775741333533",
+        "conversation_id": "2127492784877715604",
+        "author_id": "936026340511203329",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127515635743879338",
+      "position": 4,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/beatnikdr1/status/2127515635743879338",
+      "text": "@RepJayapal Just looked at the devastation in South Sudan!    \n\nOpps… this is a photo of a city park in Jayapal’s district in Seattle https://t.co/ZYoZtpCQS5",
+      "language": "en",
+      "created_at": "2026-11-30T21:30:29Z",
+      "reply_count": 100,
+      "retweet_count": 841,
+      "quote_count": 31,
+      "like_count": 18332,
+      "bookmark_count": 91,
+      "view_count": 271682,
+      "author": {
+        "id": "1345551488022585344",
+        "handle": "beatnikdr1",
+        "name": "beatnikdr",
+        "url": "https://x.com/beatnikdr1",
+        "description": "Washington deserves so much better.    I love the state and grew up here, but I am deeply concerned about our future",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Seattle ",
+        "website_url": null,
+        "created_at": "2021-01-03T02:04:19Z",
+        "follower_count": 1163,
+        "following_count": 895,
+        "tweet_count": 51813,
+        "media_count": 27684,
+        "like_count": 144277,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Business Services"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2109075782257823744/ZNKrQ2Iq_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1345551488022585344/1646320509",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2127515633638342656",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYZ0Ml0agAAQpW7.jpg",
+          "page_url": "https://x.com/beatnikdr1/status/2127515635743879338/photo/1",
+          "width": 516,
+          "height": 387,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127515635743879338"
+        ],
+        "editable_until": "2026-11-30T22:30:29Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127515635743879338",
+        "conversation_id": "2127492784877715604",
+        "author_id": "1345551488022585344",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127518180340060301",
+      "position": 5,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/BuzzPatterson/status/2127518180340060301",
+      "text": "@RepJayapal How much were you pocketing from USAID? Honest question.",
+      "language": "en",
+      "created_at": "2026-11-30T21:40:36Z",
+      "reply_count": 57,
+      "retweet_count": 530,
+      "quote_count": 4,
+      "like_count": 18428,
+      "bookmark_count": 28,
+      "view_count": 133107,
+      "author": {
+        "id": "15986949",
+        "handle": "BuzzPatterson",
+        "name": "Buzz Patterson",
+        "url": "https://x.com/BuzzPatterson",
+        "description": "Husband, Dad, Speaker, Author, Pilot, Former Carrier of the Nuke Football. @RedState Columnist, NYT Bestselling author x 2. Military brat.✝️",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Northern Nevada ",
+        "website_url": "https://redstate.com/author/buzzpatterson",
+        "created_at": "2008-08-25T20:33:25Z",
+        "follower_count": 597338,
+        "following_count": 26205,
+        "tweet_count": 142174,
+        "media_count": 11067,
+        "like_count": 595213,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Media Personality"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1739515417889284096/sjMmZruS_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/15986949/1793155682",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127518180340060301"
+        ],
+        "editable_until": "2026-11-30T22:40:36Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127518180340060301",
+        "conversation_id": "2127492784877715604",
+        "author_id": "15986949",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127502914855788766",
+      "position": 6,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/AlexChase1010/status/2127502914855788766",
+      "text": "@RepJayapal Explain to me like I am 5 years old why a single penny of my taxes needs to be used to support anyone in Sudan while my elderly neighbors worry about how they are going to afford their prescriptions? \nMy elderly neighbors live in Shelby Township, Michigan",
+      "language": "en",
+      "created_at": "2026-11-30T20:39:56Z",
+      "reply_count": 166,
+      "retweet_count": 474,
+      "quote_count": 2,
+      "like_count": 17743,
+      "bookmark_count": 63,
+      "view_count": 273642,
+      "author": {
+        "id": "1503347820711096324",
+        "handle": "AlexChase1010",
+        "name": "Alex Chase",
+        "url": "https://x.com/AlexChase1010",
+        "description": "USMC Momma. Pro-life. America 1st. I protect my tribe of 5 , my dog, and my peace. If you drain energy or put illegals over Marines, we won’t get along.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Michigan, USA",
+        "website_url": "http://Chaseadvocacygroup.com",
+        "created_at": "2022-03-14T12:30:49Z",
+        "follower_count": 869,
+        "following_count": 760,
+        "tweet_count": 9317,
+        "media_count": 1009,
+        "like_count": 1872,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2116227105998434304/BVZhroy0_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1503347820711096324/1794699030",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127502914855788766"
+        ],
+        "editable_until": "2026-11-30T21:39:56Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127502914855788766",
+        "conversation_id": "2127492784877715604",
+        "author_id": "1503347820711096324",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127512037131497727",
+      "position": 7,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/k_ovfefe2/status/2127512037131497727",
+      "text": "@RepJayapal Take it out of your salary, you lying hypocrite",
+      "language": "en",
+      "created_at": "2026-11-30T21:16:11Z",
+      "reply_count": 10,
+      "retweet_count": 111,
+      "quote_count": 0,
+      "like_count": 13058,
+      "bookmark_count": 18,
+      "view_count": 89277,
+      "author": {
+        "id": "1228353000390975489",
+        "handle": "k_ovfefe2",
+        "name": "Whale Psychiatrist ™️",
+        "url": "https://x.com/k_ovfefe2",
+        "description": "Politics, sarcasm & bad memes. Obnoxiously American. Mildly spicy. Trump Maximalist. Bonus dog content.\nJesus is Lord!",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Digging in the meme mines",
+        "website_url": null,
+        "created_at": "2020-02-14T16:19:23Z",
+        "follower_count": 81646,
+        "following_count": 89,
+        "tweet_count": 177058,
+        "media_count": 25323,
+        "like_count": 665256,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1987591844075548673/z2OkjOKJ_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1228353000390975489/1787518284",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2111198406085644717"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127512037131497727"
+        ],
+        "editable_until": "2026-11-30T22:16:11Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127512037131497727",
+        "conversation_id": "2127492784877715604",
+        "author_id": "1228353000390975489",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127521448885670334",
+      "position": 8,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/taddariusorwell/status/2127521448885670334",
+      "text": "@RepJayapal https://t.co/2Q23cMl4q3",
+      "language": "qme",
+      "created_at": "2026-11-30T21:53:35Z",
+      "reply_count": 15,
+      "retweet_count": 99,
+      "quote_count": 0,
+      "like_count": 13892,
+      "bookmark_count": 56,
+      "view_count": 235326,
+      "author": {
+        "id": "1457030230749499396",
+        "handle": "taddariusorwell",
+        "name": "American Girl",
+        "url": "https://x.com/taddariusorwell",
+        "description": null,
+        "description_language": null,
+        "description_urls": [],
+        "location": "Normie Land, Texas",
+        "website_url": null,
+        "created_at": "2021-11-06T17:01:36Z",
+        "follower_count": 1651,
+        "following_count": 4274,
+        "tweet_count": 21508,
+        "media_count": 4901,
+        "like_count": 174421,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1786580612519694336/3A5s4M8H_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1457030230749499396/1773536622",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2127521445026709504",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYZ5e27XwAAFnaf.jpg",
+          "page_url": "https://x.com/taddariusorwell/status/2127521448885670334/photo/1",
+          "width": 1070,
+          "height": 1067,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127521448885670334"
+        ],
+        "editable_until": "2026-11-30T22:53:35Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127521448885670334",
+        "conversation_id": "2127492784877715604",
+        "author_id": "1457030230749499396",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127547320258482243",
+      "position": 9,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/KirscheVerstahl/status/2127547320258482243",
+      "text": "@RepJayapal Sounds like the South Sudan government should do something to improve the condition of their people\nthis is not America's problem",
+      "language": "en",
+      "created_at": "2026-11-30T23:36:23Z",
+      "reply_count": 33,
+      "retweet_count": 186,
+      "quote_count": 0,
+      "like_count": 12813,
+      "bookmark_count": 90,
+      "view_count": 144447,
+      "author": {
+        "id": "793555897662443524",
+        "handle": "KirscheVerstahl",
+        "name": "Kirsche 🥥 🧁",
+        "url": "https://x.com/KirscheVerstahl",
+        "description": "🥥 🧁#Vtuber 🔞\nKirscheycakes@gmail.com\nOfficial Kirsche merch at:\nhttps://t.co/Yp69xDI19F\n\n🎨➜ #KirschedArt\n🔥➜ #KirschePop\n🤖➜ #CherryFaux",
+        "description_language": "en",
+        "description_urls": [
+          "https://kirsche.com/"
+        ],
+        "location": null,
+        "website_url": "https://www.twitch.tv/Kirsche",
+        "created_at": "2016-11-01T20:50:44Z",
+        "follower_count": 105883,
+        "following_count": 1563,
+        "tweet_count": 18355,
+        "media_count": 3910,
+        "like_count": 63822,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2127602221156098048/upWZ2CRJ_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/793555897662443524/1773940796",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2037697218132451615"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127547320258482243"
+        ],
+        "editable_until": "2026-12-01T00:36:23Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127547320258482243",
+        "conversation_id": "2127492784877715604",
+        "author_id": "793555897662443524",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127539261423681990",
+      "position": 10,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Thefactsdude/status/2127539261423681990",
+      "text": "@RepJayapal Please help me find “South Sudan” on the man madam Representative https://t.co/2shHqj10YI",
+      "language": "en",
+      "created_at": "2026-11-30T23:04:22Z",
+      "reply_count": 25,
+      "retweet_count": 155,
+      "quote_count": 1,
+      "like_count": 12266,
+      "bookmark_count": 40,
+      "view_count": 129395,
+      "author": {
+        "id": "1038894602",
+        "handle": "Thefactsdude",
+        "name": "The Facts Dude 🤙🏽",
+        "url": "https://x.com/Thefactsdude",
+        "description": "Gentleman of Culture We Meet Again 🍺 Bodycam Enthusiast l Mugshots l Crime l DM with Bodycam Requests",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Turn Notifications On 🛎️ ",
+        "website_url": "https://youtube.com/@factsbodycams?si=erUAO_61tcbsrOII",
+        "created_at": "2012-12-27T05:31:46Z",
+        "follower_count": 225711,
+        "following_count": 1635,
+        "tweet_count": 67539,
+        "media_count": 12591,
+        "like_count": 72247,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Media & News"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2004678621919686656/sqiVMOA0_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1038894602/1759451786",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130122778590220748"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2127539255408836608",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYaJrjxXwAALAI4.jpg",
+          "page_url": "https://x.com/Thefactsdude/status/2127539261423681990/photo/1",
+          "width": 2000,
+          "height": 1396,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127539261423681990"
+        ],
+        "editable_until": "2026-12-01T00:04:22Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127539261423681990",
+        "conversation_id": "2127492784877715604",
+        "author_id": "1038894602",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127533276197945463",
+      "position": 11,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/TheOnlyDSC/status/2127533276197945463",
+      "text": "@RepJayapal I’m not responsible for paying for antibiotics, running water, aspirin and hand sanitizer for South Sudan. Fuck you.",
+      "language": "en",
+      "created_at": "2026-11-30T22:40:35Z",
+      "reply_count": 23,
+      "retweet_count": 217,
+      "quote_count": 2,
+      "like_count": 10401,
+      "bookmark_count": 41,
+      "view_count": 116595,
+      "author": {
+        "id": "1393260139231289344",
+        "handle": "TheOnlyDSC",
+        "name": "David Santa Carla 🦇",
+        "url": "https://x.com/TheOnlyDSC",
+        "description": "Leader of The Lost Boys - Parody Account",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Santa Carla, CA",
+        "website_url": "https://buymeacoffee.com/davidsantacarla",
+        "created_at": "2021-05-14T17:41:35Z",
+        "follower_count": 147492,
+        "following_count": 500,
+        "tweet_count": 48911,
+        "media_count": 24398,
+        "like_count": 273382,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1393267289601060864/wadNlvOp_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1393260139231289344/1621015820",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1651323836908859392"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127533276197945463"
+        ],
+        "editable_until": "2026-11-30T23:40:35Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127533276197945463",
+        "conversation_id": "2127492784877715604",
+        "author_id": "1393260139231289344",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127502433223844322",
+      "position": 12,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/USBornNRaised/status/2127502433223844322",
+      "text": "@RepJayapal The USA is not the ATM of the world.",
+      "language": "en",
+      "created_at": "2026-11-30T20:38:01Z",
+      "reply_count": 12,
+      "retweet_count": 149,
+      "quote_count": 1,
+      "like_count": 8901,
+      "bookmark_count": 17,
+      "view_count": 59034,
+      "author": {
+        "id": "32598110",
+        "handle": "USBornNRaised",
+        "name": "Tired of being politically correct",
+        "url": "https://x.com/USBornNRaised",
+        "description": "Veteran. I love the USA. Post what you want. Just be truthful.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "United States",
+        "website_url": null,
+        "created_at": "2009-04-17T21:29:10Z",
+        "follower_count": 65011,
+        "following_count": 7876,
+        "tweet_count": 860647,
+        "media_count": 67304,
+        "like_count": 518739,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2027953376986861570/UBVG8Csa_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/32598110/1778939486",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1889813493844681222"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127502433223844322"
+        ],
+        "editable_until": "2026-11-30T21:38:01Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127502433223844322",
+        "conversation_id": "2127492784877715604",
+        "author_id": "32598110",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127499626487902423",
+      "position": 13,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/PNWthistle/status/2127499626487902423",
+      "text": "@RepJayapal South Sudan is not in your district. This IS your district though. https://t.co/nYcMYCvNc1",
+      "language": "en",
+      "created_at": "2026-11-30T20:26:52Z",
+      "reply_count": 17,
+      "retweet_count": 385,
+      "quote_count": 4,
+      "like_count": 7951,
+      "bookmark_count": 30,
+      "view_count": 77327,
+      "author": {
+        "id": "1825738420284702720",
+        "handle": "PNWthistle",
+        "name": "Thistle PNW",
+        "url": "https://x.com/PNWthistle",
+        "description": "Independent 💜 🇺🇸 I guarantee we won’t agree on every issue. Question everything.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2024-08-20T03:35:44Z",
+        "follower_count": 5137,
+        "following_count": 1462,
+        "tweet_count": 41638,
+        "media_count": 3773,
+        "like_count": 109563,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1896706314715471872/y-WDgoFH_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1825738420284702720/1785228095",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2032927293551804878"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": true,
+      "quoted_tweet": {
+        "object": "tweet",
+        "id": "2126605981857792410",
+        "url": "https://x.com/choeshow/status/2126605981857792410",
+        "text": "Seattle's homeless drug addicts are now living in garbage cans. Totally failing city. @MayorofSeattle  https://t.co/wWEPE3ZA2h",
+        "language": "en",
+        "created_at": "2026-11-28T09:15:51Z",
+        "reply_count": 44,
+        "retweet_count": 63,
+        "quote_count": 14,
+        "like_count": 347,
+        "bookmark_count": 10,
+        "view_count": 86361,
+        "author": {
+          "id": "1400007925",
+          "handle": "choeshow",
+          "name": "Jonathan Choe",
+          "url": "https://x.com/choeshow",
+          "description": "Discovery Institute Senior Journalism Fellow. NEWS TIP: jchoe@discovery.org, *Vids branded \"DI\" represent Discovery Institute. Other views expressed are my own.",
+          "description_language": "en",
+          "description_urls": [],
+          "location": "Chi➡️Minny➡️Beantown➡️Seattle",
+          "website_url": "https://www.youtube.com/channel/UCJdFIwPzyHuGhSEwITIXVxw",
+          "created_at": "2013-05-03T15:23:19Z",
+          "follower_count": 208530,
+          "following_count": 45098,
+          "tweet_count": 58544,
+          "media_count": 15044,
+          "like_count": 47667,
+          "is_blue_verified": true,
+          "is_verified": false,
+          "verified_type": null,
+          "is_protected": false,
+          "is_possibly_sensitive": false,
+          "professional": {
+            "type": "creator",
+            "categories": [
+              "Media & News Company"
+            ]
+          },
+          "avatar_url": "https://pbs.twimg.com/profile_images/1927849618710351873/u1ef6SUj_normal.jpg",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1400007925/1653535154",
+          "avatar_shape": "circle",
+          "pinned_tweet_ids": [
+            "2107857723178283164"
+          ],
+          "affiliation": null
+        },
+        "in_reply_to": null,
+        "reply_policy": null,
+        "is_quote": false,
+        "quoted_tweet": null,
+        "urls": [],
+        "hashtags": [],
+        "symbols": [],
+        "smart_tags": [],
+        "mentions": [
+          {
+            "id": "2291474432",
+            "handle": "MayorofSeattle",
+            "name": "Mayor Katie Wilson"
+          }
+        ],
+        "timestamps": [],
+        "media": [
+          {
+            "id": "2126400770421768192",
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2126400770421768192/img/7naekIXUYJJ0QxGY.jpg",
+            "page_url": "https://x.com/kevinvdahlgren/status/2126400873379356809/video/1",
+            "width": 1078,
+            "height": 1920,
+            "alt_text": null,
+            "duration_ms": 71800,
+            "video_url": "https://video.twimg.com/amplify_video/2126400770421768192/vid/avc1/1078x1920/f2Z5nnbPXFq2qnZG.mp4?tag=29",
+            "view_count": null
+          }
+        ],
+        "card": null,
+        "article": null,
+        "place": null,
+        "community_note": null,
+        "community_id": null,
+        "grok_conversation": null,
+        "posted_with": null,
+        "is_paid_promotion": null,
+        "has_ai_generated_media": null,
+        "is_possibly_sensitive": false,
+        "is_long": false,
+        "edit": {
+          "tweet_ids": [
+            "2126605981857792410"
+          ],
+          "editable_until": "2026-11-28T10:15:51Z",
+          "edits_remaining": 5
+        },
+        "ids": {
+          "tweet_id": "2126605981857792410",
+          "conversation_id": "2126605981857792410",
+          "author_id": "1400007925",
+          "quoted_tweet_id": null
+        }
+      },
+      "retweeted_tweet": null,
+      "urls": [
+        {
+          "url": "https://x.com/choeshow/status/2126605981857792410?a=wbymPBPS4H1g2pY0MIM&s=46",
+          "display": "x.com/choeshow/statu…",
+          "short_url": "https://t.co/nYcMYCvNc1"
+        }
+      ],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127499626487902423"
+        ],
+        "editable_until": "2026-11-30T21:26:52Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127499626487902423",
+        "conversation_id": "2127492784877715604",
+        "author_id": "1825738420284702720",
+        "quoted_tweet_id": "2126605981857792410"
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127605631594955206",
+      "position": 14,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/NickJFreitas/status/2127605631594955206",
+      "text": "@RepJayapal Yeah…more like the leftist slush fund you used to kick money to your buddies and communist political parties dried up and now you have the sads.",
+      "language": "en",
+      "created_at": "2026-12-01T03:28:06Z",
+      "reply_count": 23,
+      "retweet_count": 215,
+      "quote_count": 0,
+      "like_count": 6050,
+      "bookmark_count": 20,
+      "view_count": 34549,
+      "author": {
+        "id": "2720054437",
+        "handle": "NickJFreitas",
+        "name": "Nick Freitas",
+        "url": "https://x.com/NickJFreitas",
+        "description": "Christian | Husband | Father | Green Beret Combat Veteran | Former VA Delegate | I defend #Liberty🇺🇸",
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2014-08-09T19:50:19Z",
+        "follower_count": 483370,
+        "following_count": 1380,
+        "tweet_count": 18431,
+        "media_count": 2159,
+        "like_count": 40486,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1571163770994532360/uVbrv9YK_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2720054437/1776196643",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127605631594955206"
+        ],
+        "editable_until": "2026-12-01T04:28:06Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127605631594955206",
+        "conversation_id": "2127492784877715604",
+        "author_id": "2720054437",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127513476050411628",
+      "position": 15,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/VDAREJamesK/status/2127513476050411628",
+      "text": "@RepJayapal Why is it Americans' responsibility to provide health care to South Sudan? What exactly was the point of decolonization?",
+      "language": "en",
+      "created_at": "2026-11-30T21:21:54Z",
+      "reply_count": 23,
+      "retweet_count": 138,
+      "quote_count": 3,
+      "like_count": 5966,
+      "bookmark_count": 53,
+      "view_count": 73265,
+      "author": {
+        "id": "1145702015374438401",
+        "handle": "VDAREJamesK",
+        "name": "Kevin DeAnna",
+        "url": "https://x.com/VDAREJamesK",
+        "description": "AJAB.\n\nHost of \"Identity Politics\" from American Renaissance, available on Rumble, YouTube and Odysee.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Occupied Virginia ",
+        "website_url": null,
+        "created_at": "2019-07-01T14:33:41Z",
+        "follower_count": 145146,
+        "following_count": 6993,
+        "tweet_count": 112128,
+        "media_count": 3477,
+        "like_count": 253192,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2096776915990319109/PqoKxSPF_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1145702015374438401/1614580668",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130051918806319466"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127513476050411628"
+        ],
+        "editable_until": "2026-11-30T22:21:54Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127513476050411628",
+        "conversation_id": "2127492784877715604",
+        "author_id": "1145702015374438401",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127516407600722155",
+      "position": 16,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Deborah97664609/status/2127516407600722155",
+      "text": "@RepJayapal Oh look, lying bag of flaming crap has thoughts…… https://t.co/fH3xCSxVrx",
+      "language": "en",
+      "created_at": "2026-11-30T21:33:33Z",
+      "reply_count": 29,
+      "retweet_count": 69,
+      "quote_count": 0,
+      "like_count": 5541,
+      "bookmark_count": 26,
+      "view_count": 85975,
+      "author": {
+        "id": "1650333742198820865",
+        "handle": "Deborah97664609",
+        "name": "Deb",
+        "url": "https://x.com/Deborah97664609",
+        "description": "Yes, I’m a real person.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2023-04-24T03:00:20Z",
+        "follower_count": 1158,
+        "following_count": 1455,
+        "tweet_count": 59595,
+        "media_count": 589,
+        "like_count": 188299,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1650335141724827648/qgjvWX7P_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1650333742198820865/1729555448",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2127516403091795968",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYZ05YQacAAM3AR.jpg",
+          "page_url": "https://x.com/Deborah97664609/status/2127516407600722155/photo/1",
+          "width": 524,
+          "height": 821,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127516407600722155"
+        ],
+        "editable_until": "2026-11-30T22:33:33Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127516407600722155",
+        "conversation_id": "2127492784877715604",
+        "author_id": "1650333742198820865",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127522034045559067",
+      "position": 17,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/astronomy89/status/2127522034045559067",
+      "text": "@RepJayapal Then South Sudan should buy soap, antibiotics, aspirin, and put in some pipes so they have running water. \n\nNo amount of \"help\" we give them will fix their problems. ONLY they can fix themselves. https://t.co/Zv5xhGsTuB",
+      "language": "en",
+      "created_at": "2026-11-30T21:55:55Z",
+      "reply_count": 29,
+      "retweet_count": 157,
+      "quote_count": 4,
+      "like_count": 4052,
+      "bookmark_count": 27,
+      "view_count": 49264,
+      "author": {
+        "id": "1547695908497764352",
+        "handle": "astronomy89",
+        "name": "Populo Iratus",
+        "url": "https://x.com/astronomy89",
+        "description": "Submarine vet, Army dad, NRA, amateur astronomer, vintner, prospector, engineer, Am. Legion, ham\nFavorite caliber: 45 long \nPronouns: Trump/Won 3 times",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "IFB all veterans-Even Marines!",
+        "website_url": null,
+        "created_at": "2022-07-14T21:34:37Z",
+        "follower_count": 15213,
+        "following_count": 16731,
+        "tweet_count": 224699,
+        "media_count": 29369,
+        "like_count": 158503,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1585812810658811907/D__I4mLz_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1547695908497764352/1666973316",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1589741000578068480"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2127521921768267776",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYZ56m7aoAAcGnh.jpg",
+          "page_url": "https://x.com/astronomy89/status/2127522034045559067/photo/1",
+          "width": 720,
+          "height": 516,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127522034045559067"
+        ],
+        "editable_until": "2026-11-30T22:55:55Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127522034045559067",
+        "conversation_id": "2127492784877715604",
+        "author_id": "1547695908497764352",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127522592063918350",
+      "position": 18,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/beinlibertarian/status/2127522592063918350",
+      "text": "@RepJayapal Sounds terrible. You should donate",
+      "language": "en",
+      "created_at": "2026-11-30T21:58:08Z",
+      "reply_count": 7,
+      "retweet_count": 22,
+      "quote_count": 0,
+      "like_count": 4155,
+      "bookmark_count": 6,
+      "view_count": 32951,
+      "author": {
+        "id": "3872346202",
+        "handle": "beinlibertarian",
+        "name": "Being Libertarian",
+        "url": "https://x.com/beinlibertarian",
+        "description": "Just to clarify… not affiliated with the Libertarian Party #TaxationIsTheft",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "USA",
+        "website_url": "https://beinglibertarian.com/",
+        "created_at": "2015-10-05T15:41:20Z",
+        "follower_count": 296283,
+        "following_count": 1994,
+        "tweet_count": 84740,
+        "media_count": 27055,
+        "like_count": 39467,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Media & News Company"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1411900793989615624/0WAF3Slm_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/3872346202/1520285017",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2128302082063302741"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127522592063918350"
+        ],
+        "editable_until": "2026-11-30T22:58:08Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127522592063918350",
+        "conversation_id": "2127492784877715604",
+        "author_id": "3872346202",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127532268499660867",
+      "position": 19,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/realJeremyCarl/status/2127532268499660867",
+      "text": "@RepJayapal No, that's what's happening in South Sudan because the government there is run by thieves and murderers.\n\nYou're not moral because you're stealing my money to give to them.\n\nIf Americans think they can help there, they can give privately from their own funds.",
+      "language": "en",
+      "created_at": "2026-11-30T22:36:35Z",
+      "reply_count": 25,
+      "retweet_count": 174,
+      "quote_count": 3,
+      "like_count": 3530,
+      "bookmark_count": 29,
+      "view_count": 52716,
+      "author": {
+        "id": "2369157648",
+        "handle": "realJeremyCarl",
+        "name": "Jeremy Carl",
+        "url": "https://x.com/realJeremyCarl",
+        "description": "Senior Fellow @claremontinst. Former Research Fellow @hooverinst and U.S. Dep. Asst. Sec. of the Interior.  Esse quam videri.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Montana",
+        "website_url": null,
+        "created_at": "2014-03-02T17:19:08Z",
+        "follower_count": 78319,
+        "following_count": 663,
+        "tweet_count": 6418,
+        "media_count": 564,
+        "like_count": 306749,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2115936537166954496/sp-8nC4v_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2369157648/1757687913",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2033022633042698393"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127532268499660867"
+        ],
+        "editable_until": "2026-11-30T23:36:35Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127532268499660867",
+        "conversation_id": "2127492784877715604",
+        "author_id": "2369157648",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127530352973648141",
+      "position": 20,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/KeenanPeachy/status/2127530352973648141",
+      "text": "@RepJayapal .000001% of the USAID money went to feed people\nThe rest was squandered on bureaucrats, political propanganda, corruption, and waste\n\nThe true total amount America, the most generous country in the history of the globe, has sent to Africa is in the trillions.",
+      "language": "en",
+      "created_at": "2026-11-30T22:28:58Z",
+      "reply_count": 21,
+      "retweet_count": 213,
+      "quote_count": 1,
+      "like_count": 3262,
+      "bookmark_count": 24,
+      "view_count": 39869,
+      "author": {
+        "id": "1155886120351100928",
+        "handle": "KeenanPeachy",
+        "name": "Peachy Keenan",
+        "url": "https://x.com/KeenanPeachy",
+        "description": "'One of America's Most Famous Trad Wives'- the Economist. Catholic, mother, writer, author. Read my new book, SUPERVILLAINS, out now!",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://www.amazon.com/Supervillains-Peachy-Keenan/dp/B0FZHF9GP1/ref=tmm_hrd_swatch_0",
+        "created_at": "2019-07-29T17:01:41Z",
+        "follower_count": 152734,
+        "following_count": 2067,
+        "tweet_count": 58178,
+        "media_count": 7715,
+        "like_count": 107993,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2078643324597284864/szgU97u8_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1155886120351100928/1758164845",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2128164194789081300"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127530352973648141"
+        ],
+        "editable_until": "2026-11-30T23:28:58Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127530352973648141",
+        "conversation_id": "2127492784877715604",
+        "author_id": "1155886120351100928",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127561645400752590",
+      "position": 21,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/realjamesrossi/status/2127561645400752590",
+      "text": "@RepJayapal The United States is not the world's piggy bank. https://t.co/nqtkIliCLo",
+      "language": "en",
+      "created_at": "2026-12-01T00:33:19Z",
+      "reply_count": 8,
+      "retweet_count": 70,
+      "quote_count": 2,
+      "like_count": 3398,
+      "bookmark_count": 11,
+      "view_count": 27882,
+      "author": {
+        "id": "61011257",
+        "handle": "realjamesrossi",
+        "name": "James Rossi 🇺🇸",
+        "url": "https://x.com/realjamesrossi",
+        "description": "Stockbroker & Full Time Patriot. 🦅 MAGA 🇺🇸",
+        "description_language": null,
+        "description_urls": [],
+        "location": "NYC/Miami/Rome",
+        "website_url": "http://james-rossi.com",
+        "created_at": "2009-07-28T20:33:40Z",
+        "follower_count": 5601,
+        "following_count": 7347,
+        "tweet_count": 299003,
+        "media_count": 9295,
+        "like_count": 227052,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2096255118526267392/CZV2R4-g_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/61011257/1721212667",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2118003834870010091"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2127561640719638528",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYaeCjjXYAAcl3B.jpg",
+          "page_url": "https://x.com/realjamesrossi/status/2127561645400752590/photo/1",
+          "width": 597,
+          "height": 439,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127561645400752590"
+        ],
+        "editable_until": "2026-12-01T01:33:19Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127561645400752590",
+        "conversation_id": "2127492784877715604",
+        "author_id": "61011257",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127524860893249888",
+      "position": 22,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/SallyMayweather/status/2127524860893249888",
+      "text": "@RepJayapal Use your own money. Leave me alone.",
+      "language": "en",
+      "created_at": "2026-11-30T22:07:08Z",
+      "reply_count": 6,
+      "retweet_count": 41,
+      "quote_count": 0,
+      "like_count": 2882,
+      "bookmark_count": 8,
+      "view_count": 24404,
+      "author": {
+        "id": "114060003",
+        "handle": "SallyMayweather",
+        "name": "Sal the Agorist",
+        "url": "https://x.com/SallyMayweather",
+        "description": "Agorist. Cypherpunk. Disintermediator. Crypto-Anarchist. Rothbardian.",
+        "description_language": null,
+        "description_urls": [],
+        "location": "St Petersburg, FL",
+        "website_url": "http://saltheagorist.com",
+        "created_at": "2010-02-14T00:21:41Z",
+        "follower_count": 277452,
+        "following_count": 18992,
+        "tweet_count": 159791,
+        "media_count": 88868,
+        "like_count": 125344,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/672473329089974272/tgcqYXDU_normal.png",
+        "banner_url": "https://pbs.twimg.com/profile_banners/114060003/1780512427",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2128278506266321015"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127524860893249888"
+        ],
+        "editable_until": "2026-11-30T23:07:08Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127524860893249888",
+        "conversation_id": "2127492784877715604",
+        "author_id": "114060003",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127525113193210312",
+      "position": 23,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MadamSavvy/status/2127525113193210312",
+      "text": "@RepJayapal I dont fucking care about sudan.",
+      "language": "en",
+      "created_at": "2026-11-30T22:08:09Z",
+      "reply_count": 5,
+      "retweet_count": 34,
+      "quote_count": 0,
+      "like_count": 2244,
+      "bookmark_count": 7,
+      "view_count": 17074,
+      "author": {
+        "id": "3041706315",
+        "handle": "MadamSavvy",
+        "name": "Savvy ( ˶ˆ꒳ˆ˵ )",
+        "url": "https://x.com/MadamSavvy",
+        "description": "Allergic to the ☀️&🧄 || award winning data dumper|| life is soup. i am fork. || Artist + Writer || Cursed by RNGesus | Varka's Strongest Warrior",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Undisclosed Basement",
+        "website_url": "http://www.youtube.com/@MadamSavvy",
+        "created_at": "2015-02-17T01:17:21Z",
+        "follower_count": 66569,
+        "following_count": 3146,
+        "tweet_count": 85206,
+        "media_count": 14849,
+        "like_count": 99177,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Artist"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2075110807726137344/rCezr6w-_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/3041706315/1769205066",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1928899483146006760"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127525113193210312"
+        ],
+        "editable_until": "2026-11-30T23:08:09Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127525113193210312",
+        "conversation_id": "2127492784877715604",
+        "author_id": "3041706315",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127660432970207721",
+      "position": 24,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/GundamIsHere/status/2127660432970207721",
+      "text": "@RepJayapal Lady my old neighborhood in New York looks 3rd world now. Maybe we need to focus on our own country because people here are struggling.",
+      "language": "en",
+      "created_at": "2026-12-01T07:05:51Z",
+      "reply_count": 17,
+      "retweet_count": 62,
+      "quote_count": 0,
+      "like_count": 1879,
+      "bookmark_count": 15,
+      "view_count": 16006,
+      "author": {
+        "id": "732052439902326785",
+        "handle": "GundamIsHere",
+        "name": "ItsGundo!",
+        "url": "https://x.com/GundamIsHere",
+        "description": "The idiopathic anger of the righteous outlaw\nCulture Critic \nCEO of DickBag Productions\nEmail: jack@elktalent.com\nDesigner @Shark_E_Art\n @YourPalAnus",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "City Dump",
+        "website_url": "https://linktr.ee/itsagundum",
+        "created_at": "2016-05-16T03:37:57Z",
+        "follower_count": 186395,
+        "following_count": 341,
+        "tweet_count": 29493,
+        "media_count": 9764,
+        "like_count": 35043,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Social Media Influencer"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2085434331061768192/bQzPwokZ_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/732052439902326785/1628115647",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127660432970207721"
+        ],
+        "editable_until": "2026-12-01T08:05:51Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127660432970207721",
+        "conversation_id": "2127492784877715604",
+        "author_id": "732052439902326785",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127544566882672745",
+      "position": 25,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/JoeTalkShow/status/2127544566882672745",
+      "text": "@RepJayapal pay attention to the needs of your district -- OR move to South Sudan if you care about them more.",
+      "language": "en",
+      "created_at": "2026-11-30T23:25:27Z",
+      "reply_count": 12,
+      "retweet_count": 91,
+      "quote_count": 0,
+      "like_count": 1958,
+      "bookmark_count": 4,
+      "view_count": 16905,
+      "author": {
+        "id": "19737700",
+        "handle": "JoeTalkShow",
+        "name": "Joe Pags Pagliarulo",
+        "url": "https://x.com/JoeTalkShow",
+        "description": "🎙️ Host of The Joe Pags Show | 📺 Syndicated Nationwide\n🔥 Live M-F 6-9PM ET | 🇺🇸 Faith, Freedom & Common Sense\n📲 Daily Podcast → https://t.co/k0DjkjswVQ",
+        "description_language": "en",
+        "description_urls": [
+          "http://JoePags.com/podcast"
+        ],
+        "location": "San Antonio, TX",
+        "website_url": "https://linktr.ee/joepags",
+        "created_at": "2009-01-29T22:03:27Z",
+        "follower_count": 295384,
+        "following_count": 1248,
+        "tweet_count": 130844,
+        "media_count": 3717,
+        "like_count": 66940,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2054808286671564800/0E1fpj2i_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/19737700/1599802618",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129330780602044724"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127544566882672745"
+        ],
+        "editable_until": "2026-12-01T00:25:27Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127544566882672745",
+        "conversation_id": "2127492784877715604",
+        "author_id": "19737700",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127516562169241914",
+      "position": 26,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/CheriFromNJ/status/2127516562169241914",
+      "text": "@RepJayapal https://t.co/Yc2lIHzuFD",
+      "language": "qme",
+      "created_at": "2026-11-30T21:34:10Z",
+      "reply_count": 6,
+      "retweet_count": 142,
+      "quote_count": 0,
+      "like_count": 1868,
+      "bookmark_count": 16,
+      "view_count": 25954,
+      "author": {
+        "id": "1669433673060433920",
+        "handle": "CheriFromNJ",
+        "name": "Cheri D.",
+        "url": "https://x.com/CheriFromNJ",
+        "description": "1A 2A🚨Married to a wonderful man!  Our awesome son is an amazing Summa Cum Laude Valedictorian he’s doing big things in life!  God, Family, America 1st! 🇺🇸🦅",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "USA",
+        "website_url": null,
+        "created_at": "2023-06-15T19:57:03Z",
+        "follower_count": 1566,
+        "following_count": 2886,
+        "tweet_count": 23329,
+        "media_count": 3789,
+        "like_count": 140887,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2062857934439092224/Hqelba-2_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1669433673060433920/1787325494",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2009234255839461802"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2127516558075289600",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYZ1CZnW4AADJoa.jpg",
+          "page_url": "https://x.com/CheriFromNJ/status/2127516562169241914/photo/1",
+          "width": 470,
+          "height": 563,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127516562169241914"
+        ],
+        "editable_until": "2026-11-30T22:34:10Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127516562169241914",
+        "conversation_id": "2127492784877715604",
+        "author_id": "1669433673060433920",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127551296924471360",
+      "position": 27,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/PlanetOfMemes/status/2127551296924471360",
+      "text": "@RepJayapal Until poverty and homelessness is completely resolved in America, we shouldn't be giving another dime to any country. \n\nIt is not the job of the United States to cure the world's problems especially when we have so many at home.",
+      "language": "en",
+      "created_at": "2026-11-30T23:52:11Z",
+      "reply_count": 14,
+      "retweet_count": 69,
+      "quote_count": 3,
+      "like_count": 1775,
+      "bookmark_count": 5,
+      "view_count": 33685,
+      "author": {
+        "id": "1689001326091399168",
+        "handle": "PlanetOfMemes",
+        "name": "Planet Of Memes",
+        "url": "https://x.com/PlanetOfMemes",
+        "description": "A world of memes, satire and political commentary | Daily Subscriber Shout-Outs | Professional Shitposter",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "🚨 Turn Notifications On 🔔",
+        "website_url": null,
+        "created_at": "2023-08-08T19:51:19Z",
+        "follower_count": 317377,
+        "following_count": 3403,
+        "tweet_count": 168976,
+        "media_count": 76973,
+        "like_count": 92558,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Content Creator"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2116753937579548672/oipBpsOm_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1689001326091399168/1778085308",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129368238349824030"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127551296924471360"
+        ],
+        "editable_until": "2026-12-01T00:52:11Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127551296924471360",
+        "conversation_id": "2127492784877715604",
+        "author_id": "1689001326091399168",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127603357510738073",
+      "position": 28,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/TheFoxesSay/status/2127603357510738073",
+      "text": "@RepJayapal Too high!! Stop sending money to corrupt governments in the Poverty Industrial Complex! https://t.co/RaovJCStzR",
+      "language": "en",
+      "created_at": "2026-12-01T03:19:04Z",
+      "reply_count": 14,
+      "retweet_count": 99,
+      "quote_count": 1,
+      "like_count": 1766,
+      "bookmark_count": 20,
+      "view_count": 25839,
+      "author": {
+        "id": "1519334297970233344",
+        "handle": "TheFoxesSay",
+        "name": "TheFoxesSay",
+        "url": "https://x.com/TheFoxesSay",
+        "description": "Villainy wears many masks, none so dangerous as the mask of virtue.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Oregon, USA",
+        "website_url": null,
+        "created_at": "2022-04-27T15:15:15Z",
+        "follower_count": 1804,
+        "following_count": 681,
+        "tweet_count": 29109,
+        "media_count": 5791,
+        "like_count": 120574,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2092682691791716352/EnrIL-Ly_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2127603353609969664",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYbD-kLaIAACEdp.jpg",
+          "page_url": "https://x.com/TheFoxesSay/status/2127603357510738073/photo/1",
+          "width": 920,
+          "height": 1149,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127603357510738073"
+        ],
+        "editable_until": "2026-12-01T04:19:04Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127603357510738073",
+        "conversation_id": "2127492784877715604",
+        "author_id": "1519334297970233344",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127511545055752293",
+      "position": 29,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MattWollert/status/2127511545055752293",
+      "text": "This is Salva Kiir Mayardit, president of South Sudan. This man and his family are incredibly wealthy thanks, in no small part, to USAID. Strangely, his family’s wealth has grown since he became president in 2011, and yet his country has continued to suffer under his administration. \n\nYou want us to continue supporting another dictator. You want us to believe that the roughly billion dollars a year we have sent to his administration were spent on humanitarian aid.\n\nYour stories have no basis in reality. Therefore, one must conclude that you expect to be a beneficiary of the funds you want to use to further defraud US taxpayers.",
+      "language": "en",
+      "created_at": "2026-11-30T21:14:14Z",
+      "reply_count": 30,
+      "retweet_count": 197,
+      "quote_count": 9,
+      "like_count": 1556,
+      "bookmark_count": 36,
+      "view_count": 43762,
+      "author": {
+        "id": "2019056245710221313",
+        "handle": "MattWollert",
+        "name": "Unkindness",
+        "url": "https://x.com/MattWollert",
+        "description": "Author. Voiceover/Voice-actor in training. SciFi/Modern Fantasy/Otherworldly Adventures. New website under construction.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "http://mattwollertbooks.com",
+        "created_at": "2026-02-04T14:32:13Z",
+        "follower_count": 2118,
+        "following_count": 1810,
+        "tweet_count": 9529,
+        "media_count": 4034,
+        "like_count": 4902,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2118155742431604737/_nA-N264_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2019056245710221313/1784058712",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2077119405960638667"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2127511540999888896",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYZweXjXoAALFzx.jpg",
+          "page_url": "https://x.com/MattWollert/status/2127511545055752293/photo/1",
+          "width": 1170,
+          "height": 654,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": true,
+      "edit": {
+        "tweet_ids": [
+          "2127511545055752293"
+        ],
+        "editable_until": "2026-11-30T22:14:14Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127511545055752293",
+        "conversation_id": "2127492784877715604",
+        "author_id": "2019056245710221313",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127519798687109185",
+      "position": 30,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/yesnicksearcy/status/2127519798687109185",
+      "text": "@RepJayapal No. We mustn’t. \n\nYou corrupt gravy train is drying up. Cry more.",
+      "language": "en",
+      "created_at": "2026-11-30T21:47:02Z",
+      "reply_count": 4,
+      "retweet_count": 46,
+      "quote_count": 0,
+      "like_count": 1459,
+      "bookmark_count": 4,
+      "view_count": 9868,
+      "author": {
+        "id": "112280016",
+        "handle": "yesnicksearcy",
+        "name": "Nick Searcy, Actor/Director/Producer/Author",
+        "url": "https://x.com/yesnicksearcy",
+        "description": "DM me for an autographed copy of my book, JUSTIFY THIS.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Jan 6",
+        "website_url": "https://a.co/d/go4pTyw",
+        "created_at": "2010-02-07T22:32:01Z",
+        "follower_count": 199879,
+        "following_count": 2238,
+        "tweet_count": 142741,
+        "media_count": 4713,
+        "like_count": 22669,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2034819949597007873/0u5DfKs6_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/112280016/1739168778",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2121340724453249188"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127519798687109185"
+        ],
+        "editable_until": "2026-11-30T22:47:02Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127519798687109185",
+        "conversation_id": "2127492784877715604",
+        "author_id": "112280016",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127517907059966165",
+      "position": 31,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/devorydarkins/status/2127517907059966165",
+      "text": "@RepJayapal Congresswoman why is the taxpayer responsible for funding these programs? How does this help with affordability in America?",
+      "language": "en",
+      "created_at": "2026-11-30T21:39:31Z",
+      "reply_count": 9,
+      "retweet_count": 50,
+      "quote_count": 0,
+      "like_count": 1378,
+      "bookmark_count": 5,
+      "view_count": 14594,
+      "author": {
+        "id": "1812057318034731008",
+        "handle": "devorydarkins",
+        "name": "DeVory Darkins",
+        "url": "https://x.com/devorydarkins",
+        "description": "God, Family, Country First!\nHost of @thedevoryshow\nHusband, Father, and US Army Vet. 🇺🇸\nCommon Sense Commentary for Uncommon Times",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://www.shoutout.fans/devorydarkins",
+        "created_at": "2024-07-13T09:31:57Z",
+        "follower_count": 92196,
+        "following_count": 624,
+        "tweet_count": 14159,
+        "media_count": 8967,
+        "like_count": 9646,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Media Personality"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2022819057138028545/c2lA6sjl_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1812057318034731008/1764948619",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129017962136846463"
+        ],
+        "affiliation": {
+          "name": "Darkins Media Network",
+          "url": "https://twitter.com/DarkinsMedia",
+          "badge_url": "https://pbs.twimg.com/profile_images/1894260318584344576/gJQs9AVu_bigger.jpg",
+          "type": "business_label",
+          "detail": null,
+          "account": null
+        }
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127517907059966165"
+        ],
+        "editable_until": "2026-11-30T22:39:31Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127517907059966165",
+        "conversation_id": "2127492784877715604",
+        "author_id": "1812057318034731008",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127513681642881030",
+      "position": 32,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/PissedPatriotWA/status/2127513681642881030",
+      "text": "@RepJayapal Last time I checked, South Sudan isn’t part of the U.S. \n\nAmerican taxpayers DO NOT have an eternal duty to keep the lights on, the antibiotics stocked, and the water running for a government that treats its own people like garbage and steals the aid. https://t.co/9boCmKxbSh",
+      "language": "en",
+      "created_at": "2026-11-30T21:22:43Z",
+      "reply_count": 5,
+      "retweet_count": 57,
+      "quote_count": 0,
+      "like_count": 1405,
+      "bookmark_count": 3,
+      "view_count": 17499,
+      "author": {
+        "id": "2080083519016189953",
+        "handle": "PissedPatriotWA",
+        "name": "PissedPatriot",
+        "url": "https://x.com/PissedPatriotWA",
+        "description": "5th Generation U.S. Army Veteran | Firearms Enthusiast | Anti-Communist Patriot | Anti-Islam Infidel | NO DMs",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Communist State of Washington",
+        "website_url": null,
+        "created_at": "2026-07-23T00:14:02Z",
+        "follower_count": 912,
+        "following_count": 589,
+        "tweet_count": 23439,
+        "media_count": 9013,
+        "like_count": 35441,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2121278590566404096/FVJ0lIjE_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2080083519016189953/1787019077",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2080086274933964895"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2127513678576771072",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYZyaypaYAA_lew.jpg",
+          "page_url": "https://x.com/PissedPatriotWA/status/2127513681642881030/photo/1",
+          "width": 1792,
+          "height": 1008,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127513681642881030"
+        ],
+        "editable_until": "2026-11-30T22:22:43Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127513681642881030",
+        "conversation_id": "2127492784877715604",
+        "author_id": "2080083519016189953",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127545045490246090",
+      "position": 33,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/SholdonDaniels/status/2127545045490246090",
+      "text": "@RepJayapal Why is it our problem to solve?",
+      "language": "en",
+      "created_at": "2026-11-30T23:27:21Z",
+      "reply_count": 10,
+      "retweet_count": 18,
+      "quote_count": 0,
+      "like_count": 1367,
+      "bookmark_count": 5,
+      "view_count": 10369,
+      "author": {
+        "id": "2394835712",
+        "handle": "SholdonDaniels",
+        "name": "Sholdon Daniels",
+        "url": "https://x.com/SholdonDaniels",
+        "description": "Father | Political Advocate | Fisherman | Entrepreneur\nHelp send me to the Texas Senate in 2027.\nTexas Senate District 16. Irving/Dallas/Richardson/Seagoville",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Dallas, TX",
+        "website_url": "https://SholdonDaniels.com",
+        "created_at": "2014-03-17T17:49:56Z",
+        "follower_count": 113821,
+        "following_count": 2911,
+        "tweet_count": 23215,
+        "media_count": 1164,
+        "like_count": 18,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2073411787290972160/5JLHky7Y_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2394835712/1793024841",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127545045490246090"
+        ],
+        "editable_until": "2026-12-01T00:27:21Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127545045490246090",
+        "conversation_id": "2127492784877715604",
+        "author_id": "2394835712",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127774222801858899",
+      "position": 34,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/BreannaMorello/status/2127774222801858899",
+      "text": "@RepJayapal When did Sudan become the 51st state?",
+      "language": "en",
+      "created_at": "2026-12-01T14:38:01Z",
+      "reply_count": 1,
+      "retweet_count": 26,
+      "quote_count": 0,
+      "like_count": 1123,
+      "bookmark_count": 5,
+      "view_count": 7492,
+      "author": {
+        "id": "181936367",
+        "handle": "BreannaMorello",
+        "name": "Breanna Morello",
+        "url": "https://x.com/BreannaMorello",
+        "description": "Independent Journalist | 11+ years in the mainstream media | PR Expert | Formerly w/ Fox Corp, Newsmax, MLB, ESPN | Email: BreannaMorello@protonmail.com",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://independentnewsroom.com/",
+        "created_at": "2010-08-23T12:19:57Z",
+        "follower_count": 400897,
+        "following_count": 1241,
+        "tweet_count": 102961,
+        "media_count": 7226,
+        "like_count": 750506,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Media & News Company"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2113468880823767040/bHelbUMW_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/181936367/1795652854",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2084247920723869995"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127774222801858899"
+        ],
+        "editable_until": "2026-12-01T15:38:01Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127774222801858899",
+        "conversation_id": "2127492784877715604",
+        "author_id": "181936367",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127537567109382296",
+      "position": 35,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/RetroCoast/status/2127537567109382296",
+      "text": "@RepJayapal You make $250k a year plus all the government benefits you can steal. Give them some of your money",
+      "language": "en",
+      "created_at": "2026-11-30T22:57:38Z",
+      "reply_count": 6,
+      "retweet_count": 42,
+      "quote_count": 0,
+      "like_count": 1078,
+      "bookmark_count": 2,
+      "view_count": 7710,
+      "author": {
+        "id": "776503480144031744",
+        "handle": "RetroCoast",
+        "name": "Retro Coast",
+        "url": "https://x.com/RetroCoast",
+        "description": "Remembering America so we can restore it.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Mars Base Elon",
+        "website_url": null,
+        "created_at": "2016-09-15T19:30:31Z",
+        "follower_count": 141936,
+        "following_count": 68357,
+        "tweet_count": 83029,
+        "media_count": 21887,
+        "like_count": 432991,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1726724886557544448/7_mD_f_k_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/776503480144031744/1795458766",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130010704522379384"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127537567109382296"
+        ],
+        "editable_until": "2026-11-30T23:57:38Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127537567109382296",
+        "conversation_id": "2127492784877715604",
+        "author_id": "776503480144031744",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2127542990759665938",
+      "position": 36,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Brick_Suit/status/2127542990759665938",
+      "text": "@RepJayapal No.\n\nIt's none of our business.",
+      "language": "en",
+      "created_at": "2026-11-30T23:19:11Z",
+      "reply_count": 6,
+      "retweet_count": 26,
+      "quote_count": 0,
+      "like_count": 942,
+      "bookmark_count": 4,
+      "view_count": 7180,
+      "author": {
+        "id": "1139029234163245056",
+        "handle": "Brick_Suit",
+        "name": "Brick Suit",
+        "url": "https://x.com/Brick_Suit",
+        "description": "DJT AMERICA FIRST - Commentary, memes, news, analysis, and opinion related to American politics, culture,  Americana, and current events.\nBlocked by Mark Levin.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Please turn on notifications👍",
+        "website_url": null,
+        "created_at": "2019-06-13T04:38:26Z",
+        "follower_count": 329283,
+        "following_count": 2837,
+        "tweet_count": 119698,
+        "media_count": 34389,
+        "like_count": 80634,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1139034667259113472/XdfrbuLp_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1139029234163245056/1560404868",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130035480762908820"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2127492784877715604",
+        "user_id": "815733290955112448",
+        "handle": "RepJayapal"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "815733290955112448",
+          "handle": "RepJayapal",
+          "name": "Rep. Pramila Jayapal"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2127542990759665938"
+        ],
+        "editable_until": "2026-12-01T00:19:11Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2127542990759665938",
+        "conversation_id": "2127492784877715604",
+        "author_id": "1139029234163245056",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2127492784877715604",
+      "observed_at": "2026-12-08T20:29:12Z"
+    }
+  ]
+}

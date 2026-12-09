@@ -1,0 +1,3945 @@
+{
+  "object": "run",
+  "id": "run_dngpfqljfrf3jkfyqy7nbuts4q",
+  "created_at": "2026-12-09T08:39:35.511Z",
+  "livemode": true,
+  "source": "x",
+  "operation": "replies/list",
+  "version": "1.8.0",
+  "schema_url": "https://api.lobstr.io/v2/catalog/x/replies/list",
+  "options": {
+    "tweet": "2034021397132153218",
+    "account": "acc_sn5rsg64pfebdhrsn7kblkzp2i"
+  },
+  "fields": null,
+  "limit": null,
+  "status": "succeeded",
+  "count": 36,
+  "has_more": true,
+  "next": {
+    "source": "x",
+    "operation": "replies/list",
+    "options": {
+      "tweet": "2034021397132153218",
+      "account": "acc_sn5rsg64pfebdhrsn7kblkzp2i",
+      "cursor": "cur_7he5hjgekvpospdoxn5ltfhnydbxi7ewm73q"
+    }
+  },
+  "cost": {
+    "credits": 1
+  },
+  "balance": {
+    "credits": 38
+  },
+  "duration_ms": 3363,
+  "request_id": "req_gripge2embhfxlni3u7q6be6te",
+  "results": [
+    {
+      "object": "tweet",
+      "id": "2034026241200640390",
+      "position": 1,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/manlikefola_/status/2034026241200640390",
+      "text": "@CAF_Media Delete the whole organization, you just called Africa football a joke in front of the world",
+      "language": "en",
+      "created_at": "2026-03-17T21:57:00Z",
+      "reply_count": 58,
+      "retweet_count": 1191,
+      "quote_count": 2,
+      "like_count": 27578,
+      "bookmark_count": 137,
+      "view_count": 415740,
+      "author": {
+        "id": "1044336454812471296",
+        "handle": "manlikefola_",
+        "name": "Fola",
+        "url": "https://x.com/manlikefola_",
+        "description": "@NUFC | I hate football btw",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2018-09-24T21:23:08Z",
+        "follower_count": 25446,
+        "following_count": 7826,
+        "tweet_count": 189643,
+        "media_count": 6926,
+        "like_count": 57607,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1630302939024617473/SSx2rGPn_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1044336454812471296/1787306561",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2128571557391811009"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034026241200640390"
+        ],
+        "editable_until": "2026-03-17T22:57:00Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034026241200640390",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1044336454812471296",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034025617310535875",
+      "position": 2,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MatiasGavioes/status/2034025617310535875",
+      "text": "@CAF_Media This is ridiculous, for everyone the champion is Senegal. It doesn't matter what some fat guys in suits say on a website https://t.co/vuOS9821b7",
+      "language": "en",
+      "created_at": "2026-03-17T21:54:32Z",
+      "reply_count": 48,
+      "retweet_count": 431,
+      "quote_count": 4,
+      "like_count": 12771,
+      "bookmark_count": 59,
+      "view_count": 285055,
+      "author": {
+        "id": "605987807",
+        "handle": "MatiasGavioes",
+        "name": "🇦🇷 Matías. SCCP 🦅",
+        "url": "https://x.com/MatiasGavioes",
+        "description": "Prefiro Toddy ao tédio • Corinthiano de Buenos Aires •  Pixador ✒️ MS • FADU • Wacho polenta si los hay",
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": "http://instagram.com/matiasasfalto",
+        "created_at": "2012-06-12T03:49:50Z",
+        "follower_count": 1749,
+        "following_count": 1531,
+        "tweet_count": 18127,
+        "media_count": 2941,
+        "like_count": 26008,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2121103015402672128/U1rVZq-H_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/605987807/1750783731",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2095707986047980002"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034025431192535040",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HDpPWlpXgAA-Mjk.jpg",
+          "page_url": "https://x.com/MatiasGavioes/status/2034025617310535875/photo/1",
+          "width": 2048,
+          "height": 1306,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034025617310535875"
+        ],
+        "editable_until": "2026-03-17T22:54:32Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034025617310535875",
+        "conversation_id": "2034021397132153218",
+        "author_id": "605987807",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034035507932389404",
+      "position": 3,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/billkilgore_/status/2034035507932389404",
+      "text": "@CAF_Media Nos la pela el comunicado que hayáis escrito en un trozo de papel higiénico en una pocilga llena de gallinas y cabras de Marrakech. Ganó Senegal. Jodeos.",
+      "language": "es",
+      "created_at": "2026-03-17T22:33:50Z",
+      "reply_count": 10,
+      "retweet_count": 445,
+      "quote_count": 2,
+      "like_count": 8045,
+      "bookmark_count": 51,
+      "view_count": 99893,
+      "author": {
+        "id": "819246908191494144",
+        "handle": "billkilgore_",
+        "name": "Kilgore",
+        "url": "https://x.com/billkilgore_",
+        "description": "Si me tenéis en la fantasy, vended.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Cochabamba, Peru",
+        "website_url": "https://instagram.com/billkilgore_?igshid=o9gmzr1d2hmw",
+        "created_at": "2017-01-11T18:17:38Z",
+        "follower_count": 287473,
+        "following_count": 1959,
+        "tweet_count": 24628,
+        "media_count": 6246,
+        "like_count": 134003,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Dance & Night Club"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2123853328601747456/jbALa7ac_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/819246908191494144/1785327946",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2078178328842752202"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034035507932389404"
+        ],
+        "editable_until": "2026-03-17T23:33:50Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034035507932389404",
+        "conversation_id": "2034021397132153218",
+        "author_id": "819246908191494144",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034034542416121992",
+      "position": 4,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ramotuolaniyi/status/2034034542416121992",
+      "text": "@CAF_Media BREAKING: Morocco wins AFCON final two months after the final whistle https://t.co/3OIdnxNLrC",
+      "language": "en",
+      "created_at": "2026-03-17T22:30:00Z",
+      "reply_count": 110,
+      "retweet_count": 520,
+      "quote_count": 26,
+      "like_count": 6866,
+      "bookmark_count": 72,
+      "view_count": 217377,
+      "author": {
+        "id": "2012736166110306305",
+        "handle": "ramotuolaniyi",
+        "name": "Ramotu Olaniyi",
+        "url": "https://x.com/ramotuolaniyi",
+        "description": "grace mercy compassion wealth",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2026-01-18T03:58:08Z",
+        "follower_count": 13403,
+        "following_count": 4675,
+        "tweet_count": 13261,
+        "media_count": 6391,
+        "like_count": 13279,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2104370072110166017/Sr2VWbq-_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2114481187519697188"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034034517288361984",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HDpXnd_bIAA_jDh.jpg",
+          "page_url": "https://x.com/ChiefChinua/status/2034034542416121992/photo/1",
+          "width": 1284,
+          "height": 868,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034034542416121992"
+        ],
+        "editable_until": "2026-03-17T23:30:00Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034034542416121992",
+        "conversation_id": "2034021397132153218",
+        "author_id": "2012736166110306305",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034026238453428387",
+      "position": 5,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ChrisExcel102/status/2034026238453428387",
+      "text": "@CAF_Media @mikeljonson23 Patrice Motsepe is an embarrassment to entire black nation.. \n\nHe’s just an imagine in that CAF thing https://t.co/V377XYbswp",
+      "language": "en",
+      "created_at": "2026-03-17T21:57:00Z",
+      "reply_count": 163,
+      "retweet_count": 539,
+      "quote_count": 10,
+      "like_count": 5787,
+      "bookmark_count": 32,
+      "view_count": 114611,
+      "author": {
+        "id": "1213725053117796353",
+        "handle": "ChrisExcel102",
+        "name": "ChrisExcel",
+        "url": "https://x.com/ChrisExcel102",
+        "description": "I'm a Savage.. I'm an AssHole I'm A King!!!The only legal 🐈🐟🔥🇿🇦.BLACK TWITTER President. fan account ” we stand with brothers in difficult time",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Umdidi land",
+        "website_url": null,
+        "created_at": "2020-01-05T07:33:10Z",
+        "follower_count": 3565452,
+        "following_count": 17085,
+        "tweet_count": 260007,
+        "media_count": 83754,
+        "like_count": 149095,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1912118647721435136/xQ-qId8q_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1213725053117796353/1682343028",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2127990848134492183"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        },
+        {
+          "id": "1297810270723682306",
+          "handle": "mikeljonson23",
+          "name": "Mjay"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034026227674042368",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HDpQE8xW0AAhxuT.jpg",
+          "page_url": "https://x.com/ChrisExcel102/status/2034026238453428387/photo/1",
+          "width": 718,
+          "height": 390,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034026238453428387"
+        ],
+        "editable_until": "2026-03-17T22:57:00Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034026238453428387",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1213725053117796353",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034026493425098960",
+      "position": 6,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/WelBeast/status/2034026493425098960",
+      "text": "@CAF_Media @heptaxyz You’re a disgrace to the entire football community. Shame on you",
+      "language": "en",
+      "created_at": "2026-03-17T21:58:01Z",
+      "reply_count": 38,
+      "retweet_count": 413,
+      "quote_count": 1,
+      "like_count": 6056,
+      "bookmark_count": 20,
+      "view_count": 86739,
+      "author": {
+        "id": "221377111",
+        "handle": "WelBeast",
+        "name": "WelBeast",
+        "url": "https://x.com/WelBeast",
+        "description": "Football || Arsenal: Premier League Champions || Instagram: @WelBeast || dannywelbeast@gmail.com ||@Razedcom || 18+||",
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2010-11-30T14:10:47Z",
+        "follower_count": 603300,
+        "following_count": 442,
+        "tweet_count": 42662,
+        "media_count": 9134,
+        "like_count": 42,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Content Creator"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1304437947467468802/mLIP2ExO_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/221377111/1777995376",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129204854170222788"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        },
+        {
+          "id": "1556401930250997761",
+          "handle": "heptaxyz",
+          "name": "𝒉."
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034026493425098960"
+        ],
+        "editable_until": "2026-03-17T22:58:01Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034026493425098960",
+        "conversation_id": "2034021397132153218",
+        "author_id": "221377111",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034026462030827834",
+      "position": 7,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/glorylfc10/status/2034026462030827834",
+      "text": "@CAF_Media @CAF_Online And you want the world to take Africa serious. Shame on you CAF https://t.co/X9T4J7cZuV",
+      "language": "en",
+      "created_at": "2026-03-17T21:57:53Z",
+      "reply_count": 86,
+      "retweet_count": 284,
+      "quote_count": 21,
+      "like_count": 5627,
+      "bookmark_count": 55,
+      "view_count": 186433,
+      "author": {
+        "id": "791152129012559872",
+        "handle": "glorylfc10",
+        "name": "Anfield Legend",
+        "url": "https://x.com/glorylfc10",
+        "description": "Made for #LFC. Forever Red. ⚽ #YNWA Forever our #DJ20",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2016-10-26T05:39:01Z",
+        "follower_count": 160,
+        "following_count": 1079,
+        "tweet_count": 2788,
+        "media_count": 683,
+        "like_count": 4716,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Entertainment & Recreation"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1136936400094420993/FIm7MUC9_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/791152129012559872/1759062545",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        },
+        {
+          "id": "820521182",
+          "handle": "CAF_Online",
+          "name": "CAF"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034026453835083776",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HDpQSHSWcAATeYN.jpg",
+          "page_url": "https://x.com/glorylfc10/status/2034026462030827834/photo/1",
+          "width": 480,
+          "height": 360,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034026462030827834"
+        ],
+        "editable_until": "2026-03-17T22:57:53Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034026462030827834",
+        "conversation_id": "2034021397132153218",
+        "author_id": "791152129012559872",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034035019723809203",
+      "position": 8,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/SemudaraAbayomi/status/2034035019723809203",
+      "text": "@CAF_Media The other countries should BOYCOTT AFCON UNTIL THIS STUPID DECISION IS OVERTURNED. \n\nITS SENEGAL TODAY, IT CAN BE YOUR TEAM / COUNTRY TOMORROW.",
+      "language": "en",
+      "created_at": "2026-03-17T22:31:53Z",
+      "reply_count": 95,
+      "retweet_count": 586,
+      "quote_count": 10,
+      "like_count": 5049,
+      "bookmark_count": 22,
+      "view_count": 151555,
+      "author": {
+        "id": "1870845991",
+        "handle": "SemudaraAbayomi",
+        "name": "Bayomi",
+        "url": "https://x.com/SemudaraAbayomi",
+        "description": "Documenting the people, tech and startups shaping Africa and its Future\n | 📧 bayomi@mediaproxyng.com",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Lagos",
+        "website_url": "http://nestuge.com/investorlist",
+        "created_at": "2013-09-16T09:00:23Z",
+        "follower_count": 25824,
+        "following_count": 1845,
+        "tweet_count": 57224,
+        "media_count": 2666,
+        "like_count": 208436,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1823865744431452160/H4r1Nmpb_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1870845991/1775407950",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034035019723809203"
+        ],
+        "editable_until": "2026-03-17T23:31:53Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034035019723809203",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1870845991",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034024152458256468",
+      "position": 9,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Cleverlydey4u/status/2034024152458256468",
+      "text": "@CAF_Media @CAF_Online No matter what this is the real champion ❤️ https://t.co/X2boY4nxeN",
+      "language": "en",
+      "created_at": "2026-03-17T21:48:42Z",
+      "reply_count": 25,
+      "retweet_count": 243,
+      "quote_count": 2,
+      "like_count": 5198,
+      "bookmark_count": 19,
+      "view_count": 157060,
+      "author": {
+        "id": "1524154945896951809",
+        "handle": "Cleverlydey4u",
+        "name": "Cleverly 💐",
+        "url": "https://x.com/Cleverlydey4u",
+        "description": "Bringing Entertainment to a community of millions. 🌟| Dm for Ads and promo or 📩Talk2cleverly@gmail.com",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "http://instagram.com/cleverlydey4u",
+        "created_at": "2022-05-10T22:30:56Z",
+        "follower_count": 205969,
+        "following_count": 1850,
+        "tweet_count": 148321,
+        "media_count": 20495,
+        "like_count": 139921,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1630141077834407936/cdwMq17r_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1524154945896951809/1754077354",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129802924242985126"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        },
+        {
+          "id": "820521182",
+          "handle": "CAF_Online",
+          "name": "CAF"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034024141267820544",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HDpOLgTWYAAv7Lh.jpg",
+          "page_url": "https://x.com/Cleverlydey4u/status/2034024152458256468/photo/1",
+          "width": 995,
+          "height": 1244,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034024152458256468"
+        ],
+        "editable_until": "2026-03-17T22:48:42Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034024152458256468",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1524154945896951809",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034025451996303574",
+      "position": 10,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/FusionistRSA/status/2034025451996303574",
+      "text": "@CAF_Media @CAF_Online You’re embarrassing yourselves https://t.co/ucSYQTsE56",
+      "language": "en",
+      "created_at": "2026-03-17T21:53:52Z",
+      "reply_count": 22,
+      "retweet_count": 114,
+      "quote_count": 2,
+      "like_count": 5429,
+      "bookmark_count": 17,
+      "view_count": 132242,
+      "author": {
+        "id": "2391904816",
+        "handle": "FusionistRSA",
+        "name": "Uncle",
+        "url": "https://x.com/FusionistRSA",
+        "description": "Still I Rise Maya Angelou Vibes, Law & Order ✊🏽 ❤️✌🏽",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Khosi4Life",
+        "website_url": null,
+        "created_at": "2014-03-07T20:14:33Z",
+        "follower_count": 8713,
+        "following_count": 3980,
+        "tweet_count": 111942,
+        "media_count": 6872,
+        "like_count": 16725,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Entertainment & Recreation"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2125224746992185344/3qIaJhUZ_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2391904816/1785816528",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2064083951971455442"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        },
+        {
+          "id": "820521182",
+          "handle": "CAF_Online",
+          "name": "CAF"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034025444018712576",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HDpPXVbXcAAHOnL.jpg",
+          "page_url": "https://x.com/FusionistRSA/status/2034025451996303574/photo/1",
+          "width": 678,
+          "height": 452,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034025451996303574"
+        ],
+        "editable_until": "2026-03-17T22:53:52Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034025451996303574",
+        "conversation_id": "2034021397132153218",
+        "author_id": "2391904816",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034038864940093474",
+      "position": 11,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Butterme287760/status/2034038864940093474",
+      "text": "@CAF_Media This is what the world saw and remembered. https://t.co/0yzEuObPTC",
+      "language": "en",
+      "created_at": "2026-03-17T22:47:10Z",
+      "reply_count": 24,
+      "retweet_count": 305,
+      "quote_count": 8,
+      "like_count": 5065,
+      "bookmark_count": 141,
+      "view_count": 142490,
+      "author": {
+        "id": "1734934723116277760",
+        "handle": "Butterme287760",
+        "name": "dreamyorbit🎧",
+        "url": "https://x.com/Butterme287760",
+        "description": "LLB|LLM bagged👨‍⚖️\nSportperson ⚽️\n\nall in for Manchester United 🔴",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2023-12-13T13:54:24Z",
+        "follower_count": 1082,
+        "following_count": 1454,
+        "tweet_count": 10695,
+        "media_count": 2076,
+        "like_count": 4052,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2120981299867406336/c8rYzE8L_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1734934723116277760/1783952957",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2114045891334045804"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034038800469659648",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2034038800469659648/img/ztcV2uCEZSKUG3fG.jpg",
+          "page_url": "https://x.com/Butterme287760/status/2034038864940093474/video/1",
+          "width": 1280,
+          "height": 720,
+          "alt_text": null,
+          "duration_ms": 25120,
+          "video_url": "https://video.twimg.com/amplify_video/2034038800469659648/vid/avc1/1280x720/YyBog-e4_uVxgqMj.mp4?tag=21",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034038864940093474"
+        ],
+        "editable_until": "2026-03-17T23:47:10Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034038864940093474",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1734934723116277760",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034029481476681824",
+      "position": 12,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/fcbharrison/status/2034029481476681824",
+      "text": "@CAF_Media I know my champions 🏆🇸🇳 https://t.co/qlqeFu0ucr",
+      "language": "en",
+      "created_at": "2026-03-17T22:09:53Z",
+      "reply_count": 1,
+      "retweet_count": 42,
+      "quote_count": 0,
+      "like_count": 5066,
+      "bookmark_count": 15,
+      "view_count": 57193,
+      "author": {
+        "id": "1536460086566166533",
+        "handle": "fcbharrison",
+        "name": "𝙷𝚊𝚛𝚛𝚒𝚜𝚘𝚗",
+        "url": "https://x.com/fcbharrison",
+        "description": "Fan Account • FCB x LM10 Enthusiast 🐐👑• Content Manager | Social Media Marketing",
+        "description_language": null,
+        "description_urls": [],
+        "location": "DM FOR PROMOS ",
+        "website_url": "https://www.instagram.com/fcbharrison?igsh=MTY3Z3gxeHdicWRqMQ==",
+        "created_at": "2022-06-13T21:26:56Z",
+        "follower_count": 39616,
+        "following_count": 2219,
+        "tweet_count": 130501,
+        "media_count": 16052,
+        "like_count": 165908,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Social Media Influencer"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2130085004852019201/mP_6cxK5_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1536460086566166533/1764241574",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1997802987738341559"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034029461910192128",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HDpTBNPWAAABvmk.jpg",
+          "page_url": "https://x.com/fcbharrison/status/2034029481476681824/photo/1",
+          "width": 1320,
+          "height": 1632,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034029481476681824"
+        ],
+        "editable_until": "2026-03-17T23:09:53Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034029481476681824",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1536460086566166533",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034027738466513346",
+      "position": 13,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/theoldzealand/status/2034027738466513346",
+      "text": "@CAF_Media @CAF_Online You either apply this ruling immediately or apply penalties towards federations going forward\n\nAt this point this is just rewriting history after the whole celebration has stopped",
+      "language": "en",
+      "created_at": "2026-03-17T22:02:57Z",
+      "reply_count": 15,
+      "retweet_count": 107,
+      "quote_count": 1,
+      "like_count": 3937,
+      "bookmark_count": 40,
+      "view_count": 126379,
+      "author": {
+        "id": "975852465802313730",
+        "handle": "theoldzealand",
+        "name": "Zealand",
+        "url": "https://x.com/theoldzealand",
+        "description": "Professional Gamer (source: the BBC) \n\nBiz: zealand@axia.agency",
+        "description_language": null,
+        "description_urls": [],
+        "location": "New York",
+        "website_url": "http://youtube.com/c/ZealandonYT",
+        "created_at": "2018-03-19T21:52:13Z",
+        "follower_count": 109371,
+        "following_count": 1258,
+        "tweet_count": 11906,
+        "media_count": 1403,
+        "like_count": 10039,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1535634660600041475/cA88wN5E_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/975852465802313730/1629923034",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        },
+        {
+          "id": "820521182",
+          "handle": "CAF_Online",
+          "name": "CAF"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034027738466513346"
+        ],
+        "editable_until": "2026-03-17T23:02:57Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034027738466513346",
+        "conversation_id": "2034021397132153218",
+        "author_id": "975852465802313730",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034025764790652944",
+      "position": 14,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/josteez_/status/2034025764790652944",
+      "text": "@CAF_Media @CAF_Online This will remain our champions https://t.co/y1T2bwqxzU",
+      "language": "en",
+      "created_at": "2026-03-17T21:55:07Z",
+      "reply_count": 17,
+      "retweet_count": 327,
+      "quote_count": 8,
+      "like_count": 3152,
+      "bookmark_count": 14,
+      "view_count": 180603,
+      "author": {
+        "id": "190317745",
+        "handle": "josteez_",
+        "name": "E go be ✌🏿",
+        "url": "https://x.com/josteez_",
+        "description": "PR| Red Crosser| ARSENAL| Proudly EDO and promoting it |RT NOT ENDORSEMENT. Backup @jostezz_",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Sabon Gari, Kano, Nigeria",
+        "website_url": null,
+        "created_at": "2010-09-13T17:04:22Z",
+        "follower_count": 22468,
+        "following_count": 16701,
+        "tweet_count": 280646,
+        "media_count": 12270,
+        "like_count": 250223,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Digital Creator"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2062964427045933056/Z-hULIqj_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/190317745/1687712849",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1702069282031403104"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        },
+        {
+          "id": "820521182",
+          "handle": "CAF_Online",
+          "name": "CAF"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034025751163305984",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HDpPpNoWAAAh1za.jpg",
+          "page_url": "https://x.com/josteez_/status/2034025764790652944/photo/1",
+          "width": 1242,
+          "height": 1997,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034025764790652944"
+        ],
+        "editable_until": "2026-03-17T22:55:07Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034025764790652944",
+        "conversation_id": "2034021397132153218",
+        "author_id": "190317745",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034023881187438806",
+      "position": 15,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/3lmn11/status/2034023881187438806",
+      "text": "@CAF_Media THE REAL CHAMPION 💚💚 https://t.co/XWhRE4GoM8",
+      "language": "en",
+      "created_at": "2026-03-17T21:47:38Z",
+      "reply_count": 26,
+      "retweet_count": 41,
+      "quote_count": 2,
+      "like_count": 3652,
+      "bookmark_count": 11,
+      "view_count": 95433,
+      "author": {
+        "id": "1737458473938362368",
+        "handle": "3lmn11",
+        "name": "خاالد 🇵🇹",
+        "url": "https://x.com/3lmn11",
+        "description": "سبحان الله وبحمده سبحان الله العظيم ، اللهم أرحم ابوي برحمتك واغفرله ) ✨@ALAHLI_FC | @acmilan",
+        "description_language": "ar",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2023-12-20T13:03:35Z",
+        "follower_count": 478,
+        "following_count": 952,
+        "tweet_count": 6700,
+        "media_count": 706,
+        "like_count": 4363,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2062847690963062784/FYPBfLyG_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1737458473938362368/1721216174",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1737461800390562010"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034023870349426688",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HDpN7vDXwAAPLLD.jpg",
+          "page_url": "https://x.com/3lmn11/status/2034023881187438806/photo/1",
+          "width": 828,
+          "height": 1097,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034023881187438806"
+        ],
+        "editable_until": "2026-03-17T22:47:38Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034023881187438806",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1737458473938362368",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034028512995098948",
+      "position": 16,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Victor_Akanz/status/2034028512995098948",
+      "text": "@CAF_Media Who deserves the award\n❤️ for Morocco \n🔄 for Senegal https://t.co/LvOusxahhZ",
+      "language": "en",
+      "created_at": "2026-03-17T22:06:02Z",
+      "reply_count": 60,
+      "retweet_count": 707,
+      "quote_count": 4,
+      "like_count": 1608,
+      "bookmark_count": 14,
+      "view_count": 240623,
+      "author": {
+        "id": "1016311260021972993",
+        "handle": "Victor_Akanz",
+        "name": "Victor🏀",
+        "url": "https://x.com/Victor_Akanz",
+        "description": "Promotion/ads • Manchester United • iPunt •  23529",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Uyo, Nigeria",
+        "website_url": "https://t.me/Victor_akanz",
+        "created_at": "2018-07-09T13:21:01Z",
+        "follower_count": 49860,
+        "following_count": 19224,
+        "tweet_count": 198477,
+        "media_count": 7092,
+        "like_count": 369896,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2128456656652488705/k4CZJbG7_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1016311260021972993/1796298788",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2080651149552615497"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034028499367829504",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HDpSJLfXIAARv6V.jpg",
+          "page_url": "https://x.com/Victor_Akanz/status/2034028512995098948/photo/1",
+          "width": 1076,
+          "height": 1422,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        },
+        {
+          "id": "2034028500873519105",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HDpSJRGWIAE0fOV.jpg",
+          "page_url": "https://x.com/Victor_Akanz/status/2034028512995098948/photo/2",
+          "width": 452,
+          "height": 452,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034028512995098948"
+        ],
+        "editable_until": "2026-03-17T23:06:02Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034028512995098948",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1016311260021972993",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034022308382175362",
+      "position": 17,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/C0xez/status/2034022308382175362",
+      "text": "@CAF_Media https://t.co/7cqmbNv8XQ",
+      "language": "qme",
+      "created_at": "2026-03-17T21:41:23Z",
+      "reply_count": 1,
+      "retweet_count": 18,
+      "quote_count": 0,
+      "like_count": 3190,
+      "bookmark_count": 7,
+      "view_count": 73800,
+      "author": {
+        "id": "1655534254657249282",
+        "handle": "C0xez",
+        "name": ".🔰",
+        "url": "https://x.com/C0xez",
+        "description": "@fcnantes @astonvilla @morgz_10",
+        "description_language": "qam",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2023-05-08T11:25:34Z",
+        "follower_count": 2600,
+        "following_count": 1887,
+        "tweet_count": 25750,
+        "media_count": 2784,
+        "like_count": 157330,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2106827491113336832/kZu6sbQ4_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1655534254657249282/1776875214",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1758878380844310629"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034022304657666049",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/HDpMgmZXcAEm6yJ.jpg",
+          "page_url": "https://x.com/C0xez/status/2034022308382175362/photo/1",
+          "width": 220,
+          "height": 132,
+          "alt_text": "Disgrace Didier Drogba GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/HDpMgmZXcAEm6yJ.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034022308382175362"
+        ],
+        "editable_until": "2026-03-17T22:41:23Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034022308382175362",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1655534254657249282",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034027527644078326",
+      "position": 18,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Sachachaw/status/2034027527644078326",
+      "text": "@CAF_Media Nothing, absolutely nothing, ne pourra effacer cette victoire !!! https://t.co/A64RGGMgaI",
+      "language": "fr",
+      "created_at": "2026-03-17T22:02:07Z",
+      "reply_count": 62,
+      "retweet_count": 185,
+      "quote_count": 3,
+      "like_count": 2678,
+      "bookmark_count": 57,
+      "view_count": 98360,
+      "author": {
+        "id": "1901715454911021057",
+        "handle": "Sachachaw",
+        "name": "Kani Sadam 🌶🌶🌶",
+        "url": "https://x.com/Sachachaw",
+        "description": "Douma netali wayeh louma yeug mou siiiiw ! \nJournalisme- Comm- CM- Marketing- Sociologie- ESS-Science Politique 🇸🇳🇧🇪🇪🇺",
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2025-03-17T19:21:52Z",
+        "follower_count": 4611,
+        "following_count": 1365,
+        "tweet_count": 52849,
+        "media_count": 5991,
+        "like_count": 73056,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2097736439723155456/mlvvogMW_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1901715454911021057/1774955492",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2111728132055077012"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034027490893877248",
+          "type": "video",
+          "url": "https://pbs.twimg.com/ext_tw_video_thumb/2034027490893877248/pu/img/lue3jNgSwbxg0-12.jpg",
+          "page_url": "https://x.com/Sachachaw/status/2034027527644078326/video/1",
+          "width": 576,
+          "height": 1032,
+          "alt_text": null,
+          "duration_ms": 21548,
+          "video_url": "https://video.twimg.com/ext_tw_video/2034027490893877248/pu/vid/avc1/576x1032/ihtliW1XUHOCSX19.mp4?tag=19",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034027527644078326"
+        ],
+        "editable_until": "2026-03-17T23:02:07Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034027527644078326",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1901715454911021057",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034026706697085128",
+      "position": 19,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/theRealSaykoo/status/2034026706697085128",
+      "text": "@CAF_Media @hakeemii16 We all know what Morocco did . https://t.co/YuJ2pS9SQN",
+      "language": "en",
+      "created_at": "2026-03-17T21:58:51Z",
+      "reply_count": 11,
+      "retweet_count": 24,
+      "quote_count": 1,
+      "like_count": 2960,
+      "bookmark_count": 6,
+      "view_count": 36239,
+      "author": {
+        "id": "1298600661324636160",
+        "handle": "theRealSaykoo",
+        "name": "RealmosRM🤍",
+        "url": "https://x.com/theRealSaykoo",
+        "description": "The Little We Do Is Better Than Mansions In Our Intention// A Football Fan //Real Madrid At Heart 🤍.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Here!",
+        "website_url": null,
+        "created_at": "2020-08-26T12:38:48Z",
+        "follower_count": 4245,
+        "following_count": 2858,
+        "tweet_count": 39452,
+        "media_count": 3909,
+        "like_count": 102837,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2024839594546728960/qo1-lfxM_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1298600661324636160/1721781626",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        },
+        {
+          "id": "1502728567184109576",
+          "handle": "hakeemii16",
+          "name": "Hakeem"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034026694231621632",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HDpQgG1WgAAObd4.jpg",
+          "page_url": "https://x.com/theRealSaykoo/status/2034026706697085128/photo/1",
+          "width": 612,
+          "height": 273,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034026706697085128"
+        ],
+        "editable_until": "2026-03-17T22:58:51Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034026706697085128",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1298600661324636160",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034031608366309725",
+      "position": 20,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/trigottista/status/2034031608366309725",
+      "text": "@CAF_Media @_Eddieee321 Who declared it? Just some people in a room?\n\nFootball is won in stadia and not in board rooms",
+      "language": "en",
+      "created_at": "2026-03-17T22:18:20Z",
+      "reply_count": 29,
+      "retweet_count": 175,
+      "quote_count": 2,
+      "like_count": 2160,
+      "bookmark_count": 6,
+      "view_count": 49211,
+      "author": {
+        "id": "1219507208033009664",
+        "handle": "trigottista",
+        "name": "Harry Da Diegot",
+        "url": "https://x.com/trigottista",
+        "description": null,
+        "description_language": null,
+        "description_urls": [],
+        "location": "Milano, Lombardia",
+        "website_url": null,
+        "created_at": "2020-01-21T06:29:41Z",
+        "follower_count": 82341,
+        "following_count": 1872,
+        "tweet_count": 159809,
+        "media_count": 17059,
+        "like_count": 139483,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1928022014809305088/WL3viz85_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1219507208033009664/1748188369",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2122219111594021284"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        },
+        {
+          "id": "1240384683277463554",
+          "handle": "_Eddieee321",
+          "name": "Queen Eddie 🖤👑"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034031608366309725"
+        ],
+        "editable_until": "2026-03-17T23:18:20Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034031608366309725",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1219507208033009664",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034028200951472533",
+      "position": 21,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/drpenking/status/2034028200951472533",
+      "text": "@CAF_Media @IamMzilikazi Sadio Mane won AFCON 2025. Senegal won it. History captured the moment. It has already been written in the sands of time. You can only release stupid circulars. You can’t erase history. https://t.co/vbUU4u7w2c",
+      "language": "en",
+      "created_at": "2026-03-17T22:04:48Z",
+      "reply_count": 38,
+      "retweet_count": 239,
+      "quote_count": 2,
+      "like_count": 1984,
+      "bookmark_count": 13,
+      "view_count": 80540,
+      "author": {
+        "id": "1647305408",
+        "handle": "drpenking",
+        "name": "Dr Penking™",
+        "url": "https://x.com/drpenking",
+        "description": "Proud Manchester United Fan|MBBS|MPH|MBA|Ph.D|Citizen of the Commonwealth of Australia|Creative Writer & Novelist|Creator|Medical Doctor||",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Pretoria, South Africa",
+        "website_url": null,
+        "created_at": "2013-08-05T08:38:08Z",
+        "follower_count": 298277,
+        "following_count": 932,
+        "tweet_count": 138300,
+        "media_count": 31124,
+        "like_count": 99864,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1972202550037299200/78CqYL_D_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1647305408/1758565154",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        },
+        {
+          "id": "249608059",
+          "handle": "IamMzilikazi",
+          "name": "Mzilikazi wa Afrika"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034028192206327809",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HDpR3TOWkAEID0K.jpg",
+          "page_url": "https://x.com/drpenking/status/2034028200951472533/photo/1",
+          "width": 682,
+          "height": 852,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034028200951472533"
+        ],
+        "editable_until": "2026-03-17T23:04:48Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034028200951472533",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1647305408",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034024207357497413",
+      "position": 22,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/BlessedUtd/status/2034024207357497413",
+      "text": "@CAF_Media @CAF_Online No wonder no one takes this tournament seriously.",
+      "language": "en",
+      "created_at": "2026-03-17T21:48:56Z",
+      "reply_count": 7,
+      "retweet_count": 29,
+      "quote_count": 0,
+      "like_count": 2469,
+      "bookmark_count": 4,
+      "view_count": 57345,
+      "author": {
+        "id": "1029002701",
+        "handle": "BlessedUtd",
+        "name": "Blessed",
+        "url": "https://x.com/BlessedUtd",
+        "description": "Just a lad who turned his pain into supporting the biggest club in the world 😭🔴 | Bruno’s signed shirt owner | #MUFC till the casket drops",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2012-12-22T18:08:49Z",
+        "follower_count": 13315,
+        "following_count": 508,
+        "tweet_count": 51548,
+        "media_count": 10806,
+        "like_count": 85877,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Social Media Influencer"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2008648354650009600/inZ1Z-aR_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1029002701/1786555413",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1663500353373913090"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        },
+        {
+          "id": "820521182",
+          "handle": "CAF_Online",
+          "name": "CAF"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034024207357497413"
+        ],
+        "editable_until": "2026-03-17T22:48:56Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034024207357497413",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1029002701",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034039749371916683",
+      "position": 23,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Lord_Ori_/status/2034039749371916683",
+      "text": "@CAF_Media On behalf of everyone from 52 African countries (excluding Morocco and Senegal), we fully stand with Sadio Mane. Senegal won this thing https://t.co/MX6B4Wsr6L",
+      "language": "en",
+      "created_at": "2026-03-17T22:50:41Z",
+      "reply_count": 13,
+      "retweet_count": 117,
+      "quote_count": 2,
+      "like_count": 1834,
+      "bookmark_count": 5,
+      "view_count": 31611,
+      "author": {
+        "id": "1943408479131021312",
+        "handle": "Lord_Ori_",
+        "name": "ツ Lord Ori",
+        "url": "https://x.com/Lord_Ori_",
+        "description": "Parody | Carbophile Enthusiast | First Principles | #TelkomIsMyFriend•",
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2025-07-10T20:34:33Z",
+        "follower_count": 53806,
+        "following_count": 4365,
+        "tweet_count": 77202,
+        "media_count": 11932,
+        "like_count": 43990,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1943408894174212096/YDVQ-LpW_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1943408479131021312/1752179896",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034039742007021568",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HDpcXllbEAA1nm-.jpg",
+          "page_url": "https://x.com/Lord_Ori_/status/2034039749371916683/photo/1",
+          "width": 950,
+          "height": 1188,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034039749371916683"
+        ],
+        "editable_until": "2026-03-17T23:50:41Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034039749371916683",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1943408479131021312",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034032864480686246",
+      "position": 24,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/nouzashion/status/2034032864480686246",
+      "text": "@CAF_Media Morocco national team players showing up to get the AFCON trophy and medals back from Senegal NT \nhttps://t.co/2AYo2SKxeD",
+      "language": "en",
+      "created_at": "2026-03-17T22:23:20Z",
+      "reply_count": 40,
+      "retweet_count": 230,
+      "quote_count": 10,
+      "like_count": 1767,
+      "bookmark_count": 120,
+      "view_count": 142529,
+      "author": {
+        "id": "1478746356671987720",
+        "handle": "nouzashion",
+        "name": "Not Me .",
+        "url": "https://x.com/nouzashion",
+        "description": "💭draft ✍📜 / ထ 🦅♥️بيب بيب اهلى / Masscom🎓                     \n(verified ONLY to write long tweets 🥱)",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Egypt ",
+        "website_url": null,
+        "created_at": "2022-01-05T15:14:02Z",
+        "follower_count": 445,
+        "following_count": 7,
+        "tweet_count": 17104,
+        "media_count": 958,
+        "like_count": 22086,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2100412395143176192/86W6L_Tj_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1478746356671987720/1789612313",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1833165280735854713"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2007616808619036672",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2007616808619036672/img/P-zwVmgi5hZcR1uq.jpg",
+          "page_url": "https://x.com/i/status/2007616862012723450/video/1",
+          "width": 720,
+          "height": 998,
+          "alt_text": null,
+          "duration_ms": 14057,
+          "video_url": "https://video.twimg.com/amplify_video/2007616808619036672/vid/avc1/720x998/k4jCAL6QiOVEZZcw.mp4?tag=21",
+          "view_count": null
+        }
+      ],
+      "card": {
+        "type": "summary_large_image",
+        "url": "https://t.co/2AYo2SKxeD",
+        "title": "X. It’s what’s happening",
+        "description": "From breaking news and entertainment to sports and politics, get the full story with all the live commentary.",
+        "domain": "x.com",
+        "image_url": "https://pbs.twimg.com/card_img/2128281771175530496/T3IeduOR?format=png&name=orig"
+      },
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034032864480686246"
+        ],
+        "editable_until": "2026-03-17T23:23:20Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034032864480686246",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1478746356671987720",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034025300233797813",
+      "position": 25,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/r1rtr/status/2034025300233797813",
+      "text": "@CAF_Media This is the real hero https://t.co/vZlTOKNz1e",
+      "language": "en",
+      "created_at": "2026-03-17T21:53:16Z",
+      "reply_count": 4,
+      "retweet_count": 15,
+      "quote_count": 0,
+      "like_count": 2073,
+      "bookmark_count": 5,
+      "view_count": 41026,
+      "author": {
+        "id": "1698276466654318592",
+        "handle": "r1rtr",
+        "name": "دحوم 🦇",
+        "url": "https://x.com/r1rtr",
+        "description": "النصر وَطَنْ والوَطَن لا يُخَاَن💛",
+        "description_language": "ar",
+        "description_urls": [],
+        "location": "الجديه %1",
+        "website_url": null,
+        "created_at": "2023-09-03T10:07:49Z",
+        "follower_count": 3616,
+        "following_count": 740,
+        "tweet_count": 88460,
+        "media_count": 7064,
+        "like_count": 20589,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2067274671792238593/2v5Qp5bl_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1698276466654318592/1783005321",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2059781488166543609"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034025281816567809",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HDpPN5LXIAEbzqg.jpg",
+          "page_url": "https://x.com/r1rtr/status/2034025300233797813/photo/1",
+          "width": 2048,
+          "height": 1306,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        },
+        {
+          "id": "2034025281783054337",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HDpPN5DXwAECPH9.jpg",
+          "page_url": "https://x.com/r1rtr/status/2034025300233797813/photo/2",
+          "width": 2048,
+          "height": 1306,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034025300233797813"
+        ],
+        "editable_until": "2026-03-17T22:53:16Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034025300233797813",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1698276466654318592",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034027897258676441",
+      "position": 26,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/GradaBpro/status/2034027897258676441",
+      "text": "@CAF_Media Menudo escándalo.\nWhat a scandal. https://t.co/e1J8MyEU9x",
+      "language": "es",
+      "created_at": "2026-03-17T22:03:35Z",
+      "reply_count": 2,
+      "retweet_count": 33,
+      "quote_count": 0,
+      "like_count": 1779,
+      "bookmark_count": 8,
+      "view_count": 25217,
+      "author": {
+        "id": "1223366469649600512",
+        "handle": "GradaBpro",
+        "name": "GRADA B pro",
+        "url": "https://x.com/GradaBpro",
+        "description": "📩 gradabpro@gmail.com\n\n Instagram➡️ GradaBpro \n\nTikTok➡️ GradaBproOficial",
+        "description_language": null,
+        "description_urls": [],
+        "location": "📊Datos 📣Aficiones ",
+        "website_url": "https://www.instagram.com/gradabpro/",
+        "created_at": "2020-01-31T22:04:39Z",
+        "follower_count": 114465,
+        "following_count": 880,
+        "tweet_count": 70850,
+        "media_count": 54421,
+        "like_count": 3856,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1790128202490212352/p-zmEsuQ_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1223366469649600512/1726610344",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034027732523274241",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HDpRcixX0AED3bA.png",
+          "page_url": "https://x.com/GradaBpro/status/2034027897258676441/photo/1",
+          "width": 680,
+          "height": 434,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034027897258676441"
+        ],
+        "editable_until": "2026-03-17T23:03:35Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034027897258676441",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1223366469649600512",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034035234639949944",
+      "position": 27,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/XekiHlongwane/status/2034035234639949944",
+      "text": "@CAF_Media According to CAF this is how Morocco 🇲🇦deserves to win AFCON🥇\n https://t.co/oT5cJJHJIZ",
+      "language": "en",
+      "created_at": "2026-03-17T22:32:45Z",
+      "reply_count": 36,
+      "retweet_count": 236,
+      "quote_count": 12,
+      "like_count": 1216,
+      "bookmark_count": 40,
+      "view_count": 63479,
+      "author": {
+        "id": "1886376758",
+        "handle": "XekiHlongwane",
+        "name": "❎e k ℹ️",
+        "url": "https://x.com/XekiHlongwane",
+        "description": "Architectural Content Creator✍🏾🏘️🏠🏡 | #KuLavekamali🤑 XekiHlongwane@gmail.com\n\n#2025/6 ☠️☠️☠️@orlandopirates Treble Champions 🏆🏆🏆",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Worldwide 🌎 ",
+        "website_url": null,
+        "created_at": "2013-09-20T12:21:01Z",
+        "follower_count": 128956,
+        "following_count": 50767,
+        "tweet_count": 248410,
+        "media_count": 66034,
+        "like_count": 286388,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Professional Services"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2003568982314360832/P2TMiIVe_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1886376758/1748289817",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130411998030737898"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2013034790253981696",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2013034790253981696/img/UxKL6Vs5hZCfD8q6.jpg",
+          "page_url": "https://x.com/GbReigns/status/2013034868872032350/video/1",
+          "width": 576,
+          "height": 1024,
+          "alt_text": null,
+          "duration_ms": 19700,
+          "video_url": "https://video.twimg.com/amplify_video/2013034790253981696/vid/avc1/576x1024/ukfPcoluFOaU0dc3.mp4?tag=21",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034035234639949944"
+        ],
+        "editable_until": "2026-03-17T23:32:45Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034035234639949944",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1886376758",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034031495564701876",
+      "position": 28,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Opeolu_waa/status/2034031495564701876",
+      "text": "@CAF_Media Other African countries need to start boycotting AFCON, play your corrupt tournament with Morocco, and whoever pays you more!",
+      "language": "en",
+      "created_at": "2026-03-17T22:17:53Z",
+      "reply_count": 14,
+      "retweet_count": 121,
+      "quote_count": 0,
+      "like_count": 1159,
+      "bookmark_count": 5,
+      "view_count": 46660,
+      "author": {
+        "id": "845412265",
+        "handle": "Opeolu_waa",
+        "name": "BISHOP⚔️",
+        "url": "https://x.com/Opeolu_waa",
+        "description": "Developer, Sport analyst and strategist⚽Gamer and streamer🎮APEX LEGENDS, eFootball, Once human 🌟Game Tester ✨Real Madrid FC🤍 Owner @greenpicks_xyz",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://t.me/crossandblade",
+        "created_at": "2012-09-25T12:11:12Z",
+        "follower_count": 319922,
+        "following_count": 8062,
+        "tweet_count": 161424,
+        "media_count": 18062,
+        "like_count": 60178,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Advertising & Marketing Agency"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2011031563891306496/mO-o0IcN_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/845412265/1742649430",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2009005744503575019"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034031495564701876"
+        ],
+        "editable_until": "2026-03-17T23:17:53Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034031495564701876",
+        "conversation_id": "2034021397132153218",
+        "author_id": "845412265",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034033922493804906",
+      "position": 29,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ChifeDr/status/2034033922493804906",
+      "text": "@CAF_Media @Bhordemarz Poppycock!\nGames are won in the field of play- in the crucible - by goals scored, not in bureaucratic domains by technicality.\n\nSenegal are the champions. Anything else and CAF wants to tarnish its already tottering reputation",
+      "language": "en",
+      "created_at": "2026-03-17T22:27:32Z",
+      "reply_count": 16,
+      "retweet_count": 149,
+      "quote_count": 3,
+      "like_count": 819,
+      "bookmark_count": 6,
+      "view_count": 56156,
+      "author": {
+        "id": "1671002024",
+        "handle": "ChifeDr",
+        "name": "Dr Aloy Chife",
+        "url": "https://x.com/ChifeDr",
+        "description": "Entrepreneur. Humanist. Philosopher.",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Princeton, NJ",
+        "website_url": "http://www.saanacapital.com",
+        "created_at": "2013-08-14T17:11:34Z",
+        "follower_count": 158160,
+        "following_count": 10527,
+        "tweet_count": 40539,
+        "media_count": 1523,
+        "like_count": 151795,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1251884012072849412/VVSBzqkb_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1671002024/1572203180",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        },
+        {
+          "id": "159161005",
+          "handle": "Bhordemarz",
+          "name": "BB"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034033922493804906"
+        ],
+        "editable_until": "2026-03-17T23:27:32Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034033922493804906",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1671002024",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034027205500583990",
+      "position": 30,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/cityh_unter/status/2034027205500583990",
+      "text": "@CAF_Media I speak for every black African that we should no longer participate in this Afcon tournament anymore",
+      "language": "en",
+      "created_at": "2026-03-17T22:00:50Z",
+      "reply_count": 17,
+      "retweet_count": 30,
+      "quote_count": 0,
+      "like_count": 1185,
+      "bookmark_count": 3,
+      "view_count": 20504,
+      "author": {
+        "id": "1351426413954387971",
+        "handle": "cityh_unter",
+        "name": "GOD IS THE GREATEST ( GOG)",
+        "url": "https://x.com/cityh_unter",
+        "description": "I WANT TO LEARN. Man United for life \nhttps://t.co/J33SV7tBY0 in hating Chelsea. Ph.D in hating Arsenal connected with . Truth SPEAKER 🔊 AC MILAN FAN",
+        "description_language": "en",
+        "description_urls": [
+          "http://M.Sc"
+        ],
+        "location": "Delta, Nigeria",
+        "website_url": null,
+        "created_at": "2021-01-19T07:09:18Z",
+        "follower_count": 1941,
+        "following_count": 1772,
+        "tweet_count": 35962,
+        "media_count": 2516,
+        "like_count": 47346,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2069636842761138176/fwfpOq3s_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1351426413954387971/1780299297",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130347740454359419"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034027205500583990"
+        ],
+        "editable_until": "2026-03-17T23:00:50Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034027205500583990",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1351426413954387971",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034028509933297725",
+      "position": 31,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/thebadass/status/2034028509933297725",
+      "text": "@CAF_Media @CAF_Online if i told you morocco won the trophy, would you believe? https://t.co/LzbEwAPALi",
+      "language": "en",
+      "created_at": "2026-03-17T22:06:01Z",
+      "reply_count": 12,
+      "retweet_count": 76,
+      "quote_count": 6,
+      "like_count": 804,
+      "bookmark_count": 18,
+      "view_count": 51095,
+      "author": {
+        "id": "1151184760603123712",
+        "handle": "thebadass",
+        "name": "“e go over you”😹",
+        "url": "https://x.com/thebadass",
+        "description": "𝐒𝐭𝐚𝐲 𝐓𝐫𝐢𝐩𝐩𝐲™ | 🇬🇭 | @_lyricaljoe 🐐 | @chelseafc 💙 | Keep Your Vision Tunnelled.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Trippyrealm",
+        "website_url": "https://youtube.com/@egooveryoutv?si=nd4SGewRDtuw25q2",
+        "created_at": "2019-07-16T17:40:09Z",
+        "follower_count": 60229,
+        "following_count": 20962,
+        "tweet_count": 349478,
+        "media_count": 13429,
+        "like_count": 580436,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Media Personality"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2039997853024550912/at_XbMlM_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1151184760603123712/1774545261",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2122463040943591425"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        },
+        {
+          "id": "820521182",
+          "handle": "CAF_Online",
+          "name": "CAF"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2013017137854427139",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2013017137854427139/img/RO7vY88fGAtNfBwO.jpg",
+          "page_url": "https://x.com/FOLLOWBT3195810/status/2013017170947526857/video/1",
+          "width": 1280,
+          "height": 720,
+          "alt_text": null,
+          "duration_ms": 8516,
+          "video_url": "https://video.twimg.com/amplify_video/2013017137854427139/vid/avc1/1280x720/-vJYJ14iAD6q8jYh.mp4?tag=14",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034028509933297725"
+        ],
+        "editable_until": "2026-03-17T23:06:01Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034028509933297725",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1151184760603123712",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034023369268400314",
+      "position": 32,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Sharki_____/status/2034023369268400314",
+      "text": "@CAF_Media Même pas réussi à voler une serviette mais ça va voler une CAN ????????????? https://t.co/QCeXH392t8",
+      "language": "fr",
+      "created_at": "2026-03-17T21:45:36Z",
+      "reply_count": 14,
+      "retweet_count": 35,
+      "quote_count": 0,
+      "like_count": 1057,
+      "bookmark_count": 19,
+      "view_count": 65410,
+      "author": {
+        "id": "2772686907",
+        "handle": "Sharki_____",
+        "name": "𝐒𝐒𝐇🅰️𝐑𝐊𝐈 •𝒪𝐿•",
+        "url": "https://x.com/Sharki_____",
+        "description": "𝐋𝐞𝐬 𝐜𝐨𝐮𝐥𝐞𝐮𝐫𝐬 𝐝’𝐮𝐧 𝐜𝐥𝐮𝐛 𝐚𝐩𝐩𝐚𝐫𝐭𝐢𝐞𝐧𝐧𝐞𝐧𝐭 à 𝐜𝐞𝐮𝐱 𝐪𝐮𝐢 𝐥𝐞𝐬 𝐚𝐢𝐦𝐞𝐧𝐭, 𝐩𝐚𝐬 à 𝐜𝐞𝐮𝐱 𝐪𝐮𝐢 𝐥𝐞𝐬 𝐬𝐚𝐥𝐢𝐬𝐬𝐞𝐧𝐭.",
+        "description_language": "fr",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://boxd.it/hgv1l",
+        "created_at": "2014-09-16T21:23:27Z",
+        "follower_count": 1447,
+        "following_count": 336,
+        "tweet_count": 24850,
+        "media_count": 2214,
+        "like_count": 17579,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2009374481039478784/Fuapb324_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2772686907/1789123661",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034023361097908225",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HDpNeF8WQAE6FMP.jpg",
+          "page_url": "https://x.com/Sharki_____/status/2034023369268400314/photo/1",
+          "width": 1070,
+          "height": 781,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034023369268400314"
+        ],
+        "editable_until": "2026-03-17T22:45:36Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034023369268400314",
+        "conversation_id": "2034021397132153218",
+        "author_id": "2772686907",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034021726816768401",
+      "position": 33,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/WithSII/status/2034021726816768401",
+      "text": "@CAF_Media You have the complaints, we have the championships.🇸🇳🇸🇳☝🏻 https://t.co/W4lRFpA5Nm",
+      "language": "en",
+      "created_at": "2026-03-17T21:39:04Z",
+      "reply_count": 7,
+      "retweet_count": 38,
+      "quote_count": 0,
+      "like_count": 1051,
+      "bookmark_count": 5,
+      "view_count": 67944,
+      "author": {
+        "id": "1735612613160026113",
+        "handle": "WithSII",
+        "name": "IT IS ALEXANDER ISAK",
+        "url": "https://x.com/WithSII",
+        "description": "الصعب هلاّ قلت يا صعب سهلا",
+        "description_language": "ar",
+        "description_urls": [],
+        "location": "🇸🇦🇶🇦",
+        "website_url": null,
+        "created_at": "2023-12-15T10:47:54Z",
+        "follower_count": 49,
+        "following_count": 217,
+        "tweet_count": 7171,
+        "media_count": 294,
+        "like_count": 275,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2091418423729246208/kjDa6bbO_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1735612613160026113/1779760317",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2034021726816768401"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034021678364176384",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HDpL8JRXMAAuWhj.jpg",
+          "page_url": "https://x.com/WithSII/status/2034021726816768401/photo/1",
+          "width": 2048,
+          "height": 1306,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034021726816768401"
+        ],
+        "editable_until": "2026-03-17T22:39:04Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034021726816768401",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1735612613160026113",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034025397029945605",
+      "position": 34,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/_RaymondJohnny/status/2034025397029945605",
+      "text": "@CAF_Media @CAF_Online Appeal or not, we know who we recognise at our African Champions https://t.co/kTylfnzi43",
+      "language": "en",
+      "created_at": "2026-03-17T21:53:39Z",
+      "reply_count": 13,
+      "retweet_count": 43,
+      "quote_count": 1,
+      "like_count": 999,
+      "bookmark_count": 12,
+      "view_count": 53224,
+      "author": {
+        "id": "760238570959437824",
+        "handle": "_RaymondJohnny",
+        "name": "Raymond",
+        "url": "https://x.com/_RaymondJohnny",
+        "description": "May God Bless You With Everything Your Heart Desires So You Never Have The Urge To Hate Someone For Enjoying Their Lives ❤️   FC Barcelona 🙌🏾❤️",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Kimberley, South Africa",
+        "website_url": null,
+        "created_at": "2016-08-01T22:19:34Z",
+        "follower_count": 2855,
+        "following_count": 3534,
+        "tweet_count": 10609,
+        "media_count": 165,
+        "like_count": 25961,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Entertainment & Recreation"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2032761368634392576/9ZlMcX98_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/760238570959437824/1760784927",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1354433187439661057"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        },
+        {
+          "id": "820521182",
+          "handle": "CAF_Online",
+          "name": "CAF"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2034025391032094720",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HDpPUQCX0AAz7dH.jpg",
+          "page_url": "https://x.com/_RaymondJohnny/status/2034025397029945605/photo/1",
+          "width": 544,
+          "height": 680,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034025397029945605"
+        ],
+        "editable_until": "2026-03-17T22:53:39Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034025397029945605",
+        "conversation_id": "2034021397132153218",
+        "author_id": "760238570959437824",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034026586656100377",
+      "position": 35,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/papa_radji/status/2034026586656100377",
+      "text": "@CAF_Media @BaraDiaw22 Ils vont jamais vivre ce bonheur ! https://t.co/uRvUq3YH1Y",
+      "language": "fr",
+      "created_at": "2026-03-17T21:58:23Z",
+      "reply_count": 16,
+      "retweet_count": 91,
+      "quote_count": 5,
+      "like_count": 906,
+      "bookmark_count": 21,
+      "view_count": 63029,
+      "author": {
+        "id": "1662079744022663170",
+        "handle": "papa_radji",
+        "name": "Samse🌌",
+        "url": "https://x.com/papa_radji",
+        "description": "Networks Administrator | Barcelona | Cybersecurity |",
+        "description_language": null,
+        "description_urls": [],
+        "location": "France",
+        "website_url": null,
+        "created_at": "2023-05-26T12:54:47Z",
+        "follower_count": 2454,
+        "following_count": 1001,
+        "tweet_count": 25138,
+        "media_count": 3824,
+        "like_count": 16566,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Computer Training School"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2079097925519470592/2xjMiIM-_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1662079744022663170/1784530585",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2035968236911505826"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        },
+        {
+          "id": "1287007422868070400",
+          "handle": "BaraDiaw22",
+          "name": "MLB"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2013579018960879616",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2013579018960879616/img/SiFztfZ9kUJtQ8r3.jpg",
+          "page_url": "https://x.com/GaindeYi/status/2013579237924467105/video/1",
+          "width": 1350,
+          "height": 1080,
+          "alt_text": null,
+          "duration_ms": 202440,
+          "video_url": "https://video.twimg.com/amplify_video/2013579018960879616/vid/avc1/1350x1080/VFy1i8f40WIbMo7-.mp4?tag=21",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034026586656100377"
+        ],
+        "editable_until": "2026-03-17T22:58:23Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034026586656100377",
+        "conversation_id": "2034021397132153218",
+        "author_id": "1662079744022663170",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2034031884955447521",
+      "position": 36,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/TheSerahIbrahim/status/2034031884955447521",
+      "text": "@CAF_Media CAF is a disgrace to African football. This is a huge setback for Africa.",
+      "language": "en",
+      "created_at": "2026-03-17T22:19:26Z",
+      "reply_count": 8,
+      "retweet_count": 71,
+      "quote_count": 2,
+      "like_count": 741,
+      "bookmark_count": 5,
+      "view_count": 14042,
+      "author": {
+        "id": "843773075128836096",
+        "handle": "TheSerahIbrahim",
+        "name": "AMB. SERAH IBRAHIM",
+        "url": "https://x.com/TheSerahIbrahim",
+        "description": "Humanity before Tribe or Ethnicity | Human Rights Frontier |Finance Pro | Economic Analyst | Policy Developer | Strategist *PS:Kindly go to the point in the DM*",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "📩 theserahibrahim@yahoo.com",
+        "website_url": "https://t.me/africanactivists",
+        "created_at": "2017-03-20T10:35:52Z",
+        "follower_count": 127025,
+        "following_count": 1306,
+        "tweet_count": 19143,
+        "media_count": 3498,
+        "like_count": 4007,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1666579115086848001/zBn6b_lX_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/843773075128836096/1694577375",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1826003674491232382"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2034021397132153218",
+        "user_id": "2431681758",
+        "handle": "CAF_Media"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2431681758",
+          "handle": "CAF_Media",
+          "name": "CAF Media"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2034031884955447521"
+        ],
+        "editable_until": "2026-03-17T23:19:26Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2034031884955447521",
+        "conversation_id": "2034021397132153218",
+        "author_id": "843773075128836096",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2034021397132153218",
+      "observed_at": "2026-12-09T08:39:35Z"
+    }
+  ]
+}

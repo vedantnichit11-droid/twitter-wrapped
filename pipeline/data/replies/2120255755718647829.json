@@ -1,0 +1,3731 @@
+{
+  "object": "run",
+  "id": "run_227jewk74vgqdgkqdlnvt7se44",
+  "created_at": "2026-12-08T20:28:32.452Z",
+  "livemode": true,
+  "source": "x",
+  "operation": "replies/list",
+  "version": "1.8.0",
+  "schema_url": "https://api.lobstr.io/v2/catalog/x/replies/list",
+  "options": {
+    "tweet": "2120255755718647829",
+    "account": "acc_i2fxcfmezjbahia746bmd3cpx4"
+  },
+  "fields": null,
+  "limit": null,
+  "status": "succeeded",
+  "count": 35,
+  "has_more": true,
+  "next": {
+    "source": "x",
+    "operation": "replies/list",
+    "options": {
+      "tweet": "2120255755718647829",
+      "account": "acc_i2fxcfmezjbahia746bmd3cpx4",
+      "cursor": "cur_6gy7owkvvjiusi5ocd35leoc56ccanrttyxq"
+    }
+  },
+  "cost": {
+    "credits": 1
+  },
+  "balance": {
+    "credits": 20
+  },
+  "duration_ms": 2955,
+  "request_id": "req_65a5jriubfaylcpluvquaz7j5y",
+  "results": [
+    {
+      "object": "tweet",
+      "id": "2120262767873814923",
+      "position": 1,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/catturd2/status/2120262767873814923",
+      "text": "@LeaderJohnThune You about to go on another vacation and purposely sabotage the Trump agenda again? \n\nWhat a bad joke.",
+      "language": "en",
+      "created_at": "2026-11-10T21:10:11Z",
+      "reply_count": 128,
+      "retweet_count": 858,
+      "quote_count": 4,
+      "like_count": 17017,
+      "bookmark_count": 31,
+      "view_count": 116397,
+      "author": {
+        "id": "1043185714437992449",
+        "handle": "catturd2",
+        "name": "Catturd ™",
+        "url": "https://x.com/catturd2",
+        "description": "The turd you can’t flush.\n\nCheckout our podcast here at https://t.co/2rhKwZ2jIm Monday - Friday 3-4pm ET.",
+        "description_language": "en",
+        "description_urls": [
+          "http://inthelitterbox.com"
+        ],
+        "location": null,
+        "website_url": null,
+        "created_at": "2018-09-21T17:10:30Z",
+        "follower_count": 4032513,
+        "following_count": 10906,
+        "tweet_count": 201447,
+        "media_count": 20432,
+        "like_count": 161446,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1043187066832650240/6iaOQ7xL_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1043185714437992449/1700734478",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130325669691142402"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120262767873814923"
+        ],
+        "editable_until": "2026-11-10T22:10:11Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120262767873814923",
+        "conversation_id": "2120255755718647829",
+        "author_id": "1043185714437992449",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120297147459317980",
+      "position": 2,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/johnrich/status/2120297147459317980",
+      "text": "@LeaderJohnThune You couldn't pass a bill to make voters prove their citizenship? My Lord.",
+      "language": "en",
+      "created_at": "2026-11-10T23:26:47Z",
+      "reply_count": 183,
+      "retweet_count": 937,
+      "quote_count": 13,
+      "like_count": 17155,
+      "bookmark_count": 31,
+      "view_count": 107196,
+      "author": {
+        "id": "16869718",
+        "handle": "johnrich",
+        "name": "John Rich🇺🇸",
+        "url": "https://x.com/johnrich",
+        "description": "1/2 of @bigandrich Founder of @redneckriviera Whiskey @oldglorybank @rnrbarnash I support @foldsofhonor @stjude https://t.co/atSgqw9JZW",
+        "description_language": "en",
+        "description_urls": [
+          "http://Redneckriviera.com"
+        ],
+        "location": "Nashville, TN",
+        "website_url": "http://www.REDNECKRIVIERA.COM",
+        "created_at": "2008-10-20T16:22:15Z",
+        "follower_count": 1515079,
+        "following_count": 933,
+        "tweet_count": 36525,
+        "media_count": 3949,
+        "like_count": 4717,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1784252718506209280/uF1g9rVg_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/16869718/1717249255",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120297147459317980"
+        ],
+        "editable_until": "2026-11-11T00:26:47Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120297147459317980",
+        "conversation_id": "2120255755718647829",
+        "author_id": "16869718",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120261751661007000",
+      "position": 3,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/GuntherEagleman/status/2120261751661007000",
+      "text": "@LeaderJohnThune @natashahipp You are a fcking coward. \n\nYou should resign in disgrace.",
+      "language": "en",
+      "created_at": "2026-11-10T21:06:08Z",
+      "reply_count": 45,
+      "retweet_count": 410,
+      "quote_count": 6,
+      "like_count": 12106,
+      "bookmark_count": 18,
+      "view_count": 85707,
+      "author": {
+        "id": "1355721251180961792",
+        "handle": "GuntherEagleman",
+        "name": "Gunther Eagleman™",
+        "url": "https://x.com/GuntherEagleman",
+        "description": "David J. Freeman | Political Commentator | Commentary, Opinion & Satire | Host of the Double Eagleman Podcast",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "California to Texas in 2007",
+        "website_url": null,
+        "created_at": "2021-01-31T03:35:19Z",
+        "follower_count": 1745892,
+        "following_count": 101743,
+        "tweet_count": 527999,
+        "media_count": 74446,
+        "like_count": 1345032,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1606836521784512512/Xb-_cXXi_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1355721251180961792/1788983972",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130128097542377520"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        },
+        {
+          "id": "1616558768",
+          "handle": "natashahipp",
+          "name": "Natasha Hipp"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120261751661007000"
+        ],
+        "editable_until": "2026-11-10T22:06:08Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120261751661007000",
+        "conversation_id": "2120255755718647829",
+        "author_id": "1355721251180961792",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120277437426892907",
+      "position": 4,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/mattvanswol/status/2120277437426892907",
+      "text": "@LeaderJohnThune Can you explain WHAT, EXACTLY you did to EARN this role???!!!!\n\nWHAT COULD YOU HAVE POSSIBLY DONE TO DESERVE THIS?????!!!!!!\n\nYOU NEVER PASSED THE SAVE ACT!!!!\n\nYOU NEVER DEFUNDED THE TALIBAN FOR CRYIN' OUT LOUD!!!!!!\n\nYOU WENT ON LONG VACATIONS!!!\n\nYOU ARE WORTHLESS!!!!!!!!!!!",
+      "language": "en",
+      "created_at": "2026-11-10T22:08:28Z",
+      "reply_count": 97,
+      "retweet_count": 533,
+      "quote_count": 8,
+      "like_count": 10368,
+      "bookmark_count": 36,
+      "view_count": 81195,
+      "author": {
+        "id": "1244068896157708289",
+        "handle": "mattvanswol",
+        "name": "Matt Van Swol",
+        "url": "https://x.com/mattvanswol",
+        "description": "Former Nuclear Scientist for US Dept of Energy | Ex-Photographer for @apple, @united, and @hyatt",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Asheville, NC",
+        "website_url": "https://www.youtube.com/@matt_vanswol",
+        "created_at": "2020-03-29T01:08:41Z",
+        "follower_count": 608905,
+        "following_count": 7573,
+        "tweet_count": 29128,
+        "media_count": 5622,
+        "like_count": 440671,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1580221131985920001/XNlqL_Yx_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1244068896157708289/1665589063",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130313756337226105"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120277437426892907"
+        ],
+        "editable_until": "2026-11-10T23:08:28Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120277437426892907",
+        "conversation_id": "2120255755718647829",
+        "author_id": "1244068896157708289",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120305321948467449",
+      "position": 5,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ScottPresler/status/2120305321948467449",
+      "text": "@LeaderJohnThune South Dakota, you must be registered as a Republican in order to vote in the Senate primary in 2028.",
+      "language": "en",
+      "created_at": "2026-11-10T23:59:16Z",
+      "reply_count": 152,
+      "retweet_count": 678,
+      "quote_count": 15,
+      "like_count": 8710,
+      "bookmark_count": 27,
+      "view_count": 73315,
+      "author": {
+        "id": "931286316",
+        "handle": "ScottPresler",
+        "name": "ThePersistence",
+        "url": "https://x.com/ScottPresler",
+        "description": "I helped defeat Hillary, Kamala, & organized the Baltimore cleanup. We delivered Pennsylvania for President Trump. 👀 ➡️ @EarlyVoteAction MAGA 🤝 MAHA 🤝 BARBZ",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Make Kindness Cool Again",
+        "website_url": "http://EarlyVoteAction.com",
+        "created_at": "2012-11-07T05:23:07Z",
+        "follower_count": 2480328,
+        "following_count": 77050,
+        "tweet_count": 171422,
+        "media_count": 20697,
+        "like_count": 649268,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1321124227215491072/pIC0lG5M_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/931286316/1564355576",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2117816263926047218"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120305321948467449"
+        ],
+        "editable_until": "2026-11-11T00:59:16Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120305321948467449",
+        "conversation_id": "2120255755718647829",
+        "author_id": "931286316",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120257055856681062",
+      "position": 6,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/SteveLovesAmmo/status/2120257055856681062",
+      "text": "@LeaderJohnThune You will be primaried in 2028. Mark my words. Traitor.",
+      "language": "en",
+      "created_at": "2026-11-10T20:47:29Z",
+      "reply_count": 62,
+      "retweet_count": 203,
+      "quote_count": 3,
+      "like_count": 7173,
+      "bookmark_count": 13,
+      "view_count": 61993,
+      "author": {
+        "id": "1638262165269368846",
+        "handle": "SteveLovesAmmo",
+        "name": "Steve 🇺🇸",
+        "url": "https://x.com/SteveLovesAmmo",
+        "description": "Freedom Aficionado | Purple Heart Recipient | U.S. Army 2x Combat Veteran | Politics, Sports, Food",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Texas, USA",
+        "website_url": "http://www.SteveLovesAmmo.com",
+        "created_at": "2023-03-21T19:32:01Z",
+        "follower_count": 514459,
+        "following_count": 5486,
+        "tweet_count": 76192,
+        "media_count": 19402,
+        "like_count": 109916,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Media Personality"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2113810788280315904/KRT7Y826_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1638262165269368846/1730324261",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129372753971085419"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120257055856681062"
+        ],
+        "editable_until": "2026-11-10T21:47:29Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120257055856681062",
+        "conversation_id": "2120255755718647829",
+        "author_id": "1638262165269368846",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120259660821286923",
+      "position": 7,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/LexiMurica/status/2120259660821286923",
+      "text": "@LeaderJohnThune Traitor https://t.co/MfeLIv4zI6",
+      "language": "en",
+      "created_at": "2026-11-10T20:57:50Z",
+      "reply_count": 29,
+      "retweet_count": 283,
+      "quote_count": 13,
+      "like_count": 6459,
+      "bookmark_count": 7,
+      "view_count": 67265,
+      "author": {
+        "id": "1602384543683575835",
+        "handle": "LexiMurica",
+        "name": "Lexi",
+        "url": "https://x.com/LexiMurica",
+        "description": "Free Speech Absolutist.",
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2022-12-12T19:27:42Z",
+        "follower_count": 17536,
+        "following_count": 13710,
+        "tweet_count": 174388,
+        "media_count": 11402,
+        "like_count": 221331,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1602384925520429063/36D20Q7G_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1602384543683575835/1767121165",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1602399321692979200"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2120259589639733248",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HWys3PgXgAAmrb2.jpg",
+          "page_url": "https://x.com/LexiMurica/status/2120259660821286923/photo/1",
+          "width": 481,
+          "height": 639,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120259660821286923"
+        ],
+        "editable_until": "2026-11-10T21:57:50Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120259660821286923",
+        "conversation_id": "2120255755718647829",
+        "author_id": "1602384543683575835",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120264132029239689",
+      "position": 8,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/GuntherEagleman/status/2120264132029239689",
+      "text": "@LeaderJohnThune This ratio is going to be insane. \n\nYou deserve to be mocked and ratio’d.",
+      "language": "en",
+      "created_at": "2026-11-10T21:15:36Z",
+      "reply_count": 22,
+      "retweet_count": 167,
+      "quote_count": 1,
+      "like_count": 5984,
+      "bookmark_count": 10,
+      "view_count": 50874,
+      "author": {
+        "id": "1355721251180961792",
+        "handle": "GuntherEagleman",
+        "name": "Gunther Eagleman™",
+        "url": "https://x.com/GuntherEagleman",
+        "description": "David J. Freeman | Political Commentator | Commentary, Opinion & Satire | Host of the Double Eagleman Podcast",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "California to Texas in 2007",
+        "website_url": null,
+        "created_at": "2021-01-31T03:35:19Z",
+        "follower_count": 1745892,
+        "following_count": 101743,
+        "tweet_count": 527999,
+        "media_count": 74446,
+        "like_count": 1345032,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1606836521784512512/Xb-_cXXi_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1355721251180961792/1788983972",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130128097542377520"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120264132029239689"
+        ],
+        "editable_until": "2026-11-10T22:15:36Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120264132029239689",
+        "conversation_id": "2120255755718647829",
+        "author_id": "1355721251180961792",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120256154957996259",
+      "position": 9,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Badhombre/status/2120256154957996259",
+      "text": "@LeaderJohnThune Yeah, I think that’s my cue to register as an independent. Good luck with everything.",
+      "language": "en",
+      "created_at": "2026-11-10T20:43:54Z",
+      "reply_count": 111,
+      "retweet_count": 94,
+      "quote_count": 2,
+      "like_count": 5118,
+      "bookmark_count": 9,
+      "view_count": 66094,
+      "author": {
+        "id": "1254142319646867456",
+        "handle": "Badhombre",
+        "name": "Bad Hombre",
+        "url": "https://x.com/Badhombre",
+        "description": "Political commentary. Catholic. Populist. Habitual cold brew drinker.",
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2020-04-25T20:17:05Z",
+        "follower_count": 225743,
+        "following_count": 1520,
+        "tweet_count": 49136,
+        "media_count": 13251,
+        "like_count": 172390,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1996947132167684096/7d7pDHgQ_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1254142319646867456/1761872881",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120256154957996259"
+        ],
+        "editable_until": "2026-11-10T21:43:54Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120256154957996259",
+        "conversation_id": "2120255755718647829",
+        "author_id": "1254142319646867456",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120256429227642959",
+      "position": 10,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/500yoChristian/status/2120256429227642959",
+      "text": "@LeaderJohnThune Absolutely disgusting. \n\nThis guy blocked the SAVE America Act, blocked Trump's recess appointments, blocked DOGE. \n\nWe need to spend whatever it takes to primary this traitor.",
+      "language": "en",
+      "created_at": "2026-11-10T20:44:59Z",
+      "reply_count": 26,
+      "retweet_count": 177,
+      "quote_count": 2,
+      "like_count": 5247,
+      "bookmark_count": 11,
+      "view_count": 47275,
+      "author": {
+        "id": "2022008161339842562",
+        "handle": "500yoChristian",
+        "name": "500 y/o Christian",
+        "url": "https://x.com/500yoChristian",
+        "description": "Just War Theory must be adapted to 4th Gen Warfare\n\nRobots must be controlled by households, not governments.\n\nAnthropology Bro",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Earth",
+        "website_url": null,
+        "created_at": "2026-02-12T18:01:49Z",
+        "follower_count": 889,
+        "following_count": 231,
+        "tweet_count": 13427,
+        "media_count": 1531,
+        "like_count": 29141,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2022009479831961601/zub190Ek_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2022008161339842562/1772168596",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2022115573149446479"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120256429227642959"
+        ],
+        "editable_until": "2026-11-10T21:44:59Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120256429227642959",
+        "conversation_id": "2120255755718647829",
+        "author_id": "2022008161339842562",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120268875950686471",
+      "position": 11,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Shawn_Farash/status/2120268875950686471",
+      "text": "@LeaderJohnThune Enjoy your time as leader.\n\nYou're done in the 2028 primary.\n\nYou couldn't lead this caucus out of a wet paper bag.\n\nAbsolutely worthless",
+      "language": "en",
+      "created_at": "2026-11-10T21:34:27Z",
+      "reply_count": 27,
+      "retweet_count": 202,
+      "quote_count": 0,
+      "like_count": 4084,
+      "bookmark_count": 8,
+      "view_count": 37464,
+      "author": {
+        "id": "36266589",
+        "handle": "Shawn_Farash",
+        "name": "Shawn Farash",
+        "url": "https://x.com/Shawn_Farash",
+        "description": "Host - \"Shawn Farash LIVE\" Weekdays 1pm & \"Bongino Report PM\" 3-4pm ET on radio. High Energy.  NY ➡️ TN. The media is not your friend.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Tennessee, USA",
+        "website_url": "http://www.rumble.com/SHAWN",
+        "created_at": "2009-04-29T02:55:21Z",
+        "follower_count": 449476,
+        "following_count": 4796,
+        "tweet_count": 232673,
+        "media_count": 12086,
+        "like_count": 6600,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Media Personality"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1911188184727179264/4sxXyvGU_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/36266589/1786726308",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2120258562844770431"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120268875950686471"
+        ],
+        "editable_until": "2026-11-10T22:34:27Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120268875950686471",
+        "conversation_id": "2120255755718647829",
+        "author_id": "36266589",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120257883988504998",
+      "position": 12,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ProudUSNvet67/status/2120257883988504998",
+      "text": "@LeaderJohnThune This is your legacy. https://t.co/C5onn50oYG",
+      "language": "en",
+      "created_at": "2026-11-10T20:50:46Z",
+      "reply_count": 11,
+      "retweet_count": 175,
+      "quote_count": 0,
+      "like_count": 4316,
+      "bookmark_count": 9,
+      "view_count": 38404,
+      "author": {
+        "id": "3253490536",
+        "handle": "ProudUSNvet67",
+        "name": "megourd1967",
+        "url": "https://x.com/ProudUSNvet67",
+        "description": "U. S. Navy veteran, and not afraid to say anything! 🇺🇸🇺🇸🇺🇸🇺🇸. I'm here for the truth.  Not followers! ZERO AMNESTY! ALL ILLEGAL ALIENS MUST BE DEPORTED!",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Nonya",
+        "website_url": null,
+        "created_at": "2015-05-14T10:10:32Z",
+        "follower_count": 2874,
+        "following_count": 694,
+        "tweet_count": 160569,
+        "media_count": 1617,
+        "like_count": 171570,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2119567065069592576/wJpI0gGL_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/3253490536/1779839262",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2120257879626121216",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HWyrTtNWgAAG1O6.jpg",
+          "page_url": "https://x.com/ProudUSNvet67/status/2120257883988504998/photo/1",
+          "width": 1080,
+          "height": 1436,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120257883988504998"
+        ],
+        "editable_until": "2026-11-10T21:50:46Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120257883988504998",
+        "conversation_id": "2120255755718647829",
+        "author_id": "3253490536",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120256211472007324",
+      "position": 13,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MAGAVoice/status/2120256211472007324",
+      "text": "@LeaderJohnThune Every RINO Traitor that voted for him will be out of Congress. Bookmark this",
+      "language": "en",
+      "created_at": "2026-11-10T20:44:07Z",
+      "reply_count": 41,
+      "retweet_count": 183,
+      "quote_count": 1,
+      "like_count": 3647,
+      "bookmark_count": 47,
+      "view_count": 26139,
+      "author": {
+        "id": "1663701168839872512",
+        "handle": "MAGAVoice",
+        "name": "MAGA Voice",
+        "url": "https://x.com/MAGAVoice",
+        "description": "Want to take back OUR country? JOIN ME 🇺🇸 Donald Trump won🥇Proud Patriot. Pro Elon Musk",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "TURN ON NOTIFICATIONS 🔔",
+        "website_url": null,
+        "created_at": "2023-05-31T00:17:33Z",
+        "follower_count": 1497823,
+        "following_count": 543,
+        "tweet_count": 140905,
+        "media_count": 27988,
+        "like_count": 222589,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1866679989141377027/aex88zyV_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1663701168839872512/1733905728",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2048234351230656613"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120256211472007324"
+        ],
+        "editable_until": "2026-11-10T21:44:07Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120256211472007324",
+        "conversation_id": "2120255755718647829",
+        "author_id": "1663701168839872512",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120259486162002109",
+      "position": 14,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Hunter_Eagleman/status/2120259486162002109",
+      "text": "@LeaderJohnThune YOU ARE A WEAK AND FRECKLESS COWARD! 🖕🏻",
+      "language": "en",
+      "created_at": "2026-11-10T20:57:08Z",
+      "reply_count": 17,
+      "retweet_count": 106,
+      "quote_count": 1,
+      "like_count": 3350,
+      "bookmark_count": 2,
+      "view_count": 24269,
+      "author": {
+        "id": "1830302921789259776",
+        "handle": "Hunter_Eagleman",
+        "name": "Hunter Eagleman™",
+        "url": "https://x.com/Hunter_Eagleman",
+        "description": "America First - @GuntherEagleman’s Twin Brother - 30 year LEO - Retired Homicide Detective - Let’s do this!",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://rumble.com/c/DoubleEaglemanPodcast",
+        "created_at": "2024-09-01T17:53:32Z",
+        "follower_count": 252865,
+        "following_count": 49566,
+        "tweet_count": 358523,
+        "media_count": 36773,
+        "like_count": 774972,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2122520268203552769/jb8J1JEy_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1830302921789259776/1787089133",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130079034679947336"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120259486162002109"
+        ],
+        "editable_until": "2026-11-10T21:57:08Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120259486162002109",
+        "conversation_id": "2120255755718647829",
+        "author_id": "1830302921789259776",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120266016345506076",
+      "position": 15,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/PStConservative/status/2120266016345506076",
+      "text": "@LeaderJohnThune Fuck off, you worthless, do-nothing, POS squish. https://t.co/TvwCEDWyrm",
+      "language": "en",
+      "created_at": "2026-11-10T21:23:05Z",
+      "reply_count": 11,
+      "retweet_count": 222,
+      "quote_count": 5,
+      "like_count": 3365,
+      "bookmark_count": 18,
+      "view_count": 39858,
+      "author": {
+        "id": "1596578235290193921",
+        "handle": "PStConservative",
+        "name": "Palmetto State Conservative 🇺🇸🐊",
+        "url": "https://x.com/PStConservative",
+        "description": "Reagan conservative “raising a banner of no pale pastels, but bold colours.”  #ReaganConservative 🇺🇸 \n#DeSantis2028 🇺🇸🐊 #DeportThemAll\n#MAGA",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Charleston, South Carolina",
+        "website_url": null,
+        "created_at": "2022-11-26T18:55:15Z",
+        "follower_count": 5060,
+        "following_count": 1951,
+        "tweet_count": 136892,
+        "media_count": 34837,
+        "like_count": 93500,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1965633922085085184/yh856ePq_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1596578235290193921/1669489523",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1694563176304550084"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2120265942047326209",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HWyypAEXAAEuHH4.jpg",
+          "page_url": "https://x.com/PStConservative/status/2120266016345506076/photo/1",
+          "width": 1190,
+          "height": 1231,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120266016345506076"
+        ],
+        "editable_until": "2026-11-10T22:23:05Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120266016345506076",
+        "conversation_id": "2120255755718647829",
+        "author_id": "1596578235290193921",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120263068236308746",
+      "position": 16,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Sassafrass_84/status/2120263068236308746",
+      "text": "@LeaderJohnThune You screwed the American people, Thune. Resign asshøle!",
+      "language": "en",
+      "created_at": "2026-11-10T21:11:22Z",
+      "reply_count": 21,
+      "retweet_count": 140,
+      "quote_count": 1,
+      "like_count": 3248,
+      "bookmark_count": 7,
+      "view_count": 19620,
+      "author": {
+        "id": "1432014119931162629",
+        "handle": "Sassafrass_84",
+        "name": "Sassafrass84",
+        "url": "https://x.com/Sassafrass_84",
+        "description": "Unapologetically conservative.Wife.Patriot. Menace to the mainstream.Traditional wife with a modern mouth.America First. Red, white, and done with the nonsense.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Florida, USA",
+        "website_url": null,
+        "created_at": "2021-08-29T16:15:54Z",
+        "follower_count": 644031,
+        "following_count": 101216,
+        "tweet_count": 537692,
+        "media_count": 37751,
+        "like_count": 827457,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2117650521829912577/NXa3K3hT_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1432014119931162629/1760590130",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129653193818923365"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120263068236308746"
+        ],
+        "editable_until": "2026-11-10T22:11:22Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120263068236308746",
+        "conversation_id": "2120255755718647829",
+        "author_id": "1432014119931162629",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120276772239659510",
+      "position": 17,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/les__deplorable/status/2120276772239659510",
+      "text": "@LeaderJohnThune The snake remains in the hen house https://t.co/F4Dq974zty",
+      "language": "en",
+      "created_at": "2026-11-10T22:05:49Z",
+      "reply_count": 18,
+      "retweet_count": 106,
+      "quote_count": 1,
+      "like_count": 2762,
+      "bookmark_count": 16,
+      "view_count": 29511,
+      "author": {
+        "id": "825078356773261312",
+        "handle": "les__deplorable",
+        "name": "Les Deplorable ❤️🇮🇪☘️",
+        "url": "https://x.com/les__deplorable",
+        "description": "Hippocratic Oath “Do No Harm”. If judged be it Content of character, not color of skin - #TEAMCHARLIE !! - 4th degree Uncle w/ a Manchester Martyr in Ireland",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "In the vast universe ",
+        "website_url": null,
+        "created_at": "2017-01-27T20:29:44Z",
+        "follower_count": 8718,
+        "following_count": 6536,
+        "tweet_count": 334657,
+        "media_count": 7510,
+        "like_count": 82052,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1842452046550867968/6y6e9TCr_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/825078356773261312/1730968881",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1789438975243124776"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2120276769475612672",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HWy8fPYbUAAZECz.jpg",
+          "page_url": "https://x.com/les__deplorable/status/2120276772239659510/photo/1",
+          "width": 903,
+          "height": 490,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120276772239659510"
+        ],
+        "editable_until": "2026-11-10T23:05:49Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120276772239659510",
+        "conversation_id": "2120255755718647829",
+        "author_id": "825078356773261312",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120366988354552244",
+      "position": 18,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/libsoftiktok/status/2120366988354552244",
+      "text": "@LeaderJohnThune “Open and honest” where you ram a vote through to make sure you have no opponents???",
+      "language": "en",
+      "created_at": "2026-11-11T04:04:19Z",
+      "reply_count": 12,
+      "retweet_count": 76,
+      "quote_count": 3,
+      "like_count": 2490,
+      "bookmark_count": 10,
+      "view_count": 29385,
+      "author": {
+        "id": "1326229737551912960",
+        "handle": "libsoftiktok",
+        "name": "Libs of TikTok",
+        "url": "https://x.com/libsoftiktok",
+        "description": "News you can’t see anywhere else. 📧 submissions@libsoftiktok.com. DM submissions. Bookings: Partnerships@libsoftiktok.com. ⬇️Subscribe to our newsletter",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Depths of Hell",
+        "website_url": "https://www.libsoftiktok.com",
+        "created_at": "2020-11-10T18:26:33Z",
+        "follower_count": 4708796,
+        "following_count": 1089,
+        "tweet_count": 71040,
+        "media_count": 29479,
+        "like_count": 77094,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Media & News Company"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1489097242321428482/sQSUN_M6_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1326229737551912960/1613633975",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130038960894419249"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": true,
+      "quoted_tweet": {
+        "object": "tweet",
+        "id": "2120362137272926617",
+        "url": "https://x.com/libsoftiktok/status/2120362137272926617",
+        "text": "I spoke with a few sources in D.C. about what happened today with the Senate minority leader vote.\n\nI’m told the speed at which the vote was carried out was deliberately designed to favor the incumbent.\n\nThere was no time for a challenger to campaign to even try to unseat Thune. Thune was the only contender.\n\nThune spoke to all the Senators today. I’m told he sounded angry and defensive.\n\n31 GOP senators then voted to force the vote for leader through today. It’s a secret vote so there’s no official list.\n\nMany Senators spoke in favor of delaying the vote. Those include:\n\nRon Johnson\nJohn Kennedy\nMike Lee\nRick Scott\nAshley Moody\nDave Mccormick\nJim Banks\nRand Paul\n\nNote that speaking or not speaking in favor or against doesn’t determine how anyone voted. It was a secret vote so there’s no way to know for sure how any Senator voted unless they decide to publicize it.\n\nAbsent a death or resignation, a Republican Senate Leader has never been replaced mid-Congress after they were voted in.\n\nIt seems unlikely anything will change. Thune will be the leader.\n\nI’m told there’s a lot of frustration.",
+        "language": "en",
+        "created_at": "2026-11-11T03:45:02Z",
+        "reply_count": 889,
+        "retweet_count": 1068,
+        "quote_count": 123,
+        "like_count": 7106,
+        "bookmark_count": 261,
+        "view_count": 852655,
+        "author": {
+          "id": "1326229737551912960",
+          "handle": "libsoftiktok",
+          "name": "Libs of TikTok",
+          "url": "https://x.com/libsoftiktok",
+          "description": "News you can’t see anywhere else. 📧 submissions@libsoftiktok.com. DM submissions. Bookings: Partnerships@libsoftiktok.com. ⬇️Subscribe to our newsletter",
+          "description_language": "en",
+          "description_urls": [],
+          "location": "Depths of Hell",
+          "website_url": "https://www.libsoftiktok.com",
+          "created_at": "2020-11-10T18:26:33Z",
+          "follower_count": 4708796,
+          "following_count": 1089,
+          "tweet_count": 71040,
+          "media_count": 29479,
+          "like_count": 77094,
+          "is_blue_verified": true,
+          "is_verified": false,
+          "verified_type": null,
+          "is_protected": false,
+          "is_possibly_sensitive": false,
+          "professional": {
+            "type": "business",
+            "categories": [
+              "Media & News Company"
+            ]
+          },
+          "avatar_url": "https://pbs.twimg.com/profile_images/1489097242321428482/sQSUN_M6_normal.jpg",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1326229737551912960/1613633975",
+          "avatar_shape": "circle",
+          "pinned_tweet_ids": [
+            "2130038960894419249"
+          ],
+          "affiliation": null
+        },
+        "in_reply_to": null,
+        "reply_policy": null,
+        "is_quote": true,
+        "quoted_tweet": {
+          "object": "tweet",
+          "id": "2120258640833859683",
+          "url": "https://x.com/libsoftiktok/status/2120258640833859683",
+          "text": "BREAKING: Current Senate Majority Leader John Thune has been selected to serve as Senate Minority Leader. https://t.co/yrzSdo0eF3",
+          "language": "en",
+          "created_at": "2026-11-10T20:53:47Z",
+          "reply_count": 2820,
+          "retweet_count": 198,
+          "quote_count": 387,
+          "like_count": 1147,
+          "bookmark_count": 99,
+          "view_count": 926821,
+          "author": {
+            "id": "1326229737551912960",
+            "handle": "libsoftiktok",
+            "name": "Libs of TikTok",
+            "url": "https://x.com/libsoftiktok",
+            "description": "News you can’t see anywhere else. 📧 submissions@libsoftiktok.com. DM submissions. Bookings: Partnerships@libsoftiktok.com. ⬇️Subscribe to our newsletter",
+            "description_language": "en",
+            "description_urls": [],
+            "location": "Depths of Hell",
+            "website_url": "https://www.libsoftiktok.com",
+            "created_at": "2020-11-10T18:26:33Z",
+            "follower_count": 4708796,
+            "following_count": 1089,
+            "tweet_count": 71040,
+            "media_count": 29479,
+            "like_count": 77094,
+            "is_blue_verified": true,
+            "is_verified": false,
+            "verified_type": null,
+            "is_protected": false,
+            "is_possibly_sensitive": false,
+            "professional": {
+              "type": "business",
+              "categories": [
+                "Media & News Company"
+              ]
+            },
+            "avatar_url": "https://pbs.twimg.com/profile_images/1489097242321428482/sQSUN_M6_normal.jpg",
+            "banner_url": "https://pbs.twimg.com/profile_banners/1326229737551912960/1613633975",
+            "avatar_shape": "circle",
+            "pinned_tweet_ids": [
+              "2130038960894419249"
+            ],
+            "affiliation": null
+          },
+          "in_reply_to": null,
+          "reply_policy": null,
+          "is_quote": false,
+          "quoted_tweet": null,
+          "urls": [],
+          "hashtags": [],
+          "symbols": [],
+          "smart_tags": [],
+          "mentions": [],
+          "timestamps": [],
+          "media": [
+            {
+              "id": "2120257385482571776",
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HWyq28YWUAAfr5R.jpg",
+              "page_url": "https://x.com/libsoftiktok/status/2120258640833859683/photo/1",
+              "width": 2604,
+              "height": 3255,
+              "alt_text": null,
+              "duration_ms": null,
+              "video_url": null,
+              "view_count": null
+            }
+          ],
+          "card": null,
+          "article": null,
+          "place": null,
+          "community_note": null,
+          "community_id": null,
+          "grok_conversation": null,
+          "posted_with": null,
+          "is_paid_promotion": null,
+          "has_ai_generated_media": null,
+          "is_possibly_sensitive": false,
+          "is_long": false,
+          "edit": {
+            "tweet_ids": [
+              "2120258640833859683"
+            ],
+            "editable_until": "2026-11-10T21:53:47Z",
+            "edits_remaining": 5
+          },
+          "ids": {
+            "tweet_id": "2120258640833859683",
+            "conversation_id": "2120258640833859683",
+            "author_id": "1326229737551912960",
+            "quoted_tweet_id": null
+          }
+        },
+        "urls": [],
+        "hashtags": [],
+        "symbols": [],
+        "smart_tags": [],
+        "mentions": [],
+        "timestamps": [],
+        "media": [],
+        "card": null,
+        "article": null,
+        "place": null,
+        "community_note": null,
+        "community_id": null,
+        "grok_conversation": null,
+        "posted_with": null,
+        "is_paid_promotion": null,
+        "has_ai_generated_media": null,
+        "is_possibly_sensitive": null,
+        "is_long": true,
+        "edit": {
+          "tweet_ids": [
+            "2120362137272926617"
+          ],
+          "editable_until": "2026-11-11T04:45:02Z",
+          "edits_remaining": 5
+        },
+        "ids": {
+          "tweet_id": "2120362137272926617",
+          "conversation_id": "2120362137272926617",
+          "author_id": "1326229737551912960",
+          "quoted_tweet_id": "2120258640833859683"
+        }
+      },
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120366988354552244"
+        ],
+        "editable_until": "2026-11-11T05:04:19Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120366988354552244",
+        "conversation_id": "2120255755718647829",
+        "author_id": "1326229737551912960",
+        "quoted_tweet_id": "2120362137272926617"
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120257997171466406",
+      "position": 19,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/kate_p45/status/2120257997171466406",
+      "text": "@LeaderJohnThune You are a complete traitor to conservatives everywhere. You had two years and all you did was work on behalf of Schumer and the radical left. You're a pitiful excuse for a man.",
+      "language": "en",
+      "created_at": "2026-11-10T20:51:13Z",
+      "reply_count": 3,
+      "retweet_count": 112,
+      "quote_count": 1,
+      "like_count": 2280,
+      "bookmark_count": 1,
+      "view_count": 11744,
+      "author": {
+        "id": "1681364744677085186",
+        "handle": "kate_p45",
+        "name": "Kate",
+        "url": "https://x.com/kate_p45",
+        "description": "American girl. Granddaughter of a Sicilian immigrant who became an American citizen and fought in WWII for the greatest country on earth 🇺🇸#MAGA #08 of #92",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2023-07-18T18:06:15Z",
+        "follower_count": 56775,
+        "following_count": 1858,
+        "tweet_count": 303922,
+        "media_count": 7960,
+        "like_count": 388348,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2091891149833134080/SIBL4Ur2_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1681364744677085186/1793932101",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1892622700130271626"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120257997171466406"
+        ],
+        "editable_until": "2026-11-10T21:51:13Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120257997171466406",
+        "conversation_id": "2120255755718647829",
+        "author_id": "1681364744677085186",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120272965199908875",
+      "position": 20,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ValentinaForUSA/status/2120272965199908875",
+      "text": "@LeaderJohnThune Coward &amp; useless politician",
+      "language": "en",
+      "created_at": "2026-11-10T21:50:42Z",
+      "reply_count": 10,
+      "retweet_count": 85,
+      "quote_count": 0,
+      "like_count": 2394,
+      "bookmark_count": 4,
+      "view_count": 14615,
+      "author": {
+        "id": "1686551250538528769",
+        "handle": "ValentinaForUSA",
+        "name": "Valentina Gomez",
+        "url": "https://x.com/ValentinaForUSA",
+        "description": "I follow Jesus Christ, save children, & catch pdfs | Former D1 Swimmer, MBA, Financier| 📧 Partnerships & Inquiries valentinagomezus@protonmail.com",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "D.C, VNZ, & COL",
+        "website_url": "https://www.instagram.com/realvalentinagomez?jplx=MWE5eGJidG9mdHZsNw%3D%3D&utm_source=qr",
+        "created_at": "2023-08-02T01:35:41Z",
+        "follower_count": 689346,
+        "following_count": 669,
+        "tweet_count": 44279,
+        "media_count": 3408,
+        "like_count": 37005,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2112790628845187072/GpSnNxbg_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1686551250538528769/1770480663",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2069474535682761034"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120272965199908875"
+        ],
+        "editable_until": "2026-11-10T22:50:42Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120272965199908875",
+        "conversation_id": "2120255755718647829",
+        "author_id": "1686551250538528769",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120273916598046922",
+      "position": 21,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/echo16photo/status/2120273916598046922",
+      "text": "@LeaderJohnThune What every single person reading this post actually sees. Just keep the grift rolling, and damn what the voters want. Full steam ahead to failure. Un-fucking-believable. https://t.co/C80p0yaeQf",
+      "language": "en",
+      "created_at": "2026-11-10T21:54:29Z",
+      "reply_count": 14,
+      "retweet_count": 119,
+      "quote_count": 2,
+      "like_count": 2320,
+      "bookmark_count": 7,
+      "view_count": 27359,
+      "author": {
+        "id": "1521146977039302657",
+        "handle": "echo16photo",
+        "name": "Eric Henson",
+        "url": "https://x.com/echo16photo",
+        "description": "Retired Army, Conservative, MAGA, Published Photographer, Liberalism is a Mental Disorder",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Little River, SC",
+        "website_url": null,
+        "created_at": "2022-05-02T15:18:34Z",
+        "follower_count": 12582,
+        "following_count": 11784,
+        "tweet_count": 27624,
+        "media_count": 7444,
+        "like_count": 20531,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1973156032277811200/hP2_jEyV_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1521146977039302657/1778118775",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2120273911904415744",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HWy546GXMAANIx0.jpg",
+          "page_url": "https://x.com/echo16photo/status/2120273916598046922/photo/1",
+          "width": 1728,
+          "height": 1152,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120273916598046922"
+        ],
+        "editable_until": "2026-11-10T22:54:29Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120273916598046922",
+        "conversation_id": "2120255755718647829",
+        "author_id": "1521146977039302657",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120260569681047860",
+      "position": 22,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Beardvet/status/2120260569681047860",
+      "text": "@LeaderJohnThune You’re just part of the rigged system",
+      "language": "en",
+      "created_at": "2026-11-10T21:01:27Z",
+      "reply_count": 3,
+      "retweet_count": 57,
+      "quote_count": 0,
+      "like_count": 1954,
+      "bookmark_count": 2,
+      "view_count": 17334,
+      "author": {
+        "id": "916114570833551360",
+        "handle": "Beardvet",
+        "name": "Beard Vet",
+        "url": "https://x.com/Beardvet",
+        "description": "Est. 2017 Coffee and Beards. USMC 0811 C 1/10, DAV Lifetime Member. World Champion Best Coffee Award",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Omaha, NE",
+        "website_url": "http://Beardvet.com",
+        "created_at": "2017-10-06T01:35:09Z",
+        "follower_count": 232629,
+        "following_count": 19358,
+        "tweet_count": 225663,
+        "media_count": 13707,
+        "like_count": 728446,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1612878895920947203/cGgJkr8e_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/916114570833551360/1673386615",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1946390538711609557"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120260569681047860"
+        ],
+        "editable_until": "2026-11-10T22:01:27Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120260569681047860",
+        "conversation_id": "2120255755718647829",
+        "author_id": "916114570833551360",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120288375815205115",
+      "position": 23,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/PatriotXV11/status/2120288375815205115",
+      "text": "@LeaderJohnThune Who owns you Thune? Who pays you to destroy America? Who are you working for because it certainly is not the American people. Disgusting! https://t.co/mOSJj8zRYo",
+      "language": "en",
+      "created_at": "2026-11-10T22:51:56Z",
+      "reply_count": 21,
+      "retweet_count": 134,
+      "quote_count": 3,
+      "like_count": 1834,
+      "bookmark_count": 4,
+      "view_count": 14913,
+      "author": {
+        "id": "117972251",
+        "handle": "PatriotXV11",
+        "name": "GinnyM",
+        "url": "https://x.com/PatriotXV11",
+        "description": "American Patriot 🇺🇸Trump Supporter 🇺🇸Christian 🇺🇸 Animal Lover 🇺🇸 Silver Enthusiast 🇺🇸 Pro-Life",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "California, USA",
+        "website_url": null,
+        "created_at": "2010-02-27T05:50:11Z",
+        "follower_count": 70867,
+        "following_count": 17388,
+        "tweet_count": 155357,
+        "media_count": 64180,
+        "like_count": 236425,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1469796673178144772/XyGFQeP3_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/117972251/1626313385",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130337736381042884"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2120288371675459584",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HWzHCk8bcAAjZoZ.jpg",
+          "page_url": "https://x.com/PatriotXV11/status/2120288375815205115/photo/1",
+          "width": 1170,
+          "height": 1507,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120288375815205115"
+        ],
+        "editable_until": "2026-11-10T23:51:56Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120288375815205115",
+        "conversation_id": "2120255755718647829",
+        "author_id": "117972251",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120266003150201045",
+      "position": 24,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/deegert_debbie/status/2120266003150201045",
+      "text": "@LeaderJohnThune You sunk America.\nWe despise you. Absolute corruption. https://t.co/JAgmIsK9xo",
+      "language": "en",
+      "created_at": "2026-11-10T21:23:02Z",
+      "reply_count": 5,
+      "retweet_count": 112,
+      "quote_count": 2,
+      "like_count": 1977,
+      "bookmark_count": 5,
+      "view_count": 11445,
+      "author": {
+        "id": "1518716295172313089",
+        "handle": "deegert_debbie",
+        "name": "Deegert",
+        "url": "https://x.com/deegert_debbie",
+        "description": "Hoping for the best. Waiting for the Golden Age.   Artist, doggie lover and part-time conspiracy theorist 😎☮️  Done with politics...",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Free state",
+        "website_url": null,
+        "created_at": "2022-04-25T22:19:48Z",
+        "follower_count": 10820,
+        "following_count": 11413,
+        "tweet_count": 49030,
+        "media_count": 11168,
+        "like_count": 471744,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1797789407212191744/JzH1_BSB_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1518716295172313089/1794854697",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1930321807963500885"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2120265986859311104",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HWyyrnAXoAAAPmj.jpg",
+          "page_url": "https://x.com/deegert_debbie/status/2120266003150201045/photo/1",
+          "width": 1254,
+          "height": 1254,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120266003150201045"
+        ],
+        "editable_until": "2026-11-10T22:23:02Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120266003150201045",
+        "conversation_id": "2120255755718647829",
+        "author_id": "1518716295172313089",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120264917773373544",
+      "position": 25,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/BlitzseaFishing/status/2120264917773373544",
+      "text": "@LeaderJohnThune @SenateGOP The biggest scumbag to ever serve in the Senate. Fuck you https://t.co/6d6tHNle5u",
+      "language": "en",
+      "created_at": "2026-11-10T21:18:43Z",
+      "reply_count": 2,
+      "retweet_count": 84,
+      "quote_count": 0,
+      "like_count": 1901,
+      "bookmark_count": 4,
+      "view_count": 17305,
+      "author": {
+        "id": "722164865759109120",
+        "handle": "BlitzseaFishing",
+        "name": "Going Fishing 🇺🇸🇺🇸🇺🇸",
+        "url": "https://x.com/BlitzseaFishing",
+        "description": "MAGA 🇺🇸🇺🇸🇺🇸🇺🇸",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Hillsboro Inlet FL",
+        "website_url": null,
+        "created_at": "2016-04-18T20:48:16Z",
+        "follower_count": 2018,
+        "following_count": 579,
+        "tweet_count": 36405,
+        "media_count": 2397,
+        "like_count": 284869,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Marine"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1637925198153281537/_uKvlBzm_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/722164865759109120/1679346784",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2077446189406986679"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        },
+        {
+          "id": "14344823",
+          "handle": "SenateGOP",
+          "name": "Senate Republicans"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2120264913897635840",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HWyxtJ6XwAA9Sdn.jpg",
+          "page_url": "https://x.com/BlitzseaFishing/status/2120264917773373544/photo/1",
+          "width": 942,
+          "height": 835,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120264917773373544"
+        ],
+        "editable_until": "2026-11-10T22:18:43Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120264917773373544",
+        "conversation_id": "2120255755718647829",
+        "author_id": "722164865759109120",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120318328443125921",
+      "position": 26,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/DerrickEvans/status/2120318328443125921",
+      "text": "@LeaderJohnThune You are the biggest POS to ever hold that position and same goes for everyone who voted for you.",
+      "language": "en",
+      "created_at": "2026-11-11T00:50:57Z",
+      "reply_count": 7,
+      "retweet_count": 76,
+      "quote_count": 2,
+      "like_count": 1616,
+      "bookmark_count": 5,
+      "view_count": 11641,
+      "author": {
+        "id": "1849134537827037184",
+        "handle": "DerrickEvans",
+        "name": "Derrick Evans",
+        "url": "https://x.com/DerrickEvans",
+        "description": "God is good.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "United States",
+        "website_url": null,
+        "created_at": "2024-10-23T17:03:36Z",
+        "follower_count": 865621,
+        "following_count": 2965,
+        "tweet_count": 70109,
+        "media_count": 35311,
+        "like_count": 32779,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1860547783410712576/PaJGN4EN_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1849134537827037184/1732424145",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120318328443125921"
+        ],
+        "editable_until": "2026-11-11T01:50:57Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120318328443125921",
+        "conversation_id": "2120255755718647829",
+        "author_id": "1849134537827037184",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120261048725029262",
+      "position": 27,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/kate_p45/status/2120261048725029262",
+      "text": "@LeaderJohnThune You weren't elected by we the people. We haven't entrusted  you with anything. You failed us. You failed this president and you failed his administration. The only people that elected you  are the trash Republicans who care more about DC friendships and helping the left.",
+      "language": "en",
+      "created_at": "2026-11-10T21:03:21Z",
+      "reply_count": 10,
+      "retweet_count": 104,
+      "quote_count": 4,
+      "like_count": 1524,
+      "bookmark_count": 3,
+      "view_count": 23610,
+      "author": {
+        "id": "1681364744677085186",
+        "handle": "kate_p45",
+        "name": "Kate",
+        "url": "https://x.com/kate_p45",
+        "description": "American girl. Granddaughter of a Sicilian immigrant who became an American citizen and fought in WWII for the greatest country on earth 🇺🇸#MAGA #08 of #92",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2023-07-18T18:06:15Z",
+        "follower_count": 56775,
+        "following_count": 1858,
+        "tweet_count": 303922,
+        "media_count": 7960,
+        "like_count": 388348,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2091891149833134080/SIBL4Ur2_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1681364744677085186/1793932101",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1892622700130271626"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120261048725029262"
+        ],
+        "editable_until": "2026-11-10T22:03:21Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120261048725029262",
+        "conversation_id": "2120255755718647829",
+        "author_id": "1681364744677085186",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120264606686007583",
+      "position": 28,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/tbombsmnusa76/status/2120264606686007583",
+      "text": "@LeaderJohnThune FUCK YOU\nYOU FUCKING \nWORTHLESS\nPIECE \nOF SHIT! https://t.co/OHR0AkYwXU",
+      "language": "en",
+      "created_at": "2026-11-10T21:17:29Z",
+      "reply_count": 1,
+      "retweet_count": 50,
+      "quote_count": 1,
+      "like_count": 1872,
+      "bookmark_count": 5,
+      "view_count": 15222,
+      "author": {
+        "id": "985012981087031296",
+        "handle": "tbombsmnusa76",
+        "name": "Tommy from Minnesota",
+        "url": "https://x.com/tbombsmnusa76",
+        "description": "AMERICA 1ST!\n\nUbetcha, I am unabashedly fucking sick of yous anti-Americans.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "OVERTAXED BLUE MN CESSPOOL ",
+        "website_url": null,
+        "created_at": "2018-04-14T04:32:50Z",
+        "follower_count": 848,
+        "following_count": 1002,
+        "tweet_count": 86131,
+        "media_count": 6650,
+        "like_count": 102426,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2129639208029507584/OV8XpQRO_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/985012981087031296/1796580648",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2040075619954778263"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2120264578231586816",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HWyxZndWUAAlcDz.jpg",
+          "page_url": "https://x.com/tbombsmnusa76/status/2120264606686007583/photo/1",
+          "width": 1040,
+          "height": 693,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        },
+        {
+          "id": "2120264578244161536",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HWyxZngWMAAAQUl.jpg",
+          "page_url": "https://x.com/tbombsmnusa76/status/2120264606686007583/photo/2",
+          "width": 1080,
+          "height": 1358,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120264606686007583"
+        ],
+        "editable_until": "2026-11-10T22:17:29Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120264606686007583",
+        "conversation_id": "2120255755718647829",
+        "author_id": "985012981087031296",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120257003616682403",
+      "position": 29,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/JRan1414/status/2120257003616682403",
+      "text": "@LeaderJohnThune You are a fucking joke and should resign. This is why the Republican Party is awful, they like to lose and by in the minority. If this happens I will leave the Republican Party. \nFuck you, John you fucking traitor !",
+      "language": "en",
+      "created_at": "2026-11-10T20:47:16Z",
+      "reply_count": 5,
+      "retweet_count": 46,
+      "quote_count": 0,
+      "like_count": 1766,
+      "bookmark_count": 4,
+      "view_count": 18240,
+      "author": {
+        "id": "318740710",
+        "handle": "JRan1414",
+        "name": "JR",
+        "url": "https://x.com/JRan1414",
+        "description": "No DM’s, MAGA PROUD, TRUMP 2024 🇺🇸",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Pittston, PA",
+        "website_url": null,
+        "created_at": "2011-06-16T23:59:07Z",
+        "follower_count": 1870,
+        "following_count": 3494,
+        "tweet_count": 168930,
+        "media_count": 917,
+        "like_count": 353009,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1324507153139466242/z7WI-jCN_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120257003616682403"
+        ],
+        "editable_until": "2026-11-10T21:47:16Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120257003616682403",
+        "conversation_id": "2120255755718647829",
+        "author_id": "318740710",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120269919485055056",
+      "position": 30,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/southgrace427/status/2120269919485055056",
+      "text": "@LeaderJohnThune STFU...you lost 7 seats....turned 7 red states blue...the election has cheating and fraud written all over it...and you refused to pass the 88% Save American Act...Take Your Uniparty Iranian money and shove it up your f'ing ass...POS",
+      "language": "en",
+      "created_at": "2026-11-10T21:38:36Z",
+      "reply_count": 21,
+      "retweet_count": 117,
+      "quote_count": 2,
+      "like_count": 1359,
+      "bookmark_count": 6,
+      "view_count": 13975,
+      "author": {
+        "id": "1707033963641061376",
+        "handle": "southgrace427",
+        "name": "Southern Grace 🔥✨",
+        "url": "https://x.com/southgrace427",
+        "description": "Salty and Gritty with a little bit of Grace. Liberals won’t like what I have to say, so F’ckty F Off if you're offended!!  Fuck the RINOs. CEO of DOGFY 🇺🇸🍸🔥",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "The South",
+        "website_url": null,
+        "created_at": "2023-09-27T14:06:53Z",
+        "follower_count": 104288,
+        "following_count": 13811,
+        "tweet_count": 130009,
+        "media_count": 21522,
+        "like_count": 360760,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2126263356122091520/EZAGYSCl_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1707033963641061376/1778081736",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1950278352671068163"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120269919485055056"
+        ],
+        "editable_until": "2026-11-10T22:38:36Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120269919485055056",
+        "conversation_id": "2120255755718647829",
+        "author_id": "1707033963641061376",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120256846401577134",
+      "position": 31,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/wepiercejr/status/2120256846401577134",
+      "text": "@LeaderJohnThune I’m now voting conservative independent and not Republican.",
+      "language": "en",
+      "created_at": "2026-11-10T20:46:39Z",
+      "reply_count": 32,
+      "retweet_count": 24,
+      "quote_count": 1,
+      "like_count": 1401,
+      "bookmark_count": 4,
+      "view_count": 18966,
+      "author": {
+        "id": "192033566",
+        "handle": "wepiercejr",
+        "name": "Wm. E. Pierce, Jr.",
+        "url": "https://x.com/wepiercejr",
+        "description": "Baptist pastor from Mobile, Alabama, residing in Marion County, Mississippi; married, 4 children, 9 grandchildren.",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Columbia, Mississippi",
+        "website_url": null,
+        "created_at": "2010-09-18T00:44:55Z",
+        "follower_count": 391,
+        "following_count": 2473,
+        "tweet_count": 9571,
+        "media_count": 76,
+        "like_count": 217888,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1609087513930469380/P_Ovh4mt_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/192033566/1676873264",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120256846401577134"
+        ],
+        "editable_until": "2026-11-10T21:46:39Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120256846401577134",
+        "conversation_id": "2120255755718647829",
+        "author_id": "192033566",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120277002284618158",
+      "position": 32,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ginamilan_/status/2120277002284618158",
+      "text": "@LeaderJohnThune https://t.co/DyFfKPLWWG",
+      "language": "qme",
+      "created_at": "2026-11-10T22:06:44Z",
+      "reply_count": 5,
+      "retweet_count": 43,
+      "quote_count": 0,
+      "like_count": 1264,
+      "bookmark_count": 2,
+      "view_count": 25081,
+      "author": {
+        "id": "1281356403194699776",
+        "handle": "ginamilan_",
+        "name": "Gina Milan",
+        "url": "https://x.com/ginamilan_",
+        "description": "Unapologetic. Resilient. Trump 2024. 🇺🇸🫶",
+        "description_language": null,
+        "description_urls": [],
+        "location": "United States",
+        "website_url": null,
+        "created_at": "2020-07-09T22:36:11Z",
+        "follower_count": 136907,
+        "following_count": 8982,
+        "tweet_count": 115655,
+        "media_count": 21600,
+        "like_count": 176920,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1846366445774467072/3ZOrWKeh_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1281356403194699776/1721400500",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2120276997498687490",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HWy8sg1XUAIhEyn.jpg",
+          "page_url": "https://x.com/ginamilan_/status/2120277002284618158/photo/1",
+          "width": 1413,
+          "height": 1113,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120277002284618158"
+        ],
+        "editable_until": "2026-11-10T23:06:44Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120277002284618158",
+        "conversation_id": "2120255755718647829",
+        "author_id": "1281356403194699776",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120303916982427920",
+      "position": 33,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/JoeTalkShow/status/2120303916982427920",
+      "text": "@LeaderJohnThune The Republican party is dead.  You are an abject failure by any measure.  Congratulations -- you just handed the democrats years of control of the upper chamber.",
+      "language": "en",
+      "created_at": "2026-11-10T23:53:41Z",
+      "reply_count": 18,
+      "retweet_count": 70,
+      "quote_count": 0,
+      "like_count": 945,
+      "bookmark_count": 2,
+      "view_count": 9965,
+      "author": {
+        "id": "19737700",
+        "handle": "JoeTalkShow",
+        "name": "Joe Pags Pagliarulo",
+        "url": "https://x.com/JoeTalkShow",
+        "description": "🎙️ Host of The Joe Pags Show | 📺 Syndicated Nationwide\n🔥 Live M-F 6-9PM ET | 🇺🇸 Faith, Freedom & Common Sense\n📲 Daily Podcast → https://t.co/k0DjkjswVQ",
+        "description_language": "en",
+        "description_urls": [
+          "http://JoePags.com/podcast"
+        ],
+        "location": "San Antonio, TX",
+        "website_url": "https://linktr.ee/joepags",
+        "created_at": "2009-01-29T22:03:27Z",
+        "follower_count": 295384,
+        "following_count": 1248,
+        "tweet_count": 130844,
+        "media_count": 3717,
+        "like_count": 66940,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2054808286671564800/0E1fpj2i_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/19737700/1599802618",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129330780602044724"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120303916982427920"
+        ],
+        "editable_until": "2026-11-11T00:53:41Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120303916982427920",
+        "conversation_id": "2120255755718647829",
+        "author_id": "19737700",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120256993084494069",
+      "position": 34,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/xxCarlosxx1025/status/2120256993084494069",
+      "text": "@LeaderJohnThune Resign from leadership! You’re a disgrace to republicans",
+      "language": "en",
+      "created_at": "2026-11-10T20:47:14Z",
+      "reply_count": 0,
+      "retweet_count": 42,
+      "quote_count": 0,
+      "like_count": 1096,
+      "bookmark_count": 1,
+      "view_count": 7164,
+      "author": {
+        "id": "394865868",
+        "handle": "xxCarlosxx1025",
+        "name": "Carlos",
+        "url": "https://x.com/xxCarlosxx1025",
+        "description": "Welcome to the Roast",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "United States of America ",
+        "website_url": null,
+        "created_at": "2011-10-20T19:07:32Z",
+        "follower_count": 259,
+        "following_count": 322,
+        "tweet_count": 371,
+        "media_count": 44,
+        "like_count": 916,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2061191750153023489/lZP7drnZ_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120256993084494069"
+        ],
+        "editable_until": "2026-11-10T21:47:14Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120256993084494069",
+        "conversation_id": "2120255755718647829",
+        "author_id": "394865868",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2120260491998031887",
+      "position": 35,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/JNovy_/status/2120260491998031887",
+      "text": "@LeaderJohnThune Suddenly! I am glad the GOP lost last week. https://t.co/MxhlhQYM2Y",
+      "language": "en",
+      "created_at": "2026-11-10T21:01:08Z",
+      "reply_count": 10,
+      "retweet_count": 68,
+      "quote_count": 1,
+      "like_count": 1053,
+      "bookmark_count": 4,
+      "view_count": 13697,
+      "author": {
+        "id": "949291061595303941",
+        "handle": "JNovy_",
+        "name": "JNovy",
+        "url": "https://x.com/JNovy_",
+        "description": "You know the day is coming when you have to go dark...",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Western NY, South of Torana",
+        "website_url": "https://jnovy.substack.com/",
+        "created_at": "2018-01-05T14:46:40Z",
+        "follower_count": 7070,
+        "following_count": 5915,
+        "tweet_count": 65951,
+        "media_count": 11067,
+        "like_count": 14420,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1742514660430008320/B9664TTz_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/949291061595303941/1704282845",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2120255755718647829",
+        "user_id": "296361085",
+        "handle": "LeaderJohnThune"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "296361085",
+          "handle": "LeaderJohnThune",
+          "name": "Leader John Thune"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2120260343653888000",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HWytjIbWcAAAw8B.jpg",
+          "page_url": "https://x.com/JNovy_/status/2120260491998031887/photo/1",
+          "width": 2048,
+          "height": 2048,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2120260491998031887"
+        ],
+        "editable_until": "2026-11-10T22:01:08Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2120260491998031887",
+        "conversation_id": "2120255755718647829",
+        "author_id": "949291061595303941",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2120255755718647829",
+      "observed_at": "2026-12-08T20:28:32Z"
+    }
+  ]
+}

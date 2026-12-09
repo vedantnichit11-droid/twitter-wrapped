@@ -1,0 +1,4025 @@
+{
+  "object": "run",
+  "id": "run_qzvsigylkfa7pebwxy5chnoxa4",
+  "created_at": "2026-12-09T08:39:54.649Z",
+  "livemode": true,
+  "source": "x",
+  "operation": "replies/list",
+  "version": "1.8.0",
+  "schema_url": "https://api.lobstr.io/v2/catalog/x/replies/list",
+  "options": {
+    "tweet": "2007360825296904266",
+    "account": "acc_sn5rsg64pfebdhrsn7kblkzp2i"
+  },
+  "fields": null,
+  "limit": null,
+  "status": "succeeded",
+  "count": 36,
+  "has_more": true,
+  "next": {
+    "source": "x",
+    "operation": "replies/list",
+    "options": {
+      "tweet": "2007360825296904266",
+      "account": "acc_sn5rsg64pfebdhrsn7kblkzp2i",
+      "cursor": "cur_gggsi4p5amg7gx52eoktjlt5z7id2in5fhsq"
+    }
+  },
+  "cost": {
+    "credits": 1
+  },
+  "balance": {
+    "credits": 33
+  },
+  "duration_ms": 3252,
+  "request_id": "req_46jmmbjtyffnjlzo6s6shardha",
+  "results": [
+    {
+      "object": "tweet",
+      "id": "2007416605186351530",
+      "position": 1,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/tatimasmela/status/2007416605186351530",
+      "text": "@DavidPorrasP Se quedó sin amigo jajajaajajjajajabababaabbaabbaba https://t.co/v0eNy6xTf9",
+      "language": "es",
+      "created_at": "2026-01-03T11:39:49Z",
+      "reply_count": 263,
+      "retweet_count": 276,
+      "quote_count": 9,
+      "like_count": 2951,
+      "bookmark_count": 12,
+      "view_count": 27985,
+      "author": {
+        "id": "463415067",
+        "handle": "tatimasmela",
+        "name": "Trei🍒",
+        "url": "https://x.com/tatimasmela",
+        "description": "Santandereana e hincha del Búcaros 💛💚| Abogada | candidata a MG.👩‍⚖️",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Bucaramanga, Colombia",
+        "website_url": null,
+        "created_at": "2012-01-14T02:41:50Z",
+        "follower_count": 28662,
+        "following_count": 2457,
+        "tweet_count": 48422,
+        "media_count": 6466,
+        "like_count": 112792,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2120638073490792449/y4QjW6_2_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/463415067/1780600699",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2099967289386758299"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2007416600362651648",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/G9vGwyTWkAAVeO2.jpg",
+          "page_url": "https://x.com/tatimasmela/status/2007416605186351530/photo/1",
+          "width": 1179,
+          "height": 1634,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007416605186351530"
+        ],
+        "editable_until": "2026-01-03T12:39:49Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007416605186351530",
+        "conversation_id": "2007360825296904266",
+        "author_id": "463415067",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007427681785151601",
+      "position": 2,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/clau_007/status/2007427681785151601",
+      "text": "@DavidPorrasP Jajajaja https://t.co/JJNmfwvlif",
+      "language": "es",
+      "created_at": "2026-01-03T12:23:50Z",
+      "reply_count": 20,
+      "retweet_count": 259,
+      "quote_count": 3,
+      "like_count": 2123,
+      "bookmark_count": 5,
+      "view_count": 23814,
+      "author": {
+        "id": "431218332",
+        "handle": "clau_007",
+        "name": "Claudio Alejandro",
+        "url": "https://x.com/clau_007",
+        "description": "«No hay que temer a los que tienen otra opinión, sino a aquellos que son demasiado cobardes para manifestarla». \nChuncho hasta la médula, mi familia mi tesoro !",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Concepcion, Chile",
+        "website_url": null,
+        "created_at": "2011-12-08T01:49:08Z",
+        "follower_count": 524,
+        "following_count": 1346,
+        "tweet_count": 6406,
+        "media_count": 311,
+        "like_count": 10053,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1966002537854590976/Z-KoxO8A_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/431218332/1661716607",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2007427677162967040",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/G9vQ1imWEAAbo1a.jpg",
+          "page_url": "https://x.com/clau_007/status/2007427681785151601/photo/1",
+          "width": 828,
+          "height": 851,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007427681785151601"
+        ],
+        "editable_until": "2026-01-03T13:23:50Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007427681785151601",
+        "conversation_id": "2007360825296904266",
+        "author_id": "431218332",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007438032547299620",
+      "position": 3,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/occidentalizar/status/2007438032547299620",
+      "text": "@DavidPorrasP Eh ? Ahora vamos por Petro.",
+      "language": "es",
+      "created_at": "2026-01-03T13:04:58Z",
+      "reply_count": 41,
+      "retweet_count": 14,
+      "quote_count": 1,
+      "like_count": 1612,
+      "bookmark_count": 2,
+      "view_count": 30367,
+      "author": {
+        "id": "1691636827197681664",
+        "handle": "occidentalizar",
+        "name": "MARTIN",
+        "url": "https://x.com/occidentalizar",
+        "description": "Doctrina Javier G. Milei.",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Ciudad Autónoma de Buenos Aire",
+        "website_url": null,
+        "created_at": "2023-08-16T02:23:57Z",
+        "follower_count": 16458,
+        "following_count": 747,
+        "tweet_count": 23109,
+        "media_count": 4285,
+        "like_count": 39175,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Professional Services"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2120896915965440000/pA7Tebtv_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1691636827197681664/1794427504",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2127136624626528301"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007438032547299620"
+        ],
+        "editable_until": "2026-01-03T14:04:58Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007438032547299620",
+        "conversation_id": "2007360825296904266",
+        "author_id": "1691636827197681664",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007417823262597241",
+      "position": 4,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/NoAckerman/status/2007417823262597241",
+      "text": "@DavidPorrasP https://t.co/S9OpXAGNPm",
+      "language": "qme",
+      "created_at": "2026-01-03T11:44:39Z",
+      "reply_count": 6,
+      "retweet_count": 131,
+      "quote_count": 1,
+      "like_count": 1220,
+      "bookmark_count": 3,
+      "view_count": 14473,
+      "author": {
+        "id": "55564048",
+        "handle": "NoAckerman",
+        "name": "NoAckerman",
+        "url": "https://x.com/NoAckerman",
+        "description": "Nop",
+        "description_language": null,
+        "description_urls": [],
+        "location": "shinganshina",
+        "website_url": null,
+        "created_at": "2009-07-10T13:43:37Z",
+        "follower_count": 158,
+        "following_count": 760,
+        "tweet_count": 8581,
+        "media_count": 1953,
+        "like_count": 3853,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1577446433766232064/FKD0Bf4Y_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/55564048/1649088962",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1293363761928179712"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2007417819357392896",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/G9vH3vaWMAA8b_N.jpg",
+          "page_url": "https://x.com/NoAckerman/status/2007417823262597241/photo/1",
+          "width": 1920,
+          "height": 1080,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007417823262597241"
+        ],
+        "editable_until": "2026-01-03T12:44:39Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007417823262597241",
+        "conversation_id": "2007360825296904266",
+        "author_id": "55564048",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007431576225825257",
+      "position": 5,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/JoseAPadron3/status/2007431576225825257",
+      "text": "@DavidPorrasP Si lo pidió. Se lo dieron 😎. Adiós al Tirano hijo de puta. Súfrelo porque Venezuela 🇻🇪 será libre.",
+      "language": "es",
+      "created_at": "2026-01-03T12:39:18Z",
+      "reply_count": 59,
+      "retweet_count": 165,
+      "quote_count": 10,
+      "like_count": 1132,
+      "bookmark_count": 10,
+      "view_count": 16766,
+      "author": {
+        "id": "1395860155095568388",
+        "handle": "JoseAPadron3",
+        "name": "Jose A Padron",
+        "url": "https://x.com/JoseAPadron3",
+        "description": "A Cuban-American Patriot. Republican by blood.Sponsor of Natural rights which are, Life-Freedom and Private Property. Defender of 🇺🇸 American Constitution.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2021-05-21T21:52:59Z",
+        "follower_count": 1094,
+        "following_count": 892,
+        "tweet_count": 4728,
+        "media_count": 181,
+        "like_count": 151215,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Education"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1580386625187627008/gKy4Ft0X_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1395860155095568388/1637315276",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1850291759059996933"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": true,
+      "quoted_tweet": {
+        "object": "tweet",
+        "id": "2007406809284505939",
+        "url": "https://x.com/EmmaRincon/status/2007406809284505939",
+        "text": "https://t.co/6PmoZfu1dD",
+        "language": "zxx",
+        "created_at": "2026-01-03T11:00:53Z",
+        "reply_count": 369,
+        "retweet_count": 7012,
+        "quote_count": 486,
+        "like_count": 42920,
+        "bookmark_count": 3200,
+        "view_count": 1056234,
+        "author": {
+          "id": "73948999",
+          "handle": "EmmaRincon",
+          "name": "Emmanuel Rincón",
+          "url": "https://x.com/EmmaRincon",
+          "description": "Founder @regionalrenais - @informeorwell",
+          "description_language": "en",
+          "description_urls": [],
+          "location": "Miami, FL",
+          "website_url": "https://regionalrenaissance.com",
+          "created_at": "2009-09-13T19:01:54Z",
+          "follower_count": 621892,
+          "following_count": 958,
+          "tweet_count": 124062,
+          "media_count": 33250,
+          "like_count": 84949,
+          "is_blue_verified": true,
+          "is_verified": false,
+          "verified_type": null,
+          "is_protected": false,
+          "is_possibly_sensitive": false,
+          "professional": {
+            "type": "creator",
+            "categories": [
+              "Writer"
+            ]
+          },
+          "avatar_url": "https://pbs.twimg.com/profile_images/2009037255638188034/POjSb79A_normal.jpg",
+          "banner_url": "https://pbs.twimg.com/profile_banners/73948999/1786737651",
+          "avatar_shape": "circle",
+          "pinned_tweet_ids": [
+            "1902483216402977260"
+          ],
+          "affiliation": null
+        },
+        "in_reply_to": null,
+        "reply_policy": null,
+        "is_quote": false,
+        "quoted_tweet": null,
+        "urls": [],
+        "hashtags": [],
+        "symbols": [],
+        "smart_tags": [],
+        "mentions": [],
+        "timestamps": [],
+        "media": [
+          {
+            "id": "2007406793635319808",
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2007406793635319808/pu/img/Qua3CuIoHGCkoUl0.jpg",
+            "page_url": "https://x.com/EmmaRincon/status/2007406809284505939/video/1",
+            "width": 716,
+            "height": 742,
+            "alt_text": null,
+            "duration_ms": 18529,
+            "video_url": "https://video.twimg.com/ext_tw_video/2007406793635319808/pu/vid/avc1/716x742/-YBx8gTIVdyyiyVk.mp4?tag=19",
+            "view_count": null
+          }
+        ],
+        "card": null,
+        "article": null,
+        "place": null,
+        "community_note": null,
+        "community_id": null,
+        "grok_conversation": null,
+        "posted_with": null,
+        "is_paid_promotion": null,
+        "has_ai_generated_media": null,
+        "is_possibly_sensitive": false,
+        "is_long": false,
+        "edit": {
+          "tweet_ids": [
+            "2007406809284505939"
+          ],
+          "editable_until": "2026-01-03T12:00:53Z",
+          "edits_remaining": 5
+        },
+        "ids": {
+          "tweet_id": "2007406809284505939",
+          "conversation_id": "2007406809284505939",
+          "author_id": "73948999",
+          "quoted_tweet_id": null
+        }
+      },
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007431576225825257"
+        ],
+        "editable_until": "2026-01-03T13:39:18Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007431576225825257",
+        "conversation_id": "2007360825296904266",
+        "author_id": "1395860155095568388",
+        "quoted_tweet_id": "2007406809284505939"
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007428014884163832",
+      "position": 6,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/KalinaAnnGG/status/2007428014884163832",
+      "text": "@DavidPorrasP Falso",
+      "language": "pt",
+      "created_at": "2026-01-03T12:25:09Z",
+      "reply_count": 14,
+      "retweet_count": 25,
+      "quote_count": 1,
+      "like_count": 1138,
+      "bookmark_count": 0,
+      "view_count": 27727,
+      "author": {
+        "id": "1089249692108685313",
+        "handle": "KalinaAnnGG",
+        "name": "Kalina Ann🍆",
+        "url": "https://x.com/KalinaAnnGG",
+        "description": "Informes que quiebran narrativas.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": null,
+        "website_url": "http://kalina.crd.co",
+        "created_at": "2019-01-26T19:52:18Z",
+        "follower_count": 66072,
+        "following_count": 286,
+        "tweet_count": 10728,
+        "media_count": 3324,
+        "like_count": 9783,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2081593045439422464/ANxRZRd2_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1089249692108685313/1796501772",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007428014884163832"
+        ],
+        "editable_until": "2026-01-03T13:25:09Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007428014884163832",
+        "conversation_id": "2007360825296904266",
+        "author_id": "1089249692108685313",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007432816624017550",
+      "position": 7,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/twitte_r1000/status/2007432816624017550",
+      "text": "@DavidPorrasP yo soy de américa latina y le agradezco a #Trump #EEUU libere Venezuela del chavismo y castrismo que imponen los genocidas #ZurdosdeMierda\nNICOLAS MADURO ES UN GENOCIDA Y NARCOTRAFICANTE https://t.co/FKJz1isR7E",
+      "language": "es",
+      "created_at": "2026-01-03T12:44:14Z",
+      "reply_count": 25,
+      "retweet_count": 146,
+      "quote_count": 4,
+      "like_count": 772,
+      "bookmark_count": 2,
+      "view_count": 12225,
+      "author": {
+        "id": "197500327",
+        "handle": "twitte_r1000",
+        "name": "WSmithy/ASwartzQEPD",
+        "url": "https://x.com/twitte_r1000",
+        "description": "#AMLOelNarco NO ESTÁ CONTRA LA CORRUPCIÓN, ESTÁ EN CONTRA DE LA DEMOCRACIA\n#YoApoyoALillyTellez\nLa pluma es mas poderosa que la espada...y los tuits tambien.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Oceania/Ingsoc",
+        "website_url": null,
+        "created_at": "2010-10-01T17:26:42Z",
+        "follower_count": 3893,
+        "following_count": 4991,
+        "tweet_count": 311941,
+        "media_count": 13642,
+        "like_count": 166601,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2128991456253612032/SAohicyN_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/197500327/1468351359",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "942240072098861056"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [
+        "Trump",
+        "EEUU",
+        "ZurdosdeMierda"
+      ],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2007432813843210240",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/G9vVgiOWYAAbvmk.jpg",
+          "page_url": "https://x.com/twitte_r1000/status/2007432816624017550/photo/1",
+          "width": 696,
+          "height": 696,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007432816624017550"
+        ],
+        "editable_until": "2026-01-03T13:44:14Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007432816624017550",
+        "conversation_id": "2007360825296904266",
+        "author_id": "197500327",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007466205024571393",
+      "position": 8,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ChadAbrazo/status/2007466205024571393",
+      "text": "@DavidPorrasP FALSO, habría que investigar de qué vive David Porras que salió a defender la captura del líder del Cartel de los Soles.",
+      "language": "es",
+      "created_at": "2026-01-03T14:56:54Z",
+      "reply_count": 15,
+      "retweet_count": 11,
+      "quote_count": 0,
+      "like_count": 689,
+      "bookmark_count": 1,
+      "view_count": 20487,
+      "author": {
+        "id": "1618520270305624064",
+        "handle": "ChadAbrazo",
+        "name": "CHAD",
+        "url": "https://x.com/ChadAbrazo",
+        "description": "Periodista | 3:19 | Noticias & Economía",
+        "description_language": "es",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2023-01-26T08:05:07Z",
+        "follower_count": 32507,
+        "following_count": 752,
+        "tweet_count": 34784,
+        "media_count": 8034,
+        "like_count": 65629,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2041274823800913920/iOSTaqHQ_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1618520270305624064/1763483201",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007466205024571393"
+        ],
+        "editable_until": "2026-01-03T15:56:54Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007466205024571393",
+        "conversation_id": "2007360825296904266",
+        "author_id": "1618520270305624064",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007424709730746804",
+      "position": 9,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/fairmarinardila/status/2007424709730746804",
+      "text": "@DavidPorrasP https://t.co/cesPcMenhX\n\nChavez bombardeando a Venezuela.",
+      "language": "es",
+      "created_at": "2026-01-03T12:12:01Z",
+      "reply_count": 8,
+      "retweet_count": 168,
+      "quote_count": 7,
+      "like_count": 506,
+      "bookmark_count": 16,
+      "view_count": 13802,
+      "author": {
+        "id": "1785997016666931200",
+        "handle": "fairmarinardila",
+        "name": "Fair Marin Ardila",
+        "url": "https://x.com/fairmarinardila",
+        "description": "Colombiano 🇨🇴, con mi total apoyo al Pueblo de Israel 🇮🇱.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2024-05-02T11:37:44Z",
+        "follower_count": 125,
+        "following_count": 377,
+        "tweet_count": 44206,
+        "media_count": 1271,
+        "like_count": 22016,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2072176368880611328/XQSyiKVP_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": true,
+      "quoted_tweet": {
+        "object": "tweet",
+        "id": "2007376087941288145",
+        "url": "https://x.com/VozMadridista/status/2007376087941288145",
+        "text": "Sin justificar lo que está sucediendo… La gente se olvida que en Noviembre del 92 fueron las tropas leales a Hugo Chávez Frías quienes bombardearon Caracas con su golpe Militar contra el gobierno legítimo de Carlos Andrés Pérez.\n\nMás de 400 muertos dejó aquella asonada https://t.co/SHgo6s0Eko",
+        "language": "es",
+        "created_at": "2026-01-03T08:58:49Z",
+        "reply_count": 528,
+        "retweet_count": 21669,
+        "quote_count": 970,
+        "like_count": 79000,
+        "bookmark_count": 9129,
+        "view_count": 4711362,
+        "author": {
+          "id": "182058080",
+          "handle": "VozMadridista",
+          "name": "VozMadridista",
+          "url": "https://x.com/VozMadridista",
+          "description": "CREADOR DE CONTENIDO MADRIDISTA. Madridismo como forma de vida. El videoblog más Madridista de todo el internet  👉https://t.co/6y5CmJ7A3G",
+          "description_language": "es",
+          "description_urls": [
+            "http://youtube.com/c/VozMadridista"
+          ],
+          "location": null,
+          "website_url": "https://linktr.ee/vozmadridista",
+          "created_at": "2010-08-23T18:42:57Z",
+          "follower_count": 61367,
+          "following_count": 3698,
+          "tweet_count": 288193,
+          "media_count": 29218,
+          "like_count": 116533,
+          "is_blue_verified": true,
+          "is_verified": false,
+          "verified_type": null,
+          "is_protected": false,
+          "is_possibly_sensitive": false,
+          "professional": null,
+          "avatar_url": "https://pbs.twimg.com/profile_images/2111653398332289024/PthZNaA__normal.jpg",
+          "banner_url": "https://pbs.twimg.com/profile_banners/182058080/1742038939",
+          "avatar_shape": "circle",
+          "pinned_tweet_ids": [
+            "732614492945780736"
+          ],
+          "affiliation": null
+        },
+        "in_reply_to": null,
+        "reply_policy": null,
+        "is_quote": false,
+        "quoted_tweet": null,
+        "urls": [],
+        "hashtags": [],
+        "symbols": [],
+        "smart_tags": [],
+        "mentions": [],
+        "timestamps": [],
+        "media": [
+          {
+            "id": "2007376020043632640",
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2007376020043632640/img/fDbbqwdwFB7UqYvS.jpg",
+            "page_url": "https://x.com/VozMadridista/status/2007376087941288145/video/1",
+            "width": 1920,
+            "height": 1080,
+            "alt_text": null,
+            "duration_ms": 65200,
+            "video_url": "https://video.twimg.com/amplify_video/2007376020043632640/vid/avc1/1920x1080/427g7Xl6KJKCOyz-.mp4?tag=21",
+            "view_count": null
+          }
+        ],
+        "card": null,
+        "article": null,
+        "place": null,
+        "community_note": null,
+        "community_id": null,
+        "grok_conversation": null,
+        "posted_with": null,
+        "is_paid_promotion": null,
+        "has_ai_generated_media": null,
+        "is_possibly_sensitive": false,
+        "is_long": false,
+        "edit": {
+          "tweet_ids": [],
+          "editable_until": null,
+          "edits_remaining": null
+        },
+        "ids": {
+          "tweet_id": "2007376087941288145",
+          "conversation_id": "2007376087941288145",
+          "author_id": "182058080",
+          "quoted_tweet_id": null
+        }
+      },
+      "retweeted_tweet": null,
+      "urls": [
+        {
+          "url": "https://x.com/vozmadridista/status/2007376087941288145?s=46",
+          "display": "x.com/vozmadridista/…",
+          "short_url": "https://t.co/cesPcMenhX"
+        }
+      ],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007424709730746804"
+        ],
+        "editable_until": "2026-01-03T13:12:01Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007424709730746804",
+        "conversation_id": "2007360825296904266",
+        "author_id": "1785997016666931200",
+        "quoted_tweet_id": "2007376087941288145"
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007475399186399465",
+      "position": 10,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/EIJefeDiego/status/2007475399186399465",
+      "text": "@DavidPorrasP No. Chavez se metió con EEUU, Maduro se envalentonó y se lo chingaron. Se las ve solo ese wey contra los Yankees.",
+      "language": "es",
+      "created_at": "2026-01-03T15:33:26Z",
+      "reply_count": 6,
+      "retweet_count": 11,
+      "quote_count": 0,
+      "like_count": 557,
+      "bookmark_count": 2,
+      "view_count": 17296,
+      "author": {
+        "id": "1006385016450891778",
+        "handle": "EIJefeDiego",
+        "name": "El Jefa𝕏o",
+        "url": "https://x.com/EIJefeDiego",
+        "description": "Soy presidente y monarca de México desde 1994. Socio fundador de “La Mafia del Poder”. Política y Memes. Usa el HT #JefaXolivers",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Punta Diamante 💎",
+        "website_url": "https://www.facebook.com/EIJefeDiego/",
+        "created_at": "2018-06-12T03:57:40Z",
+        "follower_count": 158006,
+        "following_count": 710,
+        "tweet_count": 30927,
+        "media_count": 5827,
+        "like_count": 144072,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Entertainment Lawyer"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2087723966819442688/zCEjMLly_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1006385016450891778/1771024050",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1395167998713937927"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007475399186399465"
+        ],
+        "editable_until": "2026-01-03T16:33:26Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007475399186399465",
+        "conversation_id": "2007360825296904266",
+        "author_id": "1006385016450891778",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007422314720223431",
+      "position": 11,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/jorgeoso_/status/2007422314720223431",
+      "text": "@DavidPorrasP https://t.co/PVxcSVoWkQ",
+      "language": "qme",
+      "created_at": "2026-01-03T12:02:30Z",
+      "reply_count": 8,
+      "retweet_count": 92,
+      "quote_count": 4,
+      "like_count": 547,
+      "bookmark_count": 5,
+      "view_count": 13198,
+      "author": {
+        "id": "154313498",
+        "handle": "jorgeoso_",
+        "name": " Jorge M. Santafe 💙🖤💪🏼",
+        "url": "https://x.com/jorgeoso_",
+        "description": "fútbol! solo @inter ... Derecho, Poesía y Música.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Bogotá, D.C., Colombia",
+        "website_url": null,
+        "created_at": "2010-06-10T22:57:48Z",
+        "follower_count": 561,
+        "following_count": 872,
+        "tweet_count": 27854,
+        "media_count": 730,
+        "like_count": 57878,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2003206947529519105/ubkq2i2B_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/154313498/1623325748",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2007422311897366528",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/G9vL9PbWAAAy3_F.jpg",
+          "page_url": "https://x.com/jorgeoso_/status/2007422314720223431/photo/1",
+          "width": 522,
+          "height": 397,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007422314720223431"
+        ],
+        "editable_until": "2026-01-03T13:02:30Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007422314720223431",
+        "conversation_id": "2007360825296904266",
+        "author_id": "154313498",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007422024570773840",
+      "position": 12,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/LaureanoTirado/status/2007422024570773840",
+      "text": "@DavidPorrasP 🤣🤣🤣🤣🤣🤣🤡🤡🤡🤡🤡🤡",
+      "language": "qme",
+      "created_at": "2026-01-03T12:01:21Z",
+      "reply_count": 0,
+      "retweet_count": 4,
+      "quote_count": 0,
+      "like_count": 505,
+      "bookmark_count": 0,
+      "view_count": 24397,
+      "author": {
+        "id": "74866542",
+        "handle": "LaureanoTirado",
+        "name": "Laureano Tirado",
+        "url": "https://x.com/LaureanoTirado",
+        "description": "Escribo con la izquierda pero soy de derecha. \n#HichadelAtléticoBucaramanga \n#DefensordelaPatria🫡🐯",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Gran Santander ",
+        "website_url": null,
+        "created_at": "2009-09-16T23:10:27Z",
+        "follower_count": 17411,
+        "following_count": 7038,
+        "tweet_count": 131454,
+        "media_count": 9650,
+        "like_count": 75622,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2086990811430879233/gu_8sTux_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/74866542/1793664615",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2119971601907085578"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007422024570773840"
+        ],
+        "editable_until": "2026-01-03T13:01:21Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007422024570773840",
+        "conversation_id": "2007360825296904266",
+        "author_id": "74866542",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007432055211147674",
+      "position": 13,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/FlintStoneUltra/status/2007432055211147674",
+      "text": "@DavidPorrasP https://t.co/EdtMU0GmGD",
+      "language": "qme",
+      "created_at": "2026-01-03T12:41:12Z",
+      "reply_count": 11,
+      "retweet_count": 51,
+      "quote_count": 0,
+      "like_count": 550,
+      "bookmark_count": 3,
+      "view_count": 8558,
+      "author": {
+        "id": "1856790242776563712",
+        "handle": "FlintStoneUltra",
+        "name": "FlintStone Ultra",
+        "url": "https://x.com/FlintStoneUltra",
+        "description": null,
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2024-11-13T20:06:05Z",
+        "follower_count": 73,
+        "following_count": 107,
+        "tweet_count": 5793,
+        "media_count": 908,
+        "like_count": 1045,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1857079396248485888/Gipmj-x4_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1856790242776563712/1779821840",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2007432051071295488",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/G9vU0IrWoAAFqlh.jpg",
+          "page_url": "https://x.com/FlintStoneUltra/status/2007432055211147674/photo/1",
+          "width": 1080,
+          "height": 1451,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007432055211147674"
+        ],
+        "editable_until": "2026-01-03T13:41:12Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007432055211147674",
+        "conversation_id": "2007360825296904266",
+        "author_id": "1856790242776563712",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007422822394540386",
+      "position": 14,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Beto1012424419/status/2007422822394540386",
+      "text": "@DavidPorrasP https://t.co/SB42Yj1888",
+      "language": "qme",
+      "created_at": "2026-01-03T12:04:31Z",
+      "reply_count": 4,
+      "retweet_count": 45,
+      "quote_count": 0,
+      "like_count": 453,
+      "bookmark_count": 1,
+      "view_count": 4753,
+      "author": {
+        "id": "1654881164094582784",
+        "handle": "Beto1012424419",
+        "name": "Beto1012",
+        "url": "https://x.com/Beto1012424419",
+        "description": null,
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2023-05-06T16:09:58Z",
+        "follower_count": 72,
+        "following_count": 325,
+        "tweet_count": 8581,
+        "media_count": 2634,
+        "like_count": 21908,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1662516750456438785/C8xT0hzA_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2007422816719638528",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/G9vMaoCWkAANDcn.jpg",
+          "page_url": "https://x.com/Beto1012424419/status/2007422822394540386/photo/1",
+          "width": 394,
+          "height": 679,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007422822394540386"
+        ],
+        "editable_until": "2026-01-03T13:04:31Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007422822394540386",
+        "conversation_id": "2007360825296904266",
+        "author_id": "1654881164094582784",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007419583289069811",
+      "position": 15,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Elguerrerodel13/status/2007419583289069811",
+      "text": "@DavidPorrasP https://t.co/s12VWQpA2s",
+      "language": "qme",
+      "created_at": "2026-01-03T11:51:39Z",
+      "reply_count": 16,
+      "retweet_count": 52,
+      "quote_count": 12,
+      "like_count": 388,
+      "bookmark_count": 13,
+      "view_count": 5441,
+      "author": {
+        "id": "1162425110055260163",
+        "handle": "Elguerrerodel13",
+        "name": "El guerrero del antifaz",
+        "url": "https://x.com/Elguerrerodel13",
+        "description": "“El socialismo no puede sobrevivir cuando las personas son libres de pensar por sí mismas.”  - Charlie Kirk",
+        "description_language": "es",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2019-08-16T18:05:30Z",
+        "follower_count": 361,
+        "following_count": 588,
+        "tweet_count": 15810,
+        "media_count": 857,
+        "like_count": 41198,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2130300037439602688/mGCkiFV8_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1162425110055260163/1796738110",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2032009931646263347"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2007419515106213888",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2007419515106213888/img/D3VtrG0cmpG___JM.jpg",
+          "page_url": "https://x.com/Elguerrerodel13/status/2007419583289069811/video/1",
+          "width": 360,
+          "height": 640,
+          "alt_text": null,
+          "duration_ms": 56667,
+          "video_url": "https://video.twimg.com/amplify_video/2007419515106213888/vid/avc1/360x640/w43jXYgJi75Y8qFB.mp4?tag=21",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007419583289069811"
+        ],
+        "editable_until": "2026-01-03T12:51:39Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007419583289069811",
+        "conversation_id": "2007360825296904266",
+        "author_id": "1162425110055260163",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007512239004426262",
+      "position": 16,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ALBERTOPPERALTA/status/2007512239004426262",
+      "text": "@DavidPorrasP https://t.co/H2ukE08NT3",
+      "language": "qme",
+      "created_at": "2026-01-03T17:59:50Z",
+      "reply_count": 1,
+      "retweet_count": 15,
+      "quote_count": 0,
+      "like_count": 261,
+      "bookmark_count": 1,
+      "view_count": 2439,
+      "author": {
+        "id": "88117440",
+        "handle": "ALBERTOPPERALTA",
+        "name": "ALBERTO PERALTA",
+        "url": "https://x.com/ALBERTOPPERALTA",
+        "description": "Todos los días por @1000_am   de 8.30 a 12 y de 17 a 18.30 , con Pablo Valdez y Javier Martínez",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "-25.268018246, -57.560806274",
+        "website_url": null,
+        "created_at": "2009-11-07T05:05:29Z",
+        "follower_count": 68397,
+        "following_count": 51519,
+        "tweet_count": 54064,
+        "media_count": 10350,
+        "like_count": 119920,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2013622283055620097/bZlCuvhc_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/88117440/1780274650",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130440630220546165"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2007512230288318464",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/G9wdvLiWYAAkgXv.png",
+          "page_url": "https://x.com/ALBERTOPPERALTA/status/2007512239004426262/photo/1",
+          "width": 565,
+          "height": 453,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007512239004426262"
+        ],
+        "editable_until": "2026-01-03T18:59:50Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007512239004426262",
+        "conversation_id": "2007360825296904266",
+        "author_id": "88117440",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007466032676438132",
+      "position": 17,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/JuanJosMalo4/status/2007466032676438132",
+      "text": "@DavidPorrasP Mejor cállate zurdo MMV. https://t.co/Dd0l3vqwPS",
+      "language": "es",
+      "created_at": "2026-01-03T14:56:13Z",
+      "reply_count": 7,
+      "retweet_count": 73,
+      "quote_count": 2,
+      "like_count": 363,
+      "bookmark_count": 12,
+      "view_count": 15882,
+      "author": {
+        "id": "763195526854676480",
+        "handle": "JuanJosMalo4",
+        "name": "Juan José Malo",
+        "url": "https://x.com/JuanJosMalo4",
+        "description": null,
+        "description_language": null,
+        "description_urls": [],
+        "location": "Miami ",
+        "website_url": null,
+        "created_at": "2016-08-10T02:09:27Z",
+        "follower_count": 3356,
+        "following_count": 2339,
+        "tweet_count": 17697,
+        "media_count": 5293,
+        "like_count": 43177,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1975379045526208512/E22hGXvm_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/763195526854676480/1511633013",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2007466030071697408",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/G9vzt-UWUAAgn2d.jpg",
+          "page_url": "https://x.com/JuanJosMalo4/status/2007466032676438132/photo/1",
+          "width": 720,
+          "height": 728,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007466032676438132"
+        ],
+        "editable_until": "2026-01-03T15:56:13Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007466032676438132",
+        "conversation_id": "2007360825296904266",
+        "author_id": "763195526854676480",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007431658836828568",
+      "position": 18,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/paubajoperfil/status/2007431658836828568",
+      "text": "@DavidPorrasP https://t.co/u1IsMWHOeq",
+      "language": "qme",
+      "created_at": "2026-01-03T12:39:38Z",
+      "reply_count": 3,
+      "retweet_count": 63,
+      "quote_count": 0,
+      "like_count": 319,
+      "bookmark_count": 1,
+      "view_count": 6073,
+      "author": {
+        "id": "1516388963107295235",
+        "handle": "paubajoperfil",
+        "name": "Piola 🇨🇱🇨🇱",
+        "url": "https://x.com/paubajoperfil",
+        "description": "Chile es y será un país en libertad",
+        "description_language": "es",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2022-04-19T12:11:35Z",
+        "follower_count": 12676,
+        "following_count": 5715,
+        "tweet_count": 41231,
+        "media_count": 5946,
+        "like_count": 111598,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1834034438943973376/IqQemtaG_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1516388963107295235/1686226479",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2007431653971431424",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/G9vUdBXXkAAwF2n.jpg",
+          "page_url": "https://x.com/paubajoperfil/status/2007431658836828568/photo/1",
+          "width": 1088,
+          "height": 1222,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007431658836828568"
+        ],
+        "editable_until": "2026-01-03T13:39:38Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007431658836828568",
+        "conversation_id": "2007360825296904266",
+        "author_id": "1516388963107295235",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007498616697696423",
+      "position": 19,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ChadAbrazo/status/2007498616697696423",
+      "text": "@DavidPorrasP Quiere combatir a Trump y no puede controlar ni su saliva cuando habla jajajaja. ¿Porqué todos los zurdos son discapacitados mentales?",
+      "language": "es",
+      "created_at": "2026-01-03T17:05:42Z",
+      "reply_count": 4,
+      "retweet_count": 6,
+      "quote_count": 1,
+      "like_count": 217,
+      "bookmark_count": 0,
+      "view_count": 2664,
+      "author": {
+        "id": "1618520270305624064",
+        "handle": "ChadAbrazo",
+        "name": "CHAD",
+        "url": "https://x.com/ChadAbrazo",
+        "description": "Periodista | 3:19 | Noticias & Economía",
+        "description_language": "es",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2023-01-26T08:05:07Z",
+        "follower_count": 32507,
+        "following_count": 752,
+        "tweet_count": 34784,
+        "media_count": 8034,
+        "like_count": 65629,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2041274823800913920/iOSTaqHQ_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1618520270305624064/1763483201",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007498616697696423"
+        ],
+        "editable_until": "2026-01-03T18:05:42Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007498616697696423",
+        "conversation_id": "2007360825296904266",
+        "author_id": "1618520270305624064",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007442662937301054",
+      "position": 20,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/henao_velezSA/status/2007442662937301054",
+      "text": "@DavidPorrasP Saludos David, capturaron a tu jefe! https://t.co/l1d4Hge4oN",
+      "language": "es",
+      "created_at": "2026-01-03T13:23:21Z",
+      "reply_count": 5,
+      "retweet_count": 40,
+      "quote_count": 1,
+      "like_count": 283,
+      "bookmark_count": 1,
+      "view_count": 5995,
+      "author": {
+        "id": "1637559765227257857",
+        "handle": "henao_velezSA",
+        "name": "Santiago Henao",
+        "url": "https://x.com/henao_velezSA",
+        "description": "Amor por Dios y mi país 🇨🇴 Leyes/politica ⚖️,  de lado de mi pueblo.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Colombia",
+        "website_url": "https://www.tiktok.com/@santiagohenaov?_t=8gAF5uXSFaY&_r=1",
+        "created_at": "2023-03-19T21:01:02Z",
+        "follower_count": 11105,
+        "following_count": 689,
+        "tweet_count": 10884,
+        "media_count": 3863,
+        "like_count": 10210,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2007141691837288448/jbv2xEfW_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1637559765227257857/1688417003",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130415931184541805"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2007442659338514432",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/G9vednjWcAAvg40.jpg",
+          "page_url": "https://x.com/henao_velezSA/status/2007442662937301054/photo/1",
+          "width": 1080,
+          "height": 781,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007442662937301054"
+        ],
+        "editable_until": "2026-01-03T14:23:21Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007442662937301054",
+        "conversation_id": "2007360825296904266",
+        "author_id": "1637559765227257857",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007461222946398675",
+      "position": 21,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/PLakech/status/2007461222946398675",
+      "text": "@DavidPorrasP CHTPM #venezuelalibre https://t.co/uKmuhbiW8O",
+      "language": "en",
+      "created_at": "2026-01-03T14:37:07Z",
+      "reply_count": 5,
+      "retweet_count": 55,
+      "quote_count": 0,
+      "like_count": 282,
+      "bookmark_count": 3,
+      "view_count": 7708,
+      "author": {
+        "id": "3182927072",
+        "handle": "PLakech",
+        "name": "Magica-O-Mim",
+        "url": "https://x.com/PLakech",
+        "description": "Sólo un espejo, en el que te puedes encontrar 🔱",
+        "description_language": "es",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2015-05-02T13:30:38Z",
+        "follower_count": 14154,
+        "following_count": 11944,
+        "tweet_count": 149894,
+        "media_count": 13245,
+        "like_count": 145094,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1929358037673709568/MRruailK_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/3182927072/1748829920",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1841918644147913049"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [
+        "venezuelalibre"
+      ],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2007461219834179584",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/G9vvV-yWsAAaTl5.jpg",
+          "page_url": "https://x.com/PLakech/status/2007461222946398675/photo/1",
+          "width": 1116,
+          "height": 1116,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007461222946398675"
+        ],
+        "editable_until": "2026-01-03T15:37:07Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007461222946398675",
+        "conversation_id": "2007360825296904266",
+        "author_id": "3182927072",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007430367645515893",
+      "position": 22,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/AngelDavid_VS/status/2007430367645515893",
+      "text": "@DavidPorrasP Te saluda la porra",
+      "language": "es",
+      "created_at": "2026-01-03T12:34:30Z",
+      "reply_count": 2,
+      "retweet_count": 62,
+      "quote_count": 0,
+      "like_count": 257,
+      "bookmark_count": 3,
+      "view_count": 4143,
+      "author": {
+        "id": "396386734",
+        "handle": "AngelDavid_VS",
+        "name": "Ángel David",
+        "url": "https://x.com/AngelDavid_VS",
+        "description": "Conocí el dolor de vivir extraviado de mí mismo… Jesús me devolvió la luz.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Mérida, México",
+        "website_url": null,
+        "created_at": "2011-10-23T06:01:52Z",
+        "follower_count": 4054,
+        "following_count": 1410,
+        "tweet_count": 63954,
+        "media_count": 6141,
+        "like_count": 33420,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Entrepreneur"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2118327492486287360/FCH0i0cI_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/396386734/1790516662",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2095692725869765064"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": true,
+      "quoted_tweet": {
+        "object": "tweet",
+        "id": "2007428412499997017",
+        "url": "https://x.com/AngelDavid_VS/status/2007428412499997017",
+        "text": "Festejando los venezolanos, lo que digan los políticos miserables para defender a Maduro, nos vale madres. \n\n#Venezuela https://t.co/bBaS2lLfwL",
+        "language": "es",
+        "created_at": "2026-01-03T12:26:44Z",
+        "reply_count": 4,
+        "retweet_count": 30,
+        "quote_count": 2,
+        "like_count": 70,
+        "bookmark_count": 5,
+        "view_count": 4908,
+        "author": {
+          "id": "396386734",
+          "handle": "AngelDavid_VS",
+          "name": "Ángel David",
+          "url": "https://x.com/AngelDavid_VS",
+          "description": "Conocí el dolor de vivir extraviado de mí mismo… Jesús me devolvió la luz.",
+          "description_language": "es",
+          "description_urls": [],
+          "location": "Mérida, México",
+          "website_url": null,
+          "created_at": "2011-10-23T06:01:52Z",
+          "follower_count": 4054,
+          "following_count": 1410,
+          "tweet_count": 63954,
+          "media_count": 6141,
+          "like_count": 33420,
+          "is_blue_verified": true,
+          "is_verified": false,
+          "verified_type": null,
+          "is_protected": false,
+          "is_possibly_sensitive": false,
+          "professional": {
+            "type": "creator",
+            "categories": [
+              "Entrepreneur"
+            ]
+          },
+          "avatar_url": "https://pbs.twimg.com/profile_images/2118327492486287360/FCH0i0cI_normal.jpg",
+          "banner_url": "https://pbs.twimg.com/profile_banners/396386734/1790516662",
+          "avatar_shape": "circle",
+          "pinned_tweet_ids": [
+            "2095692725869765064"
+          ],
+          "affiliation": null
+        },
+        "in_reply_to": null,
+        "reply_policy": null,
+        "is_quote": false,
+        "quoted_tweet": null,
+        "urls": [],
+        "hashtags": [
+          "Venezuela"
+        ],
+        "symbols": [],
+        "smart_tags": [],
+        "mentions": [],
+        "timestamps": [],
+        "media": [
+          {
+            "id": "2007410609252421632",
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2007410609252421632/img/STROh_rnSJ77ZLQ_.jpg",
+            "page_url": "https://x.com/AnaMariaDiez/status/2007410671747788892/video/1",
+            "width": 356,
+            "height": 640,
+            "alt_text": null,
+            "duration_ms": 47093,
+            "video_url": "https://video.twimg.com/amplify_video/2007410609252421632/vid/avc1/356x640/Uj9Uza6lApzPMPP-.mp4?tag=21",
+            "view_count": null
+          }
+        ],
+        "card": null,
+        "article": null,
+        "place": null,
+        "community_note": null,
+        "community_id": null,
+        "grok_conversation": null,
+        "posted_with": null,
+        "is_paid_promotion": null,
+        "has_ai_generated_media": null,
+        "is_possibly_sensitive": false,
+        "is_long": false,
+        "edit": {
+          "tweet_ids": [
+            "2007428412499997017"
+          ],
+          "editable_until": "2026-01-03T13:26:44Z",
+          "edits_remaining": 5
+        },
+        "ids": {
+          "tweet_id": "2007428412499997017",
+          "conversation_id": "2007428412499997017",
+          "author_id": "396386734",
+          "quoted_tweet_id": null
+        }
+      },
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007430367645515893"
+        ],
+        "editable_until": "2026-01-03T13:34:30Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007430367645515893",
+        "conversation_id": "2007360825296904266",
+        "author_id": "396386734",
+        "quoted_tweet_id": "2007428412499997017"
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007415639313658251",
+      "position": 23,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Carlosesungenio/status/2007415639313658251",
+      "text": "@DavidPorrasP Jajajjajaja acá en Venezuela estamos felices",
+      "language": "es",
+      "created_at": "2026-01-03T11:35:59Z",
+      "reply_count": 18,
+      "retweet_count": 4,
+      "quote_count": 0,
+      "like_count": 360,
+      "bookmark_count": 0,
+      "view_count": 7809,
+      "author": {
+        "id": "930731982",
+        "handle": "Carlosesungenio",
+        "name": "Carlos Tineo",
+        "url": "https://x.com/Carlosesungenio",
+        "description": "Empresario acuicultor fabricante de maquinarias y equipos para la piscicultura, chef, pizzero, pescador a cordel en alta mar, amante del mar y la naturaleza.",
+        "description_language": "und",
+        "description_urls": [],
+        "location": "Ecuador",
+        "website_url": "https://www.instagram.com/carlosti69/?hl=es-la",
+        "created_at": "2012-11-06T23:18:22Z",
+        "follower_count": 490,
+        "following_count": 491,
+        "tweet_count": 37796,
+        "media_count": 727,
+        "like_count": 13719,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1996833781638975488/3wflX8xb_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/930731982/1713879720",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "974751744977723393"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007415639313658251"
+        ],
+        "editable_until": "2026-01-03T12:35:59Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007415639313658251",
+        "conversation_id": "2007360825296904266",
+        "author_id": "930731982",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007443184314442235",
+      "position": 24,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Penuela/status/2007443184314442235",
+      "text": "@DavidPorrasP JAJAJAJAJAJAJA BABOSO HIJ0 DE PVT4444 MALPARID0 GVSAN0 https://t.co/tsN2dA4NIy",
+      "language": "es",
+      "created_at": "2026-01-03T13:25:26Z",
+      "reply_count": 4,
+      "retweet_count": 54,
+      "quote_count": 0,
+      "like_count": 250,
+      "bookmark_count": 1,
+      "view_count": 2147,
+      "author": {
+        "id": "26421645",
+        "handle": "Penuela",
+        "name": "Yahir PenuelaⓂ️",
+        "url": "https://x.com/Penuela",
+        "description": "Original!!! hincha a morir de MILLONARIOS FC !!! ANTI MAMERTO / esfuérzate y evoluciona!! Siempre por la derecha!!!!",
+        "description_language": "es",
+        "description_urls": [],
+        "location": null,
+        "website_url": "http://www.impactovisualpr.com",
+        "created_at": "2009-03-25T03:41:43Z",
+        "follower_count": 250,
+        "following_count": 1506,
+        "tweet_count": 7543,
+        "media_count": 1233,
+        "like_count": 43851,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1978201260579848193/Ig7TJ1sY_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/26421645/1528587391",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2007443181818798080",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/G9ve8B8W4AAGZH7.jpg",
+          "page_url": "https://x.com/Penuela/status/2007443184314442235/photo/1",
+          "width": 1078,
+          "height": 1534,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007443184314442235"
+        ],
+        "editable_until": "2026-01-03T14:25:26Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007443184314442235",
+        "conversation_id": "2007360825296904266",
+        "author_id": "26421645",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007425187650716051",
+      "position": 25,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Javier_Ala_/status/2007425187650716051",
+      "text": "@DavidPorrasP JAJAJA JAJAJA JAJAJA JAJAJA JAJAJA JAJAJA JAJAJA JAJAJA JAJAJA JAJAJA JAJAJA fueron por Maduro no por Venezuela. Se le llevaron al sugar daddy https://t.co/cMNw6iRCt8",
+      "language": "es",
+      "created_at": "2026-01-03T12:13:55Z",
+      "reply_count": 18,
+      "retweet_count": 34,
+      "quote_count": 0,
+      "like_count": 255,
+      "bookmark_count": 0,
+      "view_count": 6347,
+      "author": {
+        "id": "1207745406676938753",
+        "handle": "Javier_Ala_",
+        "name": "Javier",
+        "url": "https://x.com/Javier_Ala_",
+        "description": null,
+        "description_language": null,
+        "description_urls": [],
+        "location": "Nowhere",
+        "website_url": null,
+        "created_at": "2019-12-19T19:32:17Z",
+        "follower_count": 224,
+        "following_count": 127,
+        "tweet_count": 24147,
+        "media_count": 3699,
+        "like_count": 53904,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2099189911052062722/crSF74il_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1207745406676938753/1663461515",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2007425185054363649",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/G9vOkexWkAEwhS6.jpg",
+          "page_url": "https://x.com/Javier_Ala_/status/2007425187650716051/photo/1",
+          "width": 1179,
+          "height": 1634,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007425187650716051"
+        ],
+        "editable_until": "2026-01-03T13:13:55Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007425187650716051",
+        "conversation_id": "2007360825296904266",
+        "author_id": "1207745406676938753",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007453708305527071",
+      "position": 26,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ElRetoso/status/2007453708305527071",
+      "text": "@DavidPorrasP Pero ve a Venezuela a defender rapa tu madre",
+      "language": "es",
+      "created_at": "2026-01-03T14:07:15Z",
+      "reply_count": 6,
+      "retweet_count": 2,
+      "quote_count": 0,
+      "like_count": 137,
+      "bookmark_count": 1,
+      "view_count": 5164,
+      "author": {
+        "id": "1374884317793554433",
+        "handle": "ElRetoso",
+        "name": "EL RETOSO",
+        "url": "https://x.com/ElRetoso",
+        "description": "https://t.co/r6NJnb5OKn",
+        "description_language": "zxx",
+        "description_urls": [
+          "https://www.instagram.com/elretoso2.0?igsh=YXhrdHB5bGp5czFq"
+        ],
+        "location": null,
+        "website_url": null,
+        "created_at": "2021-03-25T00:42:43Z",
+        "follower_count": 78452,
+        "following_count": 834,
+        "tweet_count": 42122,
+        "media_count": 8574,
+        "like_count": 29525,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Entertainment & Recreation"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2123055209073037313/8uU4fhCw_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1374884317793554433/1661908192",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1799470129279025415"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007453708305527071"
+        ],
+        "editable_until": "2026-01-03T15:07:15Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007453708305527071",
+        "conversation_id": "2007360825296904266",
+        "author_id": "1374884317793554433",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007430388533145873",
+      "position": 27,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/mayorcete/status/2007430388533145873",
+      "text": "@DavidPorrasP No habéis hecho lo correcto en América en 200 años y ahora vais de “se acaban de meter con todo América Latina”???\n\nPrimero. Antes de nada eres América HISPANA.\nSegundo. No hables por nadie. La mayoría no apoya la dictadura socialista de Maduro.\n\nFIN.",
+      "language": "es",
+      "created_at": "2026-01-03T12:34:35Z",
+      "reply_count": 9,
+      "retweet_count": 22,
+      "quote_count": 0,
+      "like_count": 273,
+      "bookmark_count": 1,
+      "view_count": 4694,
+      "author": {
+        "id": "263710717",
+        "handle": "mayorcete",
+        "name": "MAYORCETE",
+        "url": "https://x.com/mayorcete",
+        "description": "Entre datos y guasa. Creo mundos y critico este.\nHablo de videojuegos en @mayorcetegaming\nBusiness: mayorcetecontacto@gmail.com",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Madrid / Tokio",
+        "website_url": "https://www.instagram.com/mayorcete",
+        "created_at": "2011-03-10T15:54:38Z",
+        "follower_count": 33095,
+        "following_count": 410,
+        "tweet_count": 115896,
+        "media_count": 15649,
+        "like_count": 31935,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2089031943820099584/8BoJQzkD_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/263710717/1670064422",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1774059001120239705"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007430388533145873"
+        ],
+        "editable_until": "2026-01-03T13:34:35Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007430388533145873",
+        "conversation_id": "2007360825296904266",
+        "author_id": "263710717",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007606458809233446",
+      "position": 28,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/VikingoDigital_/status/2007606458809233446",
+      "text": "@DavidPorrasP https://t.co/wegMmPgyvQ",
+      "language": "qme",
+      "created_at": "2026-01-04T00:14:13Z",
+      "reply_count": 5,
+      "retweet_count": 2,
+      "quote_count": 1,
+      "like_count": 125,
+      "bookmark_count": 1,
+      "view_count": 2631,
+      "author": {
+        "id": "1473223765395976193",
+        "handle": "VikingoDigital_",
+        "name": "Vikingos.hl",
+        "url": "https://x.com/VikingoDigital_",
+        "description": "Researchers in Web3\nCo-Founders @Hyperliquid_ES\nValhalla DAO | Crypto Community (700+)",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Valhalla DAO 👉🏻",
+        "website_url": "http://discord.gg/evWSZEry72",
+        "created_at": "2021-12-21T09:28:24Z",
+        "follower_count": 8138,
+        "following_count": 746,
+        "tweet_count": 24100,
+        "media_count": 6901,
+        "like_count": 35136,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2003573593494487040/LDPd3Ucc_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1473223765395976193/1779278366",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2106765130054947114"
+        ],
+        "affiliation": {
+          "name": "Markets.xyz",
+          "url": "https://twitter.com/Markets_xyz",
+          "badge_url": "https://pbs.twimg.com/profile_images/2127479605942693888/BTudgG2P_bigger.jpg",
+          "type": "business_label",
+          "detail": null,
+          "account": null
+        }
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2007606455327731712",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/G9xzbzKXMAAEmcy.jpg",
+          "page_url": "https://x.com/VikingoDigital_/status/2007606458809233446/photo/1",
+          "width": 959,
+          "height": 540,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007606458809233446"
+        ],
+        "editable_until": "2026-01-04T01:14:13Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007606458809233446",
+        "conversation_id": "2007360825296904266",
+        "author_id": "1473223765395976193",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007500646514340100",
+      "position": 29,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/GARCIPAVON/status/2007500646514340100",
+      "text": "@DavidPorrasP Yo paso, jajajaja. Arréglatelas como puedas ¡aplaudo la liberación de Venezuela! 👏👏👏",
+      "language": "es",
+      "created_at": "2026-01-03T17:13:46Z",
+      "reply_count": 0,
+      "retweet_count": 14,
+      "quote_count": 0,
+      "like_count": 101,
+      "bookmark_count": 1,
+      "view_count": 646,
+      "author": {
+        "id": "399148893",
+        "handle": "GARCIPAVON",
+        "name": "DRA. MERCEDES PAVON \"SUPERMUELITA FIFÍ\"",
+        "url": "https://x.com/GARCIPAVON",
+        "description": "#JuicioPoliticoALopez #TwisterPolitico ProVida. Católica. FNacimiento 1-Abril 🇲🇽🇪🇸",
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2011-10-27T02:07:49Z",
+        "follower_count": 66740,
+        "following_count": 21878,
+        "tweet_count": 238162,
+        "media_count": 26098,
+        "like_count": 496970,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1831216208705630208/lwIK22XM_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/399148893/1717824698",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1198094693172699139"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007500646514340100"
+        ],
+        "editable_until": "2026-01-03T18:13:46Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007500646514340100",
+        "conversation_id": "2007360825296904266",
+        "author_id": "399148893",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007450780182204841",
+      "position": 30,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/dlipo77/status/2007450780182204841",
+      "text": "@DavidPorrasP @AZULGIORDANI 🤡🤡🤡🤡",
+      "language": "qme",
+      "created_at": "2026-01-03T13:55:37Z",
+      "reply_count": 0,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 124,
+      "bookmark_count": 1,
+      "view_count": 15431,
+      "author": {
+        "id": "199279898",
+        "handle": "dlipo77",
+        "name": "dante liporace",
+        "url": "https://x.com/dlipo77",
+        "description": "chef",
+        "description_language": "und",
+        "description_urls": [],
+        "location": "argentina",
+        "website_url": null,
+        "created_at": "2010-10-06T13:36:44Z",
+        "follower_count": 31050,
+        "following_count": 19353,
+        "tweet_count": 55689,
+        "media_count": 8420,
+        "like_count": 199991,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1987836453854814208/M-Il0aAQ_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/199279898/1792349795",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        },
+        {
+          "id": "552293773",
+          "handle": "AZULGIORDANI",
+          "name": "AZUL GIORDANI 🇦🇷"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007450780182204841"
+        ],
+        "editable_until": "2026-01-03T14:55:37Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007450780182204841",
+        "conversation_id": "2007360825296904266",
+        "author_id": "199279898",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007452846380220696",
+      "position": 31,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/allinargy/status/2007452846380220696",
+      "text": "@DavidPorrasP que mierda vas a defender pelotudo. Sigue Petro!",
+      "language": "es",
+      "created_at": "2026-01-03T14:03:49Z",
+      "reply_count": 1,
+      "retweet_count": 1,
+      "quote_count": 0,
+      "like_count": 114,
+      "bookmark_count": 0,
+      "view_count": 3016,
+      "author": {
+        "id": "1025529724020449280",
+        "handle": "allinargy",
+        "name": "Cap. Ace McCloud",
+        "url": "https://x.com/allinargy",
+        "description": "Psicología del Trader.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Bitcoin",
+        "website_url": null,
+        "created_at": "2018-08-03T23:51:54Z",
+        "follower_count": 51049,
+        "following_count": 1315,
+        "tweet_count": 81739,
+        "media_count": 15835,
+        "like_count": 261766,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1981357271805308928/OCJDU6n__normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1025529724020449280/1774880551",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007452846380220696"
+        ],
+        "editable_until": "2026-01-03T15:03:49Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007452846380220696",
+        "conversation_id": "2007360825296904266",
+        "author_id": "1025529724020449280",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007517801519759383",
+      "position": 32,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/HatsumiNonaka/status/2007517801519759383",
+      "text": "@DavidPorrasP Jajaja empezó a sonar “Bella Ciao” en mi cabeza, perdón jajajajajajajaa \n\nUna mattina mi son' svegliato\nO bella ciao, bella ciao, bella ciao, ciao, ciao\nUna mattina mi son' svegliato\nE ho trovato l'invasor 🎤",
+      "language": "es",
+      "created_at": "2026-01-03T18:21:56Z",
+      "reply_count": 2,
+      "retweet_count": 4,
+      "quote_count": 0,
+      "like_count": 92,
+      "bookmark_count": 2,
+      "view_count": 8184,
+      "author": {
+        "id": "2427933126",
+        "handle": "HatsumiNonaka",
+        "name": "Hatsumi Nonaka 🇯🇵 初美",
+        "url": "https://x.com/HatsumiNonaka",
+        "description": "Sansei • Nikkei • Diseñadora • 🌒🌕🌘 Capitalista • ⛸️ • Budista Nichiren Daishonin • グラフィック デザイン 50% 🇲🇽 50% 🇯🇵 los mejores 2 países del mundo 🫶🏼✨",
+        "description_language": "ja",
+        "description_urls": [],
+        "location": "Mie-Ken",
+        "website_url": "http://www.instagram.com/hatsuminonaka",
+        "created_at": "2014-04-04T22:41:27Z",
+        "follower_count": 60453,
+        "following_count": 876,
+        "tweet_count": 98127,
+        "media_count": 14248,
+        "like_count": 193313,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2105110041384628224/K9JvgmHM_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2427933126/1762232743",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1910865467624870238"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007517801519759383"
+        ],
+        "editable_until": "2026-01-03T19:21:56Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007517801519759383",
+        "conversation_id": "2007360825296904266",
+        "author_id": "2427933126",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007421930421309841",
+      "position": 33,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/lucio_enriquez/status/2007421930421309841",
+      "text": "@DavidPorrasP https://t.co/G8rD3YqHQs",
+      "language": "qme",
+      "created_at": "2026-01-03T12:00:58Z",
+      "reply_count": 35,
+      "retweet_count": 40,
+      "quote_count": 12,
+      "like_count": 201,
+      "bookmark_count": 9,
+      "view_count": 4573,
+      "author": {
+        "id": "94600327",
+        "handle": "lucio_enriquez",
+        "name": "Lucio Enriquez",
+        "url": "https://x.com/lucio_enriquez",
+        "description": "Quiero a mi Cuba libre! Soy médico, cubano, argentino y español, anti-comunista, anti-fidelista, anti-marxista/leninista, demócrata liberal!",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "España",
+        "website_url": null,
+        "created_at": "2009-12-04T17:23:34Z",
+        "follower_count": 7993,
+        "following_count": 401,
+        "tweet_count": 27723,
+        "media_count": 8443,
+        "like_count": 43020,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1949050305460506625/xmm0hSii_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/94600327/1639326107",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1923478602131153220"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2007421736673824768",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2007421736673824768/img/CIDnYgjCFu69N1Mb.jpg",
+          "page_url": "https://x.com/lucio_enriquez/status/2007421930421309841/video/1",
+          "width": 360,
+          "height": 640,
+          "alt_text": null,
+          "duration_ms": 66502,
+          "video_url": "https://video.twimg.com/amplify_video/2007421736673824768/vid/avc1/360x640/5qJs8gyMyj_4A4ua.mp4?tag=21",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007421930421309841"
+        ],
+        "editable_until": "2026-01-03T13:00:58Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007421930421309841",
+        "conversation_id": "2007360825296904266",
+        "author_id": "94600327",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007437798354120913",
+      "position": 34,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/TiffosaLatam/status/2007437798354120913",
+      "text": "@DavidPorrasP https://t.co/R6D7Kqu4IT",
+      "language": "qme",
+      "created_at": "2026-01-03T13:04:02Z",
+      "reply_count": 2,
+      "retweet_count": 48,
+      "quote_count": 0,
+      "like_count": 181,
+      "bookmark_count": 1,
+      "view_count": 2439,
+      "author": {
+        "id": "155412892",
+        "handle": "TiffosaLatam",
+        "name": "🌼MBUR🌼",
+        "url": "https://x.com/TiffosaLatam",
+        "description": "Siempre es un lindo día para ser Anti comunista . 👩🐶, #LadyBoss #F1, #Travel #coffe #wine &books#OmlyArmy💜🇪🇨",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Ecuador",
+        "website_url": null,
+        "created_at": "2010-06-14T02:28:18Z",
+        "follower_count": 12654,
+        "following_count": 2371,
+        "tweet_count": 111157,
+        "media_count": 3838,
+        "like_count": 135532,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2027166735040958464/diAJ-Oj0_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/155412892/1772146186",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1978520691231064317"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2007437795829166080",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/G9vaChkXMAAJ6WH.jpg",
+          "page_url": "https://x.com/TiffosaLatam/status/2007437798354120913/photo/1",
+          "width": 1220,
+          "height": 1638,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007437798354120913"
+        ],
+        "editable_until": "2026-01-03T14:04:02Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007437798354120913",
+        "conversation_id": "2007360825296904266",
+        "author_id": "155412892",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007479093382488137",
+      "position": 35,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/iskanderoficial/status/2007479093382488137",
+      "text": "@DavidPorrasP Puro estúpido defiende a la izquierda.\nLástima es lo único que dan…\nY ganas de patearles la cara.",
+      "language": "es",
+      "created_at": "2026-01-03T15:48:07Z",
+      "reply_count": 0,
+      "retweet_count": 3,
+      "quote_count": 0,
+      "like_count": 69,
+      "bookmark_count": 0,
+      "view_count": 2114,
+      "author": {
+        "id": "45691402",
+        "handle": "iskanderoficial",
+        "name": "IsKaNdEr",
+        "url": "https://x.com/iskanderoficial",
+        "description": "“La música es la magia de los mortales”. #NuevaMúsica Escúchala Aquí: https://t.co/5wX3Z8zGBM",
+        "description_language": "es",
+        "description_urls": [
+          "https://onerpm.link/musicabonita_vol1"
+        ],
+        "location": "México",
+        "website_url": "http://www.instagram.com/iskanderoficial",
+        "created_at": "2009-06-08T22:36:33Z",
+        "follower_count": 19106,
+        "following_count": 2994,
+        "tweet_count": 27545,
+        "media_count": 1548,
+        "like_count": 52225,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Musician"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1786184263236304897/k0eMoUW0_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/45691402/1765915673",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1505754107650449408"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007479093382488137"
+        ],
+        "editable_until": "2026-01-03T16:48:07Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007479093382488137",
+        "conversation_id": "2007360825296904266",
+        "author_id": "45691402",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2007497995940733078",
+      "position": 36,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/bolivarcucuta/status/2007497995940733078",
+      "text": "@DavidPorrasP Para nada zurdo sarnoso, los pueblos están felices que se lleven a Maduro",
+      "language": "es",
+      "created_at": "2026-01-03T17:03:14Z",
+      "reply_count": 0,
+      "retweet_count": 4,
+      "quote_count": 0,
+      "like_count": 70,
+      "bookmark_count": 0,
+      "view_count": 1709,
+      "author": {
+        "id": "2248016527",
+        "handle": "bolivarcucuta",
+        "name": "BolivarCucuta",
+        "url": "https://x.com/bolivarcucuta",
+        "description": "Cuenta de uso referencial para el cálculo del precio del Bolívar en Cúcuta. No somos casa de cambio, reflejamos el precio del mercado en twitter y pagina web.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Cúcuta, Norte de Santander",
+        "website_url": null,
+        "created_at": "2013-12-16T01:47:45Z",
+        "follower_count": 152905,
+        "following_count": 343,
+        "tweet_count": 34780,
+        "media_count": 5245,
+        "like_count": 3569,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Financial Services"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1750610810609561600/_1rFDN0G_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2248016527/1706213117",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2007360825296904266",
+        "user_id": "1391435052081373189",
+        "handle": "DavidPorrasP"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1391435052081373189",
+          "handle": "DavidPorrasP",
+          "name": "David Porras"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2007497995940733078"
+        ],
+        "editable_until": "2026-01-03T18:03:14Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2007497995940733078",
+        "conversation_id": "2007360825296904266",
+        "author_id": "2248016527",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2007360825296904266",
+      "observed_at": "2026-12-09T08:39:54Z"
+    }
+  ]
+}

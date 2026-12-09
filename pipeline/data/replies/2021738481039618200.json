@@ -1,0 +1,3830 @@
+{
+  "object": "run",
+  "id": "run_j5fw4qgyqnez3ftc5sa7fau6bu",
+  "created_at": "2026-12-08T20:29:15.402Z",
+  "livemode": true,
+  "source": "x",
+  "operation": "replies/list",
+  "version": "1.8.0",
+  "schema_url": "https://api.lobstr.io/v2/catalog/x/replies/list",
+  "options": {
+    "tweet": "2021738481039618200",
+    "account": "acc_i2fxcfmezjbahia746bmd3cpx4"
+  },
+  "fields": null,
+  "limit": null,
+  "status": "succeeded",
+  "count": 36,
+  "has_more": true,
+  "next": {
+    "source": "x",
+    "operation": "replies/list",
+    "options": {
+      "tweet": "2021738481039618200",
+      "account": "acc_i2fxcfmezjbahia746bmd3cpx4",
+      "cursor": "cur_c4x37fgfjgjr4jpr3j2523gobs363zgmizxq"
+    }
+  },
+  "cost": {
+    "credits": 1
+  },
+  "balance": {
+    "credits": 9
+  },
+  "duration_ms": 2653,
+  "request_id": "req_eyut5svhlzgjtorv4o2evrq5yy",
+  "results": [
+    {
+      "object": "tweet",
+      "id": "2022127793749000209",
+      "position": 1,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/TRHLofficial/status/2022127793749000209",
+      "text": "@RepSusieLee I’m just here because I wanted to be a part of this ratio.",
+      "language": "en",
+      "created_at": "2026-02-13T01:56:50Z",
+      "reply_count": 76,
+      "retweet_count": 163,
+      "quote_count": 1,
+      "like_count": 10160,
+      "bookmark_count": 12,
+      "view_count": 69744,
+      "author": {
+        "id": "37190937",
+        "handle": "TRHLofficial",
+        "name": "The Redheaded libertarian",
+        "url": "https://x.com/TRHLofficial",
+        "description": "@TheJosieShow_ @Timcast | 1776 Autodidact | We’ll keep you -CK | Catholic | Kitten Rescuer | America Only | Do No Harm But Take No Sh*t | Habitual Line-Stepper",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Florida, USA",
+        "website_url": "http://youtube.com/@The_Josie_Show",
+        "created_at": "2009-05-02T12:54:03Z",
+        "follower_count": 902624,
+        "following_count": 1914,
+        "tweet_count": 216071,
+        "media_count": 34931,
+        "like_count": 392251,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2123949836693106688/7yxfqiG5_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/37190937/1795224087",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2125956048096034820"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2022127793749000209"
+        ],
+        "editable_until": "2026-02-13T02:56:50Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2022127793749000209",
+        "conversation_id": "2021738481039618200",
+        "author_id": "37190937",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2022043964237578318",
+      "position": 2,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/NickJFreitas/status/2022043964237578318",
+      "text": "@RepSusieLee @jjauthor You misspelled illegals.",
+      "language": "en",
+      "created_at": "2026-02-12T20:23:43Z",
+      "reply_count": 39,
+      "retweet_count": 208,
+      "quote_count": 1,
+      "like_count": 7404,
+      "bookmark_count": 12,
+      "view_count": 29405,
+      "author": {
+        "id": "2720054437",
+        "handle": "NickJFreitas",
+        "name": "Nick Freitas",
+        "url": "https://x.com/NickJFreitas",
+        "description": "Christian | Husband | Father | Green Beret Combat Veteran | Former VA Delegate | I defend #Liberty🇺🇸",
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2014-08-09T19:50:19Z",
+        "follower_count": 483370,
+        "following_count": 1380,
+        "tweet_count": 18431,
+        "media_count": 2159,
+        "like_count": 40486,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1571163770994532360/uVbrv9YK_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2720054437/1776196643",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        },
+        {
+          "id": "177584156",
+          "handle": "jjauthor",
+          "name": "Janie Johnson - America is Exceptional"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2022043964237578318"
+        ],
+        "editable_until": "2026-02-12T21:23:43Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2022043964237578318",
+        "conversation_id": "2021738481039618200",
+        "author_id": "2720054437",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021898377328468478",
+      "position": 3,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/GuntherEagleman/status/2021898377328468478",
+      "text": "@RepSusieLee How much are you being paid to spew this nonsense?",
+      "language": "en",
+      "created_at": "2026-02-12T10:45:12Z",
+      "reply_count": 67,
+      "retweet_count": 300,
+      "quote_count": 1,
+      "like_count": 7153,
+      "bookmark_count": 5,
+      "view_count": 26789,
+      "author": {
+        "id": "1355721251180961792",
+        "handle": "GuntherEagleman",
+        "name": "Gunther Eagleman™",
+        "url": "https://x.com/GuntherEagleman",
+        "description": "David J. Freeman | Political Commentator | Commentary, Opinion & Satire | Host of the Double Eagleman Podcast",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "California to Texas in 2007",
+        "website_url": null,
+        "created_at": "2021-01-31T03:35:19Z",
+        "follower_count": 1745892,
+        "following_count": 101743,
+        "tweet_count": 527999,
+        "media_count": 74446,
+        "like_count": 1345032,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1606836521784512512/Xb-_cXXi_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1355721251180961792/1788983972",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130128097542377520"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021898377328468478"
+        ],
+        "editable_until": "2026-02-12T11:45:12Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021898377328468478",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1355721251180961792",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021817427567214647",
+      "position": 4,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Ed53861632/status/2021817427567214647",
+      "text": "@RepSusieLee https://t.co/hNSero1BUC",
+      "language": "qme",
+      "created_at": "2026-02-12T05:23:32Z",
+      "reply_count": 29,
+      "retweet_count": 403,
+      "quote_count": 7,
+      "like_count": 3523,
+      "bookmark_count": 12,
+      "view_count": 16519,
+      "author": {
+        "id": "1354242212104699906",
+        "handle": "Ed53861632",
+        "name": "Eagles",
+        "url": "https://x.com/Ed53861632",
+        "description": "🇺🇸Combat Vet Ret USAF🇺🇸 🦅America First! Pulling People Out of the Matrix. |TEXAN | #IFBAP 💯 % | #DD214| FB mate @terrylou_d | #PATRIOT 🚫DM",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Reality",
+        "website_url": null,
+        "created_at": "2021-01-27T01:38:22Z",
+        "follower_count": 14707,
+        "following_count": 11572,
+        "tweet_count": 75685,
+        "media_count": 9470,
+        "like_count": 118285,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1354242556171849731/FEVm_M0o_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1354242212104699906/1637448704",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1710295008132096203"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2021817423574577156",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HA7wPBTbsAQHgGy.jpg",
+          "page_url": "https://x.com/Ed53861632/status/2021817427567214647/photo/1",
+          "width": 1152,
+          "height": 1405,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021817427567214647"
+        ],
+        "editable_until": "2026-02-12T06:23:32Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021817427567214647",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1354242212104699906",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021987566233538853",
+      "position": 5,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/XVanFleet/status/2021987566233538853",
+      "text": "@RepSusieLee Indeed. The SAVE Act will prevent millions from voting—millions of illegal Democrats voters!! 🔥 🔥🔥",
+      "language": "en",
+      "created_at": "2026-02-12T16:39:37Z",
+      "reply_count": 23,
+      "retweet_count": 200,
+      "quote_count": 0,
+      "like_count": 3092,
+      "bookmark_count": 10,
+      "view_count": 12096,
+      "author": {
+        "id": "1426657716571971590",
+        "handle": "XVanFleet",
+        "name": "Xi Van Fleet",
+        "url": "https://x.com/XVanFleet",
+        "description": "Chinese by birth; American by choice. Survivor of Mao’s Cultural Revolution. Defender of liberty.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Virginia, USA",
+        "website_url": "https://a.co/d/0aCpDOfa",
+        "created_at": "2021-08-14T21:31:38Z",
+        "follower_count": 205144,
+        "following_count": 696,
+        "tweet_count": 20810,
+        "media_count": 3015,
+        "like_count": 131948,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1529423242989125633/CGN6WiRE_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1426657716571971590/1752509275",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2022399950282170640"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021987566233538853"
+        ],
+        "editable_until": "2026-02-12T17:39:37Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021987566233538853",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1426657716571971590",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021796525165175276",
+      "position": 6,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/TLR915/status/2021796525165175276",
+      "text": "@RepSusieLee https://t.co/TG7DTdCA1N",
+      "language": "qme",
+      "created_at": "2026-02-12T04:00:29Z",
+      "reply_count": 22,
+      "retweet_count": 204,
+      "quote_count": 6,
+      "like_count": 2046,
+      "bookmark_count": 12,
+      "view_count": 11257,
+      "author": {
+        "id": "1491232670453542914",
+        "handle": "TLR915",
+        "name": "Tabitha",
+        "url": "https://x.com/TLR915",
+        "description": null,
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2022-02-09T02:09:20Z",
+        "follower_count": 229,
+        "following_count": 1055,
+        "tweet_count": 5821,
+        "media_count": 2638,
+        "like_count": 11681,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1492332410477895684/JwHdHvvs_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1491232670453542914/1768506257",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2021796518366232576",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HA7dOLVXQAAapfo.jpg",
+          "page_url": "https://x.com/TLR915/status/2021796525165175276/photo/1",
+          "width": 1024,
+          "height": 1536,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021796525165175276"
+        ],
+        "editable_until": "2026-02-12T05:00:29Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021796525165175276",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1491232670453542914",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021823553013002340",
+      "position": 7,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/RealC0rnP0p/status/2021823553013002340",
+      "text": "@RepSusieLee https://t.co/N7QPkCb6CD",
+      "language": "qme",
+      "created_at": "2026-02-12T05:47:53Z",
+      "reply_count": 32,
+      "retweet_count": 311,
+      "quote_count": 12,
+      "like_count": 1598,
+      "bookmark_count": 34,
+      "view_count": 11590,
+      "author": {
+        "id": "946500085545914368",
+        "handle": "RealC0rnP0p",
+        "name": "CornPop",
+        "url": "https://x.com/RealC0rnP0p",
+        "description": "Shitposting Savant\n\n🏴China Government asset (10%, The Big Guy)\n\nⓘ  𝗢𝗳𝗳𝗶𝗰𝗶𝗮𝗹 𝘀𝗼𝘂𝗿𝗰𝗲𝘀 𝗵𝗮𝘃𝗲 𝗰𝗼𝗻𝗳𝗶𝗿𝗺𝗲𝗱 𝘁𝗵𝗶𝘀 𝗶𝗻𝗳𝗼𝗿𝗺𝗮𝘁𝗶𝗼𝗻",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Delaware ",
+        "website_url": "http://www.gov.cn",
+        "created_at": "2017-12-28T21:56:20Z",
+        "follower_count": 16458,
+        "following_count": 498,
+        "tweet_count": 44241,
+        "media_count": 14182,
+        "like_count": 369733,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1713093814766927872/QVSjuzN9_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/946500085545914368/1737394384",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1806745020986442103"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2021823488437497859",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HA71wCrbsAMSa6I.jpg",
+          "page_url": "https://x.com/RealC0rnP0p/status/2021823553013002340/photo/1",
+          "width": 499,
+          "height": 564,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021823553013002340"
+        ],
+        "editable_until": "2026-02-12T06:47:53Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021823553013002340",
+        "conversation_id": "2021738481039618200",
+        "author_id": "946500085545914368",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021829781009182736",
+      "position": 8,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/kay_fade/status/2021829781009182736",
+      "text": "@RepSusieLee Im a survivor. I got a passport after getting married and then obtained my REAL ID using my marriage license and birth certificate. Stunning and brave, right?",
+      "language": "en",
+      "created_at": "2026-02-12T06:12:38Z",
+      "reply_count": 77,
+      "retweet_count": 47,
+      "quote_count": 3,
+      "like_count": 1876,
+      "bookmark_count": 3,
+      "view_count": 15194,
+      "author": {
+        "id": "857071658",
+        "handle": "kay_fade",
+        "name": "Kayla_FadeSan",
+        "url": "https://x.com/kay_fade",
+        "description": "Jesus Follower | Business Owner | Wifey | Working Mom | Crypto Curious | Oregon Ducks Fan | Voter ID Survivor \n(No DMs)",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Boise, ID; Salem, OR",
+        "website_url": null,
+        "created_at": "2012-10-01T21:46:54Z",
+        "follower_count": 5225,
+        "following_count": 3593,
+        "tweet_count": 10761,
+        "media_count": 594,
+        "like_count": 54143,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2103323317583388672/Zr__4mLL_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/857071658/1395971643",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1853670584309494250"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021829781009182736"
+        ],
+        "editable_until": "2026-02-12T07:12:38Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021829781009182736",
+        "conversation_id": "2021738481039618200",
+        "author_id": "857071658",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021895457631244564",
+      "position": 9,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MrWayneHQ/status/2021895457631244564",
+      "text": "@RepSusieLee https://t.co/aTt5Bn93XS",
+      "language": "qme",
+      "created_at": "2026-02-12T10:33:36Z",
+      "reply_count": 20,
+      "retweet_count": 125,
+      "quote_count": 5,
+      "like_count": 1700,
+      "bookmark_count": 12,
+      "view_count": 10267,
+      "author": {
+        "id": "51824225",
+        "handle": "MrWayneHQ",
+        "name": "BruceWayne",
+        "url": "https://x.com/MrWayneHQ",
+        "description": "Daddy of two, loving the job!",
+        "description_language": "en",
+        "description_urls": [],
+        "location": " TX, USA",
+        "website_url": null,
+        "created_at": "2009-06-28T19:54:22Z",
+        "follower_count": 660,
+        "following_count": 1215,
+        "tweet_count": 9386,
+        "media_count": 340,
+        "like_count": 46506,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/431500253515112448/52mthUBh_normal.jpeg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/51824225/1633534228",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2021895452929503232",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HA83M7TXMAA_IO3.jpg",
+          "page_url": "https://x.com/MrWayneHQ/status/2021895457631244564/photo/1",
+          "width": 962,
+          "height": 1200,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021895457631244564"
+        ],
+        "editable_until": "2026-02-12T11:33:36Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021895457631244564",
+        "conversation_id": "2021738481039618200",
+        "author_id": "51824225",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021939344345640964",
+      "position": 10,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Bubblebathgirl/status/2021939344345640964",
+      "text": "@RepSusieLee You’re losing your cheating with illegals. Take the L.",
+      "language": "en",
+      "created_at": "2026-02-12T13:28:00Z",
+      "reply_count": 4,
+      "retweet_count": 56,
+      "quote_count": 0,
+      "like_count": 1439,
+      "bookmark_count": 1,
+      "view_count": 5914,
+      "author": {
+        "id": "32804484",
+        "handle": "Bubblebathgirl",
+        "name": "Paul A. Szypula 🇺🇸",
+        "url": "https://x.com/Bubblebathgirl",
+        "description": "AI creator | Celebs, culture & sports\nOriginal AI videos. Straight talk.\nIG / YT / FB: @bubblebathgirl",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "New York, USA",
+        "website_url": null,
+        "created_at": "2009-04-18T05:35:53Z",
+        "follower_count": 381866,
+        "following_count": 58629,
+        "tweet_count": 197617,
+        "media_count": 9112,
+        "like_count": 32302,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Social Media Influencer"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1325363057556590594/AvCcEAo5_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/32804484/1604824524",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2128997662393610553"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021939344345640964"
+        ],
+        "editable_until": "2026-02-12T14:28:00Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021939344345640964",
+        "conversation_id": "2021738481039618200",
+        "author_id": "32804484",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021769288814895497",
+      "position": 11,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/GuloGulo666/status/2021769288814895497",
+      "text": "@RepSusieLee Way to represent your constituents https://t.co/m3VpL4iHzQ",
+      "language": "en",
+      "created_at": "2026-02-12T02:12:15Z",
+      "reply_count": 8,
+      "retweet_count": 155,
+      "quote_count": 1,
+      "like_count": 1474,
+      "bookmark_count": 6,
+      "view_count": 8096,
+      "author": {
+        "id": "1601427423459176449",
+        "handle": "GuloGulo666",
+        "name": "Jake",
+        "url": "https://x.com/GuloGulo666",
+        "description": "Don’t ever go full retard. Be offended. Trump is your President 🇺🇸 Greatest country on 🌍",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Alaska, USA",
+        "website_url": null,
+        "created_at": "2022-12-10T04:04:03Z",
+        "follower_count": 470,
+        "following_count": 776,
+        "tweet_count": 8448,
+        "media_count": 858,
+        "like_count": 28209,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2028379077711937536/WxzCZgVS_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1601427423459176449/1671239412",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2022304942447624670"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2021769282112385024",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HA7Ec0Ya8AAux4q.jpg",
+          "page_url": "https://x.com/GuloGulo666/status/2021769288814895497/photo/1",
+          "width": 1116,
+          "height": 1488,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021769288814895497"
+        ],
+        "editable_until": "2026-02-12T03:12:15Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021769288814895497",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1601427423459176449",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021776373325693222",
+      "position": 12,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/SKYRIDER4538/status/2021776373325693222",
+      "text": "@RepSusieLee Why do you think people are too stupid to get IDs? How condescending and disgusting. https://t.co/1W2eiV0Miq",
+      "language": "en",
+      "created_at": "2026-02-12T02:40:24Z",
+      "reply_count": 14,
+      "retweet_count": 142,
+      "quote_count": 1,
+      "like_count": 1034,
+      "bookmark_count": 2,
+      "view_count": 5756,
+      "author": {
+        "id": "2985335882",
+        "handle": "SKYRIDER4538",
+        "name": "𝕊𝕂𝕐",
+        "url": "https://x.com/SKYRIDER4538",
+        "description": "Philippians 4:6, Oʀɪɢɪɴᴀʟɪsᴛ, 1A, 2A, Pᴇʀsɪᴀɴ, جاوید شاه, Bᴏᴏᴋ Eɴᴛʜᴜsɪᴀsᴛ. \"Tʜᴇ ʀɪɢʜᴛ ᴛᴏ ғʀᴇᴇ sᴘᴇᴇᴄʜ ɪs ᴍᴏʀᴇ ɪᴍᴘᴏʀᴛᴀɴᴛ ᴛʜᴀɴ ᴛʜᴇ ᴄᴏɴᴛᴇɴᴛ ᴏғ sᴘᴇᴇᴄʜ\" - Vᴏʟᴛᴀɪʀᴇ",
+        "description_language": null,
+        "description_urls": [],
+        "location": "United States",
+        "website_url": null,
+        "created_at": "2015-01-16T08:09:27Z",
+        "follower_count": 144664,
+        "following_count": 11517,
+        "tweet_count": 345101,
+        "media_count": 13963,
+        "like_count": 242905,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2048700966262992896/gDAXMzBh_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2985335882/1774779281",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2032760963410366712"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2021776370536525824",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HA7K5a0bsAAgM2n.jpg",
+          "page_url": "https://x.com/SKYRIDER4538/status/2021776373325693222/photo/1",
+          "width": 1320,
+          "height": 1223,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021776373325693222"
+        ],
+        "editable_until": "2026-02-12T03:40:24Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021776373325693222",
+        "conversation_id": "2021738481039618200",
+        "author_id": "2985335882",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021790782790021384",
+      "position": 13,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/lp_peace62/status/2021790782790021384",
+      "text": "@RepSusieLee Susie, you're a liar. https://t.co/4OY2BKEioU",
+      "language": "en",
+      "created_at": "2026-02-12T03:37:40Z",
+      "reply_count": 8,
+      "retweet_count": 115,
+      "quote_count": 2,
+      "like_count": 953,
+      "bookmark_count": 6,
+      "view_count": 5680,
+      "author": {
+        "id": "1380170540527276038",
+        "handle": "lp_peace62",
+        "name": "LPPeace62🦩",
+        "url": "https://x.com/lp_peace62",
+        "description": "#Charliesimpact  #Godwins\n\nLuke 22:37 Jesus said,  Pray that you may not enter into temptation.🙏🏻",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2021-04-08T14:48:03Z",
+        "follower_count": 4232,
+        "following_count": 5292,
+        "tweet_count": 59386,
+        "media_count": 4823,
+        "like_count": 73644,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2114009046164410368/T_oDUQxo_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1380170540527276038/1753587865",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2076507430616195204"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2021790780755488768",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HA7YANEXMAAwMP6.jpg",
+          "page_url": "https://x.com/lp_peace62/status/2021790782790021384/photo/1",
+          "width": 800,
+          "height": 440,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021790782790021384"
+        ],
+        "editable_until": "2026-02-12T04:37:40Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021790782790021384",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1380170540527276038",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021795350135148727",
+      "position": 14,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/DealsonWheels52/status/2021795350135148727",
+      "text": "@RepSusieLee https://t.co/GXSyjJWExb",
+      "language": "qme",
+      "created_at": "2026-02-12T03:55:49Z",
+      "reply_count": 38,
+      "retweet_count": 192,
+      "quote_count": 35,
+      "like_count": 412,
+      "bookmark_count": 42,
+      "view_count": 9053,
+      "author": {
+        "id": "1151465826",
+        "handle": "DealsonWheels52",
+        "name": "Deals on Wheels LLC",
+        "url": "https://x.com/DealsonWheels52",
+        "description": "Deals on Wheels Llc. proudly serves America",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2013-02-05T17:17:25Z",
+        "follower_count": 718,
+        "following_count": 510,
+        "tweet_count": 56567,
+        "media_count": 3260,
+        "like_count": 41809,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1816587783596605440/wHhByiNL_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2021795109474545664",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2021795109474545664/img/IQbLhVxZGylswTUg.jpg",
+          "page_url": "https://x.com/DealsonWheels52/status/2021795350135148727/video/1",
+          "width": 1126,
+          "height": 1174,
+          "alt_text": null,
+          "duration_ms": 111245,
+          "video_url": "https://video.twimg.com/amplify_video/2021795109474545664/vid/avc1/1126x1174/67WY-pP1HMYrtyes.mp4?tag=21",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021795350135148727"
+        ],
+        "editable_until": "2026-02-12T04:55:49Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021795350135148727",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1151465826",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021770766594060505",
+      "position": 15,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Americore1776/status/2021770766594060505",
+      "text": "@RepSusieLee Democrats are truly retarded. This is exactly why the party of slavery is finally crumbling. Sidenote she looks drunk. https://t.co/KkPU5J5Co8",
+      "language": "en",
+      "created_at": "2026-02-12T02:18:08Z",
+      "reply_count": 42,
+      "retweet_count": 34,
+      "quote_count": 0,
+      "like_count": 697,
+      "bookmark_count": 1,
+      "view_count": 4153,
+      "author": {
+        "id": "1587837559417118720",
+        "handle": "Americore1776",
+        "name": "Deport ⬇️",
+        "url": "https://x.com/Americore1776",
+        "description": "Deportation orders will be issued. MORTEM TYRANNIS. 🇺🇸 🇺🇸 🇺🇸",
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://youtube.com/@americore1776?si=xcDODB_RESWg3BMF",
+        "created_at": "2022-11-02T16:02:43Z",
+        "follower_count": 1328,
+        "following_count": 925,
+        "tweet_count": 43861,
+        "media_count": 2934,
+        "like_count": 44888,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1743407278106243072/kL-MhTna_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2021770763821625346",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HA7FzELbsAIYUV9.jpg",
+          "page_url": "https://x.com/Americore1776/status/2021770766594060505/photo/1",
+          "width": 1084,
+          "height": 808,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021770766594060505"
+        ],
+        "editable_until": "2026-02-12T03:18:08Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021770766594060505",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1587837559417118720",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2022080708408487957",
+      "position": 16,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/TexasRepublic71/status/2022080708408487957",
+      "text": "@RepSusieLee Imagine being this retarded 👆",
+      "language": "en",
+      "created_at": "2026-02-12T22:49:43Z",
+      "reply_count": 8,
+      "retweet_count": 23,
+      "quote_count": 0,
+      "like_count": 521,
+      "bookmark_count": 0,
+      "view_count": 2475,
+      "author": {
+        "id": "1517996055400435714",
+        "handle": "TexasRepublic71",
+        "name": "TheTexasOne",
+        "url": "https://x.com/TexasRepublic71",
+        "description": "6th Generation Texan! Political Patriot,Former City Councilman,FFOY 2006. Oil and Gas Industry",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Texas",
+        "website_url": null,
+        "created_at": "2022-04-23T22:37:45Z",
+        "follower_count": 255052,
+        "following_count": 71939,
+        "tweet_count": 178571,
+        "media_count": 8163,
+        "like_count": 130983,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2116893159548465152/NDdJYumf_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1517996055400435714/1767464594",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2127872351874203757"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2022080708408487957"
+        ],
+        "editable_until": "2026-02-12T23:49:43Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2022080708408487957",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1517996055400435714",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021792278873071706",
+      "position": 17,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/subvet1972/status/2021792278873071706",
+      "text": "@RepSusieLee https://t.co/nQT7XPzhUU",
+      "language": "qme",
+      "created_at": "2026-02-12T03:43:37Z",
+      "reply_count": 3,
+      "retweet_count": 86,
+      "quote_count": 4,
+      "like_count": 559,
+      "bookmark_count": 3,
+      "view_count": 3354,
+      "author": {
+        "id": "1521528238899482624",
+        "handle": "subvet1972",
+        "name": "SUBVET-LCDR",
+        "url": "https://x.com/subvet1972",
+        "description": "@USN Submarine Vet LCDR, USN (Ret) ... Trump wields the Veto and the Senate is Conviction Proof from Impeachment.  RUBIO 2028!",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Clark County Nevada",
+        "website_url": null,
+        "created_at": "2022-05-03T16:33:21Z",
+        "follower_count": 5140,
+        "following_count": 5413,
+        "tweet_count": 29382,
+        "media_count": 7232,
+        "like_count": 15626,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1854535414008422402/sx4BftZc_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1521528238899482624/1794260097",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129240670359683531"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2021792273827344386",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HA7ZXHMbsAIt1XB.jpg",
+          "page_url": "https://x.com/subvet1972/status/2021792278873071706/photo/1",
+          "width": 800,
+          "height": 938,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021792278873071706"
+        ],
+        "editable_until": "2026-02-12T04:43:37Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021792278873071706",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1521528238899482624",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2022293004980019406",
+      "position": 18,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Styx666Official/status/2022293004980019406",
+      "text": "@RepSusieLee So you believe that some groups of votes- ostensibly those leaning towards voting for your party- are too stupid to obtain a photo ID?",
+      "language": "en",
+      "created_at": "2026-02-13T12:53:19Z",
+      "reply_count": 8,
+      "retweet_count": 9,
+      "quote_count": 1,
+      "like_count": 474,
+      "bookmark_count": 1,
+      "view_count": 3520,
+      "author": {
+        "id": "807812802761158656",
+        "handle": "Styx666Official",
+        "name": "Styxhexenhammer666",
+        "url": "https://x.com/Styx666Official",
+        "description": "Teach the children quietly\nFor someday sons and daughters\nWill rise up and fight\nWhere we stood still\n\n╔╗╔╦══╗\n║║║║══║\n║╚╝║╔╗║BOSS\n╚══╩╝╚╝",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://tarlwarwick.wordpress.com",
+        "created_at": "2016-12-11T05:02:35Z",
+        "follower_count": 180616,
+        "following_count": 579,
+        "tweet_count": 90322,
+        "media_count": 13255,
+        "like_count": 4243,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2020467074066444289/qfCruF8c_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/807812802761158656/1772037977",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2069003422636879965"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2022293004980019406"
+        ],
+        "editable_until": "2026-02-13T13:53:19Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2022293004980019406",
+        "conversation_id": "2021738481039618200",
+        "author_id": "807812802761158656",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021910566730924041",
+      "position": 19,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/GA_Hillbilly1/status/2021910566730924041",
+      "text": "@RepSusieLee You voted against what 90% of your constituents want. They should fire you at the ballot box.",
+      "language": "en",
+      "created_at": "2026-02-12T11:33:39Z",
+      "reply_count": 5,
+      "retweet_count": 6,
+      "quote_count": 0,
+      "like_count": 565,
+      "bookmark_count": 0,
+      "view_count": 3302,
+      "author": {
+        "id": "1570754749015752704",
+        "handle": "GA_Hillbilly1",
+        "name": "Georgia Hillbilly",
+        "url": "https://x.com/GA_Hillbilly1",
+        "description": "Husband, Veteran, Retired 1801, avid jackalope hunter. Pro-Constitutional Republic. 1A/2A Absolutist. ✝️🇺🇸",
+        "description_language": null,
+        "description_urls": [],
+        "location": "The Free State of Hillbilly",
+        "website_url": null,
+        "created_at": "2022-09-16T12:41:46Z",
+        "follower_count": 4542,
+        "following_count": 2543,
+        "tweet_count": 18120,
+        "media_count": 152,
+        "like_count": 34134,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2073618207751995392/tszhKO8b_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1570754749015752704/1663336534",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021910566730924041"
+        ],
+        "editable_until": "2026-02-12T12:33:39Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021910566730924041",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1570754749015752704",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2022149036107784201",
+      "position": 20,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/BachelorJoker/status/2022149036107784201",
+      "text": "@RepSusieLee If people can't figure out ID they aren't smart enough to make a good voting decision. Vote Yes and knock it off.",
+      "language": "en",
+      "created_at": "2026-02-13T03:21:14Z",
+      "reply_count": 6,
+      "retweet_count": 9,
+      "quote_count": 0,
+      "like_count": 347,
+      "bookmark_count": 2,
+      "view_count": 2050,
+      "author": {
+        "id": "1308603540949135360",
+        "handle": "BachelorJoker",
+        "name": "Joker",
+        "url": "https://x.com/BachelorJoker",
+        "description": "500K followers\nMen's & current news creator. https://t.co/2iAtI3chMa & https://t.co/i5ETx8OuSv",
+        "description_language": "en",
+        "description_urls": [
+          "https://rumble.com/c/OddManOut",
+          "https://www.youtube.com/@BetterBachelor"
+        ],
+        "location": "East Tennessee",
+        "website_url": "https://rumble.com/c/OddManOut",
+        "created_at": "2020-09-23T03:06:29Z",
+        "follower_count": 26497,
+        "following_count": 689,
+        "tweet_count": 5690,
+        "media_count": 730,
+        "like_count": 2410,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1616467272775729155/vTlcg5fr_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1308603540949135360/1674848956",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2035409321098432606"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2022149036107784201"
+        ],
+        "editable_until": "2026-02-13T04:21:14Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2022149036107784201",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1308603540949135360",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021879003754234306",
+      "position": 21,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/CondemnedUSA/status/2021879003754234306",
+      "text": "Nobody's buying your lies anymore we the people from both sides of the aisle demand fair and free elections as it is our constitutional right. You operate with subversive messaging and outright lies and the American people are watching. You also know that without illegals and true accountability in elections Democrats are going to lose across the board in a landslide of epic proportions that have never been seen before in this country. The new left which took over in the 60s is the master you serve and it is nothing more than a communist Marxist Islamic radical anti-American driven ideology to destroy this nation from within. Many have sought to destabilize this nation to drive out Western culture our way of life but none have done so as effectively is those who line up under the banner of the Democrat Party. Your Sanctuary cities are nothing more than the forward operating bases of an Insurgency that is clearly social engineering to destroy the nation.",
+      "language": "en",
+      "created_at": "2026-02-12T09:28:13Z",
+      "reply_count": 8,
+      "retweet_count": 31,
+      "quote_count": 0,
+      "like_count": 217,
+      "bookmark_count": 1,
+      "view_count": 1308,
+      "author": {
+        "id": "1457928124658765825",
+        "handle": "CondemnedUSA",
+        "name": "Treniss J. Evans III",
+        "url": "https://x.com/CondemnedUSA",
+        "description": "The Case For America Host on Real Americas Voice, January 6th Expert, Author, Film Maker, Founder Condemned USA Legal Advocacy,  Public Speaker, Journalist.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Canyon Lake, Texas USA!",
+        "website_url": "http://www.condemnedusa.com",
+        "created_at": "2021-11-09T04:29:20Z",
+        "follower_count": 33156,
+        "following_count": 2525,
+        "tweet_count": 17095,
+        "media_count": 1242,
+        "like_count": 24579,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Legal Services"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1765672801413787649/CeNII4Bm_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1457928124658765825/1730116521",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1841183360145584546"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": true,
+      "edit": {
+        "tweet_ids": [
+          "2021879003754234306"
+        ],
+        "editable_until": "2026-02-12T10:28:13Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021879003754234306",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1457928124658765825",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021820268008943799",
+      "position": 22,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/crazyuncletim/status/2021820268008943799",
+      "text": "@RepSusieLee https://t.co/HiBO5GQKZy",
+      "language": "qme",
+      "created_at": "2026-02-12T05:34:50Z",
+      "reply_count": 3,
+      "retweet_count": 89,
+      "quote_count": 4,
+      "like_count": 275,
+      "bookmark_count": 7,
+      "view_count": 2599,
+      "author": {
+        "id": "44312884",
+        "handle": "crazyuncletim",
+        "name": "CrazyUncleTim 🇺🇸 🇬🇷 🇮🇱 🇦🇪",
+        "url": "https://x.com/crazyuncletim",
+        "description": "Off-grid, Photog, Drone Pilot, Beekeeper, Honeywell Space Academy for Educators, Pedaled trike up US west coast, @NASASocial STS-135 Tweetup, Bitcoin Miner",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "USA",
+        "website_url": null,
+        "created_at": "2009-06-03T07:07:59Z",
+        "follower_count": 1850,
+        "following_count": 321,
+        "tweet_count": 48207,
+        "media_count": 16464,
+        "like_count": 233902,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1436116420505464845/9XqiylNb_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/44312884/1611685806",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2021820265890820099",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HA7y0dwbsAMlrks.jpg",
+          "page_url": "https://x.com/crazyuncletim/status/2021820268008943799/photo/1",
+          "width": 1179,
+          "height": 1040,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": {
+        "id": "96683cc9126741d1",
+        "name": "United States",
+        "full_name": "United States",
+        "type": "country",
+        "country": "United States",
+        "country_code": "US",
+        "bounding_box": [
+          [
+            -179.231086,
+            13.182335
+          ],
+          [
+            -179.231086,
+            71.434357
+          ],
+          [
+            179.859685,
+            71.434357
+          ],
+          [
+            179.859685,
+            13.182335
+          ],
+          [
+            -179.231086,
+            13.182335
+          ]
+        ]
+      },
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021820268008943799"
+        ],
+        "editable_until": "2026-02-12T06:34:50Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021820268008943799",
+        "conversation_id": "2021738481039618200",
+        "author_id": "44312884",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021921565206855958",
+      "position": 23,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/GlowSurfing/status/2021921565206855958",
+      "text": "@RepSusieLee You’re a disgusting, pants-on-fire liar! Just grow a pair and admit it—the only way your sad little Democrat party sniffs another win is by stuffing ballots like it’s Thanksgiving turkey!",
+      "language": "en",
+      "created_at": "2026-02-12T12:17:21Z",
+      "reply_count": 2,
+      "retweet_count": 10,
+      "quote_count": 0,
+      "like_count": 217,
+      "bookmark_count": 0,
+      "view_count": 1122,
+      "author": {
+        "id": "1608519064510513152",
+        "handle": "GlowSurfing",
+        "name": "GINGERSKOL💜💛",
+        "url": "https://x.com/GlowSurfing",
+        "description": "Just a gal from Minny who loves ✝️🇺🇸🗽🏈⚾️ and hates being a REDhead in a blue state😖. #SKOL | 🚫DMs",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Minnesota, USA",
+        "website_url": null,
+        "created_at": "2022-12-29T17:44:06Z",
+        "follower_count": 50158,
+        "following_count": 39508,
+        "tweet_count": 113013,
+        "media_count": 26191,
+        "like_count": 494792,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2122837062487343104/TEgREF8l_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1608519064510513152/1672555233",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021921565206855958"
+        ],
+        "editable_until": "2026-02-12T13:17:21Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021921565206855958",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1608519064510513152",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021915103550222379",
+      "position": 24,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ManOfSorrows7/status/2021915103550222379",
+      "text": "@RepSusieLee Democrats intentionally flooded our country with illegals to cheat in elections. \nOf course you don’t want people to show Voter ID in elections.",
+      "language": "en",
+      "created_at": "2026-02-12T11:51:40Z",
+      "reply_count": 13,
+      "retweet_count": 92,
+      "quote_count": 3,
+      "like_count": 273,
+      "bookmark_count": 6,
+      "view_count": 3579,
+      "author": {
+        "id": "1812158562187051008",
+        "handle": "ManOfSorrows7",
+        "name": "Man of Sorrows",
+        "url": "https://x.com/ManOfSorrows7",
+        "description": "Talk about God or politics? I follow back. Learn to be a GOOD CITIZEN. Make the world a better place. US Army Vet: Isaiah 53:3: No Crypto & No Porn",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Tennessee, USA",
+        "website_url": null,
+        "created_at": "2024-07-13T16:14:17Z",
+        "follower_count": 3708,
+        "following_count": 3690,
+        "tweet_count": 7959,
+        "media_count": 695,
+        "like_count": 65591,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2007863107553521664/8vi-TutM_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1812158562187051008/1770567982",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2021915103550222379"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": true,
+      "quoted_tweet": {
+        "object": "tweet",
+        "id": "2010540008055484837",
+        "url": "https://x.com/VincentOshana/status/2010540008055484837",
+        "text": "Never forget that in 2023 the Biden administration sent bulldozers to lift razor wire Texas put up to stop illegal crossings. \n\nThis invasion was intentional and coordinated no one has been held accountable. https://t.co/yYyA30di96",
+        "language": "en",
+        "created_at": "2026-01-12T02:31:06Z",
+        "reply_count": 319,
+        "retweet_count": 4356,
+        "quote_count": 229,
+        "like_count": 21104,
+        "bookmark_count": 1706,
+        "view_count": 679649,
+        "author": {
+          "id": "50480436",
+          "handle": "VincentOshana",
+          "name": "VINCENT OSHANA",
+          "url": "https://x.com/VincentOshana",
+          "description": "Actor🎭Comedian🎤Veteran🇺🇸Storm Chaser🌪DareDevil👺Uncle of 5👨‍🍼Gun Enthusiast🔫 Assyrian Lion🦁Valuetainment Content Creator",
+          "description_language": null,
+          "description_urls": [],
+          "location": "Florida, USA",
+          "website_url": "https://vtmerch.com/faithoverfear",
+          "created_at": "2009-06-24T23:33:23Z",
+          "follower_count": 158116,
+          "following_count": 349,
+          "tweet_count": 3853,
+          "media_count": 981,
+          "like_count": 6853,
+          "is_blue_verified": true,
+          "is_verified": false,
+          "verified_type": null,
+          "is_protected": false,
+          "is_possibly_sensitive": false,
+          "professional": {
+            "type": "business",
+            "categories": [
+              "Content Creator"
+            ]
+          },
+          "avatar_url": "https://pbs.twimg.com/profile_images/1710592708182421504/WajOJAUV_normal.jpg",
+          "banner_url": "https://pbs.twimg.com/profile_banners/50480436/1701659044",
+          "avatar_shape": "circle",
+          "pinned_tweet_ids": [],
+          "affiliation": null
+        },
+        "in_reply_to": null,
+        "reply_policy": null,
+        "is_quote": false,
+        "quoted_tweet": null,
+        "urls": [],
+        "hashtags": [],
+        "symbols": [],
+        "smart_tags": [],
+        "mentions": [],
+        "timestamps": [],
+        "media": [
+          {
+            "id": "2010539937293107200",
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2010539937293107200/img/4J7xMQvIhNjH4Ddo.jpg",
+            "page_url": "https://x.com/VincentOshana/status/2010540008055484837/video/1",
+            "width": 1726,
+            "height": 1080,
+            "alt_text": null,
+            "duration_ms": 26233,
+            "video_url": "https://video.twimg.com/amplify_video/2010539937293107200/vid/avc1/1726x1080/sm2cpGAqoehO_9-f.mp4?tag=21",
+            "view_count": null
+          }
+        ],
+        "card": null,
+        "article": null,
+        "place": null,
+        "community_note": null,
+        "community_id": null,
+        "grok_conversation": null,
+        "posted_with": null,
+        "is_paid_promotion": null,
+        "has_ai_generated_media": null,
+        "is_possibly_sensitive": false,
+        "is_long": false,
+        "edit": {
+          "tweet_ids": [
+            "2010540008055484837"
+          ],
+          "editable_until": "2026-01-12T03:31:06Z",
+          "edits_remaining": 5
+        },
+        "ids": {
+          "tweet_id": "2010540008055484837",
+          "conversation_id": "2010540008055484837",
+          "author_id": "50480436",
+          "quoted_tweet_id": null
+        }
+      },
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021915103550222379"
+        ],
+        "editable_until": "2026-02-12T12:51:40Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021915103550222379",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1812158562187051008",
+        "quoted_tweet_id": "2010540008055484837"
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2022159637882319136",
+      "position": 25,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/nomandatesco/status/2022159637882319136",
+      "text": "@RepSusieLee You are a liar. \n\nAll you need is documentation of any change in your voter registration \n\nFor example if you move- bring an energy bill or water bill\n\nIf you get married bring your marriage certificate \n\nIt’s not rocket science. \n\nYou are a liar. https://t.co/f31ckzoVhH",
+      "language": "en",
+      "created_at": "2026-02-13T04:03:22Z",
+      "reply_count": 3,
+      "retweet_count": 34,
+      "quote_count": 0,
+      "like_count": 146,
+      "bookmark_count": 2,
+      "view_count": 1019,
+      "author": {
+        "id": "1344401582557786113",
+        "handle": "nomandatesco",
+        "name": "𝕊𝕔𝕒𝕣𝕪 𝔼𝕝𝕖𝕔𝕥𝕚𝕠𝕟 𝔻𝕖𝕟𝕚𝕖𝕣 🇺🇸",
+        "url": "https://x.com/nomandatesco",
+        "description": "𝕊𝕥𝕒𝕟𝕕 𝕗𝕠𝕣 𝕥𝕙𝕖 🇺🇸 & 𝕂𝕟𝕖𝕖𝕝 𝕒𝕥 𝕥𝕙𝕖 ✝️ 🆃🅱🅸🆈🆃🅲❤️𝚂𝚝𝚊𝚢 𝙵𝚛𝚘𝚜𝚝𝚢 & 𝚄𝚗𝚐𝚘𝚟𝚎𝚛𝚗𝚊𝚋𝚕𝚎 👊𝚁𝚃 𝚋𝚢 𝙼𝙰𝙶𝙰 𝙺𝙸𝙽𝙶 𝙳𝙹𝚃𝚡4",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Florida, USA formerly Colorado",
+        "website_url": "https://buymeacoffee.com/nomandates",
+        "created_at": "2020-12-30T21:55:12Z",
+        "follower_count": 60351,
+        "following_count": 44994,
+        "tweet_count": 99783,
+        "media_count": 13550,
+        "like_count": 106016,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1878274021319491584/dX_x2mmP_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1344401582557786113/1670177989",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1652207967775883266"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2022159633436061697",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HBAneQYXMAErVkk.jpg",
+          "page_url": "https://x.com/nomandatesco/status/2022159637882319136/photo/1",
+          "width": 500,
+          "height": 726,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2022159637882319136"
+        ],
+        "editable_until": "2026-02-13T05:03:22Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2022159637882319136",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1344401582557786113",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2022055626780852551",
+      "position": 26,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/babybeginner/status/2022055626780852551",
+      "text": "@RepSusieLee Don’t even try to pull this crap that women are too stupid to get ID.  Don’t even think of painting us as imbeciles.  \n\nDon’t you DARE hide behind our skirts for this.",
+      "language": "en",
+      "created_at": "2026-02-12T21:10:04Z",
+      "reply_count": 4,
+      "retweet_count": 8,
+      "quote_count": 0,
+      "like_count": 182,
+      "bookmark_count": 0,
+      "view_count": 1189,
+      "author": {
+        "id": "810635767135354880",
+        "handle": "babybeginner",
+        "name": "Jennifer 🟥🔴🧙‍♀️🦉🐈‍⬛ 🦖",
+        "url": "https://x.com/babybeginner",
+        "description": "Baby beginner painter learning something new. Writer with a sharp pen. Questioning norms, sparking laughs, and exposing life’s absurdities.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "United States",
+        "website_url": "https://buymeacoffee.com/bruiserthecat",
+        "created_at": "2016-12-19T00:00:02Z",
+        "follower_count": 75000,
+        "following_count": 6647,
+        "tweet_count": 194089,
+        "media_count": 21424,
+        "like_count": 537708,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1027380733780750336/1vxVHT8N_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/810635767135354880/1714725036",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1163478536297930753"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2022055626780852551"
+        ],
+        "editable_until": "2026-02-12T22:10:04Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2022055626780852551",
+        "conversation_id": "2021738481039618200",
+        "author_id": "810635767135354880",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021792513733116113",
+      "position": 27,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/subvet1972/status/2021792513733116113",
+      "text": "@RepSusieLee https://t.co/Pkk3z4lcH8",
+      "language": "qme",
+      "created_at": "2026-02-12T03:44:33Z",
+      "reply_count": 8,
+      "retweet_count": 68,
+      "quote_count": 1,
+      "like_count": 252,
+      "bookmark_count": 5,
+      "view_count": 1928,
+      "author": {
+        "id": "1521528238899482624",
+        "handle": "subvet1972",
+        "name": "SUBVET-LCDR",
+        "url": "https://x.com/subvet1972",
+        "description": "@USN Submarine Vet LCDR, USN (Ret) ... Trump wields the Veto and the Senate is Conviction Proof from Impeachment.  RUBIO 2028!",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Clark County Nevada",
+        "website_url": null,
+        "created_at": "2022-05-03T16:33:21Z",
+        "follower_count": 5140,
+        "following_count": 5413,
+        "tweet_count": 29382,
+        "media_count": 7232,
+        "like_count": 15626,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1854535414008422402/sx4BftZc_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1521528238899482624/1794260097",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129240670359683531"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2021792507521380356",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HA7ZktxbsAQ86Vp.jpg",
+          "page_url": "https://x.com/subvet1972/status/2021792513733116113/photo/1",
+          "width": 1290,
+          "height": 1438,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021792513733116113"
+        ],
+        "editable_until": "2026-02-12T04:44:33Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021792513733116113",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1521528238899482624",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021990464799596713",
+      "position": 28,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/LorrieAnn25/status/2021990464799596713",
+      "text": "My God you're either really stupid or a really big liar. Because all you have to do is prove that you are an American citizen in order to REGISTER to vote and then show an ID to prove you are that person who is registered to vote when you vote. Stop acting like women are all as dumb as you are!",
+      "language": "en",
+      "created_at": "2026-02-12T16:51:08Z",
+      "reply_count": 8,
+      "retweet_count": 10,
+      "quote_count": 0,
+      "like_count": 170,
+      "bookmark_count": 0,
+      "view_count": 1142,
+      "author": {
+        "id": "1518940712586334209",
+        "handle": "LorrieAnn25",
+        "name": "MAGA Lorrie Ann 🇺🇲🇺🇲🇺🇸 AMERICA FIRST",
+        "url": "https://x.com/LorrieAnn25",
+        "description": "Reformed Democrat after 30 years. Not affiliated with Dems or Republicans. I insult everybody equally. \n\n988 Suicide and Crisis Hotline",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "USA",
+        "website_url": null,
+        "created_at": "2022-04-26T13:11:11Z",
+        "follower_count": 57014,
+        "following_count": 23605,
+        "tweet_count": 194772,
+        "media_count": 23419,
+        "like_count": 284565,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2113389271629328384/7Zfvzlmf_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1518940712586334209/1796341174",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130161929033306279"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": true,
+      "edit": {
+        "tweet_ids": [
+          "2021990464799596713"
+        ],
+        "editable_until": "2026-02-12T17:51:08Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021990464799596713",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1518940712586334209",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2022056233570803995",
+      "position": 29,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/RavenWolf369/status/2022056233570803995",
+      "text": "@RepSusieLee How did you vote without ID? https://t.co/S8sVnR6BRc",
+      "language": "en",
+      "created_at": "2026-02-12T21:12:28Z",
+      "reply_count": 0,
+      "retweet_count": 18,
+      "quote_count": 0,
+      "like_count": 348,
+      "bookmark_count": 5,
+      "view_count": 2350,
+      "author": {
+        "id": "760636688850911232",
+        "handle": "RavenWolf369",
+        "name": "Nancy - RavenWolf369 🐦‍⬛ 🐺 ✌🏼",
+        "url": "https://x.com/RavenWolf369",
+        "description": "Mother, Disabled RN, Patriot 🇺🇸\nAssociate with Fullscript. Save on your name brand supplements. 👇🏼 \nhttps://t.co/68IbrKzVeB",
+        "description_language": "en",
+        "description_urls": [
+          "https://us.fullscript.com/welcome/nancybradyrn"
+        ],
+        "location": "New Jersey, USA",
+        "website_url": "https://linktr.ee/peacefulvibes369",
+        "created_at": "2016-08-03T00:41:33Z",
+        "follower_count": 2921,
+        "following_count": 2519,
+        "tweet_count": 51792,
+        "media_count": 10089,
+        "like_count": 59429,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2096362016592019460/2esszHdg_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/760636688850911232/1791236968",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2113270607110402057"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2022056228902313984",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HA_JbUeWoAABzgv.jpg",
+          "page_url": "https://x.com/RavenWolf369/status/2022056233570803995/photo/1",
+          "width": 1170,
+          "height": 1554,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2022056233570803995"
+        ],
+        "editable_until": "2026-02-12T22:12:28Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2022056233570803995",
+        "conversation_id": "2021738481039618200",
+        "author_id": "760636688850911232",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2022037038472868153",
+      "position": 30,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/RonColeman/status/2022037038472868153",
+      "text": "@RepSusieLee @jjauthor https://t.co/wgwngtc8AJ",
+      "language": "qme",
+      "created_at": "2026-02-12T19:56:12Z",
+      "reply_count": 1,
+      "retweet_count": 10,
+      "quote_count": 0,
+      "like_count": 142,
+      "bookmark_count": 1,
+      "view_count": 3049,
+      "author": {
+        "id": "18604137",
+        "handle": "RonColeman",
+        "name": "Ron Coleman",
+        "url": "https://x.com/RonColeman",
+        "description": "Lawyer; trials & appeals. Conservative; orthodox (the Jewish kind). Husband of @janebcoleman. Via Brooklyn and Jersey. Podcast: @colemannation1.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Newark, NJ",
+        "website_url": "https://roncolemanlaw.com",
+        "created_at": "2009-01-04T15:53:04Z",
+        "follower_count": 281887,
+        "following_count": 2750,
+        "tweet_count": 504194,
+        "media_count": 26755,
+        "like_count": 501875,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Lawyer & Law Firm"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1902358608911753216/M6VWtzJA_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/18604137/1776198140",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130299720954524121"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        },
+        {
+          "id": "177584156",
+          "handle": "jjauthor",
+          "name": "Janie Johnson - America is Exceptional"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2022036984957743105",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2022036984957743105/img/PSY7Po89T-XU3ZOc.jpg",
+          "page_url": "https://x.com/RonColeman/status/2022037038472868153/video/1",
+          "width": 1600,
+          "height": 900,
+          "alt_text": null,
+          "duration_ms": 5000,
+          "video_url": "https://video.twimg.com/amplify_video/2022036984957743105/vid/avc1/1600x900/oLz6ZI3elSIZsNlE.mp4?tag=21",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2022037038472868153"
+        ],
+        "editable_until": "2026-02-12T20:56:12Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2022037038472868153",
+        "conversation_id": "2021738481039618200",
+        "author_id": "18604137",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021941433733730545",
+      "position": 31,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/libre05179304/status/2021941433733730545",
+      "text": "@RepSusieLee You people are at this point criminal liars! https://t.co/09XfopR9fU",
+      "language": "en",
+      "created_at": "2026-02-12T13:36:18Z",
+      "reply_count": 9,
+      "retweet_count": 56,
+      "quote_count": 0,
+      "like_count": 242,
+      "bookmark_count": 1,
+      "view_count": 1699,
+      "author": {
+        "id": "1513283461775302663",
+        "handle": "libre05179304",
+        "name": "Ultra MAGA Libre🍊🇺🇸👊",
+        "url": "https://x.com/libre05179304",
+        "description": "Be silly be honest be kind be free! \nMy pronoun is AMERICAN! \nAmerica First MAGA!\nMarried to @tiny5669\nSurvived 60 70 80s and 90s don't get me started! DM=BLOCK",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "United States",
+        "website_url": null,
+        "created_at": "2022-04-10T22:31:27Z",
+        "follower_count": 16442,
+        "following_count": 15832,
+        "tweet_count": 190175,
+        "media_count": 10728,
+        "like_count": 113388,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Social Media Influencer"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1978616024137129984/Sqt5YSXn_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1513283461775302663/1736607801",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1693265225657503947"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2021941431510986752",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HA9hBO3bcAAa0M_.jpg",
+          "page_url": "https://x.com/libre05179304/status/2021941433733730545/photo/1",
+          "width": 1320,
+          "height": 1607,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021941433733730545"
+        ],
+        "editable_until": "2026-02-12T14:36:18Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021941433733730545",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1513283461775302663",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021810924705693956",
+      "position": 32,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/TruthSetFreeInf/status/2021810924705693956",
+      "text": "@RepSusieLee With 38.3 million registration errors our voter rolls are garbage. \n\nHow condescending of you to imply that women in 2026 aren’t intelligent enough to manage their identification documents. But then again, some people can’t even define what a woman is. https://t.co/I4mBoIXJzA",
+      "language": "en",
+      "created_at": "2026-02-12T04:57:42Z",
+      "reply_count": 11,
+      "retweet_count": 52,
+      "quote_count": 3,
+      "like_count": 237,
+      "bookmark_count": 14,
+      "view_count": 2212,
+      "author": {
+        "id": "1768043802961309697",
+        "handle": "TruthSetFreeInf",
+        "name": "TruthSetsYouFreeInfo",
+        "url": "https://x.com/TruthSetFreeInf",
+        "description": null,
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2024-03-13T22:37:59Z",
+        "follower_count": 162,
+        "following_count": 439,
+        "tweet_count": 841,
+        "media_count": 313,
+        "like_count": 1650,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1768044472825249793/CyxTgezC_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1768043802961309697/1710372705",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2080020498952728987"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2021810919530278912",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HA7qUb2bsAASyJL.jpg",
+          "page_url": "https://x.com/TruthSetFreeInf/status/2021810924705693956/photo/1",
+          "width": 1500,
+          "height": 1941,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021810924705693956"
+        ],
+        "editable_until": "2026-02-12T05:57:42Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021810924705693956",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1768043802961309697",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2022021798783500493",
+      "position": 33,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/mickitiki/status/2022021798783500493",
+      "text": "@RepSusieLee @WayneS333 Hey retard, you meant to say it would prevent illegals from voting since that’s your fantasy of America becoming a third world country. You lowlife POS.",
+      "language": "en",
+      "created_at": "2026-02-12T18:55:38Z",
+      "reply_count": 2,
+      "retweet_count": 6,
+      "quote_count": 0,
+      "like_count": 136,
+      "bookmark_count": 0,
+      "view_count": 782,
+      "author": {
+        "id": "769927146617856000",
+        "handle": "mickitiki",
+        "name": "Micki way",
+        "url": "https://x.com/mickitiki",
+        "description": "2nd account,purged 30,000, Trump is my President, MAGA, unvaxxed, followed by Catturd, Scott Presler, Rudy Giuliani, Gunther Eagleman, America First🇺🇸",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Tennessee, USA",
+        "website_url": null,
+        "created_at": "2016-08-28T15:58:31Z",
+        "follower_count": 157594,
+        "following_count": 45688,
+        "tweet_count": 254334,
+        "media_count": 35973,
+        "like_count": 495418,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1034014997666582528/fB7MnK2m_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/769927146617856000/1642027449",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1966898871474549227"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        },
+        {
+          "id": "1460999679815163912",
+          "handle": "WayneS333",
+          "name": "stan"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2022021798783500493"
+        ],
+        "editable_until": "2026-02-12T19:55:38Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2022021798783500493",
+        "conversation_id": "2021738481039618200",
+        "author_id": "769927146617856000",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021917145689636878",
+      "position": 34,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/BrandieWithABee/status/2021917145689636878",
+      "text": "@RepSusieLee Have you seen a doctor, lady? Are you having a stroke?",
+      "language": "en",
+      "created_at": "2026-02-12T11:59:47Z",
+      "reply_count": 2,
+      "retweet_count": 8,
+      "quote_count": 0,
+      "like_count": 117,
+      "bookmark_count": 0,
+      "view_count": 700,
+      "author": {
+        "id": "1585431220447485952",
+        "handle": "BrandieWithABee",
+        "name": "Brandie with a 🐝",
+        "url": "https://x.com/BrandieWithABee",
+        "description": "Trump's Online War Machine-Dilley Meme Team. I meme for the luv & the lolz. Bigfoot enthusiast 👣",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://www.dilleymemeteam.com/",
+        "created_at": "2022-10-27T00:40:39Z",
+        "follower_count": 41136,
+        "following_count": 1381,
+        "tweet_count": 97624,
+        "media_count": 25582,
+        "like_count": 152771,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2074685965025587200/MZTY7p8n_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1585431220447485952/1783400653",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2095544432753832020"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021917145689636878"
+        ],
+        "editable_until": "2026-02-12T12:59:47Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021917145689636878",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1585431220447485952",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021863847884112336",
+      "position": 35,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Holyfield67/status/2021863847884112336",
+      "text": "@RepSusieLee She’s correct. It will prohibit Illegals from voting in a U.S. election. She said millions, I didn’t.",
+      "language": "en",
+      "created_at": "2026-02-12T08:28:00Z",
+      "reply_count": 2,
+      "retweet_count": 6,
+      "quote_count": 0,
+      "like_count": 114,
+      "bookmark_count": 0,
+      "view_count": 899,
+      "author": {
+        "id": "379498878",
+        "handle": "Holyfield67",
+        "name": "Brian Scott",
+        "url": "https://x.com/Holyfield67",
+        "description": "#NuclearMAGA #UltraMAGA #Patriot/Conservative. #GOD BLESS THE #USA",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2011-09-25T02:27:16Z",
+        "follower_count": 62009,
+        "following_count": 50902,
+        "tweet_count": 85852,
+        "media_count": 13242,
+        "like_count": 24055,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1472393537274716174/04AGkdk5_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/379498878/1721345384",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1797404078277853639"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1079061579973439488",
+          "handle": "RepSusieLee",
+          "name": "Congresswoman Susie Lee"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2021863847884112336"
+        ],
+        "editable_until": "2026-02-12T09:28:00Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021863847884112336",
+        "conversation_id": "2021738481039618200",
+        "author_id": "379498878",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2021990049496137929",
+      "position": 36,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ElvisSShepherd/status/2021990049496137929",
+      "text": "Incorrect! \n\nunder the current version of the SAVE Act (as passed by the House in early 2026, likely H.R. 22 or a similar iteration like the SAVE America Act), a married woman (or anyone with a name change) can generally still register to vote by providing their birth certificate (as proof of U.S. citizenship) along with a marriage certificate (or similar name-change document) plus a current photo ID that matches their present legal name.\n\nElvis call to pass the Save Act!\n\nClearly they can get a Voter ID…..",
+      "language": "en",
+      "created_at": "2026-02-12T16:49:29Z",
+      "reply_count": 11,
+      "retweet_count": 32,
+      "quote_count": 1,
+      "like_count": 260,
+      "bookmark_count": 3,
+      "view_count": 2502,
+      "author": {
+        "id": "1602529738026885121",
+        "handle": "ElvisSShepherd",
+        "name": "Elvis S Shepherd",
+        "url": "https://x.com/ElvisSShepherd",
+        "description": "American Patriot! 🇺🇸Husband, Father, Family, Freedom 💪Founding Fathers Crusader! ❤️🇺🇸⚔️ God the Divine, Imminent & Transcendent ✝️",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "USA",
+        "website_url": null,
+        "created_at": "2022-12-13T05:04:45Z",
+        "follower_count": 2473,
+        "following_count": 1296,
+        "tweet_count": 3829,
+        "media_count": 549,
+        "like_count": 7201,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2040417779032215552/tFDHuTtN_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1602529738026885121/1794148887",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1896311277859062030"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2021738481039618200",
+        "user_id": "1079061579973439488",
+        "handle": "RepSusieLee"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2021990044840402944",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HA-NO5oWoAAcoNZ.jpg",
+          "page_url": "https://x.com/ElvisSShepherd/status/2021990049496137929/photo/1",
+          "width": 950,
+          "height": 1143,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": true,
+      "edit": {
+        "tweet_ids": [
+          "2021990049496137929"
+        ],
+        "editable_until": "2026-02-12T17:49:29Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2021990049496137929",
+        "conversation_id": "2021738481039618200",
+        "author_id": "1602529738026885121",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2021738481039618200",
+      "observed_at": "2026-12-08T20:29:15Z"
+    }
+  ]
+}

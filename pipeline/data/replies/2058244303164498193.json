@@ -1,0 +1,161 @@
+{
+  "options": {
+    "tweet": "2058244303164498193"
+  },
+  "results": [
+    {
+      "id": "2058607551625785749",
+      "text": "@Terfs_R Execute him",
+      "full_text": "@Terfs_R Execute him",
+      "created_at": "Sun May 24 17:54:22 +0000 2026",
+      "lang": "en",
+      "user_id": "44196397",
+      "username": "elonmusk",
+      "user_name": "Elon Musk",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "user_description": "https://t.co/ZdBx5WABYx",
+      "user_location": "",
+      "user_url": null,
+      "user_followers_count": 239294175,
+      "user_following_count": 1432,
+      "user_tweet_count": 113764,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Tue Jun 02 20:12:29 +0000 2009",
+      "favorite_count": 75283,
+      "retweet_count": 3486,
+      "reply_count": 2063,
+      "quote_count": 244,
+      "view_count": "1091998",
+      "bookmark_count": 583,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": false,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2058244303164498193",
+      "in_reply_to_status_id": "2058244303164498193",
+      "in_reply_to_user_id": "1537874097744629760",
+      "in_reply_to_screen_name": "Terfs_R",
+      "display_text_range": [
+        9,
+        20
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "1537874097744629760",
+          "username": "Terfs_R",
+          "name": "TERFs ‘r’ us ©️",
+          "indices": [
+            0,
+            8
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": null,
+      "editable_until_msecs": null,
+      "edits_remaining": null,
+      "is_edit_eligible": null,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "44196397",
+        "handle": "elonmusk",
+        "name": "Elon Musk",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+        "description": "https://t.co/ZdBx5WABYx",
+        "location": ""
+      },
+      "like_count": 75283,
+      "url": "https://x.com/elonmusk/status/2058607551625785749"
+    },
+    {
+      "id": "2058607551625785749",
+      "text": "@Terfs_R Execute him",
+      "full_text": "@Terfs_R Execute him",
+      "created_at": "Sun May 24 17:54:22 +0000 2026",
+      "lang": "en",
+      "user_id": "44196397",
+      "username": "elonmusk",
+      "user_name": "Elon Musk",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "user_description": "https://t.co/ZdBx5WABYx",
+      "user_location": "",
+      "user_url": null,
+      "user_followers_count": 239294201,
+      "user_following_count": 1432,
+      "user_tweet_count": 113766,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Tue Jun 02 20:12:29 +0000 2009",
+      "favorite_count": 75283,
+      "retweet_count": 3486,
+      "reply_count": 2063,
+      "quote_count": 244,
+      "view_count": "1091998",
+      "bookmark_count": 583,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": false,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2058244303164498193",
+      "in_reply_to_status_id": "2058244303164498193",
+      "in_reply_to_user_id": "1537874097744629760",
+      "in_reply_to_screen_name": "Terfs_R",
+      "display_text_range": [
+        9,
+        20
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "1537874097744629760",
+          "username": "Terfs_R",
+          "name": "TERFs ‘r’ us ©️",
+          "indices": [
+            0,
+            8
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": null,
+      "editable_until_msecs": null,
+      "edits_remaining": null,
+      "is_edit_eligible": null,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "44196397",
+        "handle": "elonmusk",
+        "name": "Elon Musk",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+        "description": "https://t.co/ZdBx5WABYx",
+        "location": ""
+      },
+      "like_count": 75283,
+      "url": "https://x.com/elonmusk/status/2058607551625785749"
+    }
+  ]
+}

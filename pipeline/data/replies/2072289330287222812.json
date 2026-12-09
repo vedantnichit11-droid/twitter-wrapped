@@ -1,0 +1,84 @@
+{
+  "options": {
+    "tweet": "2072289330287222812"
+  },
+  "results": [
+    {
+      "id": "2072302321082470583",
+      "text": "@PlayStation You are killing ownership. You are killing legal preservation. You are killing discoverability. You are killing publishers. You are killing developers. This is a move that might slightly improve bottom lines, but tear down every other aspect of this medium. Well done! You f*d up!",
+      "full_text": "@PlayStation You are killing ownership. You are killing legal preservation. You are killing discoverability. You are killing publishers. You are killing developers. This is a move that might slightly improve bottom lines, but tear down every other aspect of this medium. Well done! You f*d up!",
+      "created_at": "Wed Jul 01 12:52:29 +0000 2026",
+      "lang": "en",
+      "user_id": "1187020753834774529",
+      "username": "DoesItPlay1",
+      "user_name": "Does it play?",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/1896974228777213952/yaSrlLBN_normal.jpg",
+      "user_description": "Working to ensure games and hardware remain accessible now and always. Testing commercial releases offline. Pls support us: https://t.co/VsRQj28P7t",
+      "user_location": "",
+      "user_url": "https://t.co/FKXulBbUI2",
+      "user_followers_count": 52052,
+      "user_following_count": 465,
+      "user_tweet_count": 25895,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Wed Oct 23 14:59:57 +0000 2019",
+      "favorite_count": 111237,
+      "retweet_count": 5340,
+      "reply_count": 332,
+      "quote_count": 51,
+      "view_count": "3195694",
+      "bookmark_count": 1501,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": false,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2072289330287222812",
+      "in_reply_to_status_id": "2072289330287222812",
+      "in_reply_to_user_id": "10671602",
+      "in_reply_to_screen_name": "PlayStation",
+      "display_text_range": [
+        13,
+        293
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "10671602",
+          "username": "PlayStation",
+          "name": "PlayStation",
+          "indices": [
+            0,
+            12
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": null,
+      "editable_until_msecs": null,
+      "edits_remaining": null,
+      "is_edit_eligible": null,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1187020753834774529",
+        "handle": "DoesItPlay1",
+        "name": "Does it play?",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1896974228777213952/yaSrlLBN_normal.jpg",
+        "description": "Working to ensure games and hardware remain accessible now and always. Testing commercial releases offline. Pls support us: https://t.co/VsRQj28P7t",
+        "location": ""
+      },
+      "like_count": 111237,
+      "url": "https://x.com/DoesItPlay1/status/2072302321082470583"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "options": {
+    "tweet": "2078273403044123001"
+  },
+  "results": [
+    {
+      "id": "2078359930969510314",
+      "text": "@AndyX27_ Primero: las manos significan “burro”\n\nSegundo: las señas con los dedos de las manos significa “comer”\n\nSignificado: “Nosotros comemos carne de burro”",
+      "full_text": "@AndyX27_ Primero: las manos significan “burro”\n\nSegundo: las señas con los dedos de las manos significa “comer”\n\nSignificado: “Nosotros comemos carne de burro”",
+      "created_at": "Sat Jul 18 06:03:16 +0000 2026",
+      "lang": "es",
+      "user_id": "1410778457320067072",
+      "username": "OscarLp03585152",
+      "user_name": "Oscar Lobb",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2040595537150242817/k-TwJAUH_normal.jpg",
+      "user_description": "Aprendiz y observador de la vida y de la conducta humana de una sociedad en decadencia. El mundo mágico donde la vanidad se exalta y se exhibe.",
+      "user_location": "",
+      "user_url": null,
+      "user_followers_count": 282,
+      "user_following_count": 376,
+      "user_tweet_count": 22736,
+      "user_verified": false,
+      "user_is_blue_verified": false,
+      "user_created_at": "Fri Jul 02 01:53:11 +0000 2021",
+      "favorite_count": 27726,
+      "retweet_count": 470,
+      "reply_count": 481,
+      "quote_count": 44,
+      "view_count": "1238915",
+      "bookmark_count": 348,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": false,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2078273403044123001",
+      "in_reply_to_status_id": "2078273403044123001",
+      "in_reply_to_user_id": "1947541851357024256",
+      "in_reply_to_screen_name": "AndyX27_",
+      "display_text_range": [
+        10,
+        160
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "1947541851357024256",
+          "username": "AndyX27_",
+          "name": "Andres 🧢",
+          "indices": [
+            0,
+            9
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": null,
+      "editable_until_msecs": null,
+      "edits_remaining": null,
+      "is_edit_eligible": null,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1410778457320067072",
+        "handle": "OscarLp03585152",
+        "name": "Oscar Lobb",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2040595537150242817/k-TwJAUH_normal.jpg",
+        "description": "Aprendiz y observador de la vida y de la conducta humana de una sociedad en decadencia. El mundo mágico donde la vanidad se exalta y se exhibe.",
+        "location": ""
+      },
+      "like_count": 27726,
+      "url": "https://x.com/OscarLp03585152/status/2078359930969510314"
+    }
+  ]
+}

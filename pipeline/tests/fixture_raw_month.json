@@ -1,0 +1,182 @@
+{
+  "month": "2026-01",
+  "created_at": "2026-01-01T00:00:00+00:00",
+  "buckets": {
+    "global_viral": {
+      "query": "min_faves:450000 since:2026-01-01 until:2026-02-01",
+      "done": true,
+      "next": null,
+      "pages": [
+        {
+          "object": "run",
+          "id": "run_fixture_global_1",
+          "source": "x",
+          "operation": "tweets/search",
+          "status": "succeeded",
+          "count": 5,
+          "has_more": false,
+          "next": null,
+          "cost": {"credits": 1},
+          "results": [
+            {
+              "object": "tweet",
+              "id": "1900000000000000001",
+              "position": 1,
+              "is_promoted": false,
+              "url": "https://x.com/alice_x/status/1900000000000000001",
+              "text": "Hot take about AI",
+              "language": "en",
+              "created_at": "2026-01-14T18:22:00Z",
+              "reply_count": 19200,
+              "retweet_count": 84000,
+              "quote_count": 11400,
+              "like_count": 512000,
+              "bookmark_count": 900,
+              "view_count": 42000000,
+              "author": {
+                "id": "1001",
+                "handle": "alice_x",
+                "name": "Alice",
+                "description": "bio",
+                "location": "Pune, India",
+                "avatar_url": "https://pbs.twimg.com/a.jpg"
+              },
+              "retweeted_tweet": null,
+              "media": []
+            },
+            {
+              "object": "tweet",
+              "id": "1900000000000000002",
+              "position": 2,
+              "is_promoted": false,
+              "url": "https://x.com/bob/status/1900000000000000002",
+              "text": "RT @someone: not an original",
+              "language": "en",
+              "created_at": "2026-01-15T10:00:00Z",
+              "reply_count": 1,
+              "retweet_count": 2,
+              "quote_count": 0,
+              "like_count": 500000,
+              "view_count": 900000,
+              "author": {"id": "1002", "handle": "bob", "name": "Bob", "description": null, "location": null, "avatar_url": null},
+              "retweeted_tweet": {"object": "tweet", "id": "1900000000000000999", "text": "the original"},
+              "media": []
+            },
+            {
+              "object": "tweet",
+              "id": "1900000000000000003",
+              "position": 3,
+              "is_promoted": false,
+              "url": "https://x.com/cy/status/1900000000000000003",
+              "text": "Posted at month boundary",
+              "language": "en",
+              "created_at": "2026-02-01T00:00:01Z",
+              "reply_count": 10,
+              "retweet_count": 20,
+              "quote_count": 1,
+              "like_count": 460000,
+              "view_count": 1000000,
+              "author": {"id": "1003", "handle": "cy", "name": "Cy", "description": null, "location": null, "avatar_url": null},
+              "retweeted_tweet": null,
+              "media": []
+            },
+            {
+              "object": "tweet",
+              "id": "1900000000000000004",
+              "position": 4,
+              "is_promoted": false,
+              "url": "https://x.com/d/status/1900000000000000004",
+              "text": "No likes field",
+              "language": "en",
+              "created_at": "2026-01-02T00:00:00Z",
+              "reply_count": 0,
+              "retweet_count": 0,
+              "quote_count": 0,
+              "like_count": null,
+              "view_count": null,
+              "author": {"id": "1004", "handle": "d", "name": "D", "description": null, "location": null, "avatar_url": null},
+              "retweeted_tweet": null,
+              "media": []
+            },
+            {
+              "object": "tweet",
+              "id": "1900000000000000006",
+              "position": 5,
+              "is_promoted": true,
+              "url": "https://x.com/brand/status/1900000000000000006",
+              "text": "Our product is amazing, buy it",
+              "language": "en",
+              "created_at": "2026-01-09T09:00:00Z",
+              "reply_count": 5,
+              "retweet_count": 10,
+              "quote_count": 1,
+              "like_count": 600000,
+              "view_count": 5000000,
+              "author": {"id": "1006", "handle": "brand", "name": "Brand", "description": null, "location": null, "avatar_url": null},
+              "retweeted_tweet": null,
+              "media": []
+            }
+          ]
+        }
+      ]
+    },
+    "hall_of_shame": {
+      "query": "min_replies:20000 max_faves:15000 since:2026-01-01 until:2026-02-01",
+      "done": true,
+      "next": null,
+      "pages": [
+        {
+          "object": "run",
+          "id": "run_fixture_shame_1",
+          "source": "x",
+          "operation": "tweets/search",
+          "status": "succeeded",
+          "count": 2,
+          "has_more": false,
+          "next": null,
+          "cost": {"credits": 1},
+          "results": [
+            {
+              "object": "tweet",
+              "id": "1900000000000000001",
+              "position": 7,
+              "is_promoted": false,
+              "url": "https://x.com/alice_x/status/1900000000000000001",
+              "text": "Hot take about AI",
+              "language": "en",
+              "created_at": "2026-01-14T18:22:00Z",
+              "reply_count": 19200,
+              "retweet_count": 84000,
+              "quote_count": 11400,
+              "like_count": 512000,
+              "view_count": 42000000,
+              "author": {"id": "1001", "handle": "alice_x", "name": "Alice", "description": "bio", "location": "Pune, India", "avatar_url": "https://pbs.twimg.com/a.jpg"},
+              "retweeted_tweet": null,
+              "media": []
+            },
+            {
+              "object": "tweet",
+              "id": "1900000000000000005",
+              "position": 8,
+              "is_promoted": false,
+              "url": "https://x.com/eve_9/status/1900000000000000005",
+              "text": "Ratioed into oblivion",
+              "language": "en",
+              "created_at": "2026-01-20T12:00:00+00:00",
+              "reply_count": 40000,
+              "retweet_count": 1200,
+              "quote_count": 3000,
+              "like_count": 9000,
+              "view_count": 2500000,
+              "author": {"id": "1005", "handle": "eve_9", "name": "Eve", "description": null, "location": null, "avatar_url": null},
+              "retweeted_tweet": null,
+              "media": [
+                {"id": "m1", "type": "photo", "url": "https://pbs.twimg.com/media/m.png", "page_url": null, "width": 1200, "height": 800, "alt_text": null, "duration_ms": null, "video_url": null, "view_count": 1000}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

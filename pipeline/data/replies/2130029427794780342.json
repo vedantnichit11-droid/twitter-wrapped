@@ -1,0 +1,4104 @@
+{
+  "object": "run",
+  "id": "run_kmxz3jglz5c7je45fpgxe3cjbu",
+  "created_at": "2026-12-08T20:28:59.230Z",
+  "livemode": true,
+  "source": "x",
+  "operation": "replies/list",
+  "version": "1.8.0",
+  "schema_url": "https://api.lobstr.io/v2/catalog/x/replies/list",
+  "options": {
+    "tweet": "2130029427794780342",
+    "account": "acc_i2fxcfmezjbahia746bmd3cpx4"
+  },
+  "fields": null,
+  "limit": null,
+  "status": "succeeded",
+  "count": 36,
+  "has_more": true,
+  "next": {
+    "source": "x",
+    "operation": "replies/list",
+    "options": {
+      "tweet": "2130029427794780342",
+      "account": "acc_i2fxcfmezjbahia746bmd3cpx4",
+      "cursor": "cur_3eneftfuevm3j2ioal3xsmh5sypsgock4r2q"
+    }
+  },
+  "cost": {
+    "credits": 1
+  },
+  "balance": {
+    "credits": 13
+  },
+  "duration_ms": 2487,
+  "request_id": "req_2oye34kse5f5dbmpnfkxornih4",
+  "results": [
+    {
+      "object": "tweet",
+      "id": "2130097156682084407",
+      "position": 1,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/catturd2/status/2130097156682084407",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets You should be arrested for treason.",
+      "language": "en",
+      "created_at": "2026-12-08T00:28:32Z",
+      "reply_count": 56,
+      "retweet_count": 767,
+      "quote_count": 5,
+      "like_count": 12871,
+      "bookmark_count": 26,
+      "view_count": 62103,
+      "author": {
+        "id": "1043185714437992449",
+        "handle": "catturd2",
+        "name": "Catturd ™",
+        "url": "https://x.com/catturd2",
+        "description": "The turd you can’t flush.\n\nCheckout our podcast here at https://t.co/2rhKwZ2jIm Monday - Friday 3-4pm ET.",
+        "description_language": "en",
+        "description_urls": [
+          "http://inthelitterbox.com"
+        ],
+        "location": null,
+        "website_url": null,
+        "created_at": "2018-09-21T17:10:30Z",
+        "follower_count": 4032513,
+        "following_count": 10906,
+        "tweet_count": 201447,
+        "media_count": 20432,
+        "like_count": 161446,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1043187066832650240/6iaOQ7xL_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1043185714437992449/1700734478",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130325669691142402"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130097156682084407"
+        ],
+        "editable_until": "2026-12-08T01:28:32Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130097156682084407",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1043185714437992449",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130062969291894866",
+      "position": 2,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/WarNuse/status/2130062969291894866",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets 'Whoever, Owing Allegiance To The United States, Levies War Against Them Or Adheres To Their Enemies, Giving Them Aid And Comfort Within The United States Or Elsewhere, Is Guilty Of Treason And Shall Suffer Death.'\n\n18 U.S.C. § 2381 - Treason\n\nSamantha Jane Power https://t.co/GIkpTAoSkM",
+      "language": "en",
+      "created_at": "2026-12-07T22:12:41Z",
+      "reply_count": 78,
+      "retweet_count": 1100,
+      "quote_count": 37,
+      "like_count": 4504,
+      "bookmark_count": 57,
+      "view_count": 39763,
+      "author": {
+        "id": "819201209991041024",
+        "handle": "WarNuse",
+        "name": "WarNuse",
+        "url": "https://x.com/WarNuse",
+        "description": "A Covfefe Table Book™",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Way North",
+        "website_url": null,
+        "created_at": "2017-01-11T15:16:03Z",
+        "follower_count": 213417,
+        "following_count": 114,
+        "tweet_count": 38632,
+        "media_count": 12488,
+        "like_count": 21,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1198807543205765121/LPhFDOcU_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/819201209991041024/1555106556",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1726051993825726752"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2130062962010275840",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY-A-nfWwAA3Xwn.jpg",
+          "page_url": "https://x.com/WarNuse/status/2130062969291894866/photo/1",
+          "width": 1200,
+          "height": 749,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130062969291894866"
+        ],
+        "editable_until": "2026-12-07T23:12:41Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130062969291894866",
+        "conversation_id": "2130029427794780342",
+        "author_id": "819201209991041024",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130058907230097849",
+      "position": 3,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/GuntherEagleman/status/2130058907230097849",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets You belong in prison. \n\nYou stole my tax money.",
+      "language": "en",
+      "created_at": "2026-12-07T21:56:32Z",
+      "reply_count": 54,
+      "retweet_count": 767,
+      "quote_count": 4,
+      "like_count": 13258,
+      "bookmark_count": 21,
+      "view_count": 72523,
+      "author": {
+        "id": "1355721251180961792",
+        "handle": "GuntherEagleman",
+        "name": "Gunther Eagleman™",
+        "url": "https://x.com/GuntherEagleman",
+        "description": "David J. Freeman | Political Commentator | Commentary, Opinion & Satire | Host of the Double Eagleman Podcast",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "California to Texas in 2007",
+        "website_url": null,
+        "created_at": "2021-01-31T03:35:19Z",
+        "follower_count": 1745892,
+        "following_count": 101743,
+        "tweet_count": 527999,
+        "media_count": 74446,
+        "like_count": 1345032,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1606836521784512512/Xb-_cXXi_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1355721251180961792/1788983972",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130128097542377520"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130058907230097849"
+        ],
+        "editable_until": "2026-12-07T22:56:32Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130058907230097849",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1355721251180961792",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130058404752408958",
+      "position": 4,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Fuck_Communism2/status/2130058404752408958",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets “lifesaving work of @USAID public servants” 👇🏻 https://t.co/4F1v0lvgjF",
+      "language": "en",
+      "created_at": "2026-12-07T21:54:32Z",
+      "reply_count": 10,
+      "retweet_count": 207,
+      "quote_count": 4,
+      "like_count": 2354,
+      "bookmark_count": 27,
+      "view_count": 15484,
+      "author": {
+        "id": "1687881926894563328",
+        "handle": "Fuck_Communism2",
+        "name": "MAGA NATION",
+        "url": "https://x.com/Fuck_Communism2",
+        "description": "The Enemy Doesn’t Knock At The Front Gate, He Slips In Through The Shadows!\nDM ME I WILL BLOCK YOU.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "The Mountain Top ",
+        "website_url": null,
+        "created_at": "2023-08-05T17:43:18Z",
+        "follower_count": 1430,
+        "following_count": 1922,
+        "tweet_count": 86175,
+        "media_count": 4251,
+        "like_count": 43645,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2007563365150015488/SDgZSwgp_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1687881926894563328/1765116506",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2032197229927416211"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        },
+        {
+          "id": "36683668",
+          "handle": "USAID",
+          "name": "USAID"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2130058401778651136",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY981LTaUAAqx-g.jpg",
+          "page_url": "https://x.com/Fuck_Communism2/status/2130058404752408958/photo/1",
+          "width": 906,
+          "height": 1024,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130058404752408958"
+        ],
+        "editable_until": "2026-12-07T22:54:32Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130058404752408958",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1687881926894563328",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130060849322582507",
+      "position": 5,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/KCPayTreeIt/status/2130060849322582507",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets Go fuck yourself commie",
+      "language": "en",
+      "created_at": "2026-12-07T22:04:15Z",
+      "reply_count": 2,
+      "retweet_count": 36,
+      "quote_count": 1,
+      "like_count": 877,
+      "bookmark_count": 2,
+      "view_count": 6805,
+      "author": {
+        "id": "1544919640954085377",
+        "handle": "KCPayTreeIt",
+        "name": "🔥🇺🇸 KC 🇺🇸🔥",
+        "url": "https://x.com/KCPayTreeIt",
+        "description": "America First 🇺🇸 1A/2A ❤️ Support U.S. Troops 🤍 Back The Blue 💙 I Would Rather…Than To Ever Date A Liberal Daily Tweets💥MAGA 🇺🇸",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "KC",
+        "website_url": null,
+        "created_at": "2022-07-07T05:42:13Z",
+        "follower_count": 95880,
+        "following_count": 28965,
+        "tweet_count": 135413,
+        "media_count": 35317,
+        "like_count": 406225,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2097166027708833793/Aufdh8m3_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1544919640954085377/1678839583",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1905655536512631006"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130060849322582507"
+        ],
+        "editable_until": "2026-12-07T23:04:15Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130060849322582507",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1544919640954085377",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130045247308603838",
+      "position": 6,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/NoOne23131214/status/2130045247308603838",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets Translation:  Samantha Power is knee-deep in USAID fraud.",
+      "language": "en",
+      "created_at": "2026-12-07T21:02:15Z",
+      "reply_count": 41,
+      "retweet_count": 392,
+      "quote_count": 0,
+      "like_count": 10100,
+      "bookmark_count": 23,
+      "view_count": 71780,
+      "author": {
+        "id": "1428698154522877956",
+        "handle": "NoOne23131214",
+        "name": "Big Screen D",
+        "url": "https://x.com/NoOne23131214",
+        "description": "America First. MAGA MAHA\nNormal American man.  Not a Democrat. \n\n Get involved! https://t.co/zQ6H81HucR\n\nPronouns/ LMAO.",
+        "description_language": "en",
+        "description_urls": [
+          "http://truethevote.org"
+        ],
+        "location": "God's country.",
+        "website_url": null,
+        "created_at": "2021-08-20T12:41:37Z",
+        "follower_count": 3009,
+        "following_count": 2954,
+        "tweet_count": 67265,
+        "media_count": 823,
+        "like_count": 230742,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1445396561824034822/AcnCMAyi_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1762115212067340769"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130045247308603838"
+        ],
+        "editable_until": "2026-12-07T22:02:15Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130045247308603838",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1428698154522877956",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130061189204041804",
+      "position": 7,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Juliedonuts/status/2130061189204041804",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets I’m just here for the wrecked ratio 👺You’re going to prison. 👋🏼",
+      "language": "en",
+      "created_at": "2026-12-07T22:05:36Z",
+      "reply_count": 18,
+      "retweet_count": 128,
+      "quote_count": 0,
+      "like_count": 2524,
+      "bookmark_count": 5,
+      "view_count": 16472,
+      "author": {
+        "id": "1671220869236916231",
+        "handle": "Juliedonuts",
+        "name": "🇺🇸🍩 JULIE DONUTS 🇺🇸🍩",
+        "url": "https://x.com/Juliedonuts",
+        "description": "GOD PROVIDES! Check out my Daily News Show AMERICA FIRST BRIEFING with Julie Lucci M-F 9am est on https://t.co/irtf5lWeVX",
+        "description_language": "en",
+        "description_urls": [
+          "http://JMCBROADCASTING.COM"
+        ],
+        "location": null,
+        "website_url": "https://rumble.com/c/PeoplesLedger",
+        "created_at": "2023-06-20T18:18:12Z",
+        "follower_count": 229754,
+        "following_count": 1676,
+        "tweet_count": 106600,
+        "media_count": 6648,
+        "like_count": 396932,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1671228892328099854/BZAFh_Zm_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1671220869236916231/1792296365",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2118877961877164046"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130061189204041804"
+        ],
+        "editable_until": "2026-12-07T23:05:36Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130061189204041804",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1671220869236916231",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130049917133480304",
+      "position": 8,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/GodandCountryy/status/2130049917133480304",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets The treasonous crime spree has been exposed, time for everyone involved to go to PRISON!!! https://t.co/55Jg7sG2OZ",
+      "language": "en",
+      "created_at": "2026-12-07T21:20:49Z",
+      "reply_count": 25,
+      "retweet_count": 230,
+      "quote_count": 4,
+      "like_count": 1233,
+      "bookmark_count": 9,
+      "view_count": 12041,
+      "author": {
+        "id": "1600628215659339776",
+        "handle": "GodandCountryy",
+        "name": "God & Country",
+        "url": "https://x.com/GodandCountryy",
+        "description": "American Patriot. Fighting for We The People.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Oklahoma, USA",
+        "website_url": "https://truthsocial.com/@GodandCountryy2",
+        "created_at": "2022-12-07T23:09:16Z",
+        "follower_count": 114752,
+        "following_count": 1410,
+        "tweet_count": 72756,
+        "media_count": 47993,
+        "like_count": 247670,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1917292404052238337/37XKGsHX_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1600628215659339776/1670455064",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130034771707236698"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2130049910061850624",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY91G5MW4AAYGNL.jpg",
+          "page_url": "https://x.com/GodandCountryy/status/2130049917133480304/photo/1",
+          "width": 1290,
+          "height": 1831,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130049917133480304"
+        ],
+        "editable_until": "2026-12-07T22:20:49Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130049917133480304",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1600628215659339776",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130052737652166859",
+      "position": 9,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/SaltyGoat17/status/2130052737652166859",
+      "text": "@SamanthaJPower @TexasBelle @DDFund_ @afsatweets You should be in prison!",
+      "language": "en",
+      "created_at": "2026-12-07T21:32:01Z",
+      "reply_count": 10,
+      "retweet_count": 134,
+      "quote_count": 0,
+      "like_count": 4210,
+      "bookmark_count": 5,
+      "view_count": 19155,
+      "author": {
+        "id": "1540801222772494336",
+        "handle": "SaltyGoat17",
+        "name": "SaltyGoat",
+        "url": "https://x.com/SaltyGoat17",
+        "description": "MAGA & TEXAN AF🇺🇸Patriot 🇺🇸End The Deep State🇺🇸Military/Police Supporter | God-Country-Family | Remember Charlie Kirk | His message will live on FOREVER!!",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Great State of Texas",
+        "website_url": null,
+        "created_at": "2022-06-25T20:57:07Z",
+        "follower_count": 402038,
+        "following_count": 30909,
+        "tweet_count": 444229,
+        "media_count": 19028,
+        "like_count": 217951,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1675184758198882305/eIRLAN-l_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1540801222772494336/1762738821",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2118730375157706767"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "15046490",
+          "handle": "TexasBelle",
+          "name": "Honey in Houston"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130052737652166859"
+        ],
+        "editable_until": "2026-12-07T22:32:01Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130052737652166859",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1540801222772494336",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130069078354333973",
+      "position": 10,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/bennyjohnson/status/2130069078354333973",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets You belong in jail",
+      "language": "en",
+      "created_at": "2026-12-07T22:36:57Z",
+      "reply_count": 48,
+      "retweet_count": 403,
+      "quote_count": 1,
+      "like_count": 10734,
+      "bookmark_count": 21,
+      "view_count": 58432,
+      "author": {
+        "id": "15212187",
+        "handle": "bennyjohnson",
+        "name": "Benny Johnson",
+        "url": "https://x.com/bennyjohnson",
+        "description": "Christian, Husband, Father, American Digital Media Entrepreneur with 17 Million Subscribers | Build The Future, Let’s Save Western Civilization 🇺🇸",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Tampa Florida ",
+        "website_url": "http://bennyjohnson.com",
+        "created_at": "2008-06-23T21:33:20Z",
+        "follower_count": 4140827,
+        "following_count": 4351,
+        "tweet_count": 126691,
+        "media_count": 52867,
+        "like_count": 31360,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Media Personality"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2117726643758170112/815JQOOz_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/15212187/1773088926",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130119328586694895"
+        ],
+        "affiliation": {
+          "name": "The Benny Show",
+          "url": "https://twitter.com/TheBennyShow",
+          "badge_url": "https://pbs.twimg.com/profile_images/1696524738288615424/IveIyink_bigger.jpg",
+          "type": "business_label",
+          "detail": null,
+          "account": null
+        }
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130069078354333973"
+        ],
+        "editable_until": "2026-12-07T23:36:57Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130069078354333973",
+        "conversation_id": "2130029427794780342",
+        "author_id": "15212187",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130043745165054027",
+      "position": 11,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/OakHillsBoy/status/2130043745165054027",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets \"The reason we have to destroy and hide all our records is because we did so many good things.\"\n\"And slaves like US citizens should just shut up and pay taxes, because I said so.  Slave.\" https://t.co/BWWVQuMnko",
+      "language": "en",
+      "created_at": "2026-12-07T20:56:17Z",
+      "reply_count": 36,
+      "retweet_count": 391,
+      "quote_count": 10,
+      "like_count": 5571,
+      "bookmark_count": 44,
+      "view_count": 60208,
+      "author": {
+        "id": "1847659219857641472",
+        "handle": "OakHillsBoy",
+        "name": "If you want it",
+        "url": "https://x.com/OakHillsBoy",
+        "description": "The political litmus test:\nDo they want to limit free speech?\nThis will tell you whether they are working towards a free society or a police state.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2024-10-19T15:21:22Z",
+        "follower_count": 233,
+        "following_count": 44,
+        "tweet_count": 4512,
+        "media_count": 636,
+        "like_count": 75625,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1945191817017720833/KzpFAdym_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1847659219857641472/1795208290",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1918678929251930245"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2130043072616558593",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY9u45uXcAEu1iR.png",
+          "page_url": "https://x.com/OakHillsBoy/status/2130043745165054027/photo/1",
+          "width": 400,
+          "height": 400,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130043745165054027"
+        ],
+        "editable_until": "2026-12-07T21:56:17Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130043745165054027",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1847659219857641472",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130045253562536337",
+      "position": 12,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ErikaCA47/status/2130045253562536337",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets Why would there be irreparable harm? I thought you were just \"feeding the poor African children.\"\n\nSmells like PANIC.",
+      "language": "en",
+      "created_at": "2026-12-07T21:02:17Z",
+      "reply_count": 50,
+      "retweet_count": 575,
+      "quote_count": 4,
+      "like_count": 13645,
+      "bookmark_count": 43,
+      "view_count": 94448,
+      "author": {
+        "id": "1812324738020052993",
+        "handle": "ErikaCA47",
+        "name": "Erikaaa",
+        "url": "https://x.com/ErikaCA47",
+        "description": "The riskiest thing one can do is maintain the status Quo. Be brave to stand alone. Jesus is my Savior, Family is everything, Patriotism is my virtue. ✝️🇺🇸",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2024-07-14T03:14:35Z",
+        "follower_count": 42700,
+        "following_count": 3426,
+        "tweet_count": 56029,
+        "media_count": 7934,
+        "like_count": 119797,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2085167916492730368/n7yMHo2u_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1812324738020052993/1789024468",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130045253562536337"
+        ],
+        "editable_until": "2026-12-07T22:02:17Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130045253562536337",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1812324738020052993",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130397657273139551",
+      "position": 13,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/nukegirl8462/status/2130397657273139551",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets Our tax dollars! No privacy when we the people paid for it all!!",
+      "language": "en",
+      "created_at": "2026-12-08T20:22:37Z",
+      "reply_count": 0,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 2,
+      "bookmark_count": 0,
+      "view_count": 3,
+      "author": {
+        "id": "1738886357563346944",
+        "handle": "nukegirl8462",
+        "name": "Sandy Campbell",
+        "url": "https://x.com/nukegirl8462",
+        "description": "Nuke med tech\nLiberty loving gal",
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2023-12-24T11:36:57Z",
+        "follower_count": 836,
+        "following_count": 734,
+        "tweet_count": 12564,
+        "media_count": 154,
+        "like_count": 193978,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1842197712118415360/d4LdTxE0_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130397657273139551"
+        ],
+        "editable_until": "2026-12-08T21:22:37Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130397657273139551",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1738886357563346944",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130064863896494431",
+      "position": 14,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/FloridaBoarHog/status/2130064863896494431",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets https://t.co/Yl9Qka1U0a",
+      "language": "qme",
+      "created_at": "2026-12-07T22:20:12Z",
+      "reply_count": 9,
+      "retweet_count": 200,
+      "quote_count": 2,
+      "like_count": 1698,
+      "bookmark_count": 30,
+      "view_count": 22757,
+      "author": {
+        "id": "2089470869533769728",
+        "handle": "FloridaBoarHog",
+        "name": "🇺🇸FloridaBoarHog™🇺🇸",
+        "url": "https://x.com/FloridaBoarHog",
+        "description": "Florida Native! Four generations in this swamp and proud of it!\n\nRetired: Fire Captain 🚒🚑🚁\n\n- Republican\n- Pro 1A & 2A\n- Yorkie Dad\n- Baptist\n- Infidel",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "\"Free State of Florida\", USA",
+        "website_url": "http://WWW.ICE.Gov/Tipline",
+        "created_at": "2026-08-17T21:56:50Z",
+        "follower_count": 3526,
+        "following_count": 3560,
+        "tweet_count": 19220,
+        "media_count": 13021,
+        "like_count": 8353,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2103265584888561664/7Jt8vQun_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2089470869533769728/1787007636",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2108329690939502752"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2130064852345405440",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY-CspiXwAATjR2.jpg",
+          "page_url": "https://x.com/FloridaBoarHog/status/2130064863896494431/photo/1",
+          "width": 1408,
+          "height": 1408,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130064863896494431"
+        ],
+        "editable_until": "2026-12-07T23:20:12Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130064863896494431",
+        "conversation_id": "2130029427794780342",
+        "author_id": "2089470869533769728",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130037877866451394",
+      "position": 15,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Shulli/status/2130037877866451394",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets That was quick... must have some pull with the federal courts. However, USAID is (was) a government organization so its information belongs to the people.",
+      "language": "en",
+      "created_at": "2026-12-07T20:32:58Z",
+      "reply_count": 26,
+      "retweet_count": 203,
+      "quote_count": 0,
+      "like_count": 4345,
+      "bookmark_count": 15,
+      "view_count": 33403,
+      "author": {
+        "id": "35252997",
+        "handle": "Shulli",
+        "name": "John Shulli",
+        "url": "https://x.com/Shulli",
+        "description": "Colonel in the US Army Reserves at the Army War College.\nRetired Policy Analyst at the DoD's Chief Digital and AI Office.\nFormer U.S. Senate Candidate, Delaware",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Delaware",
+        "website_url": "http://shulli.org",
+        "created_at": "2009-04-25T16:47:02Z",
+        "follower_count": 294,
+        "following_count": 89,
+        "tweet_count": 1716,
+        "media_count": 319,
+        "like_count": 2016,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2010782580623233025/d2zz8ynq_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/35252997/1796071326",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2119976684170739843"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130037877866451394"
+        ],
+        "editable_until": "2026-12-07T21:32:58Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130037877866451394",
+        "conversation_id": "2130029427794780342",
+        "author_id": "35252997",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130048415019262159",
+      "position": 16,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/BonnieDerk1234/status/2130048415019262159",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets Unlike the Epstein files, the USAID files was GOVERNMENT, TAXPAYER FUNDED.\n\nYOU HAVE NO RIGHT TO PRIVACY",
+      "language": "en",
+      "created_at": "2026-12-07T21:14:51Z",
+      "reply_count": 19,
+      "retweet_count": 192,
+      "quote_count": 3,
+      "like_count": 3397,
+      "bookmark_count": 13,
+      "view_count": 22209,
+      "author": {
+        "id": "1710592595326304256",
+        "handle": "BonnieDerk1234",
+        "name": "Texas Our Texas",
+        "url": "https://x.com/BonnieDerk1234",
+        "description": "If you don't love America, GET OUT. We were all created in the image of God.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Texas, USA",
+        "website_url": null,
+        "created_at": "2023-10-07T09:47:57Z",
+        "follower_count": 1484,
+        "following_count": 1078,
+        "tweet_count": 28564,
+        "media_count": 6237,
+        "like_count": 79616,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2022033164374540288/3y2Jd2iF_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1710592595326304256/1743118808",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130048415019262159"
+        ],
+        "editable_until": "2026-12-07T22:14:51Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130048415019262159",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1710592595326304256",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130070502731555109",
+      "position": 17,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/DataRepublican/status/2130070502731555109",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets You want to jail @MikeBenzCyber because of mean tweets. Good to know. \n\nDon't worry, I've collected plenty of material on you and your ilk at the Harvard Kennedy School. Say hi to Erica Chenoweth.",
+      "language": "en",
+      "created_at": "2026-12-07T22:42:37Z",
+      "reply_count": 357,
+      "retweet_count": 4617,
+      "quote_count": 90,
+      "like_count": 26438,
+      "bookmark_count": 400,
+      "view_count": 272614,
+      "author": {
+        "id": "1320917783597625349",
+        "handle": "DataRepublican",
+        "name": "DataRepublican (small r)",
+        "url": "https://x.com/DataRepublican",
+        "description": "I'm just a tool builder. • Elon Musk - “Worth following” • Charlie Kirk - “You're a must follow” • Contact: datarepublicanx@proton.me • Substack: datarepublican",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://datarepublican.com/award_search/",
+        "created_at": "2020-10-27T02:40:16Z",
+        "follower_count": 1033044,
+        "following_count": 5255,
+        "tweet_count": 37368,
+        "media_count": 3909,
+        "like_count": 111291,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1807813962236645376/li41KShP_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1320917783597625349/1730103241",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129245989777392038"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        },
+        {
+          "id": "1599510806680535042",
+          "handle": "MikeBenzCyber",
+          "name": "Mike Benz"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130070502731555109"
+        ],
+        "editable_until": "2026-12-07T23:42:37Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130070502731555109",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1320917783597625349",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130045879247847445",
+      "position": 18,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/JJDJ1187/status/2130045879247847445",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets https://t.co/4rcO19pWhr",
+      "language": "qme",
+      "created_at": "2026-12-07T21:04:46Z",
+      "reply_count": 42,
+      "retweet_count": 323,
+      "quote_count": 6,
+      "like_count": 2058,
+      "bookmark_count": 21,
+      "view_count": 16948,
+      "author": {
+        "id": "86378821",
+        "handle": "JJDJ1187",
+        "name": "Trump To Save America",
+        "url": "https://x.com/JJDJ1187",
+        "description": "#2A Disabled combat veteran of army air force and navy MBA healthcare admin. #FJB #MAGArepublican",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Oak Hill, WV",
+        "website_url": null,
+        "created_at": "2009-10-30T19:23:10Z",
+        "follower_count": 54093,
+        "following_count": 58183,
+        "tweet_count": 836729,
+        "media_count": 42371,
+        "like_count": 666078,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1644830598895157249/Ksn-G3fw_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/86378821/1680993160",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130045879247847445"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2130045873677553664",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY9xb8fWUAARC3a.jpg",
+          "page_url": "https://x.com/JJDJ1187/status/2130045879247847445/photo/1",
+          "width": 1638,
+          "height": 2048,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130045879247847445"
+        ],
+        "editable_until": "2026-12-07T22:04:46Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130045879247847445",
+        "conversation_id": "2130029427794780342",
+        "author_id": "86378821",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130037191007207721",
+      "position": 19,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/HaloTruthCat/status/2130037191007207721",
+      "text": "@SamanthaJPower @TheLastRefuge2 @DDFund_ @afsatweets If you take public money, then nothing should be private.",
+      "language": "en",
+      "created_at": "2026-12-07T20:30:15Z",
+      "reply_count": 19,
+      "retweet_count": 155,
+      "quote_count": 1,
+      "like_count": 7091,
+      "bookmark_count": 20,
+      "view_count": 68546,
+      "author": {
+        "id": "1501967452472856577",
+        "handle": "HaloTruthCat",
+        "name": "Halo",
+        "url": "https://x.com/HaloTruthCat",
+        "description": "Marxists come in two flavors: Stupid and Evil",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "America",
+        "website_url": null,
+        "created_at": "2022-03-10T17:05:44Z",
+        "follower_count": 1065,
+        "following_count": 894,
+        "tweet_count": 19581,
+        "media_count": 1175,
+        "like_count": 19810,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1647958693361733635/pnYcpQog_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1501967452472856577/1781643121",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2081602688303645109"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "594886554",
+          "handle": "TheLastRefuge2",
+          "name": "TheLastRefuge"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130037191007207721"
+        ],
+        "editable_until": "2026-12-07T21:30:15Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130037191007207721",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1501967452472856577",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130050320269029400",
+      "position": 20,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/firecircular/status/2130050320269029400",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets The coverup is usually considered a worse crime than your original crime. https://t.co/0ubJ023RpO",
+      "language": "en",
+      "created_at": "2026-12-07T21:22:25Z",
+      "reply_count": 30,
+      "retweet_count": 493,
+      "quote_count": 8,
+      "like_count": 4472,
+      "bookmark_count": 39,
+      "view_count": 32115,
+      "author": {
+        "id": "1598086329732153345",
+        "handle": "firecircular",
+        "name": "Narrative Disrupter",
+        "url": "https://x.com/firecircular",
+        "description": "How do I know what I know?\nWhat are your premises?\nWhat is behind the current narrative?",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "earth",
+        "website_url": null,
+        "created_at": "2022-11-30T22:47:36Z",
+        "follower_count": 2241,
+        "following_count": 1054,
+        "tweet_count": 83249,
+        "media_count": 20025,
+        "like_count": 235811,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1830642199807004674/cEH9OvLL_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1598086329732153345/1725294150",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2130050264648331265",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY91biIXMAEBiiU.jpg",
+          "page_url": "https://x.com/firecircular/status/2130050320269029400/photo/1",
+          "width": 864,
+          "height": 965,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130050320269029400"
+        ],
+        "editable_until": "2026-12-07T22:22:25Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130050320269029400",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1598086329732153345",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130054892182245622",
+      "position": 21,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/nobhillinvest/status/2130054892182245622",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets Yup, you belong in prison... https://t.co/f7UuOOZztt",
+      "language": "en",
+      "created_at": "2026-12-07T21:40:35Z",
+      "reply_count": 14,
+      "retweet_count": 210,
+      "quote_count": 4,
+      "like_count": 2196,
+      "bookmark_count": 38,
+      "view_count": 16054,
+      "author": {
+        "id": "1487083586113183744",
+        "handle": "nobhillinvest",
+        "name": "Steve from Baltimore",
+        "url": "https://x.com/nobhillinvest",
+        "description": "Here to talk Money\\Politics. Investment Analyst. I love God, country, family, guns, and gold. O's\\Ravens fan. Proud Trump Voter\\Vet. Democrats are a cancer.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "United States",
+        "website_url": null,
+        "created_at": "2022-01-28T15:22:17Z",
+        "follower_count": 2708,
+        "following_count": 1874,
+        "tweet_count": 36125,
+        "media_count": 5791,
+        "like_count": 1968,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2128524603773325312/ds_Bm3zv_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1487083586113183744/1796396312",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1992934740060701010"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2130054877229219840",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY95oBVWAAAFN0p.png",
+          "page_url": "https://x.com/nobhillinvest/status/2130054892182245622/photo/1",
+          "width": 584,
+          "height": 840,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130054892182245622"
+        ],
+        "editable_until": "2026-12-07T22:40:35Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130054892182245622",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1487083586113183744",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130043800139567343",
+      "position": 22,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Petermarocco/status/2130043800139567343",
+      "text": "🚨@SamanthaJPower (she/her) declares \"disinformation\" shall now be referred to as \"conspiracy-peddling\" when referencing public @usaid documents that reveal her abuse of public funds.  \n\nMust have hit a nerve. 🥱",
+      "language": "en",
+      "created_at": "2026-12-07T20:56:30Z",
+      "reply_count": 42,
+      "retweet_count": 516,
+      "quote_count": 10,
+      "like_count": 4791,
+      "bookmark_count": 27,
+      "view_count": 58248,
+      "author": {
+        "id": "1247955704",
+        "handle": "Petermarocco",
+        "name": "Pete Marocco 🇺🇸",
+        "url": "https://x.com/Petermarocco",
+        "description": null,
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2013-03-07T05:07:18Z",
+        "follower_count": 56610,
+        "following_count": 45,
+        "tweet_count": 76,
+        "media_count": 6,
+        "like_count": 7002,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Community"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1937128824975552512/fBog4A6I_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1247955704/1750683230",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "36683668",
+          "handle": "usaid",
+          "name": "USAID"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": true,
+      "edit": {
+        "tweet_ids": [
+          "2130043800139567343"
+        ],
+        "editable_until": "2026-12-07T21:56:30Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130043800139567343",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1247955704",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130040922310357055",
+      "position": 23,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/data_republican/status/2130040922310357055",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets If taxpayer money funded this, it should be public knowledge. We deserve to know.",
+      "language": "en",
+      "created_at": "2026-12-07T20:45:04Z",
+      "reply_count": 64,
+      "retweet_count": 761,
+      "quote_count": 2,
+      "like_count": 15756,
+      "bookmark_count": 31,
+      "view_count": 99717,
+      "author": {
+        "id": "1364744647491284994",
+        "handle": "data_republican",
+        "name": "MOMof DataRepublican",
+        "url": "https://x.com/data_republican",
+        "description": "Conservative, Christian, Navy (retired) wife, Grandma to 4, love Florida!  Follow my daughter @DataRepublican ! A \"like\" doesn't mean I agree!",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2021-02-25T01:17:20Z",
+        "follower_count": 119542,
+        "following_count": 10221,
+        "tweet_count": 27022,
+        "media_count": 261,
+        "like_count": 208871,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1888389397629779968/ZU4YLoPf_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1364744647491284994/1739062091",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2094581444760764909"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130040922310357055"
+        ],
+        "editable_until": "2026-12-07T21:45:04Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130040922310357055",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1364744647491284994",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130066415684071618",
+      "position": 24,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/VetWarrior76/status/2130066415684071618",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets The DC Circuit judge who issued the TRO is a Democrat who was born in India, nominated by Obama. https://t.co/URK3f1kK34",
+      "language": "en",
+      "created_at": "2026-12-07T22:26:22Z",
+      "reply_count": 15,
+      "retweet_count": 146,
+      "quote_count": 2,
+      "like_count": 1121,
+      "bookmark_count": 18,
+      "view_count": 8190,
+      "author": {
+        "id": "1672587247970054145",
+        "handle": "VetWarrior76",
+        "name": "𝕿𝖍𝖊 𝕮𝖚𝖑𝖙𝖚𝖗𝖊 𝖂𝖆𝖗𝖗𝖎𝖔𝖗 🇺🇸🇮🇪🇬🇧",
+        "url": "https://x.com/VetWarrior76",
+        "description": "A proud, God-fearing veteran dedicated to combatting cultural Marxism at every turn. #Conservetarian #Liberty #Sowell #CriticalThinking #Christ",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Virginia",
+        "website_url": "https://www.hoover.org/profiles/thomas-sowell",
+        "created_at": "2023-06-24T12:47:41Z",
+        "follower_count": 8343,
+        "following_count": 6862,
+        "tweet_count": 122401,
+        "media_count": 16018,
+        "like_count": 176517,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2126009014894854144/4oE2i6Lk_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1672587247970054145/1786214898",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130015035879567674"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2130066266006183936",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY-D-71XYAAm69p.jpg",
+          "page_url": "https://x.com/VetWarrior76/status/2130066415684071618/photo/1",
+          "width": 759,
+          "height": 429,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130066415684071618"
+        ],
+        "editable_until": "2026-12-07T23:26:22Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130066415684071618",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1672587247970054145",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130047311476916466",
+      "position": 25,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/LuckyMcGee/status/2130047311476916466",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets Ummm…. We are American tax payers… It’s OUR money. 🤨 We have the right to know how you fucking frauds are spending, laundering and squandering it. \n\nGFY. 🖕🏼 https://t.co/enxj1VhUDj",
+      "language": "en",
+      "created_at": "2026-12-07T21:10:28Z",
+      "reply_count": 12,
+      "retweet_count": 139,
+      "quote_count": 3,
+      "like_count": 1866,
+      "bookmark_count": 9,
+      "view_count": 17537,
+      "author": {
+        "id": "17069213",
+        "handle": "LuckyMcGee",
+        "name": "☘️𝕃𝕦𝕔𝕜𝕪 𝕄𝕔𝔾𝕖𝕖‎",
+        "url": "https://x.com/LuckyMcGee",
+        "description": "🇺🇸 Lover of Liberty ♥️🤍💙 2A absolutist 🔫 Snarky, and sarcastic AF. 😏",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Montana, USA",
+        "website_url": null,
+        "created_at": "2008-10-30T17:06:37Z",
+        "follower_count": 78298,
+        "following_count": 3376,
+        "tweet_count": 172536,
+        "media_count": 55350,
+        "like_count": 992695,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2114853765241098240/M6DNdkYv_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/17069213/1789833422",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2122177972782469347"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2130047306674077696",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY9yvW0WAAAx7_E.jpg",
+          "page_url": "https://x.com/LuckyMcGee/status/2130047311476916466/photo/1",
+          "width": 827,
+          "height": 1002,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130047311476916466"
+        ],
+        "editable_until": "2026-12-07T22:10:28Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130047311476916466",
+        "conversation_id": "2130029427794780342",
+        "author_id": "17069213",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130045818816381339",
+      "position": 26,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/JJDJ1187/status/2130045818816381339",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets https://t.co/tbzQf1rRYb",
+      "language": "qme",
+      "created_at": "2026-12-07T21:04:32Z",
+      "reply_count": 5,
+      "retweet_count": 80,
+      "quote_count": 0,
+      "like_count": 557,
+      "bookmark_count": 3,
+      "view_count": 3286,
+      "author": {
+        "id": "86378821",
+        "handle": "JJDJ1187",
+        "name": "Trump To Save America",
+        "url": "https://x.com/JJDJ1187",
+        "description": "#2A Disabled combat veteran of army air force and navy MBA healthcare admin. #FJB #MAGArepublican",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Oak Hill, WV",
+        "website_url": null,
+        "created_at": "2009-10-30T19:23:10Z",
+        "follower_count": 54093,
+        "following_count": 58183,
+        "tweet_count": 836729,
+        "media_count": 42371,
+        "like_count": 666078,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1644830598895157249/Ksn-G3fw_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/86378821/1680993160",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130045879247847445"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2130045812939927552",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY9xYaOXsAA-5-N.jpg",
+          "page_url": "https://x.com/JJDJ1187/status/2130045818816381339/photo/1",
+          "width": 1638,
+          "height": 2048,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130045818816381339"
+        ],
+        "editable_until": "2026-12-07T22:04:32Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130045818816381339",
+        "conversation_id": "2130029427794780342",
+        "author_id": "86378821",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130047038700089483",
+      "position": 27,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Only1Trickster/status/2130047038700089483",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets Bitch, they are still going to be released, so fuck right off, your ass belongs in PRISON!",
+      "language": "en",
+      "created_at": "2026-12-07T21:09:23Z",
+      "reply_count": 1,
+      "retweet_count": 24,
+      "quote_count": 0,
+      "like_count": 345,
+      "bookmark_count": 2,
+      "view_count": 2564,
+      "author": {
+        "id": "4152891299",
+        "handle": "Only1Trickster",
+        "name": "Thomas Prince",
+        "url": "https://x.com/Only1Trickster",
+        "description": "Private Security For D.J.T & Intelligence\nSpecial Forces.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Florida, USA",
+        "website_url": "https://www.trump.com/leadership/donald-j-trump-biography",
+        "created_at": "2015-11-10T00:46:41Z",
+        "follower_count": 13765,
+        "following_count": 4887,
+        "tweet_count": 533797,
+        "media_count": 3895,
+        "like_count": 804249,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1108118417914187776/u71ZTh0j_normal.png",
+        "banner_url": "https://pbs.twimg.com/profile_banners/4152891299/1572461049",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1117964144177815557"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130047038700089483"
+        ],
+        "editable_until": "2026-12-07T22:09:23Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130047038700089483",
+        "conversation_id": "2130029427794780342",
+        "author_id": "4152891299",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130076097748648236",
+      "position": 28,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Fulcrumbs44/status/2130076097748648236",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets I never want to hear NO KINGS from the left again.\n\nYou collect our money and then tell us it is none of our business how it is spend.\n\nThis is akin to serfdom.\n\nWho do you think you are???",
+      "language": "en",
+      "created_at": "2026-12-07T23:04:51Z",
+      "reply_count": 14,
+      "retweet_count": 147,
+      "quote_count": 2,
+      "like_count": 1925,
+      "bookmark_count": 16,
+      "view_count": 14633,
+      "author": {
+        "id": "1745086098999521280",
+        "handle": "Fulcrumbs44",
+        "name": "ConfirmBias",
+        "url": "https://x.com/Fulcrumbs44",
+        "description": "Former Dem of four decades. Now three time Trump voter.  Best POTUS of my lifetime, best cabinet of my lifetime.  Thank you President Trump for saving the US.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "NYC",
+        "website_url": null,
+        "created_at": "2024-01-10T14:13:04Z",
+        "follower_count": 13354,
+        "following_count": 10007,
+        "tweet_count": 232441,
+        "media_count": 10598,
+        "like_count": 288090,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1773686308289884161/hecIfTBA_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1745086098999521280/1711713777",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2118058920342061364"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130076097748648236"
+        ],
+        "editable_until": "2026-12-08T00:04:51Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130076097748648236",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1745086098999521280",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130049445316214862",
+      "position": 29,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/GigiLevangie/status/2130049445316214862",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets Traitor says what.",
+      "language": "en",
+      "created_at": "2026-12-07T21:18:56Z",
+      "reply_count": 2,
+      "retweet_count": 12,
+      "quote_count": 0,
+      "like_count": 694,
+      "bookmark_count": 0,
+      "view_count": 3122,
+      "author": {
+        "id": "27499683",
+        "handle": "GigiLevangie",
+        "name": "Gigi Levangie",
+        "url": "https://x.com/GigiLevangie",
+        "description": "Mom. Widow. NYT Bestseller: Starter Wife, Maneater & more. Screenwriter: Stepmom, Trust. Read my latest novel, FAST AND LOOSE, on Substack! Link below ⬇️",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "SM/Venice-Nashville-Miami",
+        "website_url": "http://gigilevangie.substack.com/",
+        "created_at": "2009-03-29T20:44:10Z",
+        "follower_count": 19972,
+        "following_count": 3291,
+        "tweet_count": 60473,
+        "media_count": 583,
+        "like_count": 1048140,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1859429685412954112/DhTWuX45_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/27499683/1732143979",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1463210197334126592"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130049445316214862"
+        ],
+        "editable_until": "2026-12-07T22:18:56Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130049445316214862",
+        "conversation_id": "2130029427794780342",
+        "author_id": "27499683",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130045545360265476",
+      "position": 30,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/flipflopwatch/status/2130045545360265476",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets But wait I thought sunlight was the best disinfectant?\n\nJust not for the stuff you want to stay hidden, right? https://t.co/owiGHjB2md",
+      "language": "en",
+      "created_at": "2026-12-07T21:03:27Z",
+      "reply_count": 31,
+      "retweet_count": 397,
+      "quote_count": 14,
+      "like_count": 5204,
+      "bookmark_count": 64,
+      "view_count": 67470,
+      "author": {
+        "id": "2103318704406552576",
+        "handle": "flipflopwatch",
+        "name": "Flip-Flop Watch",
+        "url": "https://x.com/flipflopwatch",
+        "description": "Exposing hypocrisy daily with receipts | DM submissions",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Washington, D.C.",
+        "website_url": null,
+        "created_at": "2026-09-25T03:01:50Z",
+        "follower_count": 2879,
+        "following_count": 120,
+        "tweet_count": 1555,
+        "media_count": 1157,
+        "like_count": 139,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2107676414111551488/Pqn6B399_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2103318704406552576/1791344191",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2122363816831012980"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2130045539760656384",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY9xIgjW0AAUkBw.jpg",
+          "page_url": "https://x.com/flipflopwatch/status/2130045545360265476/photo/1",
+          "width": 1080,
+          "height": 490,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130045545360265476"
+        ],
+        "editable_until": "2026-12-07T22:03:27Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130045545360265476",
+        "conversation_id": "2130029427794780342",
+        "author_id": "2103318704406552576",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130281850585190518",
+      "position": 31,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/listen_2learn/status/2130281850585190518",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets Samantha and Norm Eisen belong in prison for the rest of their pathetic lives for the damage they have done here and internationally. \n\n“Democracy” to these losers means one party rule, aka a dictatorship.",
+      "language": "en",
+      "created_at": "2026-12-08T12:42:26Z",
+      "reply_count": 0,
+      "retweet_count": 51,
+      "quote_count": 0,
+      "like_count": 295,
+      "bookmark_count": 9,
+      "view_count": 1614,
+      "author": {
+        "id": "1500858838014205959",
+        "handle": "listen_2learn",
+        "name": "The Researcher",
+        "url": "https://x.com/listen_2learn",
+        "description": "My commentary stems from my own observations, shaped by what I’ve seen and heard. https://t.co/C5X56c1I4N",
+        "description_language": "en",
+        "description_urls": [
+          "https://www.youtube.com/@JournalofDemocracyInc"
+        ],
+        "location": "United States",
+        "website_url": "https://coff.ee/theresearcher",
+        "created_at": "2022-03-07T15:40:50Z",
+        "follower_count": 72802,
+        "following_count": 2080,
+        "tweet_count": 149906,
+        "media_count": 32260,
+        "like_count": 26663,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2091977577447702529/xl4JQ95W_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1500858838014205959/1776652383",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1709707949860417830"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": true,
+      "quoted_tweet": {
+        "object": "tweet",
+        "id": "1925895703693299738",
+        "url": "https://x.com/listen_2learn/status/1925895703693299738",
+        "text": "In 2022, Samantha Power, the former head of USAID, used $20M of our tax payer dollars to conduct color revolution activities in Hungary, in the name of democracy of course. https://t.co/7ljU4kELvA",
+        "language": "en",
+        "created_at": "2025-05-23T12:44:51Z",
+        "reply_count": 26,
+        "retweet_count": 336,
+        "quote_count": 13,
+        "like_count": 613,
+        "bookmark_count": 60,
+        "view_count": 17054,
+        "author": {
+          "id": "1500858838014205959",
+          "handle": "listen_2learn",
+          "name": "The Researcher",
+          "url": "https://x.com/listen_2learn",
+          "description": "My commentary stems from my own observations, shaped by what I’ve seen and heard. https://t.co/C5X56c1I4N",
+          "description_language": "en",
+          "description_urls": [
+            "https://www.youtube.com/@JournalofDemocracyInc"
+          ],
+          "location": "United States",
+          "website_url": "https://coff.ee/theresearcher",
+          "created_at": "2022-03-07T15:40:50Z",
+          "follower_count": 72802,
+          "following_count": 2080,
+          "tweet_count": 149906,
+          "media_count": 32260,
+          "like_count": 26663,
+          "is_blue_verified": true,
+          "is_verified": false,
+          "verified_type": null,
+          "is_protected": false,
+          "is_possibly_sensitive": false,
+          "professional": null,
+          "avatar_url": "https://pbs.twimg.com/profile_images/2091977577447702529/xl4JQ95W_normal.jpg",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1500858838014205959/1776652383",
+          "avatar_shape": "circle",
+          "pinned_tweet_ids": [
+            "1709707949860417830"
+          ],
+          "affiliation": null
+        },
+        "in_reply_to": null,
+        "reply_policy": null,
+        "is_quote": false,
+        "quoted_tweet": null,
+        "urls": [],
+        "hashtags": [],
+        "symbols": [],
+        "smart_tags": [],
+        "mentions": [],
+        "timestamps": [],
+        "media": [
+          {
+            "id": "1925895373182115840",
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/1925895373182115840/img/xGHyUeDjFJuHgsNn.jpg",
+            "page_url": "https://x.com/listen_2learn/status/1925895703693299738/video/1",
+            "width": 888,
+            "height": 1270,
+            "alt_text": null,
+            "duration_ms": 81820,
+            "video_url": "https://video.twimg.com/amplify_video/1925895373182115840/vid/avc1/888x1270/zG21p54Geb8AOvfg.mp4?tag=21",
+            "view_count": null
+          }
+        ],
+        "card": null,
+        "article": null,
+        "place": null,
+        "community_note": null,
+        "community_id": null,
+        "grok_conversation": null,
+        "posted_with": null,
+        "is_paid_promotion": null,
+        "has_ai_generated_media": null,
+        "is_possibly_sensitive": false,
+        "is_long": false,
+        "edit": {
+          "tweet_ids": [
+            "1925895703693299738"
+          ],
+          "editable_until": "2025-05-23T13:44:51Z",
+          "edits_remaining": 5
+        },
+        "ids": {
+          "tweet_id": "1925895703693299738",
+          "conversation_id": "1925895703693299738",
+          "author_id": "1500858838014205959",
+          "quoted_tweet_id": null
+        }
+      },
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130281850585190518"
+        ],
+        "editable_until": "2026-12-08T13:42:26Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130281850585190518",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1500858838014205959",
+        "quoted_tweet_id": "1925895703693299738"
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130132970111422648",
+      "position": 32,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/RealHickory/status/2130132970111422648",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets You're going to prison, traitor!",
+      "language": "en",
+      "created_at": "2026-12-08T02:50:50Z",
+      "reply_count": 7,
+      "retweet_count": 46,
+      "quote_count": 0,
+      "like_count": 860,
+      "bookmark_count": 1,
+      "view_count": 3659,
+      "author": {
+        "id": "1565471830793756673",
+        "handle": "RealHickory",
+        "name": "Mike Engleman🇺🇲",
+        "url": "https://x.com/RealHickory",
+        "description": "America is a Constitutional Republic, not a democracy.\n\nDEFEND THE REPUBLIC!",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Loogootee, IN",
+        "website_url": null,
+        "created_at": "2022-09-01T22:50:02Z",
+        "follower_count": 295715,
+        "following_count": 27197,
+        "tweet_count": 424290,
+        "media_count": 8960,
+        "like_count": 489706,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Community"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1688228427092877313/BKEDwqQC_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1565471830793756673/1675942938",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129278120188428781"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130132970111422648"
+        ],
+        "editable_until": "2026-12-08T03:50:50Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130132970111422648",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1565471830793756673",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130059295391879534",
+      "position": 33,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/WEdwarda/status/2130059295391879534",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets Bitch you have been exposed.  https://t.co/pnsMXTCtfJ",
+      "language": "en",
+      "created_at": "2026-12-07T21:58:05Z",
+      "reply_count": 7,
+      "retweet_count": 95,
+      "quote_count": 5,
+      "like_count": 568,
+      "bookmark_count": 42,
+      "view_count": 9038,
+      "author": {
+        "id": "2902031256",
+        "handle": "WEdwarda",
+        "name": "Ava- I Love My USA! 🇺🇸",
+        "url": "https://x.com/WEdwarda",
+        "description": "USMC family. Married into USMC family. Mom of 3. Business Owner. Back the blue 💙 Military ❤️ 🇺🇸🇮🇱✝️ 3x Proud Trump voter🇺🇸",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Louisiana",
+        "website_url": "http://page.is/i-love-my-u-s-a",
+        "created_at": "2014-11-16T21:26:05Z",
+        "follower_count": 72988,
+        "following_count": 16055,
+        "tweet_count": 149040,
+        "media_count": 39787,
+        "like_count": 130158,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2114922272049741824/562-6g88_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2902031256/1770923379",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1859019172132647269"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2065324018908192768",
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2065324018908192768/img/x7T4sEQkXsrZH1S7.jpg",
+          "page_url": "https://x.com/wallstreetapes/status/2065388654197879156/video/1?a=_YhsoPredLijFdzknaw&s=46",
+          "width": 1548,
+          "height": 1080,
+          "alt_text": null,
+          "duration_ms": 120000,
+          "video_url": "https://video.twimg.com/amplify_video/2065324018908192768/vid/avc1/1548x1080/RvmQzfg8M63tHVb4.mp4?tag=27",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130059295391879534"
+        ],
+        "editable_until": "2026-12-07T22:58:05Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130059295391879534",
+        "conversation_id": "2130029427794780342",
+        "author_id": "2902031256",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130084319620149397",
+      "position": 34,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MelKShow/status/2130084319620149397",
+      "text": "You stole billions of us citizen’s taxpayer dollars to nudge nations toward Agenda 2030. You and your husband have betrayed the citizens of the United States of America that pay the taxes to fund your world bank UN WEF agenda. You may never be held accountable but the people will know.",
+      "language": "en",
+      "created_at": "2026-12-07T23:37:31Z",
+      "reply_count": 13,
+      "retweet_count": 120,
+      "quote_count": 1,
+      "like_count": 637,
+      "bookmark_count": 17,
+      "view_count": 6125,
+      "author": {
+        "id": "1589806147065839617",
+        "handle": "MelKShow",
+        "name": "The Mel K Show",
+        "url": "https://x.com/MelKShow",
+        "description": "Investigative historian · Author, Infiltration Instead of Invasion · Host, The Mel K Show · Primary sources, not talking points.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Palm Beach, FL",
+        "website_url": "https://themelkshow.com/",
+        "created_at": "2022-11-08T02:25:11Z",
+        "follower_count": 83300,
+        "following_count": 6583,
+        "tweet_count": 35573,
+        "media_count": 2177,
+        "like_count": 119645,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2031837071183171584/-JXLXqEm_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1589806147065839617/1782220949",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129925950317998590"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": true,
+      "edit": {
+        "tweet_ids": [
+          "2130084319620149397"
+        ],
+        "editable_until": "2026-12-08T00:37:31Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130084319620149397",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1589806147065839617",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130055905613844978",
+      "position": 35,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/OhMelodylane/status/2130055905613844978",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets Samantha doesn't want the American people to know what she did with our tax dollars. \n\nPeople who have nothing to hide, don't hide.",
+      "language": "en",
+      "created_at": "2026-12-07T21:44:37Z",
+      "reply_count": 5,
+      "retweet_count": 62,
+      "quote_count": 0,
+      "like_count": 778,
+      "bookmark_count": 5,
+      "view_count": 3189,
+      "author": {
+        "id": "721471237298368512",
+        "handle": "OhMelodylane",
+        "name": "Dana",
+        "url": "https://x.com/OhMelodylane",
+        "description": "🇺🇸 Christian 🇺🇸 MARRIED 🇺🇸Texan 🇺🇸 \n\n“Ambiguity is the fortress of heretics.”\n—John Calvin",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Houston, Texas",
+        "website_url": null,
+        "created_at": "2016-04-16T22:52:02Z",
+        "follower_count": 21536,
+        "following_count": 16476,
+        "tweet_count": 259983,
+        "media_count": 18080,
+        "like_count": 219460,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1836533889252155392/ebwc5_TX_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/721471237298368512/1536453130",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130055905613844978"
+        ],
+        "editable_until": "2026-12-07T22:44:37Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130055905613844978",
+        "conversation_id": "2130029427794780342",
+        "author_id": "721471237298368512",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2130059488162164761",
+      "position": 36,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/WesternLensman/status/2130059488162164761",
+      "text": "@SamanthaJPower @DDFund_ @afsatweets \"We have to hide what was done with US taxpayer money from US taxpayers and punish the people disclosing it\"\n\nIs an argument sure to convince people you have a whole lot to cover up",
+      "language": "en",
+      "created_at": "2026-12-07T21:58:51Z",
+      "reply_count": 28,
+      "retweet_count": 655,
+      "quote_count": 7,
+      "like_count": 7513,
+      "bookmark_count": 60,
+      "view_count": 77394,
+      "author": {
+        "id": "1674861136498286605",
+        "handle": "WesternLensman",
+        "name": "Western Lensman",
+        "url": "https://x.com/WesternLensman",
+        "description": "🇺🇸 Video Producer | Politics | Media | American 🇺🇸",
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2023-06-30T19:24:28Z",
+        "follower_count": 386500,
+        "following_count": 871,
+        "tweet_count": 51203,
+        "media_count": 10237,
+        "like_count": 84198,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1744453002168045569/Q9ZomyTL_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1674861136498286605/1790786634",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2130029427794780342",
+        "user_id": "818282957618216960",
+        "handle": "SamanthaJPower"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "818282957618216960",
+          "handle": "SamanthaJPower",
+          "name": "Samantha Power"
+        },
+        {
+          "id": "1891897471900712963",
+          "handle": "DDFund_",
+          "name": "Democracy Defenders Fund"
+        },
+        {
+          "id": "134905400",
+          "handle": "afsatweets",
+          "name": "AFSA"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2130059488162164761"
+        ],
+        "editable_until": "2026-12-07T22:58:51Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2130059488162164761",
+        "conversation_id": "2130029427794780342",
+        "author_id": "1674861136498286605",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2130029427794780342",
+      "observed_at": "2026-12-08T20:28:59Z"
+    }
+  ]
+}

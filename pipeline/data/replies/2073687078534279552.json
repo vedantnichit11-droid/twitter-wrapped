@@ -1,0 +1,84 @@
+{
+  "options": {
+    "tweet": "2073687078534279552"
+  },
+  "results": [
+    {
+      "id": "2073728534766551190",
+      "text": "@TAIGA_KYOMO33 ち◯こ",
+      "full_text": "@TAIGA_KYOMO33 ち◯こ",
+      "created_at": "Sun Jul 05 11:19:45 +0000 2026",
+      "lang": "ja",
+      "user_id": "274407179",
+      "username": "Jin_Akanishi",
+      "user_name": "JIN AKANISHI 赤西仁",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/1907267475403948032/ZJoU9NiP_normal.jpg",
+      "user_description": "~Jin Akanishi Official Twitter~ https://t.co/uQFL1zJkDa https://t.co/gS1MfkFE5k https://t.co/1OX3rVKZwC",
+      "user_location": "The world",
+      "user_url": "https://t.co/CJ4XfnElyC",
+      "user_followers_count": 853988,
+      "user_following_count": 66,
+      "user_tweet_count": 1930,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Wed Mar 30 07:36:20 +0000 2011",
+      "favorite_count": 29949,
+      "retweet_count": 2924,
+      "reply_count": 152,
+      "quote_count": 404,
+      "view_count": "1132412",
+      "bookmark_count": 518,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": false,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2073687078534279552",
+      "in_reply_to_status_id": "2073687078534279552",
+      "in_reply_to_user_id": "1737730654669074432",
+      "in_reply_to_screen_name": "TAIGA_KYOMO33",
+      "display_text_range": [
+        15,
+        18
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "1737730654669074432",
+          "username": "TAIGA_KYOMO33",
+          "name": "TAIGA KYOMOTO 京本大我",
+          "indices": [
+            0,
+            14
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": null,
+      "editable_until_msecs": null,
+      "edits_remaining": null,
+      "is_edit_eligible": null,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "274407179",
+        "handle": "Jin_Akanishi",
+        "name": "JIN AKANISHI 赤西仁",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1907267475403948032/ZJoU9NiP_normal.jpg",
+        "description": "~Jin Akanishi Official Twitter~ https://t.co/uQFL1zJkDa https://t.co/gS1MfkFE5k https://t.co/1OX3rVKZwC",
+        "location": "The world"
+      },
+      "like_count": 29949,
+      "url": "https://x.com/Jin_Akanishi/status/2073728534766551190"
+    }
+  ]
+}

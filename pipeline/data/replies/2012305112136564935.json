@@ -1,0 +1,4035 @@
+{
+  "object": "run",
+  "id": "run_gi3mdgo67fhmdach6hutndfibe",
+  "created_at": "2026-12-09T08:34:49.945Z",
+  "livemode": true,
+  "source": "x",
+  "operation": "replies/list",
+  "version": "1.8.0",
+  "schema_url": "https://api.lobstr.io/v2/catalog/x/replies/list",
+  "options": {
+    "tweet": "2012305112136564935",
+    "account": "acc_sn5rsg64pfebdhrsn7kblkzp2i"
+  },
+  "fields": null,
+  "limit": null,
+  "status": "succeeded",
+  "count": 36,
+  "has_more": true,
+  "next": {
+    "source": "x",
+    "operation": "replies/list",
+    "options": {
+      "tweet": "2012305112136564935",
+      "account": "acc_sn5rsg64pfebdhrsn7kblkzp2i",
+      "cursor": "cur_vla2qqpkdaxmjcpzfd5hqb5eqiu7vshrfcga"
+    }
+  },
+  "cost": {
+    "credits": 1
+  },
+  "balance": {
+    "credits": 45
+  },
+  "duration_ms": 2655,
+  "request_id": "req_m2cqzgjbj5bkpe2n2i4irk2zu4",
+  "results": [
+    {
+      "object": "tweet",
+      "id": "2012367941401030943",
+      "position": 1,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/biffdon/status/2012367941401030943",
+      "text": "@joeroganhq https://t.co/E05owaAJmy",
+      "language": "qme",
+      "created_at": "2026-01-17T03:34:39Z",
+      "reply_count": 16,
+      "retweet_count": 1,
+      "quote_count": 0,
+      "like_count": 1366,
+      "bookmark_count": 9,
+      "view_count": 83678,
+      "author": {
+        "id": "1400986285767118849",
+        "handle": "biffdon",
+        "name": "Know Nothing, Notice Everything",
+        "url": "https://x.com/biffdon",
+        "description": "Finding the improbable, impossible, and matching it to the tangent universe we're in.  I make videos.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Vermont, USA",
+        "website_url": null,
+        "created_at": "2021-06-05T01:22:24Z",
+        "follower_count": 150412,
+        "following_count": 5442,
+        "tweet_count": 93548,
+        "media_count": 30990,
+        "like_count": 121382,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2128935373774458881/zBa2o5m-_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1400986285767118849/1795559041",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012367934404886528",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1d-W-XAAA0fAC.jpg",
+          "page_url": "https://x.com/QuantumAlteredX/status/2012367941401030943/photo/1",
+          "width": 480,
+          "height": 360,
+          "alt_text": "Bully Marty GIF by Back to the Future Trilogy",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1d-W-XAAA0fAC.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012367941401030943"
+        ],
+        "editable_until": "2026-01-17T04:34:39Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012367941401030943",
+        "conversation_id": "2012305112136564935",
+        "author_id": "1400986285767118849",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012370345299153298",
+      "position": 2,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/realmflynnJR/status/2012370345299153298",
+      "text": "@joeroganhq https://t.co/rPlvvJ4e9L",
+      "language": "qme",
+      "created_at": "2026-01-17T03:44:13Z",
+      "reply_count": 15,
+      "retweet_count": 8,
+      "quote_count": 1,
+      "like_count": 1173,
+      "bookmark_count": 5,
+      "view_count": 61951,
+      "author": {
+        "id": "1692943419776131072",
+        "handle": "realmflynnJR",
+        "name": "Michael Flynn Jr",
+        "url": "https://x.com/realmflynnJR",
+        "description": "Patriot, Father, Proud Son of @genflynn\nNo DMs.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Florida, USA",
+        "website_url": "https://linktr.ee/mflynnJR",
+        "created_at": "2023-08-19T16:56:07Z",
+        "follower_count": 101410,
+        "following_count": 2417,
+        "tweet_count": 14849,
+        "media_count": 1546,
+        "like_count": 77542,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1759030811079155712/2Z4Og1d3_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1692943419776131072/1755126268",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2079037039496880161"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012370339792093184",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1gKXvXAAAHRlj.jpg",
+          "page_url": "https://x.com/realmflynnJR/status/2012370345299153298/photo/1",
+          "width": 220,
+          "height": 122,
+          "alt_text": "Braveheart Mel Gibson GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1gKXvXAAAHRlj.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012370345299153298"
+        ],
+        "editable_until": "2026-01-17T04:44:13Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012370345299153298",
+        "conversation_id": "2012305112136564935",
+        "author_id": "1692943419776131072",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012376838337704038",
+      "position": 3,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/NickDiFabio1/status/2012376838337704038",
+      "text": "@joeroganhq https://t.co/HYZHzZyinl",
+      "language": "qme",
+      "created_at": "2026-01-17T04:10:01Z",
+      "reply_count": 8,
+      "retweet_count": 8,
+      "quote_count": 1,
+      "like_count": 1149,
+      "bookmark_count": 9,
+      "view_count": 81324,
+      "author": {
+        "id": "1344364451504345092",
+        "handle": "NickDiFabio1",
+        "name": "Nick Di Fabio",
+        "url": "https://x.com/NickDiFabio1",
+        "description": "Dad of 2 | I help people generate extra income publishing books on Amazon  | $1M+ personal royalties | 1 publishing exit | Get my 10 week publishing roadmap👇",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Vancouver, British Columbia",
+        "website_url": "https://virtualjk.com/p/soloos/publishing-install-ig",
+        "created_at": "2020-12-30T19:27:33Z",
+        "follower_count": 99931,
+        "following_count": 2282,
+        "tweet_count": 22697,
+        "media_count": 4382,
+        "like_count": 98008,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Book Publisher"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1684705563270393858/COkPLdVC_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1344364451504345092/1788754638",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2109828332737187953"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012376833178890240",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1mEVfacAAop7b.jpg",
+          "page_url": "https://x.com/NickDiFabio1/status/2012376838337704038/photo/1",
+          "width": 160,
+          "height": 158,
+          "alt_text": "Goodfellas GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1mEVfacAAop7b.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012376838337704038"
+        ],
+        "editable_until": "2026-01-17T05:10:01Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012376838337704038",
+        "conversation_id": "2012305112136564935",
+        "author_id": "1344364451504345092",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012389088750399809",
+      "position": 4,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/JeffyJFR/status/2012389088750399809",
+      "text": "@joeroganhq https://t.co/AXmXonp4g6",
+      "language": "qme",
+      "created_at": "2026-01-17T04:58:41Z",
+      "reply_count": 11,
+      "retweet_count": 1,
+      "quote_count": 0,
+      "like_count": 1114,
+      "bookmark_count": 4,
+      "view_count": 53315,
+      "author": {
+        "id": "32951634",
+        "handle": "JeffyJFR",
+        "name": "Jeffy",
+        "url": "https://x.com/JeffyJFR",
+        "description": "Host: Chewing the Fat with Jeff Fisher on @theblaze  | Heard on @patunleashed Mon thru Fri on @blazetv",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Dallas,TX",
+        "website_url": "https://linktr.ee/JeffFisherRadio?fbclid=IwAR1k8TXOCm7Pup32VaUmpePbd_qqTenGXxVunCS8_DFJJjpamxx3mggRp",
+        "created_at": "2009-04-18T17:34:49Z",
+        "follower_count": 50959,
+        "following_count": 820,
+        "tweet_count": 41532,
+        "media_count": 4152,
+        "like_count": 133184,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Media Personality"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/602966889178902528/GjY3j_rn_normal.png",
+        "banner_url": "https://pbs.twimg.com/profile_banners/32951634/1686075064",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1969137588599402644"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012389082991570944",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1xNXmWMAAXJza.jpg",
+          "page_url": "https://x.com/JeffyJFR/status/2012389088750399809/photo/1",
+          "width": 498,
+          "height": 280,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1xNXmWMAAXJza.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012389088750399809"
+        ],
+        "editable_until": "2026-01-17T05:58:41Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012389088750399809",
+        "conversation_id": "2012305112136564935",
+        "author_id": "32951634",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012653771071828303",
+      "position": 5,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/xQc/status/2012653771071828303",
+      "text": "@joeroganhq https://t.co/lZ3bdKWlf1",
+      "language": "qme",
+      "created_at": "2026-01-17T22:30:26Z",
+      "reply_count": 37,
+      "retweet_count": 5,
+      "quote_count": 0,
+      "like_count": 1095,
+      "bookmark_count": 29,
+      "view_count": 103963,
+      "author": {
+        "id": "785651770697523200",
+        "handle": "xQc",
+        "name": "xQc",
+        "url": "https://x.com/xQc",
+        "description": "PLAYER OF GAMES - Streamer of streams, player of games\nInquiries: xqc@evolved.gg",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Laval, Québec",
+        "website_url": "http://www.kick.com/xqc",
+        "created_at": "2016-10-11T01:22:33Z",
+        "follower_count": 1619628,
+        "following_count": 524,
+        "tweet_count": 4332,
+        "media_count": 659,
+        "like_count": 3347,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1948335986007474176/diqK-2Jj_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/785651770697523200/1674108300",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": {
+          "name": "KICK",
+          "url": "https://twitter.com/kick",
+          "badge_url": "https://pbs.twimg.com/profile_images/1972455427960135680/qhqI3V3z_bigger.jpg",
+          "type": "business_label",
+          "detail": null,
+          "account": null
+        }
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012653762532302848",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-5h7vuXYAAE21f.jpg",
+          "page_url": "https://x.com/xQc/status/2012653771071828303/photo/1",
+          "width": 498,
+          "height": 232,
+          "alt_text": "Spinning Top GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-5h7vuXYAAE21f.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012653771071828303"
+        ],
+        "editable_until": "2026-01-17T23:30:26Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012653771071828303",
+        "conversation_id": "2012305112136564935",
+        "author_id": "785651770697523200",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012435337373794673",
+      "position": 6,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/anastasia_suan/status/2012435337373794673",
+      "text": "@joeroganhq https://t.co/cYz5HKPBDE",
+      "language": "qme",
+      "created_at": "2026-01-17T08:02:28Z",
+      "reply_count": 6,
+      "retweet_count": 6,
+      "quote_count": 1,
+      "like_count": 960,
+      "bookmark_count": 3,
+      "view_count": 52329,
+      "author": {
+        "id": "1495625777605488642",
+        "handle": "anastasia_suan",
+        "name": "Anastasia Suan",
+        "url": "https://x.com/anastasia_suan",
+        "description": "Artist • Digital glaze painting • Museum-exhibited • Shown worldwide • Draw live Wed 9am NY ~ crimson soul ~",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://anastasiasuan.art/",
+        "created_at": "2022-02-21T05:06:43Z",
+        "follower_count": 13424,
+        "following_count": 6331,
+        "tweet_count": 117444,
+        "media_count": 6587,
+        "like_count": 137314,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Artist"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2001518271779205120/RRph6nnE_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1495625777605488642/1781183904",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2118712244616007769"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012435329199005696",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-2bRQJaYAAUIIA.jpg",
+          "page_url": "https://x.com/AnastasiaNFTart/status/2012435337373794673/photo/1",
+          "width": 164,
+          "height": 164,
+          "alt_text": "Gollum Time'S Up GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-2bRQJaYAAUIIA.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012435337373794673"
+        ],
+        "editable_until": "2026-01-17T09:02:28Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012435337373794673",
+        "conversation_id": "2012305112136564935",
+        "author_id": "1495625777605488642",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012370374063771959",
+      "position": 7,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/TXWestCapital/status/2012370374063771959",
+      "text": "@joeroganhq https://t.co/IPytaLS4Ye",
+      "language": "qme",
+      "created_at": "2026-01-17T03:44:19Z",
+      "reply_count": 15,
+      "retweet_count": 1,
+      "quote_count": 0,
+      "like_count": 940,
+      "bookmark_count": 3,
+      "view_count": 51530,
+      "author": {
+        "id": "767557314823925760",
+        "handle": "TXWestCapital",
+        "name": "Christopher Inks",
+        "url": "https://x.com/TXWestCapital",
+        "description": "Founder TexasWestCapital | Researching where capital flows & what constrains it when it gets there | Markets, infrastructure, energy & AI | 30+ yrs in markets",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Houston, TX",
+        "website_url": "http://TexasWestCapital.com",
+        "created_at": "2016-08-22T03:01:39Z",
+        "follower_count": 42405,
+        "following_count": 4161,
+        "tweet_count": 39214,
+        "media_count": 7390,
+        "like_count": 43327,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Entrepreneur"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2094296044137754624/7sxsp7pB_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/767557314823925760/1794867401",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012370368514654208",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1gMCvWgAA8IL1.jpg",
+          "page_url": "https://x.com/TXWestCapital/status/2012370374063771959/photo/1",
+          "width": 480,
+          "height": 270,
+          "alt_text": "national lampoons christmas vacation GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1gMCvWgAA8IL1.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012370374063771959"
+        ],
+        "editable_until": "2026-01-17T04:44:19Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012370374063771959",
+        "conversation_id": "2012305112136564935",
+        "author_id": "767557314823925760",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012367747095883787",
+      "position": 8,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/davidtphung/status/2012367747095883787",
+      "text": "@joeroganhq https://t.co/zSf9Fhfwz4",
+      "language": "qme",
+      "created_at": "2026-01-17T03:33:53Z",
+      "reply_count": 16,
+      "retweet_count": 2,
+      "quote_count": 0,
+      "like_count": 843,
+      "bookmark_count": 4,
+      "view_count": 70722,
+      "author": {
+        "id": "20895889",
+        "handle": "davidtphung",
+        "name": "David T Phung 🇺🇸",
+        "url": "https://x.com/davidtphung",
+        "description": "love & serve thy country like our founding fathers 🇺🇸 EMI. @nlt143_ @dtpfsd keep going! proverbs 29:18 (architecture, energy, musician, computers) ad astra",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Los Angeles, CA",
+        "website_url": "https://davidtphung.com/",
+        "created_at": "2009-02-15T06:02:53Z",
+        "follower_count": 2856,
+        "following_count": 2891,
+        "tweet_count": 66542,
+        "media_count": 11443,
+        "like_count": 203163,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Science & Technology"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2075397249128165376/P_K5jeuD_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/20895889/1777184178",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2006774036802712050"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012367740862906371",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1dzF-WwAMud-z.jpg",
+          "page_url": "https://x.com/davidtphung/status/2012367747095883787/photo/1",
+          "width": 498,
+          "height": 274,
+          "alt_text": "Interstellar Cooper GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1dzF-WwAMud-z.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012367747095883787"
+        ],
+        "editable_until": "2026-01-17T04:33:53Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012367747095883787",
+        "conversation_id": "2012305112136564935",
+        "author_id": "20895889",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012371235485966713",
+      "position": 9,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Sam_Badawi/status/2012371235485966713",
+      "text": "@joeroganhq https://t.co/eYXOxzLDFT",
+      "language": "qme",
+      "created_at": "2026-01-17T03:47:45Z",
+      "reply_count": 21,
+      "retweet_count": 2,
+      "quote_count": 1,
+      "like_count": 735,
+      "bookmark_count": 9,
+      "view_count": 46882,
+      "author": {
+        "id": "1241543417093451776",
+        "handle": "Sam_Badawi",
+        "name": "Sam Badawi",
+        "url": "https://x.com/Sam_Badawi",
+        "description": "Stock analyst & creator. Interviews + deep dives on stocks, fundamentals & AI. Origins of Alpha + Quarterly Conviction on YouTube | Keystone launches Jan 1 ⤵️",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Los Angeles",
+        "website_url": "https://getkeystoneapp.com/beta?from=x-profile&utm_source=x",
+        "created_at": "2020-03-22T01:53:17Z",
+        "follower_count": 57145,
+        "following_count": 708,
+        "tweet_count": 39340,
+        "media_count": 12343,
+        "like_count": 22085,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Education"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2101703813321404416/jcRBlXy1_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1241543417093451776/1796173467",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2124090419063488930"
+        ],
+        "affiliation": {
+          "name": "WOLF",
+          "url": "https://twitter.com/WOLF_Financial",
+          "badge_url": "https://pbs.twimg.com/profile_images/1986153204057309184/Vkq3fC52_bigger.jpg",
+          "type": "business_label",
+          "detail": null,
+          "account": null
+        }
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012371229408194560",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1g-J0XcAAfpKq.jpg",
+          "page_url": "https://x.com/samsolid57/status/2012371235485966713/photo/1",
+          "width": 244,
+          "height": 190,
+          "alt_text": "What A Great Lamp GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1g-J0XcAAfpKq.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012371235485966713"
+        ],
+        "editable_until": "2026-01-17T04:47:45Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012371235485966713",
+        "conversation_id": "2012305112136564935",
+        "author_id": "1241543417093451776",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012368236696715646",
+      "position": 10,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/carsonturner/status/2012368236696715646",
+      "text": "@joeroganhq https://t.co/ItevWXgz35",
+      "language": "qme",
+      "created_at": "2026-01-17T03:35:50Z",
+      "reply_count": 10,
+      "retweet_count": 2,
+      "quote_count": 0,
+      "like_count": 711,
+      "bookmark_count": 4,
+      "view_count": 57837,
+      "author": {
+        "id": "239689406",
+        "handle": "carsonturner",
+        "name": "Carson",
+        "url": "https://x.com/carsonturner",
+        "description": "• ᴗ • Dad of 4! Founder-College365 acquired by @ON3sports #USAF Start-ups, Investment, #NFT, and Aviation. #BAYC #MegaMutant #GoDawgs",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Atlanta, GA",
+        "website_url": null,
+        "created_at": "2011-01-18T05:48:40Z",
+        "follower_count": 47482,
+        "following_count": 6356,
+        "tweet_count": 31643,
+        "media_count": 3313,
+        "like_count": 49632,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Entrepreneur"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2101749266851024896/nd7blt5D_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/239689406/1738985851",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1981559341493997648"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012368231600680960",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1ePqHW8AAGoSD.jpg",
+          "page_url": "https://x.com/carsonturner/status/2012368236696715646/photo/1",
+          "width": 498,
+          "height": 248,
+          "alt_text": "Forest Gump Wave GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1ePqHW8AAGoSD.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012368236696715646"
+        ],
+        "editable_until": "2026-01-17T04:35:50Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012368236696715646",
+        "conversation_id": "2012305112136564935",
+        "author_id": "239689406",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012356319181705363",
+      "position": 11,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/mikey2246/status/2012356319181705363",
+      "text": "@joeroganhq https://t.co/0o5GqhME6A",
+      "language": "qme",
+      "created_at": "2026-01-17T02:48:28Z",
+      "reply_count": 28,
+      "retweet_count": 3,
+      "quote_count": 0,
+      "like_count": 700,
+      "bookmark_count": 2,
+      "view_count": 57290,
+      "author": {
+        "id": "112723891",
+        "handle": "mikey2246",
+        "name": "Michael Oates",
+        "url": "https://x.com/mikey2246",
+        "description": "Cyber Security | Blockchain",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Chicago, IL",
+        "website_url": "http://t.me/mikey2246",
+        "created_at": "2010-02-09T14:03:45Z",
+        "follower_count": 11936,
+        "following_count": 1672,
+        "tweet_count": 12151,
+        "media_count": 3805,
+        "like_count": 19170,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Blockchain"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2109632798805966849/_o9EUUPk_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/112723891/1664391427",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012356313380999168",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1TZ7SW0AAlioF.jpg",
+          "page_url": "https://x.com/mikey2246/status/2012356319181705363/photo/1",
+          "width": 220,
+          "height": 120,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1TZ7SW0AAlioF.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012356319181705363"
+        ],
+        "editable_until": "2026-01-17T03:48:28Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012356319181705363",
+        "conversation_id": "2012305112136564935",
+        "author_id": "112723891",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012388505242992809",
+      "position": 12,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/RyanJLevy/status/2012388505242992809",
+      "text": "@joeroganhq https://t.co/NF76nrUUA6",
+      "language": "qme",
+      "created_at": "2026-01-17T04:56:22Z",
+      "reply_count": 8,
+      "retweet_count": 1,
+      "quote_count": 0,
+      "like_count": 705,
+      "bookmark_count": 3,
+      "view_count": 31368,
+      "author": {
+        "id": "499334953",
+        "handle": "RyanJLevy",
+        "name": "Ryan Levy",
+        "url": "https://x.com/RyanJLevy",
+        "description": "AI agents and privacy in the enterprise: what agents can touch, who approves it, where the data lives | Co-founder @OrbitalBeam",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "San Francisco, CA",
+        "website_url": "https://linktr.ee/ryanjlevy",
+        "created_at": "2012-02-22T01:06:51Z",
+        "follower_count": 37435,
+        "following_count": 6395,
+        "tweet_count": 28142,
+        "media_count": 1256,
+        "like_count": 30279,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2034039301344722944/Qbqzm3AB_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/499334953/1772664636",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2125244298291740740"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012388498821480448",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1wrXZWAAA34uF.jpg",
+          "page_url": "https://x.com/RyanJLevy/status/2012388505242992809/photo/1",
+          "width": 498,
+          "height": 280,
+          "alt_text": "High Five Lets Go GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1wrXZWAAA34uF.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012388505242992809"
+        ],
+        "editable_until": "2026-01-17T05:56:22Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012388505242992809",
+        "conversation_id": "2012305112136564935",
+        "author_id": "499334953",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012384414374707337",
+      "position": 13,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/iKunaal/status/2012384414374707337",
+      "text": "@joeroganhq https://t.co/qQg1gTSpii",
+      "language": "qme",
+      "created_at": "2026-01-17T04:40:07Z",
+      "reply_count": 5,
+      "retweet_count": 1,
+      "quote_count": 0,
+      "like_count": 555,
+      "bookmark_count": 7,
+      "view_count": 25887,
+      "author": {
+        "id": "124998334",
+        "handle": "iKunaal",
+        "name": "Gentle Giant",
+        "url": "https://x.com/iKunaal",
+        "description": "Flawsome: an individual who embraces their flaws and knows they are awesome regardless.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Gurgaon",
+        "website_url": "https://x.com/search?q=(from%3Aikunaal)%20-filter%3Amentions",
+        "created_at": "2010-03-21T09:38:09Z",
+        "follower_count": 25662,
+        "following_count": 1083,
+        "tweet_count": 298894,
+        "media_count": 31388,
+        "like_count": 318555,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2128184361342439424/kcbLNqVW_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/124998334/1788255265",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1222799797062516738"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012384403486654465",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1s8_FbwAEVftI.jpg",
+          "page_url": "https://x.com/iKunaal/status/2012384414374707337/photo/1",
+          "width": 498,
+          "height": 280,
+          "alt_text": "Simba Timon GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1s8_FbwAEVftI.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012384414374707337"
+        ],
+        "editable_until": "2026-01-17T05:40:07Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012384414374707337",
+        "conversation_id": "2012305112136564935",
+        "author_id": "124998334",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012371467632345435",
+      "position": 14,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ReezyResells/status/2012371467632345435",
+      "text": "@joeroganhq https://t.co/2Q0iV2Q0ZV",
+      "language": "qme",
+      "created_at": "2026-01-17T03:48:40Z",
+      "reply_count": 4,
+      "retweet_count": 3,
+      "quote_count": 0,
+      "like_count": 510,
+      "bookmark_count": 5,
+      "view_count": 28131,
+      "author": {
+        "id": "4779994598",
+        "handle": "ReezyResells",
+        "name": "Reezy",
+        "url": "https://x.com/ReezyResells",
+        "description": "👨‍🏫 I Teach You The Easy Way to Make💰on Amazon 🫡 20+ Years of Amazon Experience | Family Man ❤️📺 490K YouTube 👉 https://t.co/YgXISfpdLD #amazoninfluencer",
+        "description_language": "en",
+        "description_urls": [
+          "http://Reezy.tv"
+        ],
+        "location": "👇 Join My Coaching Program 👉",
+        "website_url": "http://reezyresells.com",
+        "created_at": "2016-01-18T21:20:15Z",
+        "follower_count": 15431,
+        "following_count": 1938,
+        "tweet_count": 45583,
+        "media_count": 5064,
+        "like_count": 72237,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/863558607022862336/kFHd2ua2_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/4779994598/1675216713",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1024733213481005056"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012371462120939520",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1hLsvaIAAl0ig.jpg",
+          "page_url": "https://x.com/ReezyResells/status/2012371467632345435/photo/1",
+          "width": 400,
+          "height": 212,
+          "alt_text": "Angry Choke GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1hLsvaIAAl0ig.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012371467632345435"
+        ],
+        "editable_until": "2026-01-17T04:48:40Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012371467632345435",
+        "conversation_id": "2012305112136564935",
+        "author_id": "4779994598",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012399834423308335",
+      "position": 15,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/NevrEnoughX/status/2012399834423308335",
+      "text": "@joeroganhq https://t.co/psQncXCh25",
+      "language": "qme",
+      "created_at": "2026-01-17T05:41:23Z",
+      "reply_count": 6,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 499,
+      "bookmark_count": 3,
+      "view_count": 31459,
+      "author": {
+        "id": "1351438587502333952",
+        "handle": "NevrEnoughX",
+        "name": "truth seeker 💼 🔥",
+        "url": "https://x.com/NevrEnoughX",
+        "description": "Get a free month of FSD Full Self-Driving (Supervised) https://t.co/UoxkEghAXo",
+        "description_language": "en",
+        "description_urls": [
+          "https://tesla.com/get-app/referral?code=james10935"
+        ],
+        "location": "47.7° N 116.8° W planet Earth",
+        "website_url": "https://truthseeker.printify.me/product/27046802",
+        "created_at": "2021-01-19T07:57:27Z",
+        "follower_count": 20994,
+        "following_count": 15602,
+        "tweet_count": 203498,
+        "media_count": 94331,
+        "like_count": 1413229,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Entertainment & Recreation"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2006123585249980416/LShLF4Uw_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1351438587502333952/1772928232",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130368485897425141"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012399824113655808",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-16-lZaYAAm_yM.jpg",
+          "page_url": "https://x.com/NevrEnoughX/status/2012399834423308335/photo/1",
+          "width": 220,
+          "height": 220,
+          "alt_text": "Dumb And Dumber Dumb And Dumber Gif GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-16-lZaYAAm_yM.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012399834423308335"
+        ],
+        "editable_until": "2026-01-17T06:41:23Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012399834423308335",
+        "conversation_id": "2012305112136564935",
+        "author_id": "1351438587502333952",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012413366560522604",
+      "position": 16,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/TheRealJamieKay/status/2012413366560522604",
+      "text": "@joeroganhq https://t.co/AP9VSyK8pv",
+      "language": "qme",
+      "created_at": "2026-01-17T06:35:10Z",
+      "reply_count": 13,
+      "retweet_count": 2,
+      "quote_count": 0,
+      "like_count": 479,
+      "bookmark_count": 2,
+      "view_count": 29376,
+      "author": {
+        "id": "961702414561828865",
+        "handle": "TheRealJamieKay",
+        "name": "Jamie Kay",
+        "url": "https://x.com/TheRealJamieKay",
+        "description": "Arsenal, Columbo, travel, likes to discuss pretty much anything. Love my family. Loathe bullies. Truth and evidence matters. Retweets are not endorsements.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "United Kingdom",
+        "website_url": null,
+        "created_at": "2018-02-08T20:44:58Z",
+        "follower_count": 82551,
+        "following_count": 70372,
+        "tweet_count": 150213,
+        "media_count": 15654,
+        "like_count": 305954,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1786144200179806208/Cgp6Wsec_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/961702414561828865/1761668623",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012413359883165696",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-2HSeEWIAAXcfB.jpg",
+          "page_url": "https://x.com/TheRealJamieKay/status/2012413366560522604/photo/1",
+          "width": 498,
+          "height": 248,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-2HSeEWIAAXcfB.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012413366560522604"
+        ],
+        "editable_until": "2026-01-17T07:35:10Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012413366560522604",
+        "conversation_id": "2012305112136564935",
+        "author_id": "961702414561828865",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012413750226117007",
+      "position": 17,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/utkarshnaithani/status/2012413750226117007",
+      "text": "@joeroganhq https://t.co/LMgyUWoY6W",
+      "language": "qme",
+      "created_at": "2026-01-17T06:36:41Z",
+      "reply_count": 4,
+      "retweet_count": 2,
+      "quote_count": 0,
+      "like_count": 478,
+      "bookmark_count": 0,
+      "view_count": 18852,
+      "author": {
+        "id": "117434065",
+        "handle": "utkarshnaithani",
+        "name": "Utkarsh Naithani",
+        "url": "https://x.com/utkarshnaithani",
+        "description": "A Mytho-Futurist Living in the Present. Writer of #DevonKeDevMAHADEV #Saraswatichandra #KarmphaldataShani #MahaKaali #RadhaKrishn & now #SwatantryaVeerSAVARKAR",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Mumbai",
+        "website_url": null,
+        "created_at": "2010-02-25T15:10:54Z",
+        "follower_count": 23829,
+        "following_count": 3016,
+        "tweet_count": 18740,
+        "media_count": 793,
+        "like_count": 25695,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Screenwriter"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1362626161558179840/DD1h9bxC_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/117434065/1775116783",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2039611995440435708"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012413745704947713",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-2Ho7XbUAEycIL.jpg",
+          "page_url": "https://x.com/utkarshnaithani/status/2012413750226117007/photo/1",
+          "width": 244,
+          "height": 224,
+          "alt_text": "gladiator GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-2Ho7XbUAEycIL.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012413750226117007"
+        ],
+        "editable_until": "2026-01-17T07:36:41Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012413750226117007",
+        "conversation_id": "2012305112136564935",
+        "author_id": "117434065",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012393784198471860",
+      "position": 18,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/CaptainShilmore/status/2012393784198471860",
+      "text": "@joeroganhq https://t.co/sdfHLFyFcc",
+      "language": "qme",
+      "created_at": "2026-01-17T05:17:21Z",
+      "reply_count": 10,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 453,
+      "bookmark_count": 0,
+      "view_count": 13119,
+      "author": {
+        "id": "2357881494",
+        "handle": "CaptainShilmore",
+        "name": "Happy Shilmore 🍌",
+        "url": "https://x.com/CaptainShilmore",
+        "description": "Worlds best dad, trophy husband, master machinist, business extraordinaire, boat captain, sword fighter, collector of rare artifacts, bored ape",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "http://bayc.com/happy",
+        "created_at": "2014-02-23T11:47:00Z",
+        "follower_count": 4408,
+        "following_count": 4318,
+        "tweet_count": 10584,
+        "media_count": 2244,
+        "like_count": 40017,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2058994589038768128/gXUT-M52_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2357881494/1775853328",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2054625248650391788"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012393778020069376",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-11ep8XsAAml3e.jpg",
+          "page_url": "https://x.com/Captain_K___/status/2012393784198471860/photo/1",
+          "width": 498,
+          "height": 204,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-11ep8XsAAml3e.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012393784198471860"
+        ],
+        "editable_until": "2026-01-17T06:17:21Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012393784198471860",
+        "conversation_id": "2012305112136564935",
+        "author_id": "2357881494",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012373964178260446",
+      "position": 19,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/kingdomgate_ent/status/2012373964178260446",
+      "text": "@joeroganhq https://t.co/kHZMPV6abr",
+      "language": "qme",
+      "created_at": "2026-01-17T03:58:35Z",
+      "reply_count": 6,
+      "retweet_count": 2,
+      "quote_count": 0,
+      "like_count": 408,
+      "bookmark_count": 4,
+      "view_count": 31819,
+      "author": {
+        "id": "49662192",
+        "handle": "kingdomgate_ent",
+        "name": "KingdomGateEnt Inc.",
+        "url": "https://x.com/kingdomgate_ent",
+        "description": "Record Label : Artist/Producers. I throw the hottest parties in #Atl 🇧🇿 🇧🇿 Models Contact :kingdomgateentertainment@yahoo.com",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Atlanta / West Oakland/ Vegas",
+        "website_url": "https://linktr.ee/kingdomgate_ent",
+        "created_at": "2009-06-22T15:31:46Z",
+        "follower_count": 51748,
+        "following_count": 49439,
+        "tweet_count": 141560,
+        "media_count": 14257,
+        "like_count": 19874,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1679745168746872832/FgY_0fm2_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/49662192/1632282539",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2079639365290963295"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012373959031824384",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1jdCdWoAAKufZ.jpg",
+          "page_url": "https://x.com/kingdomgate_ent/status/2012373964178260446/photo/1",
+          "width": 220,
+          "height": 220,
+          "alt_text": "Ok Alright GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1jdCdWoAAKufZ.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012373964178260446"
+        ],
+        "editable_until": "2026-01-17T04:58:35Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012373964178260446",
+        "conversation_id": "2012305112136564935",
+        "author_id": "49662192",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012413862188871845",
+      "position": 20,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/artbyvesa/status/2012413862188871845",
+      "text": "@joeroganhq https://t.co/Cmw2Xen2IT",
+      "language": "qme",
+      "created_at": "2026-01-17T06:37:08Z",
+      "reply_count": 1,
+      "retweet_count": 1,
+      "quote_count": 0,
+      "like_count": 416,
+      "bookmark_count": 0,
+      "view_count": 14159,
+      "author": {
+        "id": "49916935",
+        "handle": "artbyvesa",
+        "name": "VESA",
+        "url": "https://x.com/artbyvesa",
+        "description": "Internationally awarded phygital artist. Speaker. BA Gallerist. Las Vegas · Miami · London · Dubai · Riyadh · Zurich. Press: BBC World · Forbes · Times of India",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": "http://www.vesa.one",
+        "created_at": "2009-06-23T07:40:24Z",
+        "follower_count": 7326,
+        "following_count": 706,
+        "tweet_count": 21478,
+        "media_count": 8349,
+        "like_count": 19565,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Artist"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2087851807674417152/zfnx06W0_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/49916935/1788498021",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2046937858347246000"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012413853959655424",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-2HvOpXEAAhLAd.jpg",
+          "page_url": "https://x.com/artbyvesa/status/2012413862188871845/photo/1",
+          "width": 244,
+          "height": 140,
+          "alt_text": "come here the fifth element GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-2HvOpXEAAhLAd.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012413862188871845"
+        ],
+        "editable_until": "2026-01-17T07:37:08Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012413862188871845",
+        "conversation_id": "2012305112136564935",
+        "author_id": "49916935",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012383779017429275",
+      "position": 21,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/DoctorFarola/status/2012383779017429275",
+      "text": "@joeroganhq https://t.co/jYkWstF6d3",
+      "language": "qme",
+      "created_at": "2026-01-17T04:37:35Z",
+      "reply_count": 3,
+      "retweet_count": 2,
+      "quote_count": 0,
+      "like_count": 397,
+      "bookmark_count": 1,
+      "view_count": 16264,
+      "author": {
+        "id": "1205947006654582785",
+        "handle": "DoctorFarola",
+        "name": "DoctorFarola",
+        "url": "https://x.com/DoctorFarola",
+        "description": "Noticias sin guión. Datos sin filtro. 🧠 Lo que pasó, no lo que quieren que creas.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Santiago, Dominican Republic",
+        "website_url": null,
+        "created_at": "2019-12-14T20:25:57Z",
+        "follower_count": 211656,
+        "following_count": 554,
+        "tweet_count": 34760,
+        "media_count": 8567,
+        "like_count": 86613,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Media & News Company"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2034076174960283648/OvGi4wF1_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1205947006654582785/1773796562",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1282045235800027139"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012383773451513856",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1sYUBWcAADW2V.jpg",
+          "page_url": "https://x.com/DoctorFarola/status/2012383779017429275/photo/1",
+          "width": 498,
+          "height": 498,
+          "alt_text": "Cocking Pistol John Wick GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1sYUBWcAADW2V.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012383779017429275"
+        ],
+        "editable_until": "2026-01-17T05:37:35Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012383779017429275",
+        "conversation_id": "2012305112136564935",
+        "author_id": "1205947006654582785",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012482212097048751",
+      "position": 22,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/onchainKei/status/2012482212097048751",
+      "text": "@joeroganhq https://t.co/7uguoE6mD2",
+      "language": "qme",
+      "created_at": "2026-01-17T11:08:44Z",
+      "reply_count": 3,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 379,
+      "bookmark_count": 0,
+      "view_count": 12905,
+      "author": {
+        "id": "1706585265655967744",
+        "handle": "onchainKei",
+        "name": "emKei",
+        "url": "https://x.com/onchainKei",
+        "description": "collector by day, trader by night 💫 | Team @brodiesinc",
+        "description_language": "en",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2023-09-26T08:24:09Z",
+        "follower_count": 6193,
+        "following_count": 1490,
+        "tweet_count": 174772,
+        "media_count": 2146,
+        "like_count": 398019,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2057356125993910273/XUBYujAI_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1706585265655967744/1788473603",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012482205197496321",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-3F5y2XcAE5Qci.jpg",
+          "page_url": "https://x.com/onchainKei/status/2012482212097048751/photo/1",
+          "width": 426,
+          "height": 212,
+          "alt_text": "awkward pulp fiction GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-3F5y2XcAE5Qci.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012482212097048751"
+        ],
+        "editable_until": "2026-01-17T12:08:44Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012482212097048751",
+        "conversation_id": "2012305112136564935",
+        "author_id": "1706585265655967744",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012372400193651027",
+      "position": 23,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/kingdomgate_ent/status/2012372400193651027",
+      "text": "@joeroganhq https://t.co/G9a8cZ2F92",
+      "language": "qme",
+      "created_at": "2026-01-17T03:52:22Z",
+      "reply_count": 17,
+      "retweet_count": 1,
+      "quote_count": 0,
+      "like_count": 358,
+      "bookmark_count": 1,
+      "view_count": 22328,
+      "author": {
+        "id": "49662192",
+        "handle": "kingdomgate_ent",
+        "name": "KingdomGateEnt Inc.",
+        "url": "https://x.com/kingdomgate_ent",
+        "description": "Record Label : Artist/Producers. I throw the hottest parties in #Atl 🇧🇿 🇧🇿 Models Contact :kingdomgateentertainment@yahoo.com",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Atlanta / West Oakland/ Vegas",
+        "website_url": "https://linktr.ee/kingdomgate_ent",
+        "created_at": "2009-06-22T15:31:46Z",
+        "follower_count": 51748,
+        "following_count": 49439,
+        "tweet_count": 141560,
+        "media_count": 14257,
+        "like_count": 19874,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1679745168746872832/FgY_0fm2_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/49662192/1632282539",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2079639365290963295"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012372394925498368",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1iB_tWIAAs0kM.jpg",
+          "page_url": "https://x.com/kingdomgate_ent/status/2012372400193651027/photo/1",
+          "width": 414,
+          "height": 264,
+          "alt_text": "coming to america eddie muhy GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1iB_tWIAAs0kM.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012372400193651027"
+        ],
+        "editable_until": "2026-01-17T04:52:22Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012372400193651027",
+        "conversation_id": "2012305112136564935",
+        "author_id": "49662192",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012477307592519700",
+      "position": 24,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/DrStarson/status/2012477307592519700",
+      "text": "@joeroganhq https://t.co/VzkKUu5Rr4",
+      "language": "qme",
+      "created_at": "2026-01-17T10:49:14Z",
+      "reply_count": 1,
+      "retweet_count": 2,
+      "quote_count": 0,
+      "like_count": 350,
+      "bookmark_count": 0,
+      "view_count": 13666,
+      "author": {
+        "id": "56443882",
+        "handle": "DrStarson",
+        "name": "Richard Starson 🇺🇸🚀🇺🇸",
+        "url": "https://x.com/DrStarson",
+        "description": "Building the future // @caltech Ph.D. // AI, fusion, physics, space, e/acc 🇺🇸 🚀🇺🇸",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Menlo Park, CA",
+        "website_url": null,
+        "created_at": "2009-07-13T18:03:28Z",
+        "follower_count": 2992,
+        "following_count": 1797,
+        "tweet_count": 14740,
+        "media_count": 3253,
+        "like_count": 55097,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Entrepreneur"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1958201384580550656/4wpKb4xG_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/56443882/1765945303",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2006578051426169066"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012477298612555776",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-3BcMZW0AA6lDY.jpg",
+          "page_url": "https://x.com/DrStarson/status/2012477307592519700/photo/1",
+          "width": 480,
+          "height": 256,
+          "alt_text": "matrix GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-3BcMZW0AA6lDY.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012477307592519700"
+        ],
+        "editable_until": "2026-01-17T11:49:14Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012477307592519700",
+        "conversation_id": "2012305112136564935",
+        "author_id": "56443882",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012350781773468019",
+      "position": 25,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ekanscisum/status/2012350781773468019",
+      "text": "@joeroganhq https://t.co/D0jq8rLD3n",
+      "language": "qme",
+      "created_at": "2026-01-17T02:26:28Z",
+      "reply_count": 3,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 318,
+      "bookmark_count": 1,
+      "view_count": 18278,
+      "author": {
+        "id": "4086040635",
+        "handle": "ekanscisum",
+        "name": "Fred King",
+        "url": "https://x.com/ekanscisum",
+        "description": "₿",
+        "description_language": "qst",
+        "description_urls": [],
+        "location": "moon",
+        "website_url": "http://cryptosnake.com",
+        "created_at": "2015-11-01T00:05:21Z",
+        "follower_count": 67561,
+        "following_count": 647,
+        "tweet_count": 1813,
+        "media_count": 182,
+        "like_count": 4494,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2071621833938403328/E087Zg9W_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/4086040635/1785004702",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2091937812828307721"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012350775838511104",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1OXmVWEAA200J.jpg",
+          "page_url": "https://x.com/ekanscisum/status/2012350781773468019/photo/1",
+          "width": 498,
+          "height": 288,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1OXmVWEAA200J.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012350781773468019"
+        ],
+        "editable_until": "2026-01-17T03:26:28Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012350781773468019",
+        "conversation_id": "2012305112136564935",
+        "author_id": "4086040635",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012339356858483115",
+      "position": 26,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/sufyanmaan/status/2012339356858483115",
+      "text": "@joeroganhq John wick https://t.co/7jGxMvc26y",
+      "language": "en",
+      "created_at": "2026-01-17T01:41:04Z",
+      "reply_count": 2,
+      "retweet_count": 1,
+      "quote_count": 0,
+      "like_count": 298,
+      "bookmark_count": 0,
+      "view_count": 20408,
+      "author": {
+        "id": "99696777",
+        "handle": "sufyanmaan",
+        "name": "Sufyan Maan, M.Eng",
+        "url": "https://x.com/sufyanmaan",
+        "description": "Simplifying AI. Building systems. Testing ideas in 30 days. Sharing what works.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Vancouver",
+        "website_url": "https://sufyanmaan.substack.com/",
+        "created_at": "2009-12-27T12:10:44Z",
+        "follower_count": 33085,
+        "following_count": 263,
+        "tweet_count": 31030,
+        "media_count": 2326,
+        "like_count": 62720,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1985455470241370112/CctUg_Ly_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/99696777/1762993744",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2127807084871794847"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012339350814515200",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1D-kzW4AAcUWm.jpg",
+          "page_url": "https://x.com/sufyanmaan/status/2012339356858483115/photo/1",
+          "width": 220,
+          "height": 138,
+          "alt_text": "Johnwick John Wick GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1D-kzW4AAcUWm.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012339356858483115"
+        ],
+        "editable_until": "2026-01-17T02:41:04Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012339356858483115",
+        "conversation_id": "2012305112136564935",
+        "author_id": "99696777",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012362737704194470",
+      "position": 27,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Liberty_Xtreme/status/2012362737704194470",
+      "text": "@joeroganhq More like 70+ https://t.co/FxOipBmmiX",
+      "language": "en",
+      "created_at": "2026-01-17T03:13:59Z",
+      "reply_count": 49,
+      "retweet_count": 3,
+      "quote_count": 0,
+      "like_count": 285,
+      "bookmark_count": 10,
+      "view_count": 70556,
+      "author": {
+        "id": "1540583412582567936",
+        "handle": "Liberty_Xtreme",
+        "name": "Appalachian Liberty",
+        "url": "https://x.com/Liberty_Xtreme",
+        "description": "Host: The Great Object Podcast. History/Science Nerd. Survivalist. Virginia Rep @ALCaucus. Would never unalive myself. American Nationalist, Assimilate or GTFO.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Virginia, USA",
+        "website_url": "https://open.spotify.com/show/033ooCjjuyFBYDWVA6fMJm?si=WQMV9W2EQK6kuNAY1YwkvQ&utm_source=copy-link",
+        "created_at": "2022-06-25T06:31:37Z",
+        "follower_count": 41489,
+        "following_count": 1215,
+        "tweet_count": 81000,
+        "media_count": 11848,
+        "like_count": 159519,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2129394587252776960/K8LtnzlC_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1540583412582567936/1775699541",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2098932103983616352"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012362731693711361",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1ZPhXWoAE6yIk.jpg",
+          "page_url": "https://x.com/Liberty_Xtreme/status/2012362737704194470/photo/1",
+          "width": 498,
+          "height": 202,
+          "alt_text": "Count Monte GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1ZPhXWoAE6yIk.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012362737704194470"
+        ],
+        "editable_until": "2026-01-17T04:13:59Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012362737704194470",
+        "conversation_id": "2012305112136564935",
+        "author_id": "1540583412582567936",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012427317620969536",
+      "position": 28,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/PHILHEATH/status/2012427317620969536",
+      "text": "@joeroganhq https://t.co/ezjp0VjENm",
+      "language": "qme",
+      "created_at": "2026-01-17T07:30:36Z",
+      "reply_count": 15,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 238,
+      "bookmark_count": 1,
+      "view_count": 25644,
+      "author": {
+        "id": "57062178",
+        "handle": "PHILHEATH",
+        "name": "PHIL HEATH",
+        "url": "https://x.com/PHILHEATH",
+        "description": "7X MR OLYMPIA | SPEAKER | FOUNDER",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Austin, TX",
+        "website_url": null,
+        "created_at": "2009-07-15T16:28:28Z",
+        "follower_count": 335874,
+        "following_count": 4007,
+        "tweet_count": 57973,
+        "media_count": 3633,
+        "like_count": 31093,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Sports, Fitness & Recreation"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1233415904634867712/gH14wRZs_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/57062178/1582904243",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1363910742953533440"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012427312113872896",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-2T-mLXcAAOH7F.jpg",
+          "page_url": "https://x.com/PHILHEATH/status/2012427317620969536/photo/1",
+          "width": 480,
+          "height": 234,
+          "alt_text": "john carpenter 80s GIF by Coolidge Corner Theatre",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-2T-mLXcAAOH7F.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012427317620969536"
+        ],
+        "editable_until": "2026-01-17T08:30:36Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012427317620969536",
+        "conversation_id": "2012305112136564935",
+        "author_id": "57062178",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012376097313456155",
+      "position": 29,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Evergreen_Jones/status/2012376097313456155",
+      "text": "@joeroganhq https://t.co/Zb2inZAAzs",
+      "language": "qme",
+      "created_at": "2026-01-17T04:07:04Z",
+      "reply_count": 6,
+      "retweet_count": 1,
+      "quote_count": 0,
+      "like_count": 209,
+      "bookmark_count": 3,
+      "view_count": 14838,
+      "author": {
+        "id": "1462545834038345729",
+        "handle": "Evergreen_Jones",
+        "name": "Evergreen_Jones",
+        "url": "https://x.com/Evergreen_Jones",
+        "description": "Family man, artist & avid outdoorsman. Crypto and NFT collector. Angler at Fisherman’s Peak. I spread positivity, not financial advice.",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "California, USA",
+        "website_url": "http://fishermanspeak.com",
+        "created_at": "2021-11-21T22:18:48Z",
+        "follower_count": 3835,
+        "following_count": 4560,
+        "tweet_count": 24092,
+        "media_count": 5621,
+        "like_count": 68040,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Artist"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1955382319428276224/aapopa5k_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1462545834038345729/1761853834",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2032129914556833913"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012376091546075136",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1lZKsXwAA5D9n.jpg",
+          "page_url": "https://x.com/Evergreen_Jones/status/2012376097313456155/photo/1",
+          "width": 244,
+          "height": 150,
+          "alt_text": "chris farley film GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1lZKsXwAA5D9n.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012376097313456155"
+        ],
+        "editable_until": "2026-01-17T05:07:04Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012376097313456155",
+        "conversation_id": "2012305112136564935",
+        "author_id": "1462545834038345729",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012385130577297412",
+      "position": 30,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/1baptistpastor/status/2012385130577297412",
+      "text": "@joeroganhq https://t.co/xzaYFte60e",
+      "language": "qme",
+      "created_at": "2026-01-17T04:42:58Z",
+      "reply_count": 8,
+      "retweet_count": 1,
+      "quote_count": 0,
+      "like_count": 208,
+      "bookmark_count": 1,
+      "view_count": 13732,
+      "author": {
+        "id": "1542078427",
+        "handle": "1baptistpastor",
+        "name": "Billy Wood",
+        "url": "https://x.com/1baptistpastor",
+        "description": "Pastor of ONE, Dad to 6, Poppy to 12, Married to the woman who's still the 1, Servant to the Lord of ALL. \n#JesusSaves #ATLSports #goDawgs #BBQLife 🦌️ 🎣♨️💨🍖",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Temple, GA",
+        "website_url": "http://www.onebaptist.org",
+        "created_at": "2013-06-23T23:27:17Z",
+        "follower_count": 78581,
+        "following_count": 74259,
+        "tweet_count": 43721,
+        "media_count": 2051,
+        "like_count": 335974,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1027181684490428416/8wE3YfpB_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1542078427/1385042349",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012385125518979072",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1tnA3WsAAAgIq.jpg",
+          "page_url": "https://x.com/1baptistpastor/status/2012385130577297412/photo/1",
+          "width": 400,
+          "height": 214,
+          "alt_text": "Kurt Russell Goldie Hawn GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1tnA3WsAAAgIq.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012385130577297412"
+        ],
+        "editable_until": "2026-01-17T05:42:58Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012385130577297412",
+        "conversation_id": "2012305112136564935",
+        "author_id": "1542078427",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012497699220713983",
+      "position": 31,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/KoenRijpstra/status/2012497699220713983",
+      "text": "@joeroganhq https://t.co/X4y9KwefWf",
+      "language": "qme",
+      "created_at": "2026-01-17T12:10:16Z",
+      "reply_count": 0,
+      "retweet_count": 1,
+      "quote_count": 0,
+      "like_count": 182,
+      "bookmark_count": 1,
+      "view_count": 7042,
+      "author": {
+        "id": "150650969",
+        "handle": "KoenRijpstra",
+        "name": "koen | helius.dev (sol/acc)",
+        "url": "https://x.com/KoenRijpstra",
+        "description": "Helius AI Orchestrator",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Netherlands",
+        "website_url": "https://strange.tools",
+        "created_at": "2010-06-01T13:31:16Z",
+        "follower_count": 1552,
+        "following_count": 528,
+        "tweet_count": 1967,
+        "media_count": 293,
+        "like_count": 34453,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1777404162763898881/lpadf24W_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/150650969/1727374137",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": {
+          "name": "Helius",
+          "url": "https://twitter.com/Helius",
+          "badge_url": "https://pbs.twimg.com/profile_images/2110028473653690368/yKagbpin_bigger.png",
+          "type": "business_label",
+          "detail": null,
+          "account": null
+        }
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012497691830337536",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-3T_PDXQAAGOfu.jpg",
+          "page_url": "https://x.com/KoenRijpstra/status/2012497699220713983/photo/1",
+          "width": 500,
+          "height": 348,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-3T_PDXQAAGOfu.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012497699220713983"
+        ],
+        "editable_until": "2026-01-17T13:10:16Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012497699220713983",
+        "conversation_id": "2012305112136564935",
+        "author_id": "150650969",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012451645913751828",
+      "position": 32,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Gratefulape/status/2012451645913751828",
+      "text": "@joeroganhq https://t.co/hB2zgQVIgR",
+      "language": "qme",
+      "created_at": "2026-01-17T09:07:16Z",
+      "reply_count": 7,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 176,
+      "bookmark_count": 2,
+      "view_count": 12040,
+      "author": {
+        "id": "820313791",
+        "handle": "Gratefulape",
+        "name": "Grateful Ape🍌",
+        "url": "https://x.com/Gratefulape",
+        "description": "🎙@GratefulShow_ Host | Empowering artists, builders, creators and communities 🙏🏻| Building Web3 IP",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "BAYC",
+        "website_url": "http://bayc.com/gratefulape",
+        "created_at": "2012-09-12T20:35:26Z",
+        "follower_count": 56633,
+        "following_count": 6603,
+        "tweet_count": 156917,
+        "media_count": 17833,
+        "like_count": 192360,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1475031510633914372/XWVlI25n_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/820313791/1749075891",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129691073685401654"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012451639001530369",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-2qGm5WwAEjTjd.jpg",
+          "page_url": "https://x.com/Gratefulape/status/2012451645913751828/photo/1",
+          "width": 500,
+          "height": 262,
+          "alt_text": "Arnold Schwarzenegger Come At Me Bro GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-2qGm5WwAEjTjd.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012451645913751828"
+        ],
+        "editable_until": "2026-01-17T10:07:16Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012451645913751828",
+        "conversation_id": "2012305112136564935",
+        "author_id": "820313791",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012364651606995411",
+      "position": 33,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/JG_CSTT/status/2012364651606995411",
+      "text": "@joeroganhq https://t.co/PzLZfm1m7w",
+      "language": "qme",
+      "created_at": "2026-01-17T03:21:35Z",
+      "reply_count": 1,
+      "retweet_count": 3,
+      "quote_count": 0,
+      "like_count": 159,
+      "bookmark_count": 0,
+      "view_count": 15871,
+      "author": {
+        "id": "1673787478711345157",
+        "handle": "JG_CSTT",
+        "name": "Crowdsource The Truth",
+        "url": "https://x.com/JG_CSTT",
+        "description": "Jason Goodman\nFounder of Crowdsource the Truth\n\nhttps://t.co/mqbI3AdhzT\nhttps://t.co/HCMs5QdVdV",
+        "description_language": "en",
+        "description_urls": [
+          "http://www.patreon.com/crowdsourcethetruth",
+          "http://www.subscribestar.com/crowdsourcethetruth"
+        ],
+        "location": null,
+        "website_url": "http://www.crowdsourcethetruth.org",
+        "created_at": "2023-06-27T20:16:58Z",
+        "follower_count": 97064,
+        "following_count": 6728,
+        "tweet_count": 75029,
+        "media_count": 6787,
+        "like_count": 79397,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1777178460475019264/sI9M1EXV_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1673787478711345157/1748308076",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2130333379031928971"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012364634217414656",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-1a-Q0WgAA0DaT.jpg",
+          "page_url": "https://x.com/JG_CSTT/status/2012364651606995411/photo/1",
+          "width": 480,
+          "height": 360,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-1a-Q0WgAA0DaT.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012364651606995411"
+        ],
+        "editable_until": "2026-01-17T04:21:35Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012364651606995411",
+        "conversation_id": "2012305112136564935",
+        "author_id": "1673787478711345157",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012460041199042713",
+      "position": 34,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/GaryRWard/status/2012460041199042713",
+      "text": "@joeroganhq https://t.co/pyFdCUL1VP",
+      "language": "qme",
+      "created_at": "2026-01-17T09:40:38Z",
+      "reply_count": 1,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 174,
+      "bookmark_count": 1,
+      "view_count": 5471,
+      "author": {
+        "id": "1425844548",
+        "handle": "GaryRWard",
+        "name": "Gary Ward",
+        "url": "https://x.com/GaryRWard",
+        "description": "Football Reporter - #THFC | @PRJCTFC | @PRJCTSPURS | @PRJCTCALCIO | Lifelong Spurs | #DallasCowboys #SerieA #LaLiga #F1 Fan | FM addict | Married Dad | #COYS",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Cambridge, England",
+        "website_url": "http://www.prjctfc.com",
+        "created_at": "2013-05-13T16:34:52Z",
+        "follower_count": 21860,
+        "following_count": 1390,
+        "tweet_count": 98467,
+        "media_count": 20053,
+        "like_count": 173227,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2063355380109811712/ta58U8W9_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1425844548/1791489733",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012460034190397441",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-2xvRaW0AEveio.jpg",
+          "page_url": "https://x.com/GaryRWard/status/2012460041199042713/photo/1",
+          "width": 336,
+          "height": 498,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-2xvRaW0AEveio.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012460041199042713"
+        ],
+        "editable_until": "2026-01-17T10:40:38Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012460041199042713",
+        "conversation_id": "2012305112136564935",
+        "author_id": "1425844548",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012415615974211724",
+      "position": 35,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/FrancisBoulle/status/2012415615974211724",
+      "text": "@joeroganhq https://t.co/8gh42pY9M7",
+      "language": "qme",
+      "created_at": "2026-01-17T06:44:06Z",
+      "reply_count": 0,
+      "retweet_count": 0,
+      "quote_count": 0,
+      "like_count": 173,
+      "bookmark_count": 0,
+      "view_count": 5563,
+      "author": {
+        "id": "211346617",
+        "handle": "FrancisBoulle",
+        "name": "Francis Boulle 🏴",
+        "url": "https://x.com/FrancisBoulle",
+        "description": "Heavy Rare Earth Production • Optimistic Futurist",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "NYC & Miami 🇺🇸",
+        "website_url": "http://americanterbium.com",
+        "created_at": "2010-11-03T00:32:37Z",
+        "follower_count": 370011,
+        "following_count": 3032,
+        "tweet_count": 15068,
+        "media_count": 1982,
+        "like_count": 21094,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2094053685336649729/BD7oXQiR_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/211346617/1795717825",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012415610848702464",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-2JVfkWcAAR4Pf.jpg",
+          "page_url": "https://x.com/FrancisBoulle/status/2012415615974211724/photo/1",
+          "width": 500,
+          "height": 270,
+          "alt_text": "back to the future dmc GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-2JVfkWcAAR4Pf.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012415615974211724"
+        ],
+        "editable_until": "2026-01-17T07:44:06Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012415615974211724",
+        "conversation_id": "2012305112136564935",
+        "author_id": "211346617",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2012536664371937417",
+      "position": 36,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/SaraSBaumann/status/2012536664371937417",
+      "text": "@joeroganhq https://t.co/6MbQPJeZPN",
+      "language": "qme",
+      "created_at": "2026-01-17T14:45:06Z",
+      "reply_count": 2,
+      "retweet_count": 2,
+      "quote_count": 0,
+      "like_count": 163,
+      "bookmark_count": 0,
+      "view_count": 4702,
+      "author": {
+        "id": "1432817221831700498",
+        "handle": "SaraSBaumann",
+        "name": "Sara \"Sparky\" Baumann ⚡️",
+        "url": "https://x.com/SaraSBaumann",
+        "description": "✦ Distinguished Artist | Founder of @womenandweapons | Digital Art Pioneer | Impactful Speaker | Empowering Communities & Championing Social Good ✦",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "Connect & Collect →",
+        "website_url": "https://linktr.ee/sarasbaumann",
+        "created_at": "2021-08-31T21:27:08Z",
+        "follower_count": 39860,
+        "following_count": 6593,
+        "tweet_count": 32360,
+        "media_count": 2637,
+        "like_count": 62449,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Artist"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1608214647638839299/HF4nRdG3_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1432817221831700498/1768415144",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2122363095503048887"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2012305112136564935",
+        "user_id": "2191193012",
+        "handle": "joeroganhq"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "2191193012",
+          "handle": "joeroganhq",
+          "name": "Joe Rogan Podcast News"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2012536659024236546",
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/G-33bbKXUAILeRH.jpg",
+          "page_url": "https://x.com/SaraSBaumann/status/2012536664371937417/photo/1",
+          "width": 498,
+          "height": 274,
+          "alt_text": "Jurassic Park GIF",
+          "duration_ms": null,
+          "video_url": "https://video.twimg.com/tweet_video/G-33bbKXUAILeRH.mp4",
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2012536664371937417"
+        ],
+        "editable_until": "2026-01-17T15:45:06Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2012536664371937417",
+        "conversation_id": "2012305112136564935",
+        "author_id": "1432817221831700498",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2012305112136564935",
+      "observed_at": "2026-12-09T08:34:49Z"
+    }
+  ]
+}

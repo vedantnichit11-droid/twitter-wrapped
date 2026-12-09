@@ -1,0 +1,84 @@
+{
+  "options": {
+    "tweet": "2116446244906406270"
+  },
+  "results": [
+    {
+      "id": "2116581703376592927",
+      "text": "@mebiusunoko 増加したのは定義の方なんですよね\n\nちびまる子ちゃんで言うと、\n従来は山田だけが発達障害扱いでした\nでも現代日本では、関口、ハマジ、永沢あたりまでが発達障害判定を受けると思います",
+      "full_text": "@mebiusunoko 増加したのは定義の方なんですよね\n\nちびまる子ちゃんで言うと、\n従来は山田だけが発達障害扱いでした\nでも現代日本では、関口、ハマジ、永沢あたりまでが発達障害判定を受けると思います",
+      "created_at": "Sat Oct 31 17:22:56 +0000 2026",
+      "lang": "ja",
+      "user_id": "2001512071016718336",
+      "username": "JgKoiFLALW98684",
+      "user_name": "霜月",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2001521027676098560/jfAMBWkw_normal.jpg",
+      "user_description": "道外のアイヌ、潰瘍性大腸炎、熊属性、茶色系の食事をこよなく愛する子持ち技術者",
+      "user_location": "",
+      "user_url": null,
+      "user_followers_count": 251,
+      "user_following_count": 32,
+      "user_tweet_count": 3919,
+      "user_verified": false,
+      "user_is_blue_verified": false,
+      "user_created_at": "Thu Dec 18 04:39:49 +0000 2025",
+      "favorite_count": 42345,
+      "retweet_count": 3315,
+      "reply_count": 106,
+      "quote_count": 802,
+      "view_count": "8404750",
+      "bookmark_count": 5473,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": false,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2116446244906406270",
+      "in_reply_to_status_id": "2116446244906406270",
+      "in_reply_to_user_id": "1597947987237687296",
+      "in_reply_to_screen_name": "mebiusunoko",
+      "display_text_range": [
+        13,
+        102
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "1597947987237687296",
+          "username": "mebiusunoko",
+          "name": "らんたん",
+          "indices": [
+            0,
+            12
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": null,
+      "editable_until_msecs": null,
+      "edits_remaining": null,
+      "is_edit_eligible": null,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "2001512071016718336",
+        "handle": "JgKoiFLALW98684",
+        "name": "霜月",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2001521027676098560/jfAMBWkw_normal.jpg",
+        "description": "道外のアイヌ、潰瘍性大腸炎、熊属性、茶色系の食事をこよなく愛する子持ち技術者",
+        "location": ""
+      },
+      "like_count": 42345,
+      "url": "https://x.com/JgKoiFLALW98684/status/2116581703376592927"
+    }
+  ]
+}

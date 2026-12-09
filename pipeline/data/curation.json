@@ -1,0 +1,87 @@
+{
+  "updated_at": "2026-12-09T08:33:02.491528+00:00",
+  "archive_exclude": {
+    "2044916021161574578": {
+      "reason": "fan reply-goal spam farm"
+    },
+    "2102744531729039560": {
+      "reason": "Arabic iPhone giveaway spam"
+    },
+    "2058473081346077100": {
+      "reason": "JP tour/corporate announcement"
+    },
+    "2058110695607324918": {
+      "reason": "JP tour/corporate announcement"
+    },
+    "2072877992112718030": {
+      "reason": "JP tour/corporate announcement"
+    },
+    "2025593938535682421": {
+      "reason": "JP tour/corporate announcement"
+    }
+  },
+  "archive_include": {},
+  "hall_reject": {
+    "2021738481039618200": {
+      "handle": "@RepSusieLee",
+      "reason": "US/UK politics brigade, not internet ratio"
+    },
+    "2066458640010158571": {
+      "handle": "@Keir_Starmer",
+      "reason": "US/UK politics brigade, not internet ratio"
+    },
+    "2104595561785749848": {
+      "handle": "@ShabanaMahmood",
+      "reason": "US/UK politics brigade, not internet ratio"
+    },
+    "2113720887052497277": {
+      "handle": "@SenSanders",
+      "reason": "US/UK politics brigade, not internet ratio"
+    },
+    "2112529448058659002": {
+      "handle": "@senatorduff",
+      "reason": "US/UK politics brigade, not internet ratio"
+    },
+    "2127492784877715604": {
+      "handle": "@RepJayapal",
+      "reason": "US/UK politics brigade, not internet ratio"
+    },
+    "2120255755718647829": {
+      "handle": "@LeaderJohnThune",
+      "reason": "US/UK politics brigade, not internet ratio"
+    },
+    "2130029427794780342": {
+      "handle": "@SamanthaJPower",
+      "reason": "US/UK politics brigade, not internet ratio"
+    },
+    "2128976838458585329": {
+      "handle": "@RepPressley",
+      "reason": "US/UK politics brigade, not internet ratio"
+    }
+  },
+  "award_veto": {
+    "2112529448058659002": {
+      "reason": "US politician brigade, not internet award"
+    }
+  },
+  "award_pick": {
+    "biggest_ratio": {
+      "id": "2117417680097759384",
+      "reason": "Mamdani vs JD Vance 2.09M-like ratio"
+    }
+  },
+  "banned_handles": [
+    "narendramodi",
+    "srbachchan",
+    "backpayfi",
+    "perlelabs",
+    "trend_btc_app",
+    "xreign_app",
+    "blknoiz06",
+    "bts_bighit",
+    "bighit_music",
+    "nctsmtown",
+    "enhypen"
+  ],
+  "roasts": {}
+}

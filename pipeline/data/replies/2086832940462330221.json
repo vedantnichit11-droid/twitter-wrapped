@@ -1,0 +1,4320 @@
+{
+  "object": "run",
+  "id": "run_v2fkimeczvgmzjxsxyzynwlk3q",
+  "created_at": "2026-12-09T08:39:41.684Z",
+  "livemode": true,
+  "source": "x",
+  "operation": "replies/list",
+  "version": "1.8.0",
+  "schema_url": "https://api.lobstr.io/v2/catalog/x/replies/list",
+  "options": {
+    "tweet": "2086832940462330221",
+    "account": "acc_sn5rsg64pfebdhrsn7kblkzp2i"
+  },
+  "fields": null,
+  "limit": null,
+  "status": "succeeded",
+  "count": 36,
+  "has_more": true,
+  "next": {
+    "source": "x",
+    "operation": "replies/list",
+    "options": {
+      "tweet": "2086832940462330221",
+      "account": "acc_sn5rsg64pfebdhrsn7kblkzp2i",
+      "cursor": "cur_y72gg3ttv7gvpa7t7mayoqml4sdncwz73gya"
+    }
+  },
+  "cost": {
+    "credits": 1
+  },
+  "balance": {
+    "credits": 36
+  },
+  "duration_ms": 2943,
+  "request_id": "req_vaarfvdw6ngthfg2hy4xhhlqku",
+  "results": [
+    {
+      "object": "tweet",
+      "id": "2086833502612230506",
+      "position": 1,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MateoXBogota/status/2086833502612230506",
+      "text": "@SoyJerome__ Por si acaso, porque se te borró. \n\nAsí saquen un video luego pidiendo perdón, es así es como en realidad piensan \n\nEl fanatismo y la mezquindad de Jerome no tienen límite. https://t.co/UBNOzoDIHz",
+      "language": "es",
+      "created_at": "2026-08-10T15:14:13Z",
+      "reply_count": 226,
+      "retweet_count": 1177,
+      "quote_count": 87,
+      "like_count": 13960,
+      "bookmark_count": 160,
+      "view_count": 223560,
+      "author": {
+        "id": "400817483",
+        "handle": "MateoXBogota",
+        "name": "Mateo Piñeros Bernal",
+        "url": "https://x.com/MateoXBogota",
+        "description": "Bogotano 🟡🔴 | Empresario | Politólogo - Esp. En gestión y gobierno | cnd Mg Administración Pública | 🐺",
+        "description_language": "es",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2011-10-29T16:32:02Z",
+        "follower_count": 13651,
+        "following_count": 867,
+        "tweet_count": 819,
+        "media_count": 149,
+        "like_count": 592,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2107280339643097089/oXa_b-f2_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/400817483/1784739091",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2086833495532240898",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HPXsAfaWAAI1N2M.jpg",
+          "page_url": "https://x.com/MateoXBogota/status/2086833502612230506/photo/1",
+          "width": 1580,
+          "height": 1600,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086833502612230506"
+        ],
+        "editable_until": "2026-08-10T16:14:13Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086833502612230506",
+        "conversation_id": "2086832940462330221",
+        "author_id": "400817483",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086835328132776125",
+      "position": 2,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/TefaOstios/status/2086835328132776125",
+      "text": "@SoyJerome__ Qué risa dan estos fachos miserables. Se burlan de tragedias y luego salen a pedir perdón como si nada. Ni perdón ni olvido.",
+      "language": "es",
+      "created_at": "2026-08-10T15:21:28Z",
+      "reply_count": 58,
+      "retweet_count": 311,
+      "quote_count": 2,
+      "like_count": 7906,
+      "bookmark_count": 21,
+      "view_count": 96815,
+      "author": {
+        "id": "328749866",
+        "handle": "TefaOstios",
+        "name": "Stefany Ostios 🌻",
+        "url": "https://x.com/TefaOstios",
+        "description": "🇨🇴 🎤🗣️ Hablo mucho de política / Periodista / Estoy escribiendo e informando en Al Punto Colombia 🎯 y en Youtube: TefaOstios 🔴",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Bogota - Colombia",
+        "website_url": "https://youtube.com/@tefaostios?si=fZcdr7yIKAj3O3dq",
+        "created_at": "2011-07-03T23:38:00Z",
+        "follower_count": 14093,
+        "following_count": 1232,
+        "tweet_count": 15960,
+        "media_count": 1976,
+        "like_count": 107360,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Journalist"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2119271091277373440/Wkk9X6gn_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/328749866/1751163751",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1940522580156481832"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086835328132776125"
+        ],
+        "editable_until": "2026-08-10T16:21:28Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086835328132776125",
+        "conversation_id": "2086832940462330221",
+        "author_id": "328749866",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086839514614415463",
+      "position": 3,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/feliperamiirez/status/2086839514614415463",
+      "text": "@SoyJerome__ Jerome, lo suyo no fue por desconocimiento, fue por su forma de hacer política: llenando de odio y revanchismo a la gente, usted no es más que una alborotadora. https://t.co/LF9M2WBoch",
+      "language": "es",
+      "created_at": "2026-08-10T15:38:06Z",
+      "reply_count": 28,
+      "retweet_count": 324,
+      "quote_count": 5,
+      "like_count": 6849,
+      "bookmark_count": 20,
+      "view_count": 111207,
+      "author": {
+        "id": "220523549",
+        "handle": "feliperamiirez",
+        "name": "Feli ☁️",
+        "url": "https://x.com/feliperamiirez",
+        "description": "Vivo por los animales || Opiniones Personales",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Bogotá, D.C., Colombia",
+        "website_url": "http://instagram.com/feliperamiirez",
+        "created_at": "2010-11-28T01:32:36Z",
+        "follower_count": 5019,
+        "following_count": 1308,
+        "tweet_count": 40990,
+        "media_count": 2846,
+        "like_count": 52303,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2109112412607483904/17AMgnkB_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/220523549/1779050041",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1774225141242749431"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2086839505827270656",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HPXxeVgWEAAWVOq.jpg",
+          "page_url": "https://x.com/feliperamiirez/status/2086839514614415463/photo/1",
+          "width": 1580,
+          "height": 1600,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086839514614415463"
+        ],
+        "editable_until": "2026-08-10T16:38:06Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086839514614415463",
+        "conversation_id": "2086832940462330221",
+        "author_id": "220523549",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086834112057217275",
+      "position": 4,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/BeppoBorges0/status/2086834112057217275",
+      "text": "@SoyJerome__ Sos la puta prepago de la UltraDerecha de este país. \nQue no se te olvide tu tweet asquerosa infrahumana. https://t.co/XOd0PI2m6l",
+      "language": "es",
+      "created_at": "2026-08-10T15:16:38Z",
+      "reply_count": 44,
+      "retweet_count": 237,
+      "quote_count": 5,
+      "like_count": 5779,
+      "bookmark_count": 22,
+      "view_count": 94547,
+      "author": {
+        "id": "1719724553243381760",
+        "handle": "BeppoBorges0",
+        "name": "Beppo",
+        "url": "https://x.com/BeppoBorges0",
+        "description": "opositor de todo lo que huela a oportunismo, corrupción, y a rata (que es lo mismo). Me gusta leer y putear.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2023-11-01T14:34:31Z",
+        "follower_count": 10,
+        "following_count": 47,
+        "tweet_count": 1017,
+        "media_count": 45,
+        "like_count": 5236,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1800696240314646529/EIvqZCK9_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1719724553243381760/1718154572",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2086834107426721792",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HPXskG5W0AA3kpx.jpg",
+          "page_url": "https://x.com/BeppoElGato/status/2086834112057217275/photo/1",
+          "width": 1580,
+          "height": 1600,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086834112057217275"
+        ],
+        "editable_until": "2026-08-10T16:16:38Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086834112057217275",
+        "conversation_id": "2086832940462330221",
+        "author_id": "1719724553243381760",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086846625184440361",
+      "position": 5,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/JANDR3S__/status/2086846625184440361",
+      "text": "@SoyJerome__ No fue simplemente \"un trino inadecuado\".\nFue un trino miserable. https://t.co/JB90w5DGzl",
+      "language": "es",
+      "created_at": "2026-08-10T16:06:21Z",
+      "reply_count": 13,
+      "retweet_count": 212,
+      "quote_count": 3,
+      "like_count": 3662,
+      "bookmark_count": 11,
+      "view_count": 58301,
+      "author": {
+        "id": "366703535",
+        "handle": "JANDR3S__",
+        "name": "♦️ JΛNDR3S",
+        "url": "https://x.com/JANDR3S__",
+        "description": null,
+        "description_language": null,
+        "description_urls": [],
+        "location": "🇨🇴 🇫🇷 ",
+        "website_url": null,
+        "created_at": "2011-09-02T17:21:46Z",
+        "follower_count": 12055,
+        "following_count": 5492,
+        "tweet_count": 51759,
+        "media_count": 11746,
+        "like_count": 20924,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2089101726271913984/UlOnLURa_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/366703535/1487164280",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2094467145480462464"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2086846621640204288",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HPX38h-WoAAkEjt.jpg",
+          "page_url": "https://x.com/JANDR3S__/status/2086846625184440361/photo/1",
+          "width": 1053,
+          "height": 1067,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086846625184440361"
+        ],
+        "editable_until": "2026-08-10T17:06:21Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086846625184440361",
+        "conversation_id": "2086832940462330221",
+        "author_id": "366703535",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086864002139795557",
+      "position": 6,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Nicholls_C_/status/2086864002139795557",
+      "text": "@SoyJerome__ Usted haciendo lo que mejor sabe hacer: escupir odio. Desalmada, ojalá Dios no le regrese nunca todo el mal que hace.",
+      "language": "es",
+      "created_at": "2026-08-10T17:15:24Z",
+      "reply_count": 18,
+      "retweet_count": 142,
+      "quote_count": 0,
+      "like_count": 3185,
+      "bookmark_count": 7,
+      "view_count": 43896,
+      "author": {
+        "id": "3087424378",
+        "handle": "Nicholls_C_",
+        "name": "Cristina Nicholls",
+        "url": "https://x.com/Nicholls_C_",
+        "description": "Me importan la paz, las películas y los libros. Opino en @ElEspectador.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Colombia",
+        "website_url": "https://www.elespectador.com/autores/cristina-nicholls/",
+        "created_at": "2015-03-11T18:04:22Z",
+        "follower_count": 76281,
+        "following_count": 4136,
+        "tweet_count": 75072,
+        "media_count": 3824,
+        "like_count": 180469,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1591576548062240769/5DZa7T1-_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/3087424378/1771286366",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2129626115719274560"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086864002139795557"
+        ],
+        "editable_until": "2026-08-10T18:15:24Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086864002139795557",
+        "conversation_id": "2086832940462330221",
+        "author_id": "3087424378",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086833550993596888",
+      "position": 7,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/_ferxxa__/status/2086833550993596888",
+      "text": "@SoyJerome__ Por qué no aceptas que tenés un pensamiento incendiario y peligroso? Esa disculpas vacías, como vos",
+      "language": "es",
+      "created_at": "2026-08-10T15:14:24Z",
+      "reply_count": 4,
+      "retweet_count": 43,
+      "quote_count": 1,
+      "like_count": 3114,
+      "bookmark_count": 1,
+      "view_count": 36519,
+      "author": {
+        "id": "1027781158954823681",
+        "handle": "_ferxxa__",
+        "name": "☆･FERXXA･☆",
+        "url": "https://x.com/_ferxxa__",
+        "description": "Sugar Honey Ice Tea\n\n☆\n\nMonólogo, me quejo mucho y me gusta el ron",
+        "description_language": "es",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2018-08-10T04:58:18Z",
+        "follower_count": 198,
+        "following_count": 219,
+        "tweet_count": 25160,
+        "media_count": 273,
+        "like_count": 59140,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1775037311186608128/FyZfkbAJ_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1027781158954823681/1668166513",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086833550993596888"
+        ],
+        "editable_until": "2026-08-10T16:14:24Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086833550993596888",
+        "conversation_id": "2086832940462330221",
+        "author_id": "1027781158954823681",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086834637846823068",
+      "position": 8,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MartaRPezazul/status/2086834637846823068",
+      "text": "@SoyJerome__ NO se borra https://t.co/LByjpKz37Q",
+      "language": "es",
+      "created_at": "2026-08-10T15:18:43Z",
+      "reply_count": 5,
+      "retweet_count": 118,
+      "quote_count": 1,
+      "like_count": 2718,
+      "bookmark_count": 7,
+      "view_count": 47302,
+      "author": {
+        "id": "941032344038858752",
+        "handle": "MartaRPezazul",
+        "name": "Marta Restrepo",
+        "url": "https://x.com/MartaRPezazul",
+        "description": "Mujer Negra. Militante de la libertad, buscando horizontes, cerrando paso a la estupidez. Opiniones personales.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Colombia",
+        "website_url": null,
+        "created_at": "2017-12-13T19:49:29Z",
+        "follower_count": 3228,
+        "following_count": 5273,
+        "tweet_count": 13908,
+        "media_count": 1235,
+        "like_count": 69297,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1709916505691787264/57b_XKoy_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/941032344038858752/1696510935",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2086834581454393344",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HPXs_syXEAA2Lzh.jpg",
+          "page_url": "https://x.com/MartaRPezazul/status/2086834637846823068/photo/1",
+          "width": 1080,
+          "height": 695,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086834637846823068"
+        ],
+        "editable_until": "2026-08-10T16:18:43Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086834637846823068",
+        "conversation_id": "2086832940462330221",
+        "author_id": "941032344038858752",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086838064144343299",
+      "position": 9,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Mar_ci29/status/2086838064144343299",
+      "text": "@SoyJerome__ Van 21 fallecidos y Ud burlándose de la tragedia, mucha maldita 🤬🤬🤬 https://t.co/y7jO9YEMBu",
+      "language": "es",
+      "created_at": "2026-08-10T15:32:20Z",
+      "reply_count": 11,
+      "retweet_count": 68,
+      "quote_count": 2,
+      "like_count": 2116,
+      "bookmark_count": 6,
+      "view_count": 40172,
+      "author": {
+        "id": "56725894",
+        "handle": "Mar_ci29",
+        "name": "Mar_💚💜",
+        "url": "https://x.com/Mar_ci29",
+        "description": "¥ Rola, feminista y mamerta. Me gusta hablar sola desde pequeña por eso hago tuits.  Del amor, del mar y de la causa socialista ❤️‍🔥🌊",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Bogotá, Colombia",
+        "website_url": null,
+        "created_at": "2009-07-14T15:33:32Z",
+        "follower_count": 3369,
+        "following_count": 1776,
+        "tweet_count": 65564,
+        "media_count": 6709,
+        "like_count": 316783,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2126910950364086273/7BH_Cv_v_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/56725894/1766939877",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1931525834495680586"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2086838059077607424",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HPXwKH8WIAAEakq.jpg",
+          "page_url": "https://x.com/marci_acero/status/2086838064144343299/photo/1",
+          "width": 1580,
+          "height": 1600,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086838064144343299"
+        ],
+        "editable_until": "2026-08-10T16:32:20Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086838064144343299",
+        "conversation_id": "2086832940462330221",
+        "author_id": "56725894",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086837758002098470",
+      "position": 10,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/sapo90hpta/status/2086837758002098470",
+      "text": "@SoyJerome__ Se “disculpa” porque la funaron; de lo contrario, no se disculparía.",
+      "language": "es",
+      "created_at": "2026-08-10T15:31:07Z",
+      "reply_count": 4,
+      "retweet_count": 129,
+      "quote_count": 1,
+      "like_count": 1954,
+      "bookmark_count": 5,
+      "view_count": 45885,
+      "author": {
+        "id": "1633228502995464196",
+        "handle": "sapo90hpta",
+        "name": "Cristian't ",
+        "url": "https://x.com/sapo90hpta",
+        "description": "Interceptado, espiado y manoseado.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2023-03-07T22:10:32Z",
+        "follower_count": 1077,
+        "following_count": 492,
+        "tweet_count": 43137,
+        "media_count": 2451,
+        "like_count": 136530,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1713007419452739584/H5Y5pbw8_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1633228502995464196/1737176672",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": true,
+      "quoted_tweet": {
+        "object": "tweet",
+        "id": "2086822200619790533",
+        "url": "https://x.com/nometiente2/status/2086822200619790533",
+        "text": "Esa @SoyJerome__ es una muchacha con muchas cosas feas que debería corregir de su comportamiento dañino, mientras buscan gente en escombros ella haciendo chistesitos indolentes.\n\nSe le borró el tuit muchacha. https://t.co/8Ocebaq9sr",
+        "language": "es",
+        "created_at": "2026-08-10T14:29:18Z",
+        "reply_count": 126,
+        "retweet_count": 1179,
+        "quote_count": 30,
+        "like_count": 3384,
+        "bookmark_count": 25,
+        "view_count": 96526,
+        "author": {
+          "id": "1590492134444081152",
+          "handle": "nometiente2",
+          "name": "Marce Portilla ♥️",
+          "url": "https://x.com/nometiente2",
+          "description": "Opiniones Personales, YT y FB: @marceportilla ; Instagram: @marce.portilla ; TikTok: @marce_portilla - Periodista, contenido político, Izquierda-CUENTA PERSONAL",
+          "description_language": "es",
+          "description_urls": [],
+          "location": "Bogotá, D.C., Colombia",
+          "website_url": "https://linktr.ee/MarcelaPortilla",
+          "created_at": "2022-11-09T23:51:20Z",
+          "follower_count": 62365,
+          "following_count": 9209,
+          "tweet_count": 84382,
+          "media_count": 11236,
+          "like_count": 123681,
+          "is_blue_verified": true,
+          "is_verified": false,
+          "verified_type": null,
+          "is_protected": false,
+          "is_possibly_sensitive": false,
+          "professional": {
+            "type": "creator",
+            "categories": [
+              "Journalist"
+            ]
+          },
+          "avatar_url": "https://pbs.twimg.com/profile_images/2127576959009935360/NOagNpEH_normal.jpg",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1590492134444081152/1782136496",
+          "avatar_shape": "circle",
+          "pinned_tweet_ids": [
+            "2071234480845496524"
+          ],
+          "affiliation": null
+        },
+        "in_reply_to": null,
+        "reply_policy": null,
+        "is_quote": false,
+        "quoted_tweet": null,
+        "urls": [],
+        "hashtags": [],
+        "symbols": [],
+        "smart_tags": [],
+        "mentions": [
+          {
+            "id": "1615185427471671297",
+            "handle": "SoyJerome__",
+            "name": "Jerome"
+          }
+        ],
+        "timestamps": [],
+        "media": [
+          {
+            "id": "2086822194932289536",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HPXhutZXEAA_HGQ.jpg",
+            "page_url": "https://x.com/nometiente2/status/2086822200619790533/photo/1",
+            "width": 1580,
+            "height": 1600,
+            "alt_text": null,
+            "duration_ms": null,
+            "video_url": null,
+            "view_count": null
+          }
+        ],
+        "card": null,
+        "article": null,
+        "place": null,
+        "community_note": null,
+        "community_id": null,
+        "grok_conversation": null,
+        "posted_with": null,
+        "is_paid_promotion": null,
+        "has_ai_generated_media": null,
+        "is_possibly_sensitive": false,
+        "is_long": false,
+        "edit": {
+          "tweet_ids": [
+            "2086822200619790533"
+          ],
+          "editable_until": "2026-08-10T15:29:18Z",
+          "edits_remaining": 5
+        },
+        "ids": {
+          "tweet_id": "2086822200619790533",
+          "conversation_id": "2086822200619790533",
+          "author_id": "1590492134444081152",
+          "quoted_tweet_id": null
+        }
+      },
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086837758002098470"
+        ],
+        "editable_until": "2026-08-10T16:31:07Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086837758002098470",
+        "conversation_id": "2086832940462330221",
+        "author_id": "1633228502995464196",
+        "quoted_tweet_id": "2086822200619790533"
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086873544315601345",
+      "position": 11,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ClaodioloLopez/status/2086873544315601345",
+      "text": "@SoyJerome__ No mienta bandida, usted solo borró el tuit porque causó una absoluta indignación y no lo que usted buscaba que era generar odio, usted es una porquería de persona Jerome, mala gente, soberbia y porquería, una peste completa miserable: https://t.co/2XXvuXQUdI",
+      "language": "es",
+      "created_at": "2026-08-10T17:53:19Z",
+      "reply_count": 14,
+      "retweet_count": 273,
+      "quote_count": 1,
+      "like_count": 1684,
+      "bookmark_count": 11,
+      "view_count": 101093,
+      "author": {
+        "id": "1634306586200907779",
+        "handle": "ClaodioloLopez",
+        "name": "Seño Colombia🇨🇴: Feminismo electolero",
+        "url": "https://x.com/ClaodioloLopez",
+        "description": "No se dice feminismo electoral,se dice feminismo electorero.Tibios y urbistas igual de hampones y ladrones. La verdad aunque duela.Generadora innata de factos💪",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Pais de los tuis 🇨🇴😍😍😍",
+        "website_url": "http://www.tibiospeoresquelosurbistas.com",
+        "created_at": "2023-03-10T21:34:00Z",
+        "follower_count": 23106,
+        "following_count": 10374,
+        "tweet_count": 90470,
+        "media_count": 9823,
+        "like_count": 58659,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1634306946370093056/zhT0sU-2_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1634306586200907779/1795886300",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2070811838393070043"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": true,
+      "quoted_tweet": {
+        "object": "tweet",
+        "id": "2086867971922673799",
+        "url": "https://x.com/ClaodioloLopez/status/2086867971922673799",
+        "text": "Ojo que no tarda en salir la miserable de @SoyJerome__ a victimizarse y salir con la confiable, que dizque la amenazaron 🤡, cuando ella lleva un récord de auto menazas, ya saldrá a hablar 💩 como siempre. Jerome una imbecil completa https://t.co/GREDjyhApV",
+        "language": "es",
+        "created_at": "2026-08-10T17:31:11Z",
+        "reply_count": 23,
+        "retweet_count": 394,
+        "quote_count": 7,
+        "like_count": 1020,
+        "bookmark_count": 14,
+        "view_count": 115457,
+        "author": {
+          "id": "1634306586200907779",
+          "handle": "ClaodioloLopez",
+          "name": "Seño Colombia🇨🇴: Feminismo electolero",
+          "url": "https://x.com/ClaodioloLopez",
+          "description": "No se dice feminismo electoral,se dice feminismo electorero.Tibios y urbistas igual de hampones y ladrones. La verdad aunque duela.Generadora innata de factos💪",
+          "description_language": "es",
+          "description_urls": [],
+          "location": "Pais de los tuis 🇨🇴😍😍😍",
+          "website_url": "http://www.tibiospeoresquelosurbistas.com",
+          "created_at": "2023-03-10T21:34:00Z",
+          "follower_count": 23106,
+          "following_count": 10374,
+          "tweet_count": 90470,
+          "media_count": 9823,
+          "like_count": 58659,
+          "is_blue_verified": true,
+          "is_verified": false,
+          "verified_type": null,
+          "is_protected": false,
+          "is_possibly_sensitive": false,
+          "professional": null,
+          "avatar_url": "https://pbs.twimg.com/profile_images/1634306946370093056/zhT0sU-2_normal.jpg",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1634306586200907779/1795886300",
+          "avatar_shape": "circle",
+          "pinned_tweet_ids": [
+            "2070811838393070043"
+          ],
+          "affiliation": null
+        },
+        "in_reply_to": null,
+        "reply_policy": null,
+        "is_quote": true,
+        "quoted_tweet": {
+          "object": "tweet",
+          "id": "2086806960683340282",
+          "url": "https://x.com/RichiMalagonS/status/2086806960683340282",
+          "text": "¡Se te borró el tuit @SoyJerome__!\n\nTranquila que aquí te lo recuperamos: mira las consecuencias de que “los zurdos temblemos”.\n\n¡Indolente! ¡Incoherente! ¡MATONEADORA DIGITAL! https://t.co/Ojwzlk3vCk",
+          "language": "es",
+          "created_at": "2026-08-10T13:28:45Z",
+          "reply_count": 438,
+          "retweet_count": 4783,
+          "quote_count": 235,
+          "like_count": 19489,
+          "bookmark_count": 533,
+          "view_count": 587816,
+          "author": {
+            "id": "1625507406",
+            "handle": "RichiMalagonS",
+            "name": "Richi Malagón",
+            "url": "https://x.com/RichiMalagonS",
+            "description": "🗣️📹Comunicador social y periodista | 📑Libretista en Wally Opina | 🎯Fundador Revista Al Punto |🎙️Lo que los noticieros no te cuentan 👇🏻",
+            "description_language": "es",
+            "description_urls": [],
+            "location": "Colombia",
+            "website_url": "https://www.instagram.com/richimalagons/",
+            "created_at": "2013-07-27T13:56:26Z",
+            "follower_count": 7748,
+            "following_count": 984,
+            "tweet_count": 21182,
+            "media_count": 1228,
+            "like_count": 24519,
+            "is_blue_verified": true,
+            "is_verified": false,
+            "verified_type": null,
+            "is_protected": false,
+            "is_possibly_sensitive": false,
+            "professional": {
+              "type": "creator",
+              "categories": [
+                "Journalist"
+              ]
+            },
+            "avatar_url": "https://pbs.twimg.com/profile_images/1842628270866546688/X4mTxfIA_normal.jpg",
+            "banner_url": "https://pbs.twimg.com/profile_banners/1625507406/1783864409",
+            "avatar_shape": "circle",
+            "pinned_tweet_ids": [
+              "1754851139525263751"
+            ],
+            "affiliation": null
+          },
+          "in_reply_to": null,
+          "reply_policy": null,
+          "is_quote": false,
+          "quoted_tweet": null,
+          "urls": [],
+          "hashtags": [],
+          "symbols": [],
+          "smart_tags": [],
+          "mentions": [
+            {
+              "id": "1615185427471671297",
+              "handle": "SoyJerome__",
+              "name": "Jerome"
+            }
+          ],
+          "timestamps": [],
+          "media": [
+            {
+              "id": "2086806893083709440",
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HPXT0BkXUAAN_5g.jpg",
+              "page_url": "https://x.com/RichiMalagonS/status/2086806960683340282/video/1",
+              "width": 1580,
+              "height": 1600,
+              "alt_text": null,
+              "duration_ms": null,
+              "video_url": null,
+              "view_count": null
+            },
+            {
+              "id": "2086806893071069184",
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2086806893071069184/img/_bD-UFJFkRl04Igd.jpg",
+              "page_url": "https://x.com/RichiMalagonS/status/2086806960683340282/video/2",
+              "width": 356,
+              "height": 640,
+              "alt_text": null,
+              "duration_ms": 47493,
+              "video_url": "https://video.twimg.com/amplify_video/2086806893071069184/vid/avc1/356x640/B1KpaumoovTk1SYs.mp4?tag=29",
+              "view_count": null
+            }
+          ],
+          "card": null,
+          "article": null,
+          "place": null,
+          "community_note": null,
+          "community_id": null,
+          "grok_conversation": null,
+          "posted_with": null,
+          "is_paid_promotion": null,
+          "has_ai_generated_media": null,
+          "is_possibly_sensitive": false,
+          "is_long": false,
+          "edit": {
+            "tweet_ids": [
+              "2086806960683340282"
+            ],
+            "editable_until": "2026-08-10T14:28:45Z",
+            "edits_remaining": 5
+          },
+          "ids": {
+            "tweet_id": "2086806960683340282",
+            "conversation_id": "2086806960683340282",
+            "author_id": "1625507406",
+            "quoted_tweet_id": null
+          }
+        },
+        "urls": [],
+        "hashtags": [],
+        "symbols": [],
+        "smart_tags": [],
+        "mentions": [
+          {
+            "id": "1615185427471671297",
+            "handle": "SoyJerome__",
+            "name": "Jerome"
+          }
+        ],
+        "timestamps": [],
+        "media": [
+          {
+            "id": "2086867966931484673",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HPYLW_YXwAEIxK_.jpg",
+            "page_url": "https://x.com/ClaodioloLopez/status/2086867971922673799/photo/1",
+            "width": 1223,
+            "height": 1397,
+            "alt_text": null,
+            "duration_ms": null,
+            "video_url": null,
+            "view_count": null
+          },
+          {
+            "id": "2086867966918832129",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HPYLW_VWsAECC-X.jpg",
+            "page_url": "https://x.com/ClaodioloLopez/status/2086867971922673799/photo/2",
+            "width": 720,
+            "height": 931,
+            "alt_text": null,
+            "duration_ms": null,
+            "video_url": null,
+            "view_count": null
+          }
+        ],
+        "card": null,
+        "article": null,
+        "place": null,
+        "community_note": null,
+        "community_id": null,
+        "grok_conversation": null,
+        "posted_with": "Twitter for iPhone",
+        "is_paid_promotion": null,
+        "has_ai_generated_media": null,
+        "is_possibly_sensitive": false,
+        "is_long": false,
+        "edit": {
+          "tweet_ids": [
+            "2086867971922673799"
+          ],
+          "editable_until": "2026-08-10T18:31:11Z",
+          "edits_remaining": 5
+        },
+        "ids": {
+          "tweet_id": "2086867971922673799",
+          "conversation_id": "2086867971922673799",
+          "author_id": "1634306586200907779",
+          "quoted_tweet_id": "2086806960683340282"
+        }
+      },
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2086873540284821504",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HPYQbZvWsAApAHn.jpg",
+          "page_url": "https://x.com/ClaodioloLopez/status/2086873544315601345/photo/1",
+          "width": 279,
+          "height": 342,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086873544315601345"
+        ],
+        "editable_until": "2026-08-10T18:53:19Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086873544315601345",
+        "conversation_id": "2086832940462330221",
+        "author_id": "1634306586200907779",
+        "quoted_tweet_id": "2086867971922673799"
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2087011314933612621",
+      "position": 12,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/CarlosCarrilloA/status/2087011314933612621",
+      "text": "@SoyJerome__ ¡Tira la piedra y esconde la mano!",
+      "language": "es",
+      "created_at": "2026-08-11T03:00:46Z",
+      "reply_count": 26,
+      "retweet_count": 148,
+      "quote_count": 2,
+      "like_count": 1460,
+      "bookmark_count": 2,
+      "view_count": 11816,
+      "author": {
+        "id": "142240353",
+        "handle": "CarlosCarrilloA",
+        "name": "Carlos Carrillo",
+        "url": "https://x.com/CarlosCarrilloA",
+        "description": null,
+        "description_language": null,
+        "description_urls": [],
+        "location": "Bogotá, Colombia",
+        "website_url": "https://whatsapp.com/channel/0029Vb7rJirDeONG8yz3lB42",
+        "created_at": "2010-05-10T10:24:53Z",
+        "follower_count": 144480,
+        "following_count": 693,
+        "tweet_count": 58994,
+        "media_count": 3951,
+        "like_count": 39029,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Industrial Designer"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1691434799733280768/RZXnS3-e_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/142240353/1708264658",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2127843936982954206"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2087011314933612621"
+        ],
+        "editable_until": "2026-08-11T04:00:46Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2087011314933612621",
+        "conversation_id": "2086832940462330221",
+        "author_id": "142240353",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086841765030420521",
+      "position": 13,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Soyomarvasquez/status/2086841765030420521",
+      "text": "@SoyJerome__ Fue un trino muy desafortunado, sí. Pero no solo por el temblor… porque está mal por donde se le vea pervertir el debate público poniendo del otro lado a unos “hijos de putas zurdos”. Contribuyes a la división y al odio. Espero que seas más que eso.",
+      "language": "es",
+      "created_at": "2026-08-10T15:47:03Z",
+      "reply_count": 31,
+      "retweet_count": 60,
+      "quote_count": 0,
+      "like_count": 1477,
+      "bookmark_count": 4,
+      "view_count": 34050,
+      "author": {
+        "id": "1963292304",
+        "handle": "Soyomarvasquez",
+        "name": "Omar Vásquez",
+        "url": "https://x.com/Soyomarvasquez",
+        "description": "Comunicador social. @unijaveriana \nEstratega en comunicación política.\nActor. Maestro en Artes @unicomplutense \nHago videocolumnas de opinión.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": null,
+        "website_url": "https://instagram.com/soyomarvasquez",
+        "created_at": "2013-10-15T20:22:47Z",
+        "follower_count": 78501,
+        "following_count": 1499,
+        "tweet_count": 42420,
+        "media_count": 4249,
+        "like_count": 38717,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Journalist"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2047914910563110912/keQXTnHC_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1963292304/1670686959",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1862511342952784096"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086841765030420521"
+        ],
+        "editable_until": "2026-08-10T16:47:03Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086841765030420521",
+        "conversation_id": "2086832940462330221",
+        "author_id": "1963292304",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086846292672577620",
+      "position": 14,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/AntifaNewsCol/status/2086846292672577620",
+      "text": "@SoyJerome__ Las lágrimas de cocodrilo no se las cree nadie, migajera sociopata. https://t.co/oPA3A4TdDB",
+      "language": "es",
+      "created_at": "2026-08-10T16:05:02Z",
+      "reply_count": 0,
+      "retweet_count": 61,
+      "quote_count": 2,
+      "like_count": 1584,
+      "bookmark_count": 3,
+      "view_count": 28394,
+      "author": {
+        "id": "1274389235567669248",
+        "handle": "AntifaNewsCol",
+        "name": "Semanario Antifascista",
+        "url": "https://x.com/AntifaNewsCol",
+        "description": "Tu dosis diaria de consciencia de clase. 🧨\n\nNo hay cadena de valor sin mano de obra.✊",
+        "description_language": null,
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2020-06-20T17:10:56Z",
+        "follower_count": 7982,
+        "following_count": 2969,
+        "tweet_count": 86771,
+        "media_count": 7607,
+        "like_count": 74922,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2068904141288509440/2I9-71Oj_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1274389235567669248/1782099839",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1508574624224841730"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2086846286762835968",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HPX3pCdXgAAP_Ai.jpg",
+          "page_url": "https://x.com/AntifaNewsCol/status/2086846292672577620/photo/1",
+          "width": 1580,
+          "height": 1600,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086846292672577620"
+        ],
+        "editable_until": "2026-08-10T17:05:02Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086846292672577620",
+        "conversation_id": "2086832940462330221",
+        "author_id": "1274389235567669248",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086921056191975424",
+      "position": 15,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Cathe_tr/status/2086921056191975424",
+      "text": "@SoyJerome__ Te presento mi casa, lo que quedó de ella. Y más allá del dolor que ya tengo por todo lo que perdí,  se suma el odio tan hijueputa que siempre están destilando.. nunca ustedes estarán para ayudar, ni para sentir el dolor ajeno. \nSos una completa hijueputa. https://t.co/OZfcOvrZOh",
+      "language": "es",
+      "created_at": "2026-08-10T21:02:07Z",
+      "reply_count": 19,
+      "retweet_count": 88,
+      "quote_count": 3,
+      "like_count": 1466,
+      "bookmark_count": 13,
+      "view_count": 19133,
+      "author": {
+        "id": "290901868",
+        "handle": "Cathe_tr",
+        "name": "Fulana de Tal",
+        "url": "https://x.com/Cathe_tr",
+        "description": "A veces soy yo, a veces mi alter ego.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": null,
+        "website_url": null,
+        "created_at": "2011-05-01T04:17:30Z",
+        "follower_count": 7337,
+        "following_count": 2817,
+        "tweet_count": 25653,
+        "media_count": 1775,
+        "like_count": 16588,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2061290758489968641/3r5Ill_m_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/290901868/1602511525",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2086921015557226496",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HPY7m06WAAAKPis.jpg",
+          "page_url": "https://x.com/Cathe_tr/status/2086921056191975424/photo/1",
+          "width": 3000,
+          "height": 4000,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        },
+        {
+          "id": "2086921043965304832",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HPY7oevW4AA3rCp.jpg",
+          "page_url": "https://x.com/Cathe_tr/status/2086921056191975424/photo/2",
+          "width": 3000,
+          "height": 4000,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086921056191975424"
+        ],
+        "editable_until": "2026-08-10T22:02:07Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086921056191975424",
+        "conversation_id": "2086832940462330221",
+        "author_id": "290901868",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086843446690709789",
+      "position": 16,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/elmeroTenedor/status/2086843446690709789",
+      "text": "@SoyJerome__ Eso ya es consecuencia de un fanatismo horrible que está acabando a este país... Hay que ser más mesurados al momento de publicar. Eso trae muchas responsabilidades.\n\nMuy mal.",
+      "language": "es",
+      "created_at": "2026-08-10T15:53:44Z",
+      "reply_count": 13,
+      "retweet_count": 39,
+      "quote_count": 1,
+      "like_count": 1152,
+      "bookmark_count": 2,
+      "view_count": 40122,
+      "author": {
+        "id": "4737798035",
+        "handle": "elmeroTenedor",
+        "name": "El mero Tenedor",
+        "url": "https://x.com/elmeroTenedor",
+        "description": "¡Somos una página de entretenimiento en el maravilloso mundo del derecho! \nContáctanos: elmerotenedor@gmail.com",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "En el despacho.",
+        "website_url": null,
+        "created_at": "2016-01-07T20:31:12Z",
+        "follower_count": 153370,
+        "following_count": 29,
+        "tweet_count": 16836,
+        "media_count": 8124,
+        "like_count": 739,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1479266305190637569/SbRuxUkh_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/4737798035/1524443800",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086843446690709789"
+        ],
+        "editable_until": "2026-08-10T16:53:44Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086843446690709789",
+        "conversation_id": "2086832940462330221",
+        "author_id": "4737798035",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086871090979045488",
+      "position": 17,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/misslesleywolf/status/2086871090979045488",
+      "text": "@SoyJerome__ Error es que tengas redes sociales, persona.",
+      "language": "es",
+      "created_at": "2026-08-10T17:43:34Z",
+      "reply_count": 7,
+      "retweet_count": 24,
+      "quote_count": 0,
+      "like_count": 1014,
+      "bookmark_count": 2,
+      "view_count": 15028,
+      "author": {
+        "id": "88576458",
+        "handle": "misslesleywolf",
+        "name": "Lesley Wolf 🐺",
+        "url": "https://x.com/misslesleywolf",
+        "description": "A legend in the making ✨. ✉️ Booking: misslesleywolf@gmail.com IG: https://t.co/VRWKca0Pr6 Actor: https://t.co/jPTrA74W3r",
+        "description_language": "en",
+        "description_urls": [
+          "http://www.instagram.com/misslesleywolf",
+          "http://instagram.com/juantarquino"
+        ],
+        "location": "Bogotá, D.C., Colombia",
+        "website_url": "http://Www.beacons.page/misslesleywolf",
+        "created_at": "2009-11-09T02:57:24Z",
+        "follower_count": 64759,
+        "following_count": 4264,
+        "tweet_count": 76105,
+        "media_count": 8177,
+        "like_count": 139485,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2003604925519908864/bbOpwXs-_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/88576458/1778298698",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1623721307195015173"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086871090979045488"
+        ],
+        "editable_until": "2026-08-10T18:43:34Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086871090979045488",
+        "conversation_id": "2086832940462330221",
+        "author_id": "88576458",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086859437159973313",
+      "position": 18,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/JenniiAmaya/status/2086859437159973313",
+      "text": "@SoyJerome__ Siempre mostrando la porquería de persona que es.",
+      "language": "es",
+      "created_at": "2026-08-10T16:57:16Z",
+      "reply_count": 4,
+      "retweet_count": 13,
+      "quote_count": 0,
+      "like_count": 1043,
+      "bookmark_count": 3,
+      "view_count": 18046,
+      "author": {
+        "id": "311273516",
+        "handle": "JenniiAmaya",
+        "name": "Jen.",
+        "url": "https://x.com/JenniiAmaya",
+        "description": "Sobrevivo por pura ansiedad.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Bogota-colombia",
+        "website_url": "https://www.instagram.com/jenniiamaya/",
+        "created_at": "2011-06-05T05:13:52Z",
+        "follower_count": 180221,
+        "following_count": 1124,
+        "tweet_count": 56599,
+        "media_count": 6115,
+        "like_count": 154646,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2128557884891942912/6eD97G6c_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/311273516/1600137243",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086859437159973313"
+        ],
+        "editable_until": "2026-08-10T17:57:16Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086859437159973313",
+        "conversation_id": "2086832940462330221",
+        "author_id": "311273516",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2087033740551651587",
+      "position": 19,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/FisicoImpuro/status/2087033740551651587",
+      "text": "@SoyJerome__ Ella no se arrepiente por haber dicho lo que dijo, solo se arrepiente es de haberlo dicho en el momento en que lo dijo. Ella seguirá idolatrando a Milei y pensando que todos los zurdos con unos hdp que merecen temblar de miedo de ser destripados",
+      "language": "es",
+      "created_at": "2026-08-11T04:29:53Z",
+      "reply_count": 7,
+      "retweet_count": 84,
+      "quote_count": 3,
+      "like_count": 755,
+      "bookmark_count": 1,
+      "view_count": 6867,
+      "author": {
+        "id": "252402164",
+        "handle": "FisicoImpuro",
+        "name": "Físico Impuro",
+        "url": "https://x.com/FisicoImpuro",
+        "description": "Un simple tuitero. Sigámonos en IG: https://t.co/tU4Q9e9umL",
+        "description_language": null,
+        "description_urls": [
+          "http://Instagram.com/fisicoimpuro_"
+        ],
+        "location": "La Fosa Común, Polombia",
+        "website_url": "https://www.facebook.com/FisicoImpuro",
+        "created_at": "2011-02-15T03:31:45Z",
+        "follower_count": 383799,
+        "following_count": 51534,
+        "tweet_count": 139868,
+        "media_count": 8800,
+        "like_count": 129409,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Social Media Influencer"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1396103180207935488/C28Aamy9_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/252402164/1660968280",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2101446331944390825"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2087033740551651587"
+        ],
+        "editable_until": "2026-08-11T05:29:53Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2087033740551651587",
+        "conversation_id": "2086832940462330221",
+        "author_id": "252402164",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086833432374501544",
+      "position": 20,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/pricefieldrosie/status/2086833432374501544",
+      "text": "@SoyJerome__ Coma mierda malparida, una vez más prueba que el país le importa un culo, siga comiéndose al vice más bien",
+      "language": "es",
+      "created_at": "2026-08-10T15:13:56Z",
+      "reply_count": 1,
+      "retweet_count": 15,
+      "quote_count": 0,
+      "like_count": 988,
+      "bookmark_count": 1,
+      "view_count": 13744,
+      "author": {
+        "id": "706278347496624130",
+        "handle": "pricefieldrosie",
+        "name": "Jf 🇨🇴",
+        "url": "https://x.com/pricefieldrosie",
+        "description": "midnights & rosie owner | @nacionaloficial @LFC @Atleti",
+        "description_language": "en",
+        "description_urls": [],
+        "location": "he ¡! 25 | dc & marvel ",
+        "website_url": "https://dualipa.xn--3-cjn/",
+        "created_at": "2016-03-06T00:40:54Z",
+        "follower_count": 2795,
+        "following_count": 1496,
+        "tweet_count": 51324,
+        "media_count": 3662,
+        "like_count": 268350,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2129410304358469632/UlmVbNWM_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/706278347496624130/1794369688",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2120971858552201530"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086833432374501544"
+        ],
+        "editable_until": "2026-08-10T16:13:56Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086833432374501544",
+        "conversation_id": "2086832940462330221",
+        "author_id": "706278347496624130",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086833718962929693",
+      "position": 21,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/moonxxxx9/status/2086833718962929693",
+      "text": "@SoyJerome__ Eres la PEOR peste de este país hpta https://t.co/zfg1327l8r",
+      "language": "es",
+      "created_at": "2026-08-10T15:15:04Z",
+      "reply_count": 3,
+      "retweet_count": 40,
+      "quote_count": 0,
+      "like_count": 944,
+      "bookmark_count": 1,
+      "view_count": 17238,
+      "author": {
+        "id": "2040896692053024768",
+        "handle": "moonxxxx9",
+        "name": "David",
+        "url": "https://x.com/moonxxxx9",
+        "description": "Biólogo en formación 🐸",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Medellín, Colombia",
+        "website_url": null,
+        "created_at": "2026-04-05T20:58:23Z",
+        "follower_count": 1,
+        "following_count": 10,
+        "tweet_count": 816,
+        "media_count": 50,
+        "like_count": 2519,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2118071332512358401/Fe_4XfbZ_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2040896692053024768/1775422965",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2086833713187258368",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HPXsNKPWAAAaYyI.jpg",
+          "page_url": "https://x.com/moonxxxx9/status/2086833718962929693/photo/1",
+          "width": 1580,
+          "height": 1600,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086833718962929693"
+        ],
+        "editable_until": "2026-08-10T16:15:04Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086833718962929693",
+        "conversation_id": "2086832940462330221",
+        "author_id": "2040896692053024768",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086886256533795211",
+      "position": 22,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ElNutriDice/status/2086886256533795211",
+      "text": "@SoyJerome__ Podrás pedir disculpas, subirte Monserrate de rodillas, pero de que eres un ser humano despreciable no se borra jamás.",
+      "language": "es",
+      "created_at": "2026-08-10T18:43:50Z",
+      "reply_count": 2,
+      "retweet_count": 27,
+      "quote_count": 0,
+      "like_count": 953,
+      "bookmark_count": 1,
+      "view_count": 17921,
+      "author": {
+        "id": "459584342",
+        "handle": "ElNutriDice",
+        "name": "Juan Camilo Mesa",
+        "url": "https://x.com/ElNutriDice",
+        "description": "Nutricionista Dietista y Microbiólogo PUJ🇨🇴 - MSc in Nutrition @karolinskainst 🇸🇪 - Autor 📖 \"El nutri dice\". Consulta enfocada en prevención de enfermedad.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Consulta Nutricional Online⬇️",
+        "website_url": "https://elnutridice.com",
+        "created_at": "2012-01-09T20:50:09Z",
+        "follower_count": 42199,
+        "following_count": 2105,
+        "tweet_count": 61057,
+        "media_count": 5583,
+        "like_count": 103902,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Nutritionist"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2127226950733164544/wPHLbCUi_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/459584342/1792182091",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086886256533795211"
+        ],
+        "editable_until": "2026-08-10T19:43:50Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086886256533795211",
+        "conversation_id": "2086832940462330221",
+        "author_id": "459584342",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086851443604992215",
+      "position": 23,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Lic_DanteGuty/status/2086851443604992215",
+      "text": "@SoyJerome__ Todos sabemos que fingen ser buenas personas.\nCon el nombre de Dios no se juega. https://t.co/gX1Y4xYnxP",
+      "language": "es",
+      "created_at": "2026-08-10T16:25:30Z",
+      "reply_count": 9,
+      "retweet_count": 48,
+      "quote_count": 0,
+      "like_count": 854,
+      "bookmark_count": 3,
+      "view_count": 19384,
+      "author": {
+        "id": "224811330",
+        "handle": "Lic_DanteGuty",
+        "name": "Dante Madrid",
+        "url": "https://x.com/Lic_DanteGuty",
+        "description": "¡No hay pueblo superior señores, no lo hay, no lo es ni EE.UU ni Israel, el pueblo elegido de Dios es la humanidad toda!",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Colombia",
+        "website_url": null,
+        "created_at": "2010-12-09T22:51:33Z",
+        "follower_count": 2345,
+        "following_count": 425,
+        "tweet_count": 20442,
+        "media_count": 4326,
+        "like_count": 51278,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Nonprofits & Activism"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2009998344421085184/aNUFaZv__normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/224811330/1721955448",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2107801329121013906"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2086851438458626048",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HPX8U6BW4AA0z6e.jpg",
+          "page_url": "https://x.com/Lic_DanteGuty/status/2086851443604992215/photo/1",
+          "width": 1290,
+          "height": 1280,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086851443604992215"
+        ],
+        "editable_until": "2026-08-10T17:25:30Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086851443604992215",
+        "conversation_id": "2086832940462330221",
+        "author_id": "224811330",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086852407015657485",
+      "position": 24,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Bernardohoyosm/status/2086852407015657485",
+      "text": "@SoyJerome__ Las disculpas son para los zurdos o para todos los damnificados? https://t.co/pib3xKGdy2",
+      "language": "es",
+      "created_at": "2026-08-10T16:29:20Z",
+      "reply_count": 12,
+      "retweet_count": 71,
+      "quote_count": 0,
+      "like_count": 763,
+      "bookmark_count": 1,
+      "view_count": 14456,
+      "author": {
+        "id": "817386248306380802",
+        "handle": "Bernardohoyosm",
+        "name": "Bernardo Hoyos",
+        "url": "https://x.com/Bernardohoyosm",
+        "description": "Sacerdote y ex alcalde de Barranquilla cuenta administrada por El Movimiento Ciudadano",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Barranquilla, Colombia",
+        "website_url": null,
+        "created_at": "2017-01-06T15:04:02Z",
+        "follower_count": 15694,
+        "following_count": 2591,
+        "tweet_count": 2842,
+        "media_count": 621,
+        "like_count": 3119,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Social Media Influencer"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/827281775562854400/DlT2CvRh_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/817386248306380802/1495468690",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1548857284683497472"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2086852404155174912",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HPX9NHhW0AATQb2.jpg",
+          "page_url": "https://x.com/Bernardohoyosm/status/2086852407015657485/photo/1",
+          "width": 730,
+          "height": 324,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086852407015657485"
+        ],
+        "editable_until": "2026-08-10T17:29:20Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086852407015657485",
+        "conversation_id": "2086832940462330221",
+        "author_id": "817386248306380802",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086833485675745658",
+      "position": 25,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/MadelnMDE/status/2086833485675745658",
+      "text": "@SoyJerome__ Cual error, usted lo que es es una chanda de ser humano",
+      "language": "es",
+      "created_at": "2026-08-10T15:14:09Z",
+      "reply_count": 0,
+      "retweet_count": 4,
+      "quote_count": 0,
+      "like_count": 786,
+      "bookmark_count": 0,
+      "view_count": 9191,
+      "author": {
+        "id": "1471247453261340680",
+        "handle": "MadelnMDE",
+        "name": "Simón.",
+        "url": "https://x.com/MadelnMDE",
+        "description": "CAN | FCB | GSW | 🇵🇸",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Medellín, Colombia",
+        "website_url": null,
+        "created_at": "2021-12-15T22:35:09Z",
+        "follower_count": 2134,
+        "following_count": 362,
+        "tweet_count": 83747,
+        "media_count": 7437,
+        "like_count": 37425,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2128619400282451968/QXi1kWS-_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086833485675745658"
+        ],
+        "editable_until": "2026-08-10T16:14:09Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086833485675745658",
+        "conversation_id": "2086832940462330221",
+        "author_id": "1471247453261340680",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086847699907694645",
+      "position": 26,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/anaragomez/status/2086847699907694645",
+      "text": "@SoyJerome__ Nunca respondo. Pero usted es una porquería de persona. Muchos tenemos familiares en las zonas afectadas. Usted es una vergüenza para los colombianos. Lo mejor que puede hacer es eliminar sus redes y dejar de abrir la boca para decir estupideces.",
+      "language": "es",
+      "created_at": "2026-08-10T16:10:38Z",
+      "reply_count": 3,
+      "retweet_count": 31,
+      "quote_count": 1,
+      "like_count": 703,
+      "bookmark_count": 5,
+      "view_count": 18295,
+      "author": {
+        "id": "137149878",
+        "handle": "anaragomez",
+        "name": "Ana Ramírez",
+        "url": "https://x.com/anaragomez",
+        "description": "MA Education @Georgetown MA Latin American Studies at @uf | Caleña, Colombia 🇨🇴 | Journalist | Afrocolombian researcher",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Washington, DC",
+        "website_url": "https://biolink.info/anaragomez",
+        "created_at": "2010-04-25T23:38:43Z",
+        "follower_count": 19975,
+        "following_count": 3055,
+        "tweet_count": 33593,
+        "media_count": 1095,
+        "like_count": 13348,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": []
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/1968071020079681536/GgRsr47__normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/137149878/1611623354",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086847699907694645"
+        ],
+        "editable_until": "2026-08-10T17:10:38Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086847699907694645",
+        "conversation_id": "2086832940462330221",
+        "author_id": "137149878",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086834345822556602",
+      "position": 27,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Angel_Zuluaga18/status/2086834345822556602",
+      "text": "@SoyJerome__ No aclare que oscurece, usted mostró lo que hay en su corazón, sólo odio y resentimiento, tratar de capitalizar políticamente un tragedia que afecta a miles de colombianos, usted es una persona ruin y asquerosa.\nUna lacra.",
+      "language": "es",
+      "created_at": "2026-08-10T15:17:34Z",
+      "reply_count": 1,
+      "retweet_count": 31,
+      "quote_count": 0,
+      "like_count": 619,
+      "bookmark_count": 1,
+      "view_count": 13362,
+      "author": {
+        "id": "3347147115",
+        "handle": "Angel_Zuluaga18",
+        "name": "Ángel☄️®️ ∆'πG€£ ®°",
+        "url": "https://x.com/Angel_Zuluaga18",
+        "description": "No es el cambio que produce el dolor, si no la resistencia a el.\nyou have to inject fantasy to not die of reality! Ánonimo",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Medellín, Colombia",
+        "website_url": null,
+        "created_at": "2015-06-27T02:55:37Z",
+        "follower_count": 1714,
+        "following_count": 1235,
+        "tweet_count": 32660,
+        "media_count": 5768,
+        "like_count": 33630,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2096403532177924099/VrHTRUzm_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/3347147115/1616715568",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086834345822556602"
+        ],
+        "editable_until": "2026-08-10T16:17:34Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086834345822556602",
+        "conversation_id": "2086832940462330221",
+        "author_id": "3347147115",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086867980063752461",
+      "position": 28,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/laurasarayro/status/2086867980063752461",
+      "text": "@SoyJerome__ PAYASA HIJUEPUTA\n\nEl poder los tiene cegados y acaban de arrancar, ustedes representan el odio al vulnerable y al pobre. \n\nHace una semana estaban condenando a Macafolla por hacer sátira, y hoy usted burlándose de los damnificados. QUE ASCO UD BACHILLER https://t.co/FRnazJd2W8",
+      "language": "es",
+      "created_at": "2026-08-10T17:31:13Z",
+      "reply_count": 3,
+      "retweet_count": 58,
+      "quote_count": 0,
+      "like_count": 595,
+      "bookmark_count": 2,
+      "view_count": 9736,
+      "author": {
+        "id": "1276751130844954624",
+        "handle": "laurasarayro",
+        "name": "Laura Rodríguez",
+        "url": "https://x.com/laurasarayro",
+        "description": "Abogada, opinadora y crítica",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Colombia",
+        "website_url": null,
+        "created_at": "2020-06-27T05:36:14Z",
+        "follower_count": 18195,
+        "following_count": 6074,
+        "tweet_count": 12158,
+        "media_count": 844,
+        "like_count": 15956,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1409172995097124864/yAPl3tm3_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1276751130844954624/1707409904",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2069454086525600058"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2086867976674844672",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HPYLXjrXoAAlhgI.jpg",
+          "page_url": "https://x.com/laurasarayro/status/2086867980063752461/photo/1",
+          "width": 1169,
+          "height": 1172,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086867980063752461"
+        ],
+        "editable_until": "2026-08-10T18:31:13Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086867980063752461",
+        "conversation_id": "2086832940462330221",
+        "author_id": "1276751130844954624",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086865013734539338",
+      "position": 29,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ClaodioloLopez/status/2086865013734539338",
+      "text": "Hay que ser muy miserable y una completa porquería para usar un  #temblor de magnitud 7, que hasta ahora a cobrado lamentablemente la vida de más 27 personas en Colombia, además de incontables dignificados y heridos como ataque político a la izquierda, una total asquerosa levantada porquería Jerome, eso pasa cuando una muerta de hambre como la care manchó de Jerome gracias al ratero de elecciones de @ABDELAESPRIELLA, que apenas se robó la presidencia y con la plata que le dio el BIB y con en patrocinio de su mozo el vice choro tucán del Restrepo  @jrestrp la peste trepadora @SoyJuanLozano apareció inmediatamente con apartamento en el norte de a Bogotá, carro y hasta  con operación de más $4’500.000 de ojos para quitarse la gafas la peste esta. Vieja enferma utilizando la desgracia ajena para hacer ataques políticos, pobre Colombia 🇨🇴, con genes basura  así:",
+      "language": "es",
+      "created_at": "2026-08-10T17:19:26Z",
+      "reply_count": 4,
+      "retweet_count": 140,
+      "quote_count": 1,
+      "like_count": 381,
+      "bookmark_count": 4,
+      "view_count": 32281,
+      "author": {
+        "id": "1634306586200907779",
+        "handle": "ClaodioloLopez",
+        "name": "Seño Colombia🇨🇴: Feminismo electolero",
+        "url": "https://x.com/ClaodioloLopez",
+        "description": "No se dice feminismo electoral,se dice feminismo electorero.Tibios y urbistas igual de hampones y ladrones. La verdad aunque duela.Generadora innata de factos💪",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Pais de los tuis 🇨🇴😍😍😍",
+        "website_url": "http://www.tibiospeoresquelosurbistas.com",
+        "created_at": "2023-03-10T21:34:00Z",
+        "follower_count": 23106,
+        "following_count": 10374,
+        "tweet_count": 90470,
+        "media_count": 9823,
+        "like_count": 58659,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1634306946370093056/zhT0sU-2_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1634306586200907779/1795886300",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2070811838393070043"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": true,
+      "quoted_tweet": {
+        "object": "tweet",
+        "id": "2082682479236833387",
+        "url": "https://x.com/ClaodioloLopez/status/2082682479236833387",
+        "text": "Esa Jerome es una total porquería y humillativa, es una trepadora mantenida demeritando el esfuerzo, sacrificio de las mujeres que trabajan y estudian y se pagan sus estudios con sacrificio y el sudor de su frente, mientras la caremacho y voz de man de @SoyJerome__ la mantienen los viejos de verdes de Ardila Lule y el nariz de tucán y ratero del vice @jrestrp, levantada y trepadora arribista tenía que ser la Jeromo, marioneta del roba elecciones de @ABDELAESPRIELLA, soy una peste  de persona, soy Jerome.",
+        "language": "es",
+        "created_at": "2026-07-30T04:19:32Z",
+        "reply_count": 261,
+        "retweet_count": 515,
+        "quote_count": 8,
+        "like_count": 2472,
+        "bookmark_count": 239,
+        "view_count": 326680,
+        "author": {
+          "id": "1634306586200907779",
+          "handle": "ClaodioloLopez",
+          "name": "Seño Colombia🇨🇴: Feminismo electolero",
+          "url": "https://x.com/ClaodioloLopez",
+          "description": "No se dice feminismo electoral,se dice feminismo electorero.Tibios y urbistas igual de hampones y ladrones. La verdad aunque duela.Generadora innata de factos💪",
+          "description_language": "es",
+          "description_urls": [],
+          "location": "Pais de los tuis 🇨🇴😍😍😍",
+          "website_url": "http://www.tibiospeoresquelosurbistas.com",
+          "created_at": "2023-03-10T21:34:00Z",
+          "follower_count": 23106,
+          "following_count": 10374,
+          "tweet_count": 90470,
+          "media_count": 9823,
+          "like_count": 58659,
+          "is_blue_verified": true,
+          "is_verified": false,
+          "verified_type": null,
+          "is_protected": false,
+          "is_possibly_sensitive": false,
+          "professional": null,
+          "avatar_url": "https://pbs.twimg.com/profile_images/1634306946370093056/zhT0sU-2_normal.jpg",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1634306586200907779/1795886300",
+          "avatar_shape": "circle",
+          "pinned_tweet_ids": [
+            "2070811838393070043"
+          ],
+          "affiliation": null
+        },
+        "in_reply_to": null,
+        "reply_policy": null,
+        "is_quote": true,
+        "quoted_tweet": {
+          "object": "tweet",
+          "id": "2073418026137899232",
+          "url": "https://x.com/ClaodioloLopez/status/2073418026137899232",
+          "text": "🇲🇽La moza del vice ladrón \n🇪🇸La moza del vice choro \n🇨🇳La moza del vice ratero \n🇧🇷La moza del vice rata \n🇨🇴La “técnica” 🤡bachiller de Jerome acompañada del ilustre vicepresidente Restrepo https://t.co/xzGaY4BBV1",
+          "language": "es",
+          "created_at": "2026-07-04T14:45:54Z",
+          "reply_count": 37,
+          "retweet_count": 299,
+          "quote_count": 4,
+          "like_count": 740,
+          "bookmark_count": 11,
+          "view_count": 237019,
+          "author": {
+            "id": "1634306586200907779",
+            "handle": "ClaodioloLopez",
+            "name": "Seño Colombia🇨🇴: Feminismo electolero",
+            "url": "https://x.com/ClaodioloLopez",
+            "description": "No se dice feminismo electoral,se dice feminismo electorero.Tibios y urbistas igual de hampones y ladrones. La verdad aunque duela.Generadora innata de factos💪",
+            "description_language": "es",
+            "description_urls": [],
+            "location": "Pais de los tuis 🇨🇴😍😍😍",
+            "website_url": "http://www.tibiospeoresquelosurbistas.com",
+            "created_at": "2023-03-10T21:34:00Z",
+            "follower_count": 23106,
+            "following_count": 10374,
+            "tweet_count": 90470,
+            "media_count": 9823,
+            "like_count": 58659,
+            "is_blue_verified": true,
+            "is_verified": false,
+            "verified_type": null,
+            "is_protected": false,
+            "is_possibly_sensitive": false,
+            "professional": null,
+            "avatar_url": "https://pbs.twimg.com/profile_images/1634306946370093056/zhT0sU-2_normal.jpg",
+            "banner_url": "https://pbs.twimg.com/profile_banners/1634306586200907779/1795886300",
+            "avatar_shape": "circle",
+            "pinned_tweet_ids": [
+              "2070811838393070043"
+            ],
+            "affiliation": null
+          },
+          "in_reply_to": null,
+          "reply_policy": null,
+          "is_quote": false,
+          "quoted_tweet": null,
+          "urls": [],
+          "hashtags": [],
+          "symbols": [],
+          "smart_tags": [],
+          "mentions": [],
+          "timestamps": [],
+          "media": [
+            {
+              "id": "2073418019913502720",
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HMZCtCPWkAAk0Yd.jpg",
+              "page_url": "https://x.com/ClaodioloLopez/status/2073418026137899232/photo/1",
+              "width": 903,
+              "height": 1596,
+              "alt_text": null,
+              "duration_ms": null,
+              "video_url": null,
+              "view_count": null
+            }
+          ],
+          "card": null,
+          "article": null,
+          "place": null,
+          "community_note": null,
+          "community_id": null,
+          "grok_conversation": null,
+          "posted_with": null,
+          "is_paid_promotion": null,
+          "has_ai_generated_media": null,
+          "is_possibly_sensitive": false,
+          "is_long": false,
+          "edit": {
+            "tweet_ids": [
+              "2073418026137899232"
+            ],
+            "editable_until": "2026-07-04T15:45:54Z",
+            "edits_remaining": 5
+          },
+          "ids": {
+            "tweet_id": "2073418026137899232",
+            "conversation_id": "2073418026137899232",
+            "author_id": "1634306586200907779",
+            "quoted_tweet_id": null
+          }
+        },
+        "urls": [],
+        "hashtags": [],
+        "symbols": [],
+        "smart_tags": [],
+        "mentions": [
+          {
+            "id": "1615185427471671297",
+            "handle": "SoyJerome__",
+            "name": "Jerome"
+          },
+          {
+            "id": "327553766",
+            "handle": "jrestrp",
+            "name": "José Manuel Restrepo Abondano"
+          },
+          {
+            "id": "1657059045956517897",
+            "handle": "ABDELAESPRIELLA",
+            "name": "Abelardo De La Espriella"
+          }
+        ],
+        "timestamps": [],
+        "media": [
+          {
+            "id": "2082682383115911168",
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2082682383115911168/img/kkue5rJoijZnjeKx.jpg",
+            "page_url": "https://x.com/ClaodioloLopez/status/2082682479236833387/video/1",
+            "width": 576,
+            "height": 1024,
+            "alt_text": null,
+            "duration_ms": 185700,
+            "video_url": "https://video.twimg.com/amplify_video/2082682383115911168/vid/avc1/576x1024/nt4qM4iLB38m5VYa.mp4?tag=29",
+            "view_count": null
+          }
+        ],
+        "card": null,
+        "article": null,
+        "place": null,
+        "community_note": null,
+        "community_id": null,
+        "grok_conversation": null,
+        "posted_with": null,
+        "is_paid_promotion": null,
+        "has_ai_generated_media": null,
+        "is_possibly_sensitive": false,
+        "is_long": true,
+        "edit": {
+          "tweet_ids": [
+            "2082682479236833387"
+          ],
+          "editable_until": "2026-07-30T05:19:32Z",
+          "edits_remaining": 5
+        },
+        "ids": {
+          "tweet_id": "2082682479236833387",
+          "conversation_id": "2082682479236833387",
+          "author_id": "1634306586200907779",
+          "quoted_tweet_id": "2073418026137899232"
+        }
+      },
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [
+        "temblor"
+      ],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1657059045956517897",
+          "handle": "ABDELAESPRIELLA",
+          "name": "Abelardo De La Espriella"
+        },
+        {
+          "id": "327553766",
+          "handle": "jrestrp",
+          "name": "José Manuel Restrepo Abondano"
+        },
+        {
+          "id": "1071225782280839169",
+          "handle": "SoyJuanLozano",
+          "name": "Juan Lozano (el bueno)"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2086865007459934208",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HPYIqufXoAAHMkx.jpg",
+          "page_url": "https://x.com/ClaodioloLopez/status/2086865013734539338/photo/1",
+          "width": 1579,
+          "height": 1600,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": true,
+      "edit": {
+        "tweet_ids": [
+          "2086865013734539338"
+        ],
+        "editable_until": "2026-08-10T18:19:26Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086865013734539338",
+        "conversation_id": "2086832940462330221",
+        "author_id": "1634306586200907779",
+        "quoted_tweet_id": "2082682479236833387"
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086890549986889741",
+      "position": 30,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/AntonioCR1974/status/2086890549986889741",
+      "text": "@SoyJerome__ Ud es un ser asqueroso, repugnante, bajo, rastrero, ruin.\nNo solo ud trabaja engañando a la gente con temas como la reforma pensional, para que le den una beca, muerta de hambre, sino que ahora politiza una tragedia tan grave para Colombia.",
+      "language": "es",
+      "created_at": "2026-08-10T19:00:54Z",
+      "reply_count": 7,
+      "retweet_count": 80,
+      "quote_count": 1,
+      "like_count": 554,
+      "bookmark_count": 0,
+      "view_count": 5572,
+      "author": {
+        "id": "1059211792579248128",
+        "handle": "AntonioCR1974",
+        "name": "🅰🅽🆃🅾🅽🅸🅾 🇨🇴 🦀🌹🐱",
+        "url": "https://x.com/AntonioCR1974",
+        "description": "Geopolítica.\n#PactoHistorico",
+        "description_language": null,
+        "description_urls": [],
+        "location": "Colombia 🇨🇴",
+        "website_url": null,
+        "created_at": "2018-11-04T22:32:25Z",
+        "follower_count": 39622,
+        "following_count": 20189,
+        "tweet_count": 296061,
+        "media_count": 9784,
+        "like_count": 230690,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1577113784350609408/vUAfYkiL_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1059211792579248128/1783221009",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2127138906625716308"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for Android",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086890549986889741"
+        ],
+        "editable_until": "2026-08-10T20:00:54Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086890549986889741",
+        "conversation_id": "2086832940462330221",
+        "author_id": "1059211792579248128",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086833546161778976",
+      "position": 31,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Askoatodo/status/2086833546161778976",
+      "text": "@SoyJerome__ Si no se hubiera viralizado y la acribillada que le metieron no dice nada. Ese es su pensar y punto. Que bajeza",
+      "language": "es",
+      "created_at": "2026-08-10T15:14:23Z",
+      "reply_count": 0,
+      "retweet_count": 6,
+      "quote_count": 0,
+      "like_count": 600,
+      "bookmark_count": 0,
+      "view_count": 8231,
+      "author": {
+        "id": "167582776",
+        "handle": "Askoatodo",
+        "name": "Mamertísima❤",
+        "url": "https://x.com/Askoatodo",
+        "description": "Abrí ésta vaina para hablar popó ✨💞",
+        "description_language": null,
+        "description_urls": [],
+        "location": "ni idea ",
+        "website_url": null,
+        "created_at": "2010-07-16T23:45:11Z",
+        "follower_count": 216,
+        "following_count": 428,
+        "tweet_count": 7519,
+        "media_count": 156,
+        "like_count": 10602,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2090176118540181504/SK2tIYjN_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/167582776/1403421433",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086833546161778976"
+        ],
+        "editable_until": "2026-08-10T16:14:23Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086833546161778976",
+        "conversation_id": "2086832940462330221",
+        "author_id": "167582776",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086974387916247441",
+      "position": 32,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/abrahamendieta/status/2086974387916247441",
+      "text": "@SoyJerome__ Descerebrada, fascista. El dolor ajeno te desborda de alegría.",
+      "language": "es",
+      "created_at": "2026-08-11T00:34:02Z",
+      "reply_count": 2,
+      "retweet_count": 34,
+      "quote_count": 0,
+      "like_count": 320,
+      "bookmark_count": 0,
+      "view_count": 2284,
+      "author": {
+        "id": "347524111",
+        "handle": "abrahamendieta",
+        "name": "Abraham Mendieta",
+        "url": "https://x.com/abrahamendieta",
+        "description": "Analista Político en @MilenioTV. 🔻🇵🇸 Porque fueron, somos, porque somos, serán. Fan del Víctor Jara y de la Violeta Parra.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "México | España",
+        "website_url": "https://www.instagram.com/abrahammendietar",
+        "created_at": "2011-08-02T22:56:38Z",
+        "follower_count": 511025,
+        "following_count": 5028,
+        "tweet_count": 78072,
+        "media_count": 5121,
+        "like_count": 195255,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1484186809646997512/3lUcRK2K_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/347524111/1694574004",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "1496995956008448015"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086974387916247441"
+        ],
+        "editable_until": "2026-08-11T01:34:02Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086974387916247441",
+        "conversation_id": "2086832940462330221",
+        "author_id": "347524111",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086903163353764326",
+      "position": 33,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/SoyDefensor/status/2086903163353764326",
+      "text": "@SoyJerome__ Fue un error pero demuestras gran altura al reconocerlo. Vamos a ponernos todos modo solidaridad que es lo verdaderamente importante.",
+      "language": "es",
+      "created_at": "2026-08-10T19:51:01Z",
+      "reply_count": 208,
+      "retweet_count": 2,
+      "quote_count": 0,
+      "like_count": 344,
+      "bookmark_count": 5,
+      "view_count": 36621,
+      "author": {
+        "id": "232319375",
+        "handle": "SoyDefensor",
+        "name": "𝑺𝒂𝒏𝒕𝒊𝒂𝒈𝒐 𝑻𝒓𝒆𝒔𝒑𝒂𝒍𝒂𝒄𝒊𝒐𝒔",
+        "url": "https://x.com/SoyDefensor",
+        "description": "Sólo soy un defensor, y es sólo un defensor lo que aspiro ser.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Medellín, Colombia",
+        "website_url": "http://www.trespalacios.co",
+        "created_at": "2010-12-30T20:46:43Z",
+        "follower_count": 60753,
+        "following_count": 875,
+        "tweet_count": 23180,
+        "media_count": 1849,
+        "like_count": 58186,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/2100730238967619584/GY4L1Y5y_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/232319375/1363795446",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "658734400558014466"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": null,
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086903163353764326"
+        ],
+        "editable_until": "2026-08-10T20:51:01Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086903163353764326",
+        "conversation_id": "2086832940462330221",
+        "author_id": "232319375",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086877704876445696",
+      "position": 34,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Uriasv/status/2086877704876445696",
+      "text": "@SoyJerome__ Todo un engendro esta miserable, noten como usa las disculpas para promover sus redes. Definitivamente no tiene la capacidad de la empatia.",
+      "language": "es",
+      "created_at": "2026-08-10T18:09:51Z",
+      "reply_count": 3,
+      "retweet_count": 55,
+      "quote_count": 1,
+      "like_count": 509,
+      "bookmark_count": 1,
+      "view_count": 6662,
+      "author": {
+        "id": "151100867",
+        "handle": "Uriasv",
+        "name": "Urías Velásquez",
+        "url": "https://x.com/Uriasv",
+        "description": "Periodista. No fanático ideológico. ing, Electrónico.",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Latino-América",
+        "website_url": "https://clubdeescritura.com/obra/2225334/26-se-vende-todo/",
+        "created_at": "2010-06-02T16:10:31Z",
+        "follower_count": 64694,
+        "following_count": 32755,
+        "tweet_count": 66444,
+        "media_count": 4921,
+        "like_count": 4751,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "creator",
+          "categories": [
+            "Journalist"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2031033314572648448/aBAHHPnH_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/151100867/1784588215",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter Web App",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086877704876445696"
+        ],
+        "editable_until": "2026-08-10T19:09:51Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086877704876445696",
+        "conversation_id": "2086832940462330221",
+        "author_id": "151100867",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086875725462753651",
+      "position": 35,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/ClaodioloLopez/status/2086875725462753651",
+      "text": "@SoyJerome__ ¿ Ya salió la porquería esta de Jerome a auto amenazarse ? \n👇👇👇👇👇 https://t.co/zwaHWv1mSD",
+      "language": "es",
+      "created_at": "2026-08-10T18:01:59Z",
+      "reply_count": 1,
+      "retweet_count": 83,
+      "quote_count": 0,
+      "like_count": 395,
+      "bookmark_count": 0,
+      "view_count": 6714,
+      "author": {
+        "id": "1634306586200907779",
+        "handle": "ClaodioloLopez",
+        "name": "Seño Colombia🇨🇴: Feminismo electolero",
+        "url": "https://x.com/ClaodioloLopez",
+        "description": "No se dice feminismo electoral,se dice feminismo electorero.Tibios y urbistas igual de hampones y ladrones. La verdad aunque duela.Generadora innata de factos💪",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Pais de los tuis 🇨🇴😍😍😍",
+        "website_url": "http://www.tibiospeoresquelosurbistas.com",
+        "created_at": "2023-03-10T21:34:00Z",
+        "follower_count": 23106,
+        "following_count": 10374,
+        "tweet_count": 90470,
+        "media_count": 9823,
+        "like_count": 58659,
+        "is_blue_verified": true,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": null,
+        "avatar_url": "https://pbs.twimg.com/profile_images/1634306946370093056/zhT0sU-2_normal.jpg",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1634306586200907779/1795886300",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2070811838393070043"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": true,
+      "quoted_tweet": {
+        "object": "tweet",
+        "id": "1905713347498328216",
+        "url": "https://x.com/SoyJerome__/status/1905713347498328216",
+        "text": "Estos días he recibido varios mensajes amenazantes en todas mis redes sociales en donde me dicen que “estoy avisada” o “estoy advertida”. \n\nQuien maneja este perfil de @ANTI_MAS0NERIA ha sido insistente. Yo ya no sé ni qué pensar con todo esto. \n\nVa 🧵: https://t.co/6EkntjyBuT",
+        "language": "es",
+        "created_at": "2025-03-28T20:07:23Z",
+        "reply_count": 379,
+        "retweet_count": 1525,
+        "quote_count": 84,
+        "like_count": 3011,
+        "bookmark_count": 51,
+        "view_count": 189305,
+        "author": {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome",
+          "url": "https://x.com/SoyJerome__",
+          "description": "Vocera #NoConMiAhorro | Columnista La República | 20 años | Rising Star ⭐️ 2025 en pensiones | MÁS HAYEK y Sin permiso para envejecer👇",
+          "description_language": "es",
+          "description_urls": [],
+          "location": "Bogotá, D.C., Colombia",
+          "website_url": "https://linkbio.co/SoyJerome",
+          "created_at": "2023-01-17T03:13:26Z",
+          "follower_count": 109339,
+          "following_count": 2257,
+          "tweet_count": 23534,
+          "media_count": 2781,
+          "like_count": 102642,
+          "is_blue_verified": true,
+          "is_verified": false,
+          "verified_type": null,
+          "is_protected": false,
+          "is_possibly_sensitive": false,
+          "professional": null,
+          "avatar_url": "https://pbs.twimg.com/profile_images/2080010807576846336/l1VFZneD_normal.jpg",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1615185427471671297/1784748207",
+          "avatar_shape": "circle",
+          "pinned_tweet_ids": [
+            "2092685200870511051"
+          ],
+          "affiliation": null
+        },
+        "in_reply_to": null,
+        "reply_policy": null,
+        "is_quote": false,
+        "quoted_tweet": null,
+        "urls": [],
+        "hashtags": [],
+        "symbols": [],
+        "smart_tags": [],
+        "mentions": [
+          {
+            "id": "1883631349069721600",
+            "handle": "ANTI_MAS0NERIA",
+            "name": "Daniel Alejandro✝️🇨🇴"
+          }
+        ],
+        "timestamps": [],
+        "media": [
+          {
+            "id": "1905713333019529216",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/GnJ0LfJa0AAX7q7.jpg",
+            "page_url": "https://x.com/SoyJerome__/status/1905713347498328216/photo/1",
+            "width": 1283,
+            "height": 936,
+            "alt_text": null,
+            "duration_ms": null,
+            "video_url": null,
+            "view_count": null
+          }
+        ],
+        "card": null,
+        "article": null,
+        "place": null,
+        "community_note": null,
+        "community_id": null,
+        "grok_conversation": null,
+        "posted_with": null,
+        "is_paid_promotion": null,
+        "has_ai_generated_media": null,
+        "is_possibly_sensitive": false,
+        "is_long": false,
+        "edit": {
+          "tweet_ids": [
+            "1905713347498328216"
+          ],
+          "editable_until": "2025-03-28T21:07:23Z",
+          "edits_remaining": 5
+        },
+        "ids": {
+          "tweet_id": "1905713347498328216",
+          "conversation_id": "1905713347498328216",
+          "author_id": "1615185427471671297",
+          "quoted_tweet_id": null
+        }
+      },
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [
+        {
+          "id": "2086875719993360384",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HPYSaRyXgAAvM4O.jpg",
+          "page_url": "https://x.com/ClaodioloLopez/status/2086875725462753651/photo/1",
+          "width": 1579,
+          "height": 1600,
+          "alt_text": null,
+          "duration_ms": null,
+          "video_url": null,
+          "view_count": null
+        }
+      ],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": false,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086875725462753651"
+        ],
+        "editable_until": "2026-08-10T19:01:59Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086875725462753651",
+        "conversation_id": "2086832940462330221",
+        "author_id": "1634306586200907779",
+        "quoted_tweet_id": "1905713347498328216"
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    },
+    {
+      "object": "tweet",
+      "id": "2086884179980042495",
+      "position": 36,
+      "is_probable_spam": false,
+      "is_promoted": false,
+      "url": "https://x.com/Nataliaescribe/status/2086884179980042495",
+      "text": "@SoyJerome__ SOS una hijueputa de la peor calaña",
+      "language": "es",
+      "created_at": "2026-08-10T18:35:35Z",
+      "reply_count": 1,
+      "retweet_count": 10,
+      "quote_count": 0,
+      "like_count": 360,
+      "bookmark_count": 0,
+      "view_count": 5962,
+      "author": {
+        "id": "59976153",
+        "handle": "Nataliaescribe",
+        "name": "Natalia y punto.",
+        "url": "https://x.com/Nataliaescribe",
+        "description": "En el lenguaje del amor yo era el verbo en carne viva. Yo  era dueña de estos bailes, pero todo terminó por.... #Bilardista",
+        "description_language": "es",
+        "description_urls": [],
+        "location": "Bogotá, Colombia",
+        "website_url": "https://www.instagram.com/nataliaescribe/?hl=es-la",
+        "created_at": "2009-07-25T04:09:58Z",
+        "follower_count": 55723,
+        "following_count": 2436,
+        "tweet_count": 20049,
+        "media_count": 1463,
+        "like_count": 72806,
+        "is_blue_verified": false,
+        "is_verified": false,
+        "verified_type": null,
+        "is_protected": false,
+        "is_possibly_sensitive": false,
+        "professional": {
+          "type": "business",
+          "categories": [
+            "Journalist"
+          ]
+        },
+        "avatar_url": "https://pbs.twimg.com/profile_images/2129252707097554945/87sL3RSn_normal.jpg",
+        "banner_url": "",
+        "avatar_shape": "circle",
+        "pinned_tweet_ids": [
+          "2007506104411140379"
+        ],
+        "affiliation": null
+      },
+      "in_reply_to": {
+        "tweet_id": "2086832940462330221",
+        "user_id": "1615185427471671297",
+        "handle": "SoyJerome__"
+      },
+      "reply_policy": null,
+      "is_quote": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "urls": [],
+      "hashtags": [],
+      "symbols": [],
+      "smart_tags": [],
+      "mentions": [
+        {
+          "id": "1615185427471671297",
+          "handle": "SoyJerome__",
+          "name": "Jerome"
+        }
+      ],
+      "timestamps": [],
+      "media": [],
+      "card": null,
+      "article": null,
+      "place": null,
+      "community_note": null,
+      "community_id": null,
+      "grok_conversation": null,
+      "posted_with": "Twitter for iPhone",
+      "is_paid_promotion": null,
+      "has_ai_generated_media": null,
+      "is_possibly_sensitive": null,
+      "is_long": false,
+      "edit": {
+        "tweet_ids": [
+          "2086884179980042495"
+        ],
+        "editable_until": "2026-08-10T19:35:35Z",
+        "edits_remaining": 5
+      },
+      "ids": {
+        "tweet_id": "2086884179980042495",
+        "conversation_id": "2086832940462330221",
+        "author_id": "59976153",
+        "quoted_tweet_id": null
+      },
+      "source_url": "https://x.com/i/status/2086832940462330221",
+      "observed_at": "2026-12-09T08:39:41Z"
+    }
+  ]
+}

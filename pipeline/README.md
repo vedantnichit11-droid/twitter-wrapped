@@ -1,4 +1,4 @@
-# Internet Wrapped 2026 — Pipeline (Phase 1)
+# Twitter Wrapped 2026 — Pipeline (Phase 1)
 
 Scrapes X month by month through **Lobstr API v2**, normalizes to the section-3
 schema, and validates before Phase 2 touches the data.

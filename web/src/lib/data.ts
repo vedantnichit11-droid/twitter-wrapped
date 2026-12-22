@@ -4,7 +4,7 @@ import { ratioOf, replyMultiple, searchText } from "./format";
 export const AWARDS = [
   { key: "most_viral", label: "Most Viral Tweet", blurb: "The post the timeline could not scroll past." },
   { key: "most_controversial", label: "Most Controversial Opinion", blurb: "Engagement bait with a body count." },
-  { key: "biggest_meltdown", label: "Biggest Internet Meltdown", blurb: "A public apology nobody requested." },
+  { key: "biggest_meltdown", label: "Biggest Timeline Meltdown", blurb: "A public apology nobody requested." },
   { key: "funniest", label: "Funniest Post", blurb: "Certified organic comedy." },
   { key: "most_embarrassing", label: "Most Embarrassing Take", blurb: "Posted with confidence, deleted with speed." },
   { key: "biggest_ratio", label: "Biggest Ratio", blurb: "The top reply out-liked the post. Receipts included." },

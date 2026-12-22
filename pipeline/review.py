@@ -84,7 +84,7 @@ def clear_id(curation: dict[str, dict], tid: str) -> int:
 def show_decisions(curation: dict[str, Any], tweets: dict[str, Tweet]) -> None:
     total = sum(len(v) for v in curation.values())
     print(f"curation file: {CURATION} ({total} decisions)")
-    for bucket in ("archive_exclude", "archive_include", "hall_reject", "award_veto"):
+    for bucket in ("archive_exclude", "archive_include", "ratio_include", "hall_reject", "award_veto"):
         items = curation.get(bucket) or {}
         print(f"\n{bucket} ({len(items)})")
         for tid, value in items.items():

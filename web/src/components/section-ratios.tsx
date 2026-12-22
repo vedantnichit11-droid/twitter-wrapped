@@ -1,5 +1,6 @@
 "use client";
 
+import type { CSSProperties } from "react";
 import { useDeferredValue, useMemo, useState } from "react";
 import type { SortKey, Tweet } from "@/lib/types";
 import { matches, sortTweets } from "@/lib/data";
@@ -7,6 +8,8 @@ import { compact } from "@/lib/format";
 import { Toolbar } from "./toolbar";
 import { TweetGrid } from "./tweet-grid";
 import { EmptyState } from "./empty-state";
+import { SectionBanner } from "./section-banner";
+import { ART } from "@/lib/assets";
 
 export function SectionRatios({
   tweets,
@@ -32,50 +35,54 @@ export function SectionRatios({
   const topLikes = ratioWins.reduce((max, t) => Math.max(max, t.metrics.likes), 0);
   const totalLikes = ratioWins.reduce((sum, t) => sum + t.metrics.likes, 0);
 
+  const stats = [
+    { label: "Ratio wins", value: String(ratioWins.length), unit: "posts", accent: "239, 68, 68" },
+    { label: "Biggest killshot", value: compact(topLikes), unit: "likes", accent: "245, 181, 68" },
+    { label: "Combined likes", value: compact(totalLikes), unit: "likes", accent: "22, 141, 229" },
+  ];
+
   return (
-    <section aria-labelledby="ratios-heading" className="space-y-6">
-      <div className="flex flex-wrap items-end justify-between gap-3">
-        <div>
-          <h2 id="ratios-heading" className="text-xl font-semibold tracking-tight sm:text-2xl">
-            Ratio Wins
-          </h2>
-          <p className="mt-1 max-w-2xl text-sm text-neutral-600 dark:text-neutral-400">
-            Viral replies and quote-tweets that ratioed the original post into orbit — including
-            cases where the original author deleted their tweet or locked their account.
-          </p>
-        </div>
-        <span className="font-mono text-[11px] tabular-nums text-neutral-500">
-          {ratioWins.length} ratio killshots
-        </span>
-      </div>
-
-      <div className="grid gap-3 sm:grid-cols-3">
-        <div className="rounded-md border border-[#E5E5E5] bg-white p-3 dark:border-[#262626] dark:bg-[#121212]">
-          <p className="font-mono text-[9px] uppercase tracking-wider text-neutral-500">
-            Ratio wins
-          </p>
-          <p className="mt-1 font-mono text-lg tabular-nums">{ratioWins.length}</p>
-        </div>
-        <div className="rounded-md border border-[#E5E5E5] bg-white p-3 dark:border-[#262626] dark:bg-[#121212]">
-          <p className="font-mono text-[9px] uppercase tracking-wider text-neutral-500">
-            Biggest killshot
-          </p>
-          <p className="mt-1 font-mono text-lg tabular-nums">{compact(topLikes)} likes</p>
-        </div>
-        <div className="rounded-md border border-[#E5E5E5] bg-white p-3 dark:border-[#262626] dark:bg-[#121212]">
-          <p className="font-mono text-[9px] uppercase tracking-wider text-neutral-500">
-            Combined likes
-          </p>
-          <p className="mt-1 font-mono text-lg tabular-nums">{compact(totalLikes)}</p>
-        </div>
-      </div>
-
-      <Toolbar
-        query={query}
-        onQuery={onQuery}
-        sort={sort}
-        onSort={setSort}
+    <section aria-labelledby="ratios-heading" className="space-y-10">
+      <SectionBanner
+        index="04"
+        kicker="The crowd's verdict"
+        title="Ratio Wins"
+        description="Viral replies and quote-tweets that ratioed the original post into orbit — including cases where the original author deleted their tweet or locked their account."
+        meta={
+          <>
+            {ratioWins.length} ratio killshots
+            <br />
+            {compact(topLikes)} likes on the biggest
+          </>
+        }
+        headingId="ratios-heading"
+        art={ART.ratio}
+        className="animate-rise"
       />
+
+      <div className="grid gap-4 sm:grid-cols-3">
+        {stats.map((s, i) => (
+          <div
+            key={s.label}
+            className="card card-accent card-lift animate-rise p-5"
+            style={{ "--acc-rgb": s.accent, animationDelay: `${i * 70}ms` } as CSSProperties}
+          >
+            <p className="kicker">{s.label}</p>
+            <p className="num-xl mt-3 text-ink">
+              {s.value}
+              <span className="ml-2 font-sans text-xs font-medium tracking-normal text-muted">
+                {s.unit}
+              </span>
+            </p>
+          </div>
+        ))}
+      </div>
+
+      <p className="font-mono text-[10px] uppercase leading-relaxed tracking-[0.12em] text-muted">
+        Engagement ratio = (replies + quotes) / likes · Hall ratio = top reply likes / post likes
+      </p>
+
+      <Toolbar query={query} onQuery={onQuery} sort={sort} onSort={setSort} />
 
       {filtered.length === 0 ? (
         <EmptyState message="No ratio killshots match your search." />
@@ -84,7 +91,6 @@ export function SectionRatios({
           tweets={filtered}
           ranked
           shameVariant
-          gridClassName="grid gap-3 sm:grid-cols-2 lg:grid-cols-3"
           resetKey={`ratios:${sort}:${deferredQuery}`}
         />
       )}

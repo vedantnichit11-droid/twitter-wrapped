@@ -20,7 +20,49 @@
       "reason": "JP tour/corporate announcement"
     }
   },
-  "archive_include": {},
+  "archive_include": {
+    "2117417680097759384": {
+      "reason": "Owner-pinned biggest ratio; explicit exception to the political filter"
+    },
+    "2123355663900242114": {
+      "reason": "GTA VI launch; brand congrats is the event itself"
+    },
+    "2071748254971449724": {
+      "reason": "Google Maps reply joke; already in monthly corpus"
+    },
+    "2087984569652007372": {
+      "reason": "Kevin Durant practice story; already in monthly corpus"
+    },
+    "2049243314772222240": {
+      "reason": "Luis Enrique intensity quote; World Cup moment"
+    },
+    "2078967480521805898": {
+      "reason": "Lamine Yamal youngest to win Euros and World Cup"
+    },
+    "2102458574563840035": {
+      "reason": "Taylor Swift 'Patient Zero' announcement"
+    },
+    "2113982676436992413": {
+      "reason": "Last Pythagorean Theorem Day this century"
+    },
+    "2011075807696023575": {
+      "reason": "Avengers: Doomsday release date reveal"
+    },
+    "2079062406068875321": {
+      "reason": "Spain World Cup win reaction"
+    },
+    "2007344968294379778": {
+      "reason": "Viral Japanese complaint about X's AI direction"
+    }
+  },
+  "ratio_include": {
+    "2046756652699861128": {
+      "reason": "@ishowspeedsui dunking on Logan Paul's manga flex; real reply, fun, no politics"
+    },
+    "2127845570987393299": {
+      "reason": "@KMbappe defending someone from a Spanish outlet; real reply, fun, no politics"
+    }
+  },
   "hall_reject": {
     "2021738481039618200": {
       "handle": "@RepSusieLee",
@@ -65,9 +107,29 @@
     }
   },
   "award_pick": {
+    "most_viral": {
+      "id": "2073901686410608901",
+      "reason": "Original winner at the start of the wrap"
+    },
+    "funniest": {
+      "id": "2078966606965641685",
+      "reason": "Original winner at the start of the wrap"
+    },
+    "biggest_meltdown": {
+      "id": "2057496655381860753",
+      "reason": "Original winner at the start of the wrap"
+    },
+    "most_controversial": {
+      "id": "2072289330287222812",
+      "reason": "Original winner at the start of the wrap"
+    },
+    "most_embarrassing": {
+      "id": "2119350746483188110",
+      "reason": "Original winner at the start of the wrap"
+    },
     "biggest_ratio": {
       "id": "2117417680097759384",
-      "reason": "Mamdani vs JD Vance 2.09M-like ratio"
+      "reason": "Mamdani vs JD Vance 2.09M-like ratio (owner-pinned)"
     }
   },
   "banned_handles": [

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Zero-dependency local browser gate for Internet Wrapped 2026.
+"""Zero-dependency local browser gate for Twitter Wrapped 2026.
 
   python review_ui.py                 # http://127.0.0.1:8765, opens a browser
   python review_ui.py --port 9000 --no-open
@@ -229,7 +229,7 @@ HTML_PAGE = """<!doctype html>
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Internet Wrapped 2026 — Curation Gate</title>
+<title>Twitter Wrapped 2026 — Curation Gate</title>
 <style>
   * { box-sizing: border-box; }
   body { margin: 0; background: #0A0A0A; color: #F5F5F5; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
@@ -264,7 +264,7 @@ HTML_PAGE = """<!doctype html>
 <body>
 <main>
   <div class="top">
-    <strong>INTERNET WRAPPED 2026 // CURATION GATE</strong>
+    <strong>TWITTER WRAPPED 2026 // CURATION GATE</strong>
     <span class="count" id="count">loading</span>
   </div>
   <div id="root"></div>

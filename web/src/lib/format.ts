@@ -10,6 +10,16 @@ const fullFmt = new Intl.NumberFormat("en-US");
 export const compact = (n: number): string => compactFmt.format(n);
 export const full = (n: number): string => fullFmt.format(n);
 
+/**
+ * X serves every uploaded media file through pbs.twimg.com and accepts a size
+ * variant. Cards cap images at ~600px, so ask for the small rendition instead
+ * of the multi-megabyte original.
+ */
+export function smallMediaUrl(url: string): string {
+  if (!/^https:\/\/pbs\.twimg\.com\/media\//.test(url)) return url;
+  return `${url}${url.includes("?") ? "&" : "?"}name=small`;
+}
+
 export function ratioOf(t: Tweet): number {
   if (typeof t.metrics.ratio_score === "number") return t.metrics.ratio_score;
   return (t.metrics.replies + t.metrics.quotes) / Math.max(t.metrics.likes, 1);

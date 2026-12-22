@@ -19,10 +19,11 @@ export function SectionNav({
 }) {
   return (
     <nav
+      id="section-nav"
       aria-label="Wrapped sections"
-      className="sticky top-0 z-30 border-b border-[#E5E5E5] bg-[#FAFAFA] dark:border-[#262626] dark:bg-[#0A0A0A]"
+      className="glass sticky top-0 z-30 border-b border-line"
     >
-      <div className="mx-auto max-w-[1280px] px-4 sm:px-6">
+      <div className="mx-auto max-w-[1240px] px-3 sm:px-7 lg:px-11">
         <div className="no-scrollbar flex gap-1 overflow-x-auto">
           {SECTIONS.map((s) => {
             const isActive = s.key === active;
@@ -32,16 +33,13 @@ export function SectionNav({
                 type="button"
                 onClick={() => onChange(s.key)}
                 aria-current={isActive ? "page" : undefined}
-                className={`relative whitespace-nowrap px-3 py-3 text-sm transition-colors ${
+                className={`group relative shrink-0 rounded-full px-3.5 py-2 my-2 text-[13px] tracking-tight transition-colors duration-300 ${
                   isActive
-                    ? "font-medium text-neutral-900 dark:text-neutral-100"
-                    : "text-neutral-500 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-neutral-100"
+                    ? "bg-[rgba(22,141,229,0.14)] font-medium text-blue"
+                    : "text-muted hover:bg-[rgba(255,255,255,0.04)] hover:text-ink"
                 }`}
               >
                 {s.label}
-                {isActive && (
-                  <span className="absolute inset-x-2 -bottom-px h-[2px] bg-neutral-900 dark:bg-neutral-100" />
-                )}
               </button>
             );
           })}

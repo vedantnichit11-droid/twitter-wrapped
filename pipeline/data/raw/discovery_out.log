@@ -1,0 +1,65 @@
+5608 ids already on the site — new finds only.
+
+[BIG250] page 1…
+[BIG250  ]  20 tweets over 1 page(s)
+[VIRAL120] page 1…
+[VIRAL120]  20 tweets over 1 page(s)
+[TEXTONLY] page 1…
+[TEXTONLY]  20 tweets over 1 page(s)
+[RATIO] page 1…
+[RATIO   ]  20 tweets over 1 page(s)
+[QUOTED] page 1…
+[QUOTED  ]   0 tweets over 1 page(s)
+[RACE] page 1…
+[RACE    ]  20 tweets over 1 page(s)
+[FUNNY] page 1…
+[FUNNY   ]  20 tweets over 1 page(s)
+
+stats: {'raw': 120, 'dup_site': 68, 'dup_batch': 4, 'reject': 0, 'old': 0, 'lowlikes': 5, 'kept': 43}
+search calls spent: 7
+saved 43 candidates -> C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\data\raw\scrapebadger_discovery.json
+
+    likes      rt     rep    quo  ratio  month   bucket   handle
+   497089   35797   36987   4964   0.08  2026-04 RATIO    @BarackObama
+   450575   19841     593    721   0.00  2026-10 FUNNY    @yyeahsure
+   361020   10738     556   1574   0.01  2026-12 VIRAL120 @feelhomewithj
+   307002   44618     396   1776   0.01  2026-12 VIRAL120 @anjizu
+   292717   11237    2154    814   0.01  2026-06 FUNNY    @FreddyLA7
+   240288   38959     702   4297   0.02  2026-07 FUNNY    @archiveforJK
+   237841   13470     818   1007   0.01  2026-09 FUNNY    @esjesjesj
+   234327   19823     693    172   0.00  2026-08 FUNNY    @Mia5062
+   223408   13249      80     63   0.00  2026-11 TEXTONLY @minuet_wwa
+   220446   51136    5724   1015   0.03  2026-09 RACE     @YourDudeJCage
+   215114    8330    4043   2040   0.03  2026-09 FUNNY    @VideosAICant
+   207265    8804    4625   2034   0.03  2026-05 FUNNY    @msiziworld
+   207189   17808    2298   1090   0.02  2026-06 RACE     @pearllytrivia
+   205043    7659     322    190   0.00  2026-07 RACE     @recreatings
+   204858   61782    1238   3844   0.02  2026-11 FUNNY    @omgsidewalks
+   192937   12615     999    230   0.01  2026-12 TEXTONLY @soupcanarchist
+   181205   84342     666   1987   0.01  2026-03 FUNNY    @netflix
+   180525   21216     231    615   0.00  2026-12 VIRAL120 @1medovik
+   178210   23436   29239   8523   0.21  2026-10 RATIO    @elonmusk
+   177306   12064    1335    368   0.01  2026-02 FUNNY    @allenanalysis
+   173843   14286    1014   1944   0.02  2026-11 FUNNY    @PopCulture2000s
+   169716   13989     153    127   0.00  2026-12 VIRAL120 @picodegator
+   165180   21362    3058    656   0.02  2026-11 RACE     @rovabtw
+   165098   14455     819    561   0.01  2026-04 RACE     @RpsAgainstTrump
+   163047    9683     112     39   0.00  2026-08 RACE     @elaruuian
+   158262   13922     154     85   0.00  2026-07 RACE     @madifawnzzz
+   157486    6428     130    133   0.00  2026-12 VIRAL120 @wormpuller
+   138148   14592     104    692   0.01  2026-12 VIRAL120 @pfaffphobic
+   137733    4615      80     17   0.00  2026-12 FUNNY    @ayeejuju
+   134846   14876     667    161   0.01  2026-10 RACE     @LionInCrisis
+   129476    2339     543    151   0.01  2026-12 VIRAL120 @redrummarts
+   125925    5046     378     61   0.00  2026-11 RACE     @nightswimming04
+   124365    5533     117     78   0.00  2026-12 VIRAL120 @xaninite
+   123239   29407    5865   1344   0.06  2026-09 FUNNY    @tanpukunokami
+   121955   10040     148    543   0.01  2026-12 VIRAL120 @bat_exhumer
+   119626    7184     921    102   0.01  2026-02 RACE     @DijahSB
+   116549   11535     524     94   0.01  2026-09 RACE     @TransVegito
+   112503    3269     481    633   0.01  2026-08 RACE     @notcapnamerica
+   109930   10914    1174    593   0.02  2026-01 FUNNY    @Saffron_Sniper1
+   108304   19128    2186    829   0.03  2026-09 FUNNY    @ginamilan_
+   107239   15224    4546   4759   0.09  2026-05 FUNNY    @YaBoyRoshi
+   105595    3679    1347    208   0.01  2026-07 RACE     @TrollFootball
+   104294    5461      14     25   0.00  2026-02 RACE     @abridgertonlove

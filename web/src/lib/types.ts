@@ -139,7 +139,7 @@ export const COUNTRY_SHORT: Record<CountryCode, string> = {
 export const AWARD_LABELS: Record<string, string> = {
   most_viral: "Most Viral Tweet",
   most_controversial: "Most Controversial Opinion",
-  biggest_meltdown: "Biggest Internet Meltdown",
+  biggest_meltdown: "Biggest Timeline Meltdown",
   funniest: "Funniest Post",
   most_embarrassing: "Most Embarrassing Take",
   biggest_ratio: "Biggest Ratio",

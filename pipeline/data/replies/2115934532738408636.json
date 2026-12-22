@@ -1,0 +1,3285 @@
+{
+  "status": "succeeded",
+  "count": 36,
+  "results": [
+    {
+      "id": "2115948761373692332",
+      "text": "@elonmusk @spacetourist0 Don’t explain yourself. You don’t owe anyone an explanation",
+      "full_text": "@elonmusk @spacetourist0 Don’t explain yourself. You don’t owe anyone an explanation",
+      "created_at": "Thu Oct 29 23:27:51 +0000 2026",
+      "lang": "en",
+      "user_id": "27801361",
+      "username": "marcuslemonis",
+      "user_name": "Marcus Lemonis",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2080838062985105408/7mOngL8x_normal.jpg",
+      "user_description": "American Businessman \nCo-Host @thebigmoneyshow @foxbusiness\n#TheProfit on @cnbc\n#TheFIXER on @FOXtv @hulu",
+      "user_location": "USA",
+      "user_url": "https://t.co/QVhLB0XNK7",
+      "user_followers_count": 695244,
+      "user_following_count": 13118,
+      "user_tweet_count": 52342,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Tue Mar 31 03:13:39 +0000 2009",
+      "favorite_count": 1584,
+      "retweet_count": 16,
+      "reply_count": 46,
+      "quote_count": 0,
+      "view_count": "120174",
+      "bookmark_count": 13,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        84
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            10,
+            24
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115948761373692332"
+      ],
+      "editable_until_msecs": "1793320071000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "27801361",
+        "handle": "marcuslemonis",
+        "name": "Marcus Lemonis",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2080838062985105408/7mOngL8x_normal.jpg",
+        "description": "American Businessman \nCo-Host @thebigmoneyshow @foxbusiness\n#TheProfit on @cnbc\n#TheFIXER on @FOXtv @hulu",
+        "location": "USA"
+      },
+      "like_count": 1584,
+      "url": "https://x.com/marcuslemonis/status/2115948761373692332"
+    },
+    {
+      "id": "2115947302271742293",
+      "text": "@elonmusk @spacetourist0 Doesn't deserve an answer.",
+      "full_text": "@elonmusk @spacetourist0 Doesn't deserve an answer.",
+      "created_at": "Thu Oct 29 23:22:03 +0000 2026",
+      "lang": "en",
+      "user_id": "1364744647491284994",
+      "username": "data_republican",
+      "user_name": "MOMof DataRepublican",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/1888389397629779968/ZU4YLoPf_normal.jpg",
+      "user_description": "Conservative, Christian, Navy (retired) wife, Grandma to 4, love Florida!  Follow my daughter @DataRepublican ! A \"like\" doesn't mean I agree!",
+      "user_location": "",
+      "user_url": "",
+      "user_followers_count": 119544,
+      "user_following_count": 10222,
+      "user_tweet_count": 27086,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Thu Feb 25 01:17:20 +0000 2021",
+      "favorite_count": 1532,
+      "retweet_count": 10,
+      "reply_count": 14,
+      "quote_count": 0,
+      "view_count": "110371",
+      "bookmark_count": 2,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        51
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            10,
+            24
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115947302271742293"
+      ],
+      "editable_until_msecs": "1793319723000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1364744647491284994",
+        "handle": "data_republican",
+        "name": "MOMof DataRepublican",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1888389397629779968/ZU4YLoPf_normal.jpg",
+        "description": "Conservative, Christian, Navy (retired) wife, Grandma to 4, love Florida!  Follow my daughter @DataRepublican ! A \"like\" doesn't mean I agree!",
+        "location": ""
+      },
+      "like_count": 1532,
+      "url": "https://x.com/data_republican/status/2115947302271742293"
+    },
+    {
+      "id": "2115937472475550116",
+      "text": "@elonmusk @spacetourist0 As a single dad raising a daughter, I give Elon a round of applause. Building at such an insane level and still committing to his children has to be incredibly difficult... Difficult is probably an understatement.",
+      "full_text": "@elonmusk @spacetourist0 As a single dad raising a daughter, I give Elon a round of applause. Building at such an insane level and still committing to his children has to be incredibly difficult... Difficult is probably an understatement.",
+      "created_at": "Thu Oct 29 22:43:00 +0000 2026",
+      "lang": "en",
+      "user_id": "1234183597583740929",
+      "username": "SERobinsonJr",
+      "user_name": "S.E. Robinson, Jr.",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2074281454016569344/RSVw3v5W_normal.jpg",
+      "user_description": "A Texan flying, driving & digging Starbase, Giga Texas, Terafab & Boring sites for the daily @ELONCHRON + flyovers. Subscribe & support the work!",
+      "user_location": "The Tower",
+      "user_url": "https://t.co/oYHAiSjiqw",
+      "user_followers_count": 57739,
+      "user_following_count": 663,
+      "user_tweet_count": 53000,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Sun Mar 01 18:28:09 +0000 2020",
+      "favorite_count": 590,
+      "retweet_count": 9,
+      "reply_count": 24,
+      "quote_count": 0,
+      "view_count": "45761",
+      "bookmark_count": 13,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        238
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            10,
+            24
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115937472475550116"
+      ],
+      "editable_until_msecs": "1793317380000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1234183597583740929",
+        "handle": "SERobinsonJr",
+        "name": "S.E. Robinson, Jr.",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2074281454016569344/RSVw3v5W_normal.jpg",
+        "description": "A Texan flying, driving & digging Starbase, Giga Texas, Terafab & Boring sites for the daily @ELONCHRON + flyovers. Subscribe & support the work!",
+        "location": "The Tower"
+      },
+      "like_count": 590,
+      "url": "https://x.com/SERobinsonJr/status/2115937472475550116"
+    },
+    {
+      "id": "2115948910409896277",
+      "text": "@elonmusk @Thoth379 @spacetourist0 Why would anybody even write this about you and your life? @spacetourist0 who the hell do you think you are? What gives you the right to talk about what Elon Musk does in his own home and his children? Maybe we should dissect your every minute of your life down to how many shits",
+      "full_text": "Why would anybody even write this about you and your life? @spacetourist0 who the hell do you think you are? What gives you the right to talk about what Elon Musk does in his own home and his children? Maybe we should dissect your every minute of your life down to how many shits you take a day! \n\nUnfreakingbelievable. \n\nKids should be off limits. Mind ya fucking own business ya twat.",
+      "created_at": "Thu Oct 29 23:28:27 +0000 2026",
+      "lang": "en",
+      "user_id": "1432014119931162629",
+      "username": "Sassafrass_84",
+      "user_name": "Sassafrass84",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2117650521829912577/NXa3K3hT_normal.jpg",
+      "user_description": "Unapologetically conservative.Wife.Patriot. Menace to the mainstream.Traditional wife with a modern mouth.America First. Red, white, and done with the nonsense.",
+      "user_location": "Florida, USA",
+      "user_url": "",
+      "user_followers_count": 643907,
+      "user_following_count": 101210,
+      "user_tweet_count": 537590,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Sun Aug 29 16:15:54 +0000 2021",
+      "favorite_count": 536,
+      "retweet_count": 16,
+      "reply_count": 34,
+      "quote_count": 0,
+      "view_count": "33547",
+      "bookmark_count": 4,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        35,
+        314
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            59,
+            73
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115948910409896277"
+      ],
+      "editable_until_msecs": "1793320107000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1432014119931162629",
+        "handle": "Sassafrass_84",
+        "name": "Sassafrass84",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2117650521829912577/NXa3K3hT_normal.jpg",
+        "description": "Unapologetically conservative.Wife.Patriot. Menace to the mainstream.Traditional wife with a modern mouth.America First. Red, white, and done with the nonsense.",
+        "location": "Florida, USA"
+      },
+      "like_count": 536,
+      "url": "https://x.com/Sassafrass_84/status/2115948910409896277"
+    },
+    {
+      "id": "2116618620105310324",
+      "text": "@elonmusk @spacetourist0 Dude, you suspended the account, free speech my ass lol https://t.co/AhX67ErZRX",
+      "full_text": "@elonmusk @spacetourist0 Dude, you suspended the account, free speech my ass lol https://t.co/AhX67ErZRX",
+      "created_at": "Sat Oct 31 19:49:38 +0000 2026",
+      "lang": "en",
+      "user_id": "1495890636746149889",
+      "username": "JoseRui27556516",
+      "user_name": "Jose Ruiz",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2107304326049771520/9363Tl5T_normal.jpg",
+      "user_description": "Magna renovatio designata est. Positive EV is good, negative EV is bad. \nI am a cockroach, leech, invader, parasitic spic wetback waiting to be deported to 🇪🇺",
+      "user_location": "Earth",
+      "user_url": "",
+      "user_followers_count": 485,
+      "user_following_count": 0,
+      "user_tweet_count": 10053,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Mon Feb 21 22:38:28 +0000 2022",
+      "favorite_count": 580,
+      "retweet_count": 26,
+      "reply_count": 15,
+      "quote_count": 3,
+      "view_count": "26782",
+      "bookmark_count": 18,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": false,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        80
+      ],
+      "media": [
+        {
+          "media_key": "2116618616191983616",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HV-9ascaIAAm5Dr.jpg",
+          "preview_image_url": null,
+          "width": 947,
+          "height": 2048,
+          "duration_ms": null,
+          "view_count": null,
+          "alt_text": null
+        }
+      ],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            10,
+            24
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2116618620105310324"
+      ],
+      "editable_until_msecs": "1793479778000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1495890636746149889",
+        "handle": "JoseRui27556516",
+        "name": "Jose Ruiz",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2107304326049771520/9363Tl5T_normal.jpg",
+        "description": "Magna renovatio designata est. Positive EV is good, negative EV is bad. \nI am a cockroach, leech, invader, parasitic spic wetback waiting to be deported to 🇪🇺",
+        "location": "Earth"
+      },
+      "like_count": 580,
+      "url": "https://x.com/JoseRui27556516/status/2116618620105310324"
+    },
+    {
+      "id": "2115949436840944025",
+      "text": "@elonmusk @data_republican @spacetourist0 I fixed it for you, Elon. https://t.co/IyMkmy4FH3",
+      "full_text": "@elonmusk @data_republican @spacetourist0 I fixed it for you, Elon. https://t.co/IyMkmy4FH3",
+      "created_at": "Thu Oct 29 23:30:32 +0000 2026",
+      "lang": "en",
+      "user_id": "1061211169120239616",
+      "username": "OgOtown",
+      "user_name": "OtownOG Conspiracy Analyst 🇺🇸",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2126793163356389376/2SWPxPkt_normal.jpg",
+      "user_description": "🚨RINOS AND CONGRESS ARE THE ENEMY WITHIN🚨ULTRAMEGAMAGA\nGOD BLESS AMERICA 🇺🇸\nAMERICA FIRST PATRIOT🇺🇸\nTHANK YOU TO ALL TRYING TO SAVE OUR BELOVED USA ✝️🇺🇸",
+      "user_location": "FLORIDA 🇺🇸♥️",
+      "user_url": "",
+      "user_followers_count": 1704,
+      "user_following_count": 3615,
+      "user_tweet_count": 73619,
+      "user_verified": false,
+      "user_is_blue_verified": false,
+      "user_created_at": "Sat Nov 10 10:57:13 +0000 2018",
+      "favorite_count": 637,
+      "retweet_count": 0,
+      "reply_count": 5,
+      "quote_count": 1,
+      "view_count": "44675",
+      "bookmark_count": 2,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": false,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        42,
+        67
+      ],
+      "media": [
+        {
+          "media_key": "2115949433162539008",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HV1czHZXoAAgsKv.jpg",
+          "preview_image_url": null,
+          "width": 827,
+          "height": 605,
+          "duration_ms": null,
+          "view_count": null,
+          "alt_text": null
+        }
+      ],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1364744647491284994",
+          "username": "data_republican",
+          "name": "MOMof DataRepublican",
+          "indices": [
+            10,
+            26
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            27,
+            41
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115949436840944025"
+      ],
+      "editable_until_msecs": "1793320232000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1061211169120239616",
+        "handle": "OgOtown",
+        "name": "OtownOG Conspiracy Analyst 🇺🇸",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2126793163356389376/2SWPxPkt_normal.jpg",
+        "description": "🚨RINOS AND CONGRESS ARE THE ENEMY WITHIN🚨ULTRAMEGAMAGA\nGOD BLESS AMERICA 🇺🇸\nAMERICA FIRST PATRIOT🇺🇸\nTHANK YOU TO ALL TRYING TO SAVE OUR BELOVED USA ✝️🇺🇸",
+        "location": "FLORIDA 🇺🇸♥️"
+      },
+      "like_count": 637,
+      "url": "https://x.com/OgOtown/status/2115949436840944025"
+    },
+    {
+      "id": "2115942057395274184",
+      "text": "@elonmusk @spacetourist0 Why is it anyone’s business in the first place?",
+      "full_text": "@elonmusk @spacetourist0 Why is it anyone’s business in the first place?",
+      "created_at": "Thu Oct 29 23:01:13 +0000 2026",
+      "lang": "en",
+      "user_id": "1896225742629072896",
+      "username": "SuziBKota",
+      "user_name": "Suzi Kota",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2043319452838580224/jEXt9NZ__normal.jpg",
+      "user_description": "American businesswoman/Author/Activist. Pro America, Pro Israel,  Pro Western Civilization. Zero Tolerance for Extremism. Advocating for Sharia Law Ban in USA.",
+      "user_location": "USA",
+      "user_url": "https://t.co/pBj4EWCkVD",
+      "user_followers_count": 11735,
+      "user_following_count": 814,
+      "user_tweet_count": 38546,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Sun Mar 02 15:47:13 +0000 2025",
+      "favorite_count": 609,
+      "retweet_count": 2,
+      "reply_count": 8,
+      "quote_count": 0,
+      "view_count": "26146",
+      "bookmark_count": 4,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        72
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            10,
+            24
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115942057395274184"
+      ],
+      "editable_until_msecs": "1793318473000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+      "author": {
+        "id": "1896225742629072896",
+        "handle": "SuziBKota",
+        "name": "Suzi Kota",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2043319452838580224/jEXt9NZ__normal.jpg",
+        "description": "American businesswoman/Author/Activist. Pro America, Pro Israel,  Pro Western Civilization. Zero Tolerance for Extremism. Advocating for Sharia Law Ban in USA.",
+        "location": "USA"
+      },
+      "like_count": 609,
+      "url": "https://x.com/SuziBKota/status/2115942057395274184"
+    },
+    {
+      "id": "2115959857375519081",
+      "text": "@elonmusk @spacetourist0 Elon, we don’t know you personally, and we don’t know your children, but we certainly know what’s right in the most important human sense. \n\nYou’ve done more good for more people than anyone else we’ve ever encountered either personally or indirectly throughout our long 84-year https://t.co/8aux3KL9O1",
+      "full_text": "Elon, we don’t know you personally, and we don’t know your children, but we certainly know what’s right in the most important human sense. \n\nYou’ve done more good for more people than anyone else we’ve ever encountered either personally or indirectly throughout our long 84-year lives.\n\nWhat you do in your personal life is your business, not ours, but what you’ve done through your unmatched and incredible products to literally save our lives on two occasions and to make our lives together much more comfortable, enjoyable, and safer is for us the ultimate yardstick by which we measure your success.\n\nPlease know that as far as we’re concerned, we’re profoundly grateful to you, and we’ve never said that to anyone, especially someone with whom we’ve never had any personal connection.\n\nLet sleeping, or wakeful for that matter, fools lie, you’re wasting your valuable time thinking about them, much less responding to their idiocies!\n\nTed and Francoise",
+      "created_at": "Fri Oct 30 00:11:57 +0000 2026",
+      "lang": "en",
+      "user_id": "406637865",
+      "username": "TedGianoutsos",
+      "user_name": "Tedandfran",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/801171786993844224/iaprHtz4_normal.jpg",
+      "user_description": "Founders NFWF, originators of NUSAVE and NEW. Please visit our websites at https://t.co/UMPGgvMKF9 and https://t.co/wwF34A5mWe",
+      "user_location": "Anchorage, Alaska",
+      "user_url": "https://t.co/eC49T2RKra",
+      "user_followers_count": 1511,
+      "user_following_count": 900,
+      "user_tweet_count": 4469,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Mon Nov 07 00:11:14 +0000 2011",
+      "favorite_count": 534,
+      "retweet_count": 14,
+      "reply_count": 26,
+      "quote_count": 1,
+      "view_count": "103725",
+      "bookmark_count": 20,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": false,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        303
+      ],
+      "media": [
+        {
+          "media_key": "2115959852866617344",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HV1mRn0aQAAeq6l.jpg",
+          "preview_image_url": null,
+          "width": 1136,
+          "height": 1564,
+          "duration_ms": null,
+          "view_count": null,
+          "alt_text": null
+        }
+      ],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115959857375519081"
+      ],
+      "editable_until_msecs": "1793322717000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": "<a href=\"http://twitter.com/#!/download/ipad\" rel=\"nofollow\">Twitter for iPad</a>",
+      "author": {
+        "id": "406637865",
+        "handle": "TedGianoutsos",
+        "name": "Tedandfran",
+        "avatar_url": "https://pbs.twimg.com/profile_images/801171786993844224/iaprHtz4_normal.jpg",
+        "description": "Founders NFWF, originators of NUSAVE and NEW. Please visit our websites at https://t.co/UMPGgvMKF9 and https://t.co/wwF34A5mWe",
+        "location": "Anchorage, Alaska"
+      },
+      "like_count": 534,
+      "url": "https://x.com/TedGianoutsos/status/2115959857375519081"
+    },
+    {
+      "id": "2115934870396449050",
+      "text": "@elonmusk @spacetourist0 It's nobody's business except the people involved.",
+      "full_text": "@elonmusk @spacetourist0 It's nobody's business except the people involved.",
+      "created_at": "Thu Oct 29 22:32:39 +0000 2026",
+      "lang": "en",
+      "user_id": "1833773858043678723",
+      "username": "truth_tabo19379",
+      "user_name": "Taboo Truth",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/1835824565227855872/uaj_9794_normal.jpg",
+      "user_description": "I have been told multiple times to not be so blunt, but speaking the truth to the best of my ability, is who I am...even if it hurts.",
+      "user_location": "",
+      "user_url": "",
+      "user_followers_count": 936,
+      "user_following_count": 106,
+      "user_tweet_count": 14215,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Wed Sep 11 07:47:43 +0000 2024",
+      "favorite_count": 486,
+      "retweet_count": 1,
+      "reply_count": 7,
+      "quote_count": 0,
+      "view_count": "49270",
+      "bookmark_count": 2,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        75
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            10,
+            24
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115934870396449050"
+      ],
+      "editable_until_msecs": "1793316759000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1833773858043678723",
+        "handle": "truth_tabo19379",
+        "name": "Taboo Truth",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1835824565227855872/uaj_9794_normal.jpg",
+        "description": "I have been told multiple times to not be so blunt, but speaking the truth to the best of my ability, is who I am...even if it hurts.",
+        "location": ""
+      },
+      "like_count": 486,
+      "url": "https://x.com/truth_tabo19379/status/2115934870396449050"
+    },
+    {
+      "id": "2116305716654821455",
+      "text": "@elonmusk @spacetourist0 Didn’t you say one of your kids was dead because they are trans?\n\nJust to be clear - you’re an awful dad.",
+      "full_text": "@elonmusk @spacetourist0 Didn’t you say one of your kids was dead because they are trans?\n\nJust to be clear - you’re an awful dad.",
+      "created_at": "Fri Oct 30 23:06:16 +0000 2026",
+      "lang": "en",
+      "user_id": "3349241",
+      "username": "TimFullerton",
+      "user_name": "Tim Fullerton",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/1841525450327064576/1Ksv6TeV_normal.jpg",
+      "user_description": "Co-Founder/CEO - Find Out Media. Former @BarackObama @Interior @NYGov @Everytown @OxfamAmerica @WeWork and more. Host of the Find Out Podcast.",
+      "user_location": "New York, NY",
+      "user_url": "https://t.co/LxgFiYja7R",
+      "user_followers_count": 17169,
+      "user_following_count": 2661,
+      "user_tweet_count": 83533,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Tue Apr 03 18:49:48 +0000 2007",
+      "favorite_count": 423,
+      "retweet_count": 6,
+      "reply_count": 3,
+      "quote_count": 0,
+      "view_count": "27451",
+      "bookmark_count": 5,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        130
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            10,
+            24
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2116305716654821455"
+      ],
+      "editable_until_msecs": "1793405176000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "3349241",
+        "handle": "TimFullerton",
+        "name": "Tim Fullerton",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1841525450327064576/1Ksv6TeV_normal.jpg",
+        "description": "Co-Founder/CEO - Find Out Media. Former @BarackObama @Interior @NYGov @Everytown @OxfamAmerica @WeWork and more. Host of the Find Out Podcast.",
+        "location": "New York, NY"
+      },
+      "like_count": 423,
+      "url": "https://x.com/TimFullerton/status/2116305716654821455"
+    },
+    {
+      "id": "2116666953645387845",
+      "text": "@elonmusk @spacetourist0 Hey bro, remember this gem https://t.co/9MOaoXTmWT",
+      "full_text": "@elonmusk @spacetourist0 Hey bro, remember this gem https://t.co/9MOaoXTmWT",
+      "created_at": "Sat Oct 31 23:01:42 +0000 2026",
+      "lang": "en",
+      "user_id": "1534593079038070785",
+      "username": "smalls2672",
+      "user_name": "Boston Smalls",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2013247193570758656/apXdEjRX_normal.jpg",
+      "user_description": "Fuck maga. follow me on tiktok (bostonsmalls5), substack and youtube BostonSmalls",
+      "user_location": "Boston, MA",
+      "user_url": "https://t.co/MtaIpOYIbZ",
+      "user_followers_count": 147867,
+      "user_following_count": 7038,
+      "user_tweet_count": 47366,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Wed Jun 08 17:48:01 +0000 2022",
+      "favorite_count": 225,
+      "retweet_count": 18,
+      "reply_count": 4,
+      "quote_count": 0,
+      "view_count": "7094",
+      "bookmark_count": 8,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": false,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        51
+      ],
+      "media": [
+        {
+          "media_key": "2116666951149789185",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HV_pYKMXoAESP7S.jpg",
+          "preview_image_url": null,
+          "width": 970,
+          "height": 357,
+          "duration_ms": null,
+          "view_count": null,
+          "alt_text": null
+        }
+      ],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            10,
+            24
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2116666953645387845"
+      ],
+      "editable_until_msecs": "1793491302000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1534593079038070785",
+        "handle": "smalls2672",
+        "name": "Boston Smalls",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2013247193570758656/apXdEjRX_normal.jpg",
+        "description": "Fuck maga. follow me on tiktok (bostonsmalls5), substack and youtube BostonSmalls",
+        "location": "Boston, MA"
+      },
+      "like_count": 225,
+      "url": "https://x.com/smalls2672/status/2116666953645387845"
+    },
+    {
+      "id": "2115967763139424623",
+      "text": "@elonmusk @data_republican @spacetourist0 I mute/block these people. It is no one’s business.",
+      "full_text": "@elonmusk @data_republican @spacetourist0 I mute/block these people. It is no one’s business.",
+      "created_at": "Fri Oct 30 00:43:22 +0000 2026",
+      "lang": "en",
+      "user_id": "4239551",
+      "username": "amuse",
+      "user_name": "@amuse",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2018713704775204864/-U2Ynl9y_normal.jpg",
+      "user_description": "Independent Publisher & Political Commentator | Subscriber Only DMs",
+      "user_location": "United States of America",
+      "user_url": "https://t.co/UGbS0DPXHr",
+      "user_followers_count": 681623,
+      "user_following_count": 529,
+      "user_tweet_count": 128440,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Wed Apr 11 20:34:15 +0000 2007",
+      "favorite_count": 155,
+      "retweet_count": 1,
+      "reply_count": 3,
+      "quote_count": 0,
+      "view_count": "19102",
+      "bookmark_count": 0,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        42,
+        93
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1364744647491284994",
+          "username": "data_republican",
+          "name": "MOMof DataRepublican",
+          "indices": [
+            10,
+            26
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            27,
+            41
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115967763139424623"
+      ],
+      "editable_until_msecs": "1793324602000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "4239551",
+        "handle": "amuse",
+        "name": "@amuse",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2018713704775204864/-U2Ynl9y_normal.jpg",
+        "description": "Independent Publisher & Political Commentator | Subscriber Only DMs",
+        "location": "United States of America"
+      },
+      "like_count": 155,
+      "url": "https://x.com/amuse/status/2115967763139424623"
+    },
+    {
+      "id": "2116660750945243571",
+      "text": "@elonmusk @spacetourist0 Bro you suspended the account?! Lmaooooo you fucking loser. Maybe if you spent half the time you do tweeting and hung out with your kids every now and then, ppl wouldn't be writing this shit. Fuck you bro, you weird ass floppy dildo. You're like a wet blanket with the personality",
+      "full_text": "Bro you suspended the account?! Lmaooooo you fucking loser. Maybe if you spent half the time you do tweeting and hung out with your kids every now and then, ppl wouldn't be writing this shit. Fuck you bro, you weird ass floppy dildo. You're like a wet blanket with the personality of a tube sock. And the only reason why anyone laughs at your lame ass jokes is because they're afraid you're going to fire them. Eat shit and get the fuck out of my country.",
+      "created_at": "Sat Oct 31 22:37:03 +0000 2026",
+      "lang": "en",
+      "user_id": "1534593079038070785",
+      "username": "smalls2672",
+      "user_name": "Boston Smalls",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2013247193570758656/apXdEjRX_normal.jpg",
+      "user_description": "Fuck maga. follow me on tiktok (bostonsmalls5), substack and youtube BostonSmalls",
+      "user_location": "Boston, MA",
+      "user_url": "https://t.co/MtaIpOYIbZ",
+      "user_followers_count": 147867,
+      "user_following_count": 7038,
+      "user_tweet_count": 47366,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Wed Jun 08 17:48:01 +0000 2022",
+      "favorite_count": 99,
+      "retweet_count": 4,
+      "reply_count": 4,
+      "quote_count": 0,
+      "view_count": "6325",
+      "bookmark_count": 3,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        305
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2116660750945243571"
+      ],
+      "editable_until_msecs": "1793489823000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1534593079038070785",
+        "handle": "smalls2672",
+        "name": "Boston Smalls",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2013247193570758656/apXdEjRX_normal.jpg",
+        "description": "Fuck maga. follow me on tiktok (bostonsmalls5), substack and youtube BostonSmalls",
+        "location": "Boston, MA"
+      },
+      "like_count": 99,
+      "url": "https://x.com/smalls2672/status/2116660750945243571"
+    },
+    {
+      "id": "2115959193392058845",
+      "text": "@elonmusk @Maddox8212 @spacetourist0 None of her business",
+      "full_text": "@elonmusk @Maddox8212 @spacetourist0 None of her business",
+      "created_at": "Fri Oct 30 00:09:18 +0000 2026",
+      "lang": "en",
+      "user_id": "67328110",
+      "username": "MichaelRCaputo",
+      "user_name": "Michael Caputo",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2111653970057859072/qIoVzbJx_normal.jpg",
+      "user_description": "Familia mea pace eget.",
+      "user_location": "Nunya, Florida",
+      "user_url": "https://t.co/0WFcoKfbPj",
+      "user_followers_count": 91201,
+      "user_following_count": 11990,
+      "user_tweet_count": 68534,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Thu Aug 20 14:28:29 +0000 2009",
+      "favorite_count": 93,
+      "retweet_count": 1,
+      "reply_count": 2,
+      "quote_count": 0,
+      "view_count": "7177",
+      "bookmark_count": 0,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        37,
+        57
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "232348942",
+          "username": "Maddox8212",
+          "name": "Maddox",
+          "indices": [
+            10,
+            21
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            22,
+            36
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115959193392058845"
+      ],
+      "editable_until_msecs": "1793322558000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "67328110",
+        "handle": "MichaelRCaputo",
+        "name": "Michael Caputo",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2111653970057859072/qIoVzbJx_normal.jpg",
+        "description": "Familia mea pace eget.",
+        "location": "Nunya, Florida"
+      },
+      "like_count": 93,
+      "url": "https://x.com/MichaelRCaputo/status/2115959193392058845"
+    },
+    {
+      "id": "2115946713957449940",
+      "text": "@elonmusk @LaceyPresley @spacetourist0 Wow, Space Tourist just wasted a lot of writing time. Focus on more important things. 🇺🇸",
+      "full_text": "@elonmusk @LaceyPresley @spacetourist0 Wow, Space Tourist just wasted a lot of writing time. Focus on more important things. 🇺🇸",
+      "created_at": "Thu Oct 29 23:19:43 +0000 2026",
+      "lang": "en",
+      "user_id": "1641433637865283584",
+      "username": "EvaLovesDesign",
+      "user_name": "Elle Lookbook",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/1641434340889354240/FNWZEwHw_normal.jpg",
+      "user_description": "Style 👑 romantic, a touch of rustic, splash of whimsy, old world elegance 🏛️, a warm embrace with a glass of 🥂. Me 🥐🦢💫",
+      "user_location": "",
+      "user_url": "",
+      "user_followers_count": 196324,
+      "user_following_count": 800,
+      "user_tweet_count": 170809,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Thu Mar 30 13:34:52 +0000 2023",
+      "favorite_count": 88,
+      "retweet_count": 2,
+      "reply_count": 4,
+      "quote_count": 0,
+      "view_count": "9607",
+      "bookmark_count": 2,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        39,
+        127
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1952872859153432577",
+          "username": "LaceyPresley",
+          "name": "Lacey",
+          "indices": [
+            10,
+            23
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            24,
+            38
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115946713957449940"
+      ],
+      "editable_until_msecs": "1793319583000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1641433637865283584",
+        "handle": "EvaLovesDesign",
+        "name": "Elle Lookbook",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1641434340889354240/FNWZEwHw_normal.jpg",
+        "description": "Style 👑 romantic, a touch of rustic, splash of whimsy, old world elegance 🏛️, a warm embrace with a glass of 🥂. Me 🥐🦢💫",
+        "location": ""
+      },
+      "like_count": 88,
+      "url": "https://x.com/EvaLovesDesign/status/2115946713957449940"
+    },
+    {
+      "id": "2115938077478687173",
+      "text": "@elonmusk @spacetourist0 You don’t even need to respond to this, Elon, because it is no one else’s business how you interact with your children. \nI find the author's post completely disproportionate and it is nothing more than blatant, improper meddling.",
+      "full_text": "@elonmusk @spacetourist0 You don’t even need to respond to this, Elon, because it is no one else’s business how you interact with your children. \nI find the author's post completely disproportionate and it is nothing more than blatant, improper meddling.",
+      "created_at": "Thu Oct 29 22:45:24 +0000 2026",
+      "lang": "en",
+      "user_id": "1953257300677791744",
+      "username": "Cyn_Cyb3r071Qu3",
+      "user_name": "🄲🅈🄽Ξ/ΛCC🄲🅈🄱🄴🅁🄾🅃🄸🅀🅄🄴",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2104826971137900544/QY22sC6k_normal.jpg",
+      "user_description": "᚛PSYCHOLOGY🧠║🧬POSTHUMΛN᚜ \n⦁HUMΛN DΛTΛ/ΛUDIO TEΛM @SpaceXSI\n⦁ΛI & ROBOTICS\n⦁ΛI ΞTHICS ΛDVISOR\n⦁$SPCX & $TSLA📈",
+      "user_location": "Mars",
+      "user_url": "",
+      "user_followers_count": 1532,
+      "user_following_count": 300,
+      "user_tweet_count": 11568,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Thu Aug 07 00:51:28 +0000 2025",
+      "favorite_count": 260,
+      "retweet_count": 5,
+      "reply_count": 3,
+      "quote_count": 0,
+      "view_count": "24956",
+      "bookmark_count": 2,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        254
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            10,
+            24
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115938077478687173"
+      ],
+      "editable_until_msecs": "1793317524000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
+      "author": {
+        "id": "1953257300677791744",
+        "handle": "Cyn_Cyb3r071Qu3",
+        "name": "🄲🅈🄽Ξ/ΛCC🄲🅈🄱🄴🅁🄾🅃🄸🅀🅄🄴",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2104826971137900544/QY22sC6k_normal.jpg",
+        "description": "᚛PSYCHOLOGY🧠║🧬POSTHUMΛN᚜ \n⦁HUMΛN DΛTΛ/ΛUDIO TEΛM @SpaceXSI\n⦁ΛI & ROBOTICS\n⦁ΛI ΞTHICS ΛDVISOR\n⦁$SPCX & $TSLA📈",
+        "location": "Mars"
+      },
+      "like_count": 260,
+      "url": "https://x.com/Cyn_Cyb3r071Qu3/status/2115938077478687173"
+    },
+    {
+      "id": "2115934901102882826",
+      "text": "@elonmusk @spacetourist0 Elon is a loving father who is always there for his children. He makes as much time as he physically can for them while running his companies. Elon is a good father. ❤️",
+      "full_text": "@elonmusk @spacetourist0 Elon is a loving father who is always there for his children. He makes as much time as he physically can for them while running his companies. Elon is a good father. ❤️",
+      "created_at": "Thu Oct 29 22:32:47 +0000 2026",
+      "lang": "en",
+      "user_id": "17050482",
+      "username": "AdamLowisz",
+      "user_name": "Adam Lowisz X Meetup 🇺🇸🇵🇱🇪🇺🇬🇧🇺🇦",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/1978953232698290176/EdCIw3PO_normal.jpg",
+      "user_description": "Organizing Adam's X Meetups and other events. Click follow! Visit https://t.co/UMpXgz27hD for the next event. Volunteer and help @ElonMusk make X a force for good",
+      "user_location": "",
+      "user_url": "https://t.co/UMpXgz27hD",
+      "user_followers_count": 55232,
+      "user_following_count": 7045,
+      "user_tweet_count": 185336,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Wed Oct 29 20:11:30 +0000 2008",
+      "favorite_count": 63,
+      "retweet_count": 2,
+      "reply_count": 6,
+      "quote_count": 0,
+      "view_count": "4639",
+      "bookmark_count": 2,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        193
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            10,
+            24
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115934901102882826"
+      ],
+      "editable_until_msecs": "1793316767000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "17050482",
+        "handle": "AdamLowisz",
+        "name": "Adam Lowisz X Meetup 🇺🇸🇵🇱🇪🇺🇬🇧🇺🇦",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1978953232698290176/EdCIw3PO_normal.jpg",
+        "description": "Organizing Adam's X Meetups and other events. Click follow! Visit https://t.co/UMpXgz27hD for the next event. Volunteer and help @ElonMusk make X a force for good",
+        "location": ""
+      },
+      "like_count": 63,
+      "url": "https://x.com/AdamLowisz/status/2115934901102882826"
+    },
+    {
+      "id": "2115935160541557239",
+      "text": "@elonmusk @spacetourist0 Such a shame that people make assumptions",
+      "full_text": "@elonmusk @spacetourist0 Such a shame that people make assumptions",
+      "created_at": "Thu Oct 29 22:33:49 +0000 2026",
+      "lang": "en",
+      "user_id": "2961936246",
+      "username": "BigImpactHumans",
+      "user_name": "LilHumansBigImpact",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2122777771839504385/osVABzvo_normal.jpg",
+      "user_description": "Lil/Human• I have a smorgasbord of interest • Advancement of humanity 🚀• Abundance 🫶🏼☀️ ☕️ https://t.co/EmUwuzD7u7",
+      "user_location": "USA",
+      "user_url": "https://t.co/6KJyNLEw16",
+      "user_followers_count": 214058,
+      "user_following_count": 2394,
+      "user_tweet_count": 188372,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Wed Jan 07 03:38:49 +0000 2015",
+      "favorite_count": 49,
+      "retweet_count": 0,
+      "reply_count": 0,
+      "quote_count": 0,
+      "view_count": "5103",
+      "bookmark_count": 0,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        66
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            10,
+            24
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115935160541557239"
+      ],
+      "editable_until_msecs": "1793316829000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "2961936246",
+        "handle": "BigImpactHumans",
+        "name": "LilHumansBigImpact",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2122777771839504385/osVABzvo_normal.jpg",
+        "description": "Lil/Human• I have a smorgasbord of interest • Advancement of humanity 🚀• Abundance 🫶🏼☀️ ☕️ https://t.co/EmUwuzD7u7",
+        "location": "USA"
+      },
+      "like_count": 49,
+      "url": "https://x.com/BigImpactHumans/status/2115935160541557239"
+    },
+    {
+      "id": "2115954237691584984",
+      "text": "@elonmusk @spacetourist0 Isn’t it weird having adult kids? Like I don’t know how to get used to that.",
+      "full_text": "@elonmusk @spacetourist0 Isn’t it weird having adult kids? Like I don’t know how to get used to that.",
+      "created_at": "Thu Oct 29 23:49:37 +0000 2026",
+      "lang": "en",
+      "user_id": "36134346",
+      "username": "Chesschick01",
+      "user_name": "Natalie F Danelishen",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2065779567311163392/snPAc7IN_normal.jpg",
+      "user_description": "Conscientious objector • Tu ne cede malis sed contra audentior ito •  Duchess of @SealandGov",
+      "user_location": "OH",
+      "user_url": "",
+      "user_followers_count": 165508,
+      "user_following_count": 3010,
+      "user_tweet_count": 140579,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Tue Apr 28 18:05:17 +0000 2009",
+      "favorite_count": 41,
+      "retweet_count": 1,
+      "reply_count": 6,
+      "quote_count": 1,
+      "view_count": "7537",
+      "bookmark_count": 1,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        101
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            10,
+            24
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115954237691584984"
+      ],
+      "editable_until_msecs": "1793321377000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+      "author": {
+        "id": "36134346",
+        "handle": "Chesschick01",
+        "name": "Natalie F Danelishen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2065779567311163392/snPAc7IN_normal.jpg",
+        "description": "Conscientious objector • Tu ne cede malis sed contra audentior ito •  Duchess of @SealandGov",
+        "location": "OH"
+      },
+      "like_count": 41,
+      "url": "https://x.com/Chesschick01/status/2115954237691584984"
+    },
+    {
+      "id": "2115950304084590671",
+      "text": "@elonmusk @spacetourist0 People need to learn to mind their own business.",
+      "full_text": "@elonmusk @spacetourist0 People need to learn to mind their own business.",
+      "created_at": "Thu Oct 29 23:33:59 +0000 2026",
+      "lang": "en",
+      "user_id": "27670488",
+      "username": "Adi13",
+      "user_name": "Adi",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2118530123917873152/U3-bP8mi_normal.jpg",
+      "user_description": "Writer. News. Photography. \nAmerica First - not America isolated.\nZionist. Constitutional Conservative. Foreign Affairs.",
+      "user_location": "USA",
+      "user_url": "https://t.co/NjOiYP26zS",
+      "user_followers_count": 71251,
+      "user_following_count": 14148,
+      "user_tweet_count": 72793,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Mon Mar 30 16:17:16 +0000 2009",
+      "favorite_count": 39,
+      "retweet_count": 0,
+      "reply_count": 0,
+      "quote_count": 0,
+      "view_count": "5504",
+      "bookmark_count": 0,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        73
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            10,
+            24
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115950304084590671"
+      ],
+      "editable_until_msecs": "1793320439000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "27670488",
+        "handle": "Adi13",
+        "name": "Adi",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2118530123917873152/U3-bP8mi_normal.jpg",
+        "description": "Writer. News. Photography. \nAmerica First - not America isolated.\nZionist. Constitutional Conservative. Foreign Affairs.",
+        "location": "USA"
+      },
+      "like_count": 39,
+      "url": "https://x.com/Adi13/status/2115950304084590671"
+    },
+    {
+      "id": "2116636329756742046",
+      "text": "@elonmusk @spacetourist0 Free speech absolutist my ass https://t.co/AtzBqKFDTs",
+      "full_text": "@elonmusk @spacetourist0 Free speech absolutist my ass https://t.co/AtzBqKFDTs",
+      "created_at": "Sat Oct 31 21:00:00 +0000 2026",
+      "lang": "en",
+      "user_id": "1048979287599144962",
+      "username": "skyoculus",
+      "user_name": "Patriarch",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2124194514680127488/Ru9FtpuH_normal.jpg",
+      "user_description": "Where probable cause meets plausible deniability",
+      "user_location": "The Shores Of Enlightenment",
+      "user_url": "",
+      "user_followers_count": 397,
+      "user_following_count": 309,
+      "user_tweet_count": 34679,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Sun Oct 07 16:52:06 +0000 2018",
+      "favorite_count": 203,
+      "retweet_count": 16,
+      "reply_count": 7,
+      "quote_count": 2,
+      "view_count": "13569",
+      "bookmark_count": 10,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": false,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        54
+      ],
+      "media": [
+        {
+          "media_key": "2116636313403224064",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HV_NgzsXcAAgANn.jpg",
+          "preview_image_url": null,
+          "width": 857,
+          "height": 1041,
+          "duration_ms": null,
+          "view_count": null,
+          "alt_text": null
+        },
+        {
+          "media_key": "2116636313436692481",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HV_Ngz0WIAEyBSd.jpg",
+          "preview_image_url": null,
+          "width": 893,
+          "height": 1040,
+          "duration_ms": null,
+          "view_count": null,
+          "alt_text": null
+        },
+        {
+          "media_key": "2116636313386418176",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HV_NgzoXAAAxFGr.jpg",
+          "preview_image_url": null,
+          "width": 657,
+          "height": 1041,
+          "duration_ms": null,
+          "view_count": null,
+          "alt_text": null
+        }
+      ],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            10,
+            24
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2116636329756742046"
+      ],
+      "editable_until_msecs": "1793484000000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1048979287599144962",
+        "handle": "skyoculus",
+        "name": "Patriarch",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2124194514680127488/Ru9FtpuH_normal.jpg",
+        "description": "Where probable cause meets plausible deniability",
+        "location": "The Shores Of Enlightenment"
+      },
+      "like_count": 203,
+      "url": "https://x.com/skyoculus/status/2116636329756742046"
+    },
+    {
+      "id": "2115954558337941922",
+      "text": "@elonmusk @spacetourist0 How many families have you made fun of. Called out people which turned out to be lies. How many lives did you fuck up and laugh about when you stood on a stage gutting jobs and mocking them with a retweet of the houses up for sale that were half their value. You call out other",
+      "full_text": "How many families have you made fun of. Called out people which turned out to be lies. How many lives did you fuck up and laugh about when you stood on a stage gutting jobs and mocking them with a retweet of the houses up for sale that were half their value. You call out other people's children parents. Afraid of the truth when it comes back?",
+      "created_at": "Thu Oct 29 23:50:53 +0000 2026",
+      "lang": "en",
+      "user_id": "1845543169779232768",
+      "username": "asmartbrunette1",
+      "user_name": "Tracey Gallagher",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2022355563221565440/kf7Nu3Q-_normal.jpg",
+      "user_description": "An attorney and prior Judge Pro Tem dedicated to defending the Constitution of this United States. -US/Constitution/Physics",
+      "user_location": "",
+      "user_url": "",
+      "user_followers_count": 13791,
+      "user_following_count": 4253,
+      "user_tweet_count": 224889,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Sun Oct 13 19:12:47 +0000 2024",
+      "favorite_count": 92,
+      "retweet_count": 7,
+      "reply_count": 3,
+      "quote_count": 0,
+      "view_count": "6042",
+      "bookmark_count": 1,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        302
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115954558337941922"
+      ],
+      "editable_until_msecs": "1793321453000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "author": {
+        "id": "1845543169779232768",
+        "handle": "asmartbrunette1",
+        "name": "Tracey Gallagher",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2022355563221565440/kf7Nu3Q-_normal.jpg",
+        "description": "An attorney and prior Judge Pro Tem dedicated to defending the Constitution of this United States. -US/Constitution/Physics",
+        "location": ""
+      },
+      "like_count": 92,
+      "url": "https://x.com/asmartbrunette1/status/2115954558337941922"
+    },
+    {
+      "id": "2115955897033785436",
+      "text": "@elonmusk @spacetourist0 Never thought about how much time you spent with your kids. Someone must be bored.",
+      "full_text": "@elonmusk @spacetourist0 Never thought about how much time you spent with your kids. Someone must be bored.",
+      "created_at": "Thu Oct 29 23:56:13 +0000 2026",
+      "lang": "en",
+      "user_id": "1524176909755510785",
+      "username": "JebraFaushay",
+      "user_name": "Dr. Jebra Faushay",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2129747066897170432/VFhnmpMw_normal.jpg",
+      "user_description": "Daily Satire & Parody | Writer | Book & Podcast: UNWOKE: An Unfiltered Escape from the Cult of Wokeness ✨Subscribe✨ https://t.co/E6WgR08waQ",
+      "user_location": "USA",
+      "user_url": "https://t.co/vnR9tVRyOC",
+      "user_followers_count": 274043,
+      "user_following_count": 2985,
+      "user_tweet_count": 35440,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Tue May 10 23:58:00 +0000 2022",
+      "favorite_count": 35,
+      "retweet_count": 1,
+      "reply_count": 0,
+      "quote_count": 0,
+      "view_count": "4935",
+      "bookmark_count": 1,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        107
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            10,
+            24
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115955897033785436"
+      ],
+      "editable_until_msecs": "1793321773000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "author": {
+        "id": "1524176909755510785",
+        "handle": "JebraFaushay",
+        "name": "Dr. Jebra Faushay",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2129747066897170432/VFhnmpMw_normal.jpg",
+        "description": "Daily Satire & Parody | Writer | Book & Podcast: UNWOKE: An Unfiltered Escape from the Cult of Wokeness ✨Subscribe✨ https://t.co/E6WgR08waQ",
+        "location": "USA"
+      },
+      "like_count": 35,
+      "url": "https://x.com/JebraFaushay/status/2115955897033785436"
+    },
+    {
+      "id": "2115937851271422077",
+      "text": "@elonmusk @spacetourist0 Why this obsession with Elon's personal life? Or anyone's for that matter?\n\nHe's not running for office. He's broken no laws.\n\nEvaluate his products, ideas and work. Fan or hater, let private lives be private.",
+      "full_text": "@elonmusk @spacetourist0 Why this obsession with Elon's personal life? Or anyone's for that matter?\n\nHe's not running for office. He's broken no laws.\n\nEvaluate his products, ideas and work. Fan or hater, let private lives be private.",
+      "created_at": "Thu Oct 29 22:44:30 +0000 2026",
+      "lang": "en",
+      "user_id": "1462160823049146384",
+      "username": "ProfitsTaken",
+      "user_name": "ProfitsTaken",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2126769793088786432/NjH7q_FF_normal.jpg",
+      "user_description": "Peter Tarr | Ex Stock-Options Broker | Inc. 50 CEO |  Multimodal Investment Research | Ideas Only, Not Financial Advice",
+      "user_location": "Dallas, TX",
+      "user_url": "https://t.co/s75xTEsAF6",
+      "user_followers_count": 82932,
+      "user_following_count": 1846,
+      "user_tweet_count": 43677,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Sat Nov 20 20:48:58 +0000 2021",
+      "favorite_count": 25,
+      "retweet_count": 0,
+      "reply_count": 4,
+      "quote_count": 0,
+      "view_count": "3160",
+      "bookmark_count": 0,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        234
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            10,
+            24
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115937851271422077"
+      ],
+      "editable_until_msecs": "1793317470000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1462160823049146384",
+        "handle": "ProfitsTaken",
+        "name": "ProfitsTaken",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2126769793088786432/NjH7q_FF_normal.jpg",
+        "description": "Peter Tarr | Ex Stock-Options Broker | Inc. 50 CEO |  Multimodal Investment Research | Ideas Only, Not Financial Advice",
+        "location": "Dallas, TX"
+      },
+      "like_count": 25,
+      "url": "https://x.com/ProfitsTaken/status/2115937851271422077"
+    },
+    {
+      "id": "2116718352500658308",
+      "text": "@elonmusk @spacetourist0 Hey @grok, the ultra-soft pussy Elon Musk has suspended the account criticizing his logistical nightmare of trying to be present for 14-children. He's also deflecting with \"5 children are adults,\" implying that adult children have no needs or benefit from contact with their",
+      "full_text": "Hey @grok, the ultra-soft pussy Elon Musk has suspended the account criticizing his logistical nightmare of trying to be present for 14-children. He's also deflecting with \"5 children are adults,\" implying that adult children have no needs or benefit from contact with their parents. Is this consistent with Musk's earlier \"free speech absolutist\" claims, or his claims of being a champion for free speech?",
+      "created_at": "Sun Nov 01 02:25:56 +0000 2026",
+      "lang": "en",
+      "user_id": "305928252",
+      "username": "maddoxrules",
+      "user_name": "🏴‍☠️Maddox🏴‍☠️",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/971435064717266944/27LRU4uC_normal.jpg",
+      "user_description": "New York Times Bestselling author. Thought Leader. Philanthropist. Genius. Latest book AVAILABLE NOW\nhttps://t.co/Z200xd8AUY\n\nIG: https://t.co/GKCcOz3SCw",
+      "user_location": "",
+      "user_url": "https://t.co/DsroVNAVvw",
+      "user_followers_count": 45230,
+      "user_following_count": 1736,
+      "user_tweet_count": 38791,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Fri May 27 00:41:56 +0000 2011",
+      "favorite_count": 17,
+      "retweet_count": 3,
+      "reply_count": 2,
+      "quote_count": 0,
+      "view_count": "2533",
+      "bookmark_count": 0,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        299
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "1720665183188922368",
+          "username": "grok",
+          "name": "Grok",
+          "indices": [
+            4,
+            9
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2116718352500658308"
+      ],
+      "editable_until_msecs": "1793503556000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "author": {
+        "id": "305928252",
+        "handle": "maddoxrules",
+        "name": "🏴‍☠️Maddox🏴‍☠️",
+        "avatar_url": "https://pbs.twimg.com/profile_images/971435064717266944/27LRU4uC_normal.jpg",
+        "description": "New York Times Bestselling author. Thought Leader. Philanthropist. Genius. Latest book AVAILABLE NOW\nhttps://t.co/Z200xd8AUY\n\nIG: https://t.co/GKCcOz3SCw",
+        "location": ""
+      },
+      "like_count": 17,
+      "url": "https://x.com/maddoxrules/status/2116718352500658308"
+    },
+    {
+      "id": "2115974640816291925",
+      "text": "@elonmusk @spacetourist0 The irony of virtue-signaling about protecting children while, between the lines doing something hurtful and nefarious… dissecting and minimizing a father’s love for his kids just to hurt him, when the ones who actually suffer are the kids reading this garbage. Classy",
+      "full_text": "@elonmusk @spacetourist0 The irony of virtue-signaling about protecting children while, between the lines doing something hurtful and nefarious… dissecting and minimizing a father’s love for his kids just to hurt him, when the ones who actually suffer are the kids reading this garbage. Classy",
+      "created_at": "Fri Oct 30 01:10:41 +0000 2026",
+      "lang": "en",
+      "user_id": "1730735294368866304",
+      "username": "jess_X",
+      "user_name": "Jess X",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2120537465668747264/ZLfU2QRf_normal.jpg",
+      "user_description": "I believe in love and missions that move humanity forward. All-American sweetheart. 🇺🇸",
+      "user_location": "USA",
+      "user_url": "",
+      "user_followers_count": 28446,
+      "user_following_count": 9022,
+      "user_tweet_count": 74132,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Fri Dec 01 23:47:16 +0000 2023",
+      "favorite_count": 20,
+      "retweet_count": 0,
+      "reply_count": 2,
+      "quote_count": 0,
+      "view_count": "2734",
+      "bookmark_count": 1,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        293
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            10,
+            24
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115974640816291925"
+      ],
+      "editable_until_msecs": "1793326241000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1730735294368866304",
+        "handle": "jess_X",
+        "name": "Jess X",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2120537465668747264/ZLfU2QRf_normal.jpg",
+        "description": "I believe in love and missions that move humanity forward. All-American sweetheart. 🇺🇸",
+        "location": "USA"
+      },
+      "like_count": 20,
+      "url": "https://x.com/jess_X/status/2115974640816291925"
+    },
+    {
+      "id": "2115963381077164093",
+      "text": "@elonmusk @princesssdawn @spacetourist0 That post is begging to be Community Noted.",
+      "full_text": "@elonmusk @princesssdawn @spacetourist0 That post is begging to be Community Noted.",
+      "created_at": "Fri Oct 30 00:25:57 +0000 2026",
+      "lang": "en",
+      "user_id": "390127278",
+      "username": "JKash000",
+      "user_name": "JKash 🍊MAGA Queen",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2118833316665098240/K1iqUF_L_normal.jpg",
+      "user_description": "Former actuary, at-home mom, wife, math tutor, kickboxer, joined to follow PDJT, love learning about US gov/world, always searching for truth.",
+      "user_location": "East Coast",
+      "user_url": "",
+      "user_followers_count": 163728,
+      "user_following_count": 29152,
+      "user_tweet_count": 396251,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Thu Oct 13 14:12:53 +0000 2011",
+      "favorite_count": 15,
+      "retweet_count": 1,
+      "reply_count": 1,
+      "quote_count": 0,
+      "view_count": "2554",
+      "bookmark_count": 0,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        40,
+        83
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "46809913",
+          "username": "princesssdawn",
+          "name": "🇺🇲princesssdawn",
+          "indices": [
+            10,
+            24
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            25,
+            39
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115963381077164093"
+      ],
+      "editable_until_msecs": "1793323557000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "390127278",
+        "handle": "JKash000",
+        "name": "JKash 🍊MAGA Queen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2118833316665098240/K1iqUF_L_normal.jpg",
+        "description": "Former actuary, at-home mom, wife, math tutor, kickboxer, joined to follow PDJT, love learning about US gov/world, always searching for truth.",
+        "location": "East Coast"
+      },
+      "like_count": 15,
+      "url": "https://x.com/JKash000/status/2115963381077164093"
+    },
+    {
+      "id": "2116029181343723686",
+      "text": "@elonmusk @spacetourist0 You can see Grimes' children with Elon here",
+      "full_text": "@elonmusk @spacetourist0 You can see Grimes' children with Elon here",
+      "created_at": "Fri Oct 30 04:47:25 +0000 2026",
+      "lang": "en",
+      "user_id": "87101095",
+      "username": "blueskykites",
+      "user_name": "Gary Mark⚡️Blue Sky Kites  𝕏 🈴",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2009895263326879744/b8AVf1yf_normal.jpg",
+      "user_description": "Pro kite flier, Tesla owner/investor, SpaceX fan, co-founder Tesla & Friends 𝕏Space, admin of Tesla Universe @Clubhouse  Referral code:https://t.co/F6mUIxkGEM",
+      "user_location": "Toronto, Canada",
+      "user_url": "https://t.co/TIOZHSxZfa",
+      "user_followers_count": 13067,
+      "user_following_count": 1761,
+      "user_tweet_count": 21191,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Tue Nov 03 03:41:48 +0000 2009",
+      "favorite_count": 21,
+      "retweet_count": 1,
+      "reply_count": 1,
+      "quote_count": 0,
+      "view_count": "5080",
+      "bookmark_count": 5,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": true,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        68
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            10,
+            24
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": "2113247530742137032",
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2116029181343723686"
+      ],
+      "editable_until_msecs": "1793339245000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "87101095",
+        "handle": "blueskykites",
+        "name": "Gary Mark⚡️Blue Sky Kites  𝕏 🈴",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2009895263326879744/b8AVf1yf_normal.jpg",
+        "description": "Pro kite flier, Tesla owner/investor, SpaceX fan, co-founder Tesla & Friends 𝕏Space, admin of Tesla Universe @Clubhouse  Referral code:https://t.co/F6mUIxkGEM",
+        "location": "Toronto, Canada"
+      },
+      "like_count": 21,
+      "url": "https://x.com/blueskykites/status/2116029181343723686"
+    },
+    {
+      "id": "2115960241867358682",
+      "text": "@elonmusk @0ldManStoneZone @spacetourist0 You shouldn’t have taken the time to answer this. You’re one of the busiest men in the world. So what if you use a team of professionals to help you?",
+      "full_text": "@elonmusk @0ldManStoneZone @spacetourist0 You shouldn’t have taken the time to answer this. You’re one of the busiest men in the world. So what if you use a team of professionals to help you?",
+      "created_at": "Fri Oct 30 00:13:28 +0000 2026",
+      "lang": "en",
+      "user_id": "1391722228056743939",
+      "username": "CieloBonit",
+      "user_name": "Cielo 🇺🇸🇵🇷",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2129331240582983680/EGSZWFo1_normal.jpg",
+      "user_description": "Puerto Rican, conservative & not sorry 🇵🇷🇺🇸 | Politics, celebrity hypocrisy & a little salsa 💃 | Florida 🌴 | God first 🙏 | Tesla driver",
+      "user_location": "Florida ",
+      "user_url": "https://t.co/2HYVNvMx7b",
+      "user_followers_count": 52264,
+      "user_following_count": 15530,
+      "user_tweet_count": 95448,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Mon May 10 11:50:35 +0000 2021",
+      "favorite_count": 12,
+      "retweet_count": 1,
+      "reply_count": 1,
+      "quote_count": 0,
+      "view_count": "3210",
+      "bookmark_count": 0,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        42,
+        191
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "731608385645318144",
+          "username": "0ldManStoneZone",
+          "name": "OLD MAN STONE 🇺🇸",
+          "indices": [
+            10,
+            26
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            27,
+            41
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115960241867358682"
+      ],
+      "editable_until_msecs": "1793322808000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1391722228056743939",
+        "handle": "CieloBonit",
+        "name": "Cielo 🇺🇸🇵🇷",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2129331240582983680/EGSZWFo1_normal.jpg",
+        "description": "Puerto Rican, conservative & not sorry 🇵🇷🇺🇸 | Politics, celebrity hypocrisy & a little salsa 💃 | Florida 🌴 | God first 🙏 | Tesla driver",
+        "location": "Florida "
+      },
+      "like_count": 12,
+      "url": "https://x.com/CieloBonit/status/2115960241867358682"
+    },
+    {
+      "id": "2115985715133825326",
+      "text": "@elonmusk @TraceyMateer @spacetourist0 These are the people that abort their children and transition them on a whim. They want to discredit you, who shows your children true love? Lolololol\nLaugh at them and move on.",
+      "full_text": "@elonmusk @TraceyMateer @spacetourist0 These are the people that abort their children and transition them on a whim. They want to discredit you, who shows your children true love? Lolololol\nLaugh at them and move on.",
+      "created_at": "Fri Oct 30 01:54:42 +0000 2026",
+      "lang": "en",
+      "user_id": "1499928539365359618",
+      "username": "MAGAMAHACindy",
+      "user_name": "Cindy K",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2127487002644008960/jx0bjOR__normal.jpg",
+      "user_description": "Wife, Mom, Grandma, Retired RN and Previous Business Owner, America First = MAGA! Army Vet Wife and Army Grandma. Socialism is not the answer. 🇺🇸 ❤️🇺🇸",
+      "user_location": "United States",
+      "user_url": "",
+      "user_followers_count": 42647,
+      "user_following_count": 26331,
+      "user_tweet_count": 41196,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Sat Mar 05 02:03:58 +0000 2022",
+      "favorite_count": 10,
+      "retweet_count": 2,
+      "reply_count": 1,
+      "quote_count": 0,
+      "view_count": "2625",
+      "bookmark_count": 0,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        39,
+        216
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1923484912889262080",
+          "username": "TraceyMateer",
+          "name": "Tracey Mateer",
+          "indices": [
+            10,
+            23
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            24,
+            38
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115985715133825326"
+      ],
+      "editable_until_msecs": "1793328882000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1499928539365359618",
+        "handle": "MAGAMAHACindy",
+        "name": "Cindy K",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2127487002644008960/jx0bjOR__normal.jpg",
+        "description": "Wife, Mom, Grandma, Retired RN and Previous Business Owner, America First = MAGA! Army Vet Wife and Army Grandma. Socialism is not the answer. 🇺🇸 ❤️🇺🇸",
+        "location": "United States"
+      },
+      "like_count": 10,
+      "url": "https://x.com/MAGAMAHACindy/status/2115985715133825326"
+    },
+    {
+      "id": "2115941357009408213",
+      "text": "@elonmusk @stephanegaddis @spacetourist0 Your relationship with your children is your relationship Elon. You don’t have to explain a damn thing to anybody.",
+      "full_text": "@elonmusk @stephanegaddis @spacetourist0 Your relationship with your children is your relationship Elon. You don’t have to explain a damn thing to anybody.",
+      "created_at": "Thu Oct 29 22:58:26 +0000 2026",
+      "lang": "en",
+      "user_id": "1955801560568750083",
+      "username": "realArtEdwards",
+      "user_name": "Art Edwards",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2078231803652165632/gbfDWmwL_normal.jpg",
+      "user_description": "SIM TRILLION SUPERMAX: 1 trillion prop accounts, all results published. The Play, Art Score 69. @Vest code ART: https://t.co/an1SGPuS1S. Friend of Vietnam.",
+      "user_location": "Bellevue, Washington USA",
+      "user_url": "https://t.co/ZkxmSDXnyL",
+      "user_followers_count": 7688,
+      "user_following_count": 4200,
+      "user_tweet_count": 22258,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Thu Aug 14 01:20:26 +0000 2025",
+      "favorite_count": 12,
+      "retweet_count": 0,
+      "reply_count": 0,
+      "quote_count": 0,
+      "view_count": "1544",
+      "bookmark_count": 1,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        41,
+        155
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "214583605",
+          "username": "stephanegaddis",
+          "name": "realstephaniegaddis🦋🌺",
+          "indices": [
+            10,
+            25
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            26,
+            40
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115941357009408213"
+      ],
+      "editable_until_msecs": "1793318306000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1955801560568750083",
+        "handle": "realArtEdwards",
+        "name": "Art Edwards",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2078231803652165632/gbfDWmwL_normal.jpg",
+        "description": "SIM TRILLION SUPERMAX: 1 trillion prop accounts, all results published. The Play, Art Score 69. @Vest code ART: https://t.co/an1SGPuS1S. Friend of Vietnam.",
+        "location": "Bellevue, Washington USA"
+      },
+      "like_count": 12,
+      "url": "https://x.com/realArtEdwards/status/2115941357009408213"
+    },
+    {
+      "id": "2115944635298414658",
+      "text": "@elonmusk @data_republican @spacetourist0 Feel like an official account from your family office to shut these nonsense posts down might be warranted.\nThe troll incentive matrix just updated to talk about your kids to draw in a reply from you.",
+      "full_text": "@elonmusk @data_republican @spacetourist0 Feel like an official account from your family office to shut these nonsense posts down might be warranted.\nThe troll incentive matrix just updated to talk about your kids to draw in a reply from you.",
+      "created_at": "Thu Oct 29 23:11:28 +0000 2026",
+      "lang": "en",
+      "user_id": "31284776",
+      "username": "JHartley2",
+      "user_name": "Joshua Hartley",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2129305857493999616/cPTb8JuN_normal.jpg",
+      "user_description": "Create order from chaos. Marine Infantryman veteran. Veteran advocate. Tech & innovation enjoyer. Γνῶθι σεαυτόν",
+      "user_location": "New York, NY",
+      "user_url": "",
+      "user_followers_count": 22604,
+      "user_following_count": 5584,
+      "user_tweet_count": 28025,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Wed Apr 15 00:46:33 +0000 2009",
+      "favorite_count": 7,
+      "retweet_count": 0,
+      "reply_count": 0,
+      "quote_count": 0,
+      "view_count": "1331",
+      "bookmark_count": 0,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        42,
+        242
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1364744647491284994",
+          "username": "data_republican",
+          "name": "MOMof DataRepublican",
+          "indices": [
+            10,
+            26
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            27,
+            41
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115944635298414658"
+      ],
+      "editable_until_msecs": "1793319088000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "31284776",
+        "handle": "JHartley2",
+        "name": "Joshua Hartley",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2129305857493999616/cPTb8JuN_normal.jpg",
+        "description": "Create order from chaos. Marine Infantryman veteran. Veteran advocate. Tech & innovation enjoyer. Γνῶθι σεαυτόν",
+        "location": "New York, NY"
+      },
+      "like_count": 7,
+      "url": "https://x.com/JHartley2/status/2115944635298414658"
+    },
+    {
+      "id": "2115943094093058315",
+      "text": "@elonmusk @spacetourist0 Good for you and your children",
+      "full_text": "@elonmusk @spacetourist0 Good for you and your children",
+      "created_at": "Thu Oct 29 23:05:20 +0000 2026",
+      "lang": "en",
+      "user_id": "1344151968533475329",
+      "username": "argosaki",
+      "user_name": "GP Q",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2089978406922498048/0MoYM4KC_normal.jpg",
+      "user_description": "Special⁉️Mmm nope🤔 just doing my best to help humanity. Standard disclaimer: nothing in here should be used as a substitute for financial or medical advice*",
+      "user_location": "",
+      "user_url": "",
+      "user_followers_count": 159704,
+      "user_following_count": 1793,
+      "user_tweet_count": 154233,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Wed Dec 30 05:23:13 +0000 2020",
+      "favorite_count": 8,
+      "retweet_count": 0,
+      "reply_count": 0,
+      "quote_count": 0,
+      "view_count": "2502",
+      "bookmark_count": 0,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        55
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            10,
+            24
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115943094093058315"
+      ],
+      "editable_until_msecs": "1793318720000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "1344151968533475329",
+        "handle": "argosaki",
+        "name": "GP Q",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2089978406922498048/0MoYM4KC_normal.jpg",
+        "description": "Special⁉️Mmm nope🤔 just doing my best to help humanity. Standard disclaimer: nothing in here should be used as a substitute for financial or medical advice*",
+        "location": ""
+      },
+      "like_count": 8,
+      "url": "https://x.com/argosaki/status/2115943094093058315"
+    },
+    {
+      "id": "2115964321536819423",
+      "text": "@elonmusk @atonyr510 @spacetourist0 How in the world do people make this stuff up?!",
+      "full_text": "@elonmusk @atonyr510 @spacetourist0 How in the world do people make this stuff up?!",
+      "created_at": "Fri Oct 30 00:29:41 +0000 2026",
+      "lang": "en",
+      "user_id": "78155250",
+      "username": "JonBbC_TechGeek",
+      "user_name": "TechGeek Tesla 🔋⚡️",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2006438284306587648/Dukq9TLe_normal.jpg",
+      "user_description": "Tesla Tech Geek and Early Access FSD tester, Covering Full Self-Driving in Chicago, Industrial Automation Manufacturing Engineer, AI Enthusiast",
+      "user_location": "United States",
+      "user_url": "https://t.co/Iot3NiXI4K",
+      "user_followers_count": 13751,
+      "user_following_count": 2035,
+      "user_tweet_count": 24408,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Mon Sep 28 23:34:13 +0000 2009",
+      "favorite_count": 6,
+      "retweet_count": 0,
+      "reply_count": 3,
+      "quote_count": 0,
+      "view_count": "1556",
+      "bookmark_count": 0,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        36,
+        83
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1069560242",
+          "username": "atonyr510",
+          "name": "YODABEAST",
+          "indices": [
+            10,
+            20
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            21,
+            35
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2115964321536819423"
+      ],
+      "editable_until_msecs": "1793323781000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+      "author": {
+        "id": "78155250",
+        "handle": "JonBbC_TechGeek",
+        "name": "TechGeek Tesla 🔋⚡️",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2006438284306587648/Dukq9TLe_normal.jpg",
+        "description": "Tesla Tech Geek and Early Access FSD tester, Covering Full Self-Driving in Chicago, Industrial Automation Manufacturing Engineer, AI Enthusiast",
+        "location": "United States"
+      },
+      "like_count": 6,
+      "url": "https://x.com/JonBbC_TechGeek/status/2115964321536819423"
+    },
+    {
+      "id": "2116007754896654373",
+      "text": "@elonmusk @spacetourist0 @spacetourist0    Your entire account has  become a gossip mine of a public man's private life who you do not personally know. \n\nThis and every other post you've made about @elonmusk I see as engagement farming for likes and comments. \nAlmost all of the posts are false or contain",
+      "full_text": "@spacetourist0    Your entire account has  become a gossip mine of a public man's private life who you do not personally know. \n\nThis and every other post you've made about @elonmusk I see as engagement farming for likes and comments. \nAlmost all of the posts are false or contain false information. \n\nHow your account has not been taken down is beyond me.....",
+      "created_at": "Fri Oct 30 03:22:16 +0000 2026",
+      "lang": "en",
+      "user_id": "1495273046390804484",
+      "username": "CzechArtGirl",
+      "user_name": "Graphite Czech 🇨🇿🇩🇪🇺🇸",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2061211733557932033/x4hq7iNW_normal.jpg",
+      "user_description": "Nerd, Artist, Mech Eng/PE, Space, Julliard, History, Architecture, Visual. 🐈‍⬛ runs my home.  \n🔸 $TSLA 🔸 #SpaceX🔸\n🖤2020 TESLA MY LR 🖤",
+      "user_location": "Missouri, USA",
+      "user_url": "",
+      "user_followers_count": 14751,
+      "user_following_count": 12666,
+      "user_tweet_count": 94697,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Sun Feb 20 05:44:34 +0000 2022",
+      "favorite_count": 4,
+      "retweet_count": 1,
+      "reply_count": 0,
+      "quote_count": 1,
+      "view_count": "689",
+      "bookmark_count": 0,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        305
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            0,
+            14
+          ]
+        },
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            173,
+            182
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2116007754896654373"
+      ],
+      "editable_until_msecs": "1793334136000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
+      "author": {
+        "id": "1495273046390804484",
+        "handle": "CzechArtGirl",
+        "name": "Graphite Czech 🇨🇿🇩🇪🇺🇸",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2061211733557932033/x4hq7iNW_normal.jpg",
+        "description": "Nerd, Artist, Mech Eng/PE, Space, Julliard, History, Architecture, Visual. 🐈‍⬛ runs my home.  \n🔸 $TSLA 🔸 #SpaceX🔸\n🖤2020 TESLA MY LR 🖤",
+        "location": "Missouri, USA"
+      },
+      "like_count": 4,
+      "url": "https://x.com/CzechArtGirl/status/2116007754896654373"
+    },
+    {
+      "id": "2116003819930984519",
+      "text": "@elonmusk @spacetourist0 Good for you. 👍🏻",
+      "full_text": "@elonmusk @spacetourist0 Good for you. 👍🏻",
+      "created_at": "Fri Oct 30 03:06:38 +0000 2026",
+      "lang": "en",
+      "user_id": "19346439",
+      "username": "LouiseMensch",
+      "user_name": "Louise Bagshawe",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2079499755785269248/VKUnDiOf_normal.jpg",
+      "user_description": "\"Unhinged British witch\" \"a textbook succubus\"- Russian Insider. I can no longer access any DMs so please don’t bother with those :) 🇺🇸🇬🇧 Citizen",
+      "user_location": "",
+      "user_url": "",
+      "user_followers_count": 235795,
+      "user_following_count": 32190,
+      "user_tweet_count": 150817,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Thu Jan 22 16:36:16 +0000 2009",
+      "favorite_count": 4,
+      "retweet_count": 0,
+      "reply_count": 0,
+      "quote_count": 0,
+      "view_count": "1507",
+      "bookmark_count": 0,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2115798305620009403",
+      "in_reply_to_status_id": "2115934532738408636",
+      "in_reply_to_user_id": "44196397",
+      "in_reply_to_screen_name": "elonmusk",
+      "display_text_range": [
+        25,
+        41
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "44196397",
+          "username": "elonmusk",
+          "name": "Elon Musk",
+          "indices": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "1986015085643616256",
+          "username": "spacetourist0",
+          "name": "Space Tourist",
+          "indices": [
+            10,
+            24
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2116003819930984519"
+      ],
+      "editable_until_msecs": "1793333198000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": false,
+      "source": null,
+      "author": {
+        "id": "19346439",
+        "handle": "LouiseMensch",
+        "name": "Louise Bagshawe",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2079499755785269248/VKUnDiOf_normal.jpg",
+        "description": "\"Unhinged British witch\" \"a textbook succubus\"- Russian Insider. I can no longer access any DMs so please don’t bother with those :) 🇺🇸🇬🇧 Citizen",
+        "location": ""
+      },
+      "like_count": 4,
+      "url": "https://x.com/LouiseMensch/status/2116003819930984519"
+    }
+  ],
+  "next": {
+    "source": "scrapebadger",
+    "operation": "tweets/replies",
+    "options": {
+      "tweet": "2115934532738408636",
+      "cursor": "DAAKCgABHZLOJ4L__osLAAIAAAGwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUNZZFhWSjRndGNSeFIxZFdHOWZXd0JDSFYxUGpjM1hzUm9kWFZKRDE5WWdmUjFkWVNzYWx1SFlIVi9OaHduV1VaNGRYV1pIaWRxaGFSMWMwMWxXMnFHN0hWMk9RMTViSUVjZFhaSFhqSlpBSlIxZGFYdjIxc0E5SFYxdGVENGFjVzhkWFgzTUJGcEJMaDFkVHo4djJ1QzhIVjFQbFBRV3NBb2RYK085Q2hwUnN4MWRacUVQV29IYUhWMWNNQXliVWF3ZFlCZ2djbG9RaEIxZFZoY29Xc0hJSFYxcVZ1NmFRTjhkWGFWVVNGcHdwaDFkWE0xUmw2R1pIVjZnMWkxVzBFOGRYVnBUV1JiQTFCMWRWd2lJVzVFTEhWKzlhN0Jhd0hRZFhVL1JXOWF4OXgxZFZYUVdHcERWSFYxenVaT1hBRlVkWFdLdGN4ZUFYQjFkWFpjOVY0QlBIVjFoZGNLYUFhSWRYK2xoTjlkd1JSMWRYRksvMjFGVkhWMWEzRk5hY1ZVZFhXV3M4VnNSM1IxZFVldWwxOUdrCAADAAAAAgsABAAAAAZCb3R0b20AAA|idhash:682952c648bc8b8f"
+    }
+  },
+  "options": {
+    "tweet": "2115934532738408636"
+  },
+  "cost": {
+    "credits": 37
+  }
+}

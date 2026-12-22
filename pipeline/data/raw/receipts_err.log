@@ -1,0 +1,219 @@
+Traceback (most recent call last):
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\connection.py", line 638, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 1395, in getresponse
+    response.begin()
+  File "C:\Users\vedan\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 325, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 286, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 706, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1314, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1166, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\util\retry.py", line 510, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\connectionpool.py", line 542, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\connectionpool.py", line 373, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='scrapebadger.com', port=443): Read timed out. (read timeout=150)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\scrapebadger_discovery.py", line 267, in <module>
+    receipt(args.replies)
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\scrapebadger_discovery.py", line 230, in receipt
+    base = client.get_tweet(tweet_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\scrapebadger_client.py", line 58, in get_tweet
+    return _adapt_tweet(self._get(f"/tweets/tweet/{tid}"))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\scrapebadger_client.py", line 51, in _get
+    r = self.s.get(f"{self.base}{path}", params=params or {}, timeout=self.timeout)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\requests\sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\requests\adapters.py", line 742, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='scrapebadger.com', port=443): Read timed out. (read timeout=150)
+Traceback (most recent call last):
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\connection.py", line 878, in connect
+    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\util\ssl_.py", line 437, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\util\ssl_.py", line 481, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 517, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1104, in _create
+    self.do_handshake()
+  File "C:\Users\vedan\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1382, in do_handshake
+    self._sslobj.do_handshake()
+TimeoutError: _ssl.c:989: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\util\retry.py", line 510, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\connectionpool.py", line 472, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\connectionpool.py", line 373, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='scrapebadger.com', port=443): Read timed out. (read timeout=150)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\scrapebadger_discovery.py", line 267, in <module>
+    receipt(args.replies)
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\scrapebadger_discovery.py", line 230, in receipt
+    base = client.get_tweet(tweet_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\scrapebadger_client.py", line 58, in get_tweet
+    return _adapt_tweet(self._get(f"/tweets/tweet/{tid}"))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\scrapebadger_client.py", line 51, in _get
+    r = self.s.get(f"{self.base}{path}", params=params or {}, timeout=self.timeout)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\requests\sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\requests\adapters.py", line 742, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='scrapebadger.com', port=443): Read timed out. (read timeout=150)
+Traceback (most recent call last):
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\response.py", line 929, in _error_catcher
+    yield
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\response.py", line 1463, in read_chunked
+    chunk = self._handle_chunk(amt)
+            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\response.py", line 1402, in _handle_chunk
+    returned_chunk = self._fp._safe_read(self.chunk_left)  # type: ignore[union-attr]
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 638, in _safe_read
+    data = self.fp.read(amt)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 706, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1314, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1166, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\requests\models.py", line 937, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\response.py", line 1284, in stream
+    yield from self.read_chunked(amt, decode_content=decode_content)
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\response.py", line 1436, in read_chunked
+    with self._error_catcher():
+  File "C:\Users\vedan\AppData\Local\Programs\Python\Python311\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\urllib3\response.py", line 934, in _error_catcher
+    raise ReadTimeoutError(self._pool, None, "Read timed out.") from e  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='scrapebadger.com', port=443): Read timed out.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\scrapebadger_discovery.py", line 267, in <module>
+    receipt(args.replies)
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\scrapebadger_discovery.py", line 230, in receipt
+    base = client.get_tweet(tweet_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\scrapebadger_client.py", line 58, in get_tweet
+    return _adapt_tweet(self._get(f"/tweets/tweet/{tid}"))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\scrapebadger_client.py", line 51, in _get
+    r = self.s.get(f"{self.base}{path}", params=params or {}, timeout=self.timeout)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\requests\sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\requests\sessions.py", line 827, in send
+    r.content
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\requests\models.py", line 1042, in content
+    self._content = b"".join(self.iter_content(CONTENT_CHUNK_SIZE)) or b""
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\.venv\Lib\site-packages\requests\models.py", line 943, in generate
+    raise ConnectionError(e)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='scrapebadger.com', port=443): Read timed out.

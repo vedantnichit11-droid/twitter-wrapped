@@ -1,0 +1,292 @@
+5790 ids already on the site — new finds only.
+
+[BIG250] page 1…
+[BIG250] page 2…
+[BIG250  ]  40 tweets over 2 page(s)
+[VIRAL120] page 1…
+[VIRAL120] page 2…
+[VIRAL120]  40 tweets over 2 page(s)
+[TEXTONLY] page 1…
+[TEXTONLY] page 2…
+[TEXTONLY]  40 tweets over 2 page(s)
+[RATIO] page 1…
+[RATIO] page 2…
+[RATIO   ]  40 tweets over 2 page(s)
+[QUOTED] page 1…
+[QUOTED  ]   0 tweets over 1 page(s)
+[RACE] page 1…
+[RACE] page 2…
+[RACE    ]  40 tweets over 2 page(s)
+[FUNNY] page 1…
+[FUNNY] page 2…
+[FUNNY   ]  40 tweets over 2 page(s)
+[ICONIC] page 1…
+[ICONIC] page 2…
+[ICONIC  ]  40 tweets over 2 page(s)
+[WTF] page 1…
+[WTF] page 2…
+[WTF     ]  40 tweets over 2 page(s)
+[RACE2] page 1…
+[RACE2] page 2…
+[RACE2   ]  40 tweets over 2 page(s)
+[RATIO2] page 1…
+[RATIO2  ]   0 tweets over 1 page(s)
+[RATIO3] page 1…
+[RATIO3] page 2…
+[RATIO3  ]  21 tweets over 2 page(s)
+[FUNNY2] page 1…
+[FUNNY2] page 2…
+[FUNNY2  ]  40 tweets over 2 page(s)
+[SPORT] page 1…
+[SPORT] page 2…
+[SPORT   ]  40 tweets over 2 page(s)
+[POP] page 1…
+[POP     ]   0 tweets over 1 page(s)
+[MUSIC] page 1…
+[MUSIC] page 2…
+[MUSIC   ]  40 tweets over 2 page(s)
+[MOVIE] page 1…
+[MOVIE] page 2…
+[MOVIE   ]  40 tweets over 2 page(s)
+[TV] page 1…
+[TV] page 2…
+[TV      ]  29 tweets over 2 page(s)
+[ANIMAL] page 1…
+[ANIMAL] page 2…
+[ANIMAL  ]  32 tweets over 2 page(s)
+[WORLD] page 1…
+[WORLD] page 2…
+[WORLD   ]  40 tweets over 2 page(s)
+[WTF2] page 1…
+[WTF2] page 2…
+[WTF2    ]  36 tweets over 2 page(s)
+
+stats: {'raw': 678, 'dup_site': 352, 'dup_batch': 18, 'reject': 0, 'old': 0, 'lowlikes': 85, 'kept': 223}
+search calls spent: 39 · credits: 714
+saved 223 candidates -> C:\Users\vedan\OneDrive\Documents\project-x\internet-wrapped\pipeline\data\raw\scrapebadger_discovery.json
+
+    likes      rt     rep    quo  ratio  month   bucket   handle
+  1585558   67443   60244   7065   0.04  2026-01 RATIO3   @BarackObama
+  1211482  137677   69974   9374   0.07  2026-01 RATIO3   @elonmusk
+  1035955   27425  241039  10567   0.24  2026-05 RATIO3   @MrBeast
+   659209   77923   11032  10321   0.03  2026-06 BIG250   @Cristiano
+   527801   32418    2004    441   0.00  2026-01 WTF2     @ryansatin
+   508419   33630    4744    567   0.01  2026-06 SPORT    @BarackObama
+   497082   35794   36987   4964   0.08  2026-04 BIG250   @BarackObama
+   473061   55456    9730    558   0.02  2026-05 RACE     @starboydiablo
+   450581   19841     593    721   0.00  2026-10 FUNNY    @yyeahsure
+   436431   24416     627    326   0.00  2026-05 WTF2     @NoContextBrits
+   414841   49340     802   2398   0.01  2026-11 FUNNY    @kittyamazingtwt
+   395789   15060    1012    535   0.00  2026-06 ANIMAL   @gatoscinzas
+   389884  192088    9156   7568   0.04  2026-03 ICONIC   @bts_bighit
+   387636  186759    9847  19883   0.08  2026-06 ICONIC   @bts_bighit
+   381672   17614     341    652   0.00  2026-09 FUNNY    @_MostafaXD
+   381069   93786    6166  22140   0.07  2026-04 MUSIC    @oliviarodrigo
+   380233   36695     627    236   0.00  2026-10 ANIMAL   @TakeshiKovac69
+   360028   21944     312    261   0.00  2026-01 TV       @dancintilldead
+   356539   25951     526    176   0.00  2026-11 ANIMAL   @freshhel
+   351074   14260     225    116   0.00  2026-08 FUNNY2   @whatsur_design
+   348539   30001     451    419   0.00  2026-09 FUNNY2   @_B_E_J_O_
+   343711   26262     782    377   0.00  2026-04 SPORT    @PSG_inside
+   343603   13164     230    304   0.00  2026-07 ANIMAL   @iycsts
+   339130   15975    1734    781   0.01  2026-06 WTF2     @Vickcantmiss
+   338209   10704     385    111   0.00  2026-10 FUNNY2   @silevvar
+   335559   19540      63     33   0.00  2026-08 MUSIC    @srscandy
+   331751   14473     842    377   0.00  2026-09 FUNNY2   @TheTunmike
+   328888   81402    5899  31405   0.11  2026-11 MOVIE    @MarvelStudios
+   328018   23503     161    107   0.00  2026-09 WTF2     @lolopantz
+   327351   39708   68772   8366   0.24  2026-01 RATIO3   @NYCMayor
+   325633    4225    1396   1020   0.01  2026-04 WTF      @addemslit
+   324132   33581     733    742   0.00  2026-06 WORLD    @TrungTPhan
+   321689   44729     130    332   0.00  2026-07 WORLD    @rielfication
+   318836    9325     526    288   0.00  2026-12 BIG250   @swiftlydunphy
+   316890   16367     345    783   0.00  2026-10 WORLD    @HuntyDraws
+   314248   30163     418    169   0.00  2026-07 ANIMAL   @todayyearsold
+   311727  127525    2957   3639   0.02  2026-04 WORLD    @bts_bighit
+   310020   15753     323    482   0.00  2026-07 MOVIE    @pamvonhadder
+   302618   18927    1230   1587   0.01  2026-05 ANIMAL   @hecubian_devil
+   301473   30112     296    421   0.00  2026-04 WTF2     @Brieyonce
+   296494   10411      94     27   0.00  2026-09 ANIMAL   @nextqpls
+   295245   23128    7759    921   0.03  2026-07 WORLD    @elonmusk
+   294897   20626     786    146   0.00  2026-11 ANIMAL   @superfic111al
+   294245   23499    1716   1354   0.01  2026-01 FUNNY    @TsByNats
+   294004   18280     567    347   0.00  2026-02 WORLD    @Miguel_GJRC
+   290352    8642     673    436   0.00  2026-06 FUNNY2   @LAHXLLUClNATlON
+   289757   15318     853    172   0.00  2026-08 FUNNY2   @kingincrisis
+   289703   20536     245     77   0.00  2026-06 RACE2    @MarTheNerd
+   288545   20697     262    148   0.00  2026-09 FUNNY    @IHaveBread_
+   287666  113243    2720   3192   0.02  2026-10 MUSIC    @bts_bighit
+   287196   14600   10261    419   0.04  2026-04 RACE2    @JamieBonkiewicz
+   284445    6223     221    127   0.00  2026-09 WTF2     @FishBanc
+   283707   30656   68958  21277   0.32  2026-11 RATIO    @JDVance
+   280123   21494    5895   4382   0.04  2026-06 SPORT    @FabrizioRomano
+   279090   25828     163    207   0.00  2026-05 TV       @biggersocks
+   277708   47217     326   1106   0.01  2026-12 WTF2     @scyetchar
+   275163   38407   58834   5078   0.23  2026-05 RATIO3   @realDonaldTrump
+   274624  148740    9744  22951   0.12  2026-03 BIG250   @netflix
+   273816  119756    9295  25540   0.13  2026-02 TV       @netflix
+   272750    9201     671    459   0.00  2026-09 WORLD    @blackphilled
+   272435   43773    4198  10340   0.05  2026-04 MUSIC    @SabrinaAnnLynn
+   270444   16424     279    265   0.00  2026-07 WTF2     @musIimgojo
+   268459    9273     157     26   0.00  2026-06 WTF2     @Angelduster44
+   268407  118255    2705   3327   0.02  2026-04 MUSIC    @bts_bighit
+   267513   19537    1007    962   0.01  2026-09 MUSIC    @DailyNoud
+   267362   24817    1000   1959   0.01  2026-06 ANIMAL   @BigWave372
+   267277  116382    3048   2337   0.02  2026-05 WORLD    @bts_bighit
+   266141   17463     318    151   0.00  2026-09 MOVIE    @mak_aura
+   264870   15512     489    102   0.00  2026-03 WTF2     @motionsznn
+   261267   20153    1484   1057   0.01  2026-07 SPORT    @TrollFootball
+   259559   12102     337    431   0.00  2026-12 TEXTONLY @Torgan616
+   257905   24318     978    656   0.01  2026-11 FUNNY2   @notcee_fan
+   257103   20244    1762   1196   0.01  2026-02 WORLD    @paul_hundred
+   256729   16244     504    202   0.00  2026-07 TV       @tlop444
+   254658   14612    1586   3063   0.02  2026-12 FUNNY    @paramcrr
+   254132   15523    2273    342   0.01  2026-05 MUSIC    @BebeRexha
+   253211  124002    2488   3243   0.02  2026-12 MUSIC    @bts_bighit
+   251984   22909    1026    827   0.01  2026-08 WTF2     @MileyCyrusBz
+   251363   20992     134     73   0.00  2026-11 ANIMAL   @ArmAndUnionize
+   249092   27400     969   1100   0.01  2026-08 RACE2    @rahqstar
+   247627   11156     603   1375   0.01  2026-03 FUNNY2   @eitherwaydemi
+   246425   12559     242    124   0.00  2026-04 TV       @DynamoSuperX
+   245836   15537     731    915   0.01  2026-07 MOVIE    @cath0de
+   243943   10451    2683   1104   0.02  2026-06 SPORT    @FabrizioRomano
+   243508    9627     667    195   0.00  2026-01 WTF2     @wydyama
+   242628   13738     309     90   0.00  2026-01 WTF      @PM_FOUR4
+   242476   23868       3   1155   0.00  2026-07 TV       @Ariannnyy_
+   241064   30932     708   3629   0.02  2026-10 FUNNY2   @Krisalicen
+   240718    5685    2374   2766   0.02  2026-09 MUSIC    @sendboots
+   240272   20268     922    206   0.00  2026-09 ANIMAL   @AlwaysFlacko
+   239867   20046     214    756   0.00  2026-01 MUSIC    @4cb3abug
+   239422   20142     174    342   0.00  2026-12 FUNNY    @adasfile
+   238710   19743     455   1867   0.01  2026-11 ANIMAL   @twaniimals
+   238500   97600    1971   1657   0.02  2026-05 MUSIC    @bts_bighit
+   237638    2567     425    437   0.00  2026-07 WORLD    @twink_kj_apa
+   237335    8260     112     49   0.00  2026-09 ANIMAL   @JoeLongBalls
+   236351   19816     640    199   0.00  2026-05 WTF2     @ma1ybe
+   235093    9410     143     67   0.00  2026-03 WTF2     @calebmclegion
+   235022   34708     310   1607   0.01  2026-10 MOVIE    @ErinChack
+   232605   13343    1212   1392   0.01  2026-08 FUNNY2   @eattmilo
+   232361   12287     126    128   0.00  2026-10 ANIMAL   @Mc_Johanson
+   230230   28443     960   4061   0.02  2026-10 MOVIE    @DiscussingFilm
+   229952   43989     433     79   0.00  2026-05 ANIMAL   @dqveed
+   229109   23647     358    131   0.00  2026-04 WTF2     @flackospalace
+   228977    6639     248     35   0.00  2026-07 WORLD    @RussFcb
+   228071   43595     654   4035   0.02  2026-08 TV       @kartosiewicz
+   227322   20211    1568    920   0.01  2026-02 WORLD    @LaLigaEN
+   227026   14483     134     36   0.00  2026-12 MOVIE    @RavensFlock1312
+   226825   18795     707    906   0.01  2026-10 FUNNY2   @zamdoteth
+   226721   12079     474    463   0.00  2026-09 WTF2     @BladeRaisor
+   226717   28794     217    226   0.00  2026-11 FUNNY2   @UnoMaster12351
+   226692   17726     837   1378   0.01  2026-08 TV       @PopBase
+   225582   13517     682    247   0.00  2026-12 TEXTONLY @CDNPolicyHawk
+   224610    9122     507    864   0.01  2026-10 WTF      @iamnynyk
+   224340   13598     889   2801   0.02  2026-12 VIRAL120 @lernlock1
+   224042   13707     509     65   0.00  2026-01 MUSIC    @iamkowai
+   223130   22676    5412   2393   0.04  2026-11 WORLD    @RockstarGames
+   222459   16423    1576   4490   0.03  2026-11 MOVIE    @DiscussingFilm
+   222256   10247    2551   3604   0.03  2026-07 TV       @muheediva01
+   221786   95053    2013   2563   0.02  2026-08 MUSIC    @bts_bighit
+   221531   12246     995   1130   0.01  2026-08 WTF2     @DiscussingFilm
+   221262   14280     492   1469   0.01  2026-02 FUNNY2   @WHITEH0TPEPPERS
+   221227   99705    1795   1875   0.02  2026-03 MUSIC    @bts_bighit
+   220673    9500     208    113   0.00  2026-06 WTF      @SpaceBoy458
+   220412   10822     617   2580   0.01  2026-11 TV       @PopBase
+   219983   11174     193     59   0.00  2026-09 FUNNY2   @TYRISPRINT
+   219636   25544     472    961   0.01  2026-10 FUNNY2   @luvblessingz
+   219566   19179    2763   2062   0.02  2026-07 WORLD    @FabrizioRomano
+   219379    7230     712    220   0.00  2026-10 WTF      @Pikneye
+   219260   12063     160    444   0.00  2026-12 MOVIE    @retrojeff3
+   218984   64298     990    255   0.01  2026-02 ANIMAL   @em_Lazzy
+   216108   16313     243     77   0.00  2026-05 WTF2     @robowyd
+   216096   21972     234   1124   0.01  2026-12 VIRAL120 @budihurdd
+   214446   16116    2004    246   0.01  2026-02 WORLD    @kirawontmiss
+   214274    9314     140    612   0.00  2026-07 MOVIE    @sunflwrstz
+   214251   12328     270     91   0.00  2026-06 WTF2     @CantEverDie
+   213395   34519     232   2591   0.01  2026-04 MUSIC    @zabelrry
+   213061   24139     744   2122   0.01  2026-07 MUSIC    @PopBase
+   212811   27094   13580   4432   0.08  2026-02 WORLD    @narendramodi
+   211422   17831     642    195   0.00  2026-10 WORLD    @Koba_Commie
+   211313   90317    1729   1376   0.01  2026-05 MUSIC    @bts_bighit
+   211121   16401     955   2305   0.02  2026-05 MOVIE    @PopBase
+   210039   11452     669     76   0.00  2026-06 WTF      @quazapacked
+   209288   12737     654    702   0.01  2026-03 ANIMAL   @taytarantula
+   209150  102076    1542   1334   0.01  2026-12 MUSIC    @bts_bighit
+   208903   26207     857    193   0.01  2026-03 ANIMAL   @emkenobi
+   208891   10601     143     45   0.00  2026-11 TEXTONLY @basedgizmo
+   208627   18027    1698   2865   0.02  2026-07 WTF2     @PopBase
+   208618   98451    1354   1286   0.01  2026-12 MUSIC    @bts_bighit
+   207743    4450    1537    399   0.01  2026-03 FUNNY2   @Ijussdontcare
+   207613    8292     886    115   0.00  2026-07 RACE2    @neoskiiiii
+   206799   26597     326    191   0.00  2026-01 ANIMAL   @Lordkyril
+   206312    7431     417    731   0.01  2026-11 WTF      @el_ayaan
+   205455   89892    1559   1606   0.02  2026-06 MUSIC    @bts_bighit
+   205280    7712     284    826   0.01  2026-02 TV       @VHSDVDBLURAY4K
+   204078    6519  444954   3030   2.20  2026-07 RATIO3   @MrBeast
+   203656   30836    8234    963   0.05  2026-02 RACE2    @elonmusk
+   203496   11410     311    135   0.00  2026-11 WTF      @sharkincrisis
+   202849    6462     212    397   0.00  2026-07 WTF      @giakiyo
+   202818   16666    2170    232   0.01  2026-01 RACE     @sirferrell2
+   202781   23872    2630   5407   0.04  2026-07 MOVIE    @MarvelStudios
+   201774   15365    1495   5225   0.03  2026-01 RACE2    @PopBase
+   201746   22589    2469   2174   0.02  2026-11 FUNNY    @Tinashe
+   201587   12704     154     36   0.00  2026-06 MOVIE    @TheMonkeyJungle
+   201515   21845    8121   3053   0.06  2026-05 WORLD    @narendramodi
+   201456   23526    1075   4551   0.03  2026-02 MOVIE    @PopCulture2000s
+   201398   11475     160     63   0.00  2026-09 ANIMAL   @fgclunarian
+   200804   27930     362    286   0.00  2026-02 ANIMAL   @xcxcel
+   200792   19517     420    237   0.00  2026-05 MUSIC    @buffys
+   200581   12170     642    107   0.00  2026-10 WTF      @DrakeGatsby
+   200219   10256     291    112   0.00  2026-04 RACE2    @ALYSAL1U
+   198532   12990     290   1277   0.01  2026-10 MOVIE    @criterionhouse
+   198523    9038     349    319   0.00  2026-05 MUSIC    @everpinkarea
+   198474   12001    2388   1151   0.02  2026-05 FUNNY    @kirawontmiss
+   198375   22034    1602   1272   0.01  2026-08 WTF2     @ThrillaRilla369
+   198102    8669     240     97   0.00  2026-01 ANIMAL   @jayythewave
+   198082   12009    1099   1267   0.01  2026-09 TV       @Touyarokii
+   197910   14090     123     76   0.00  2026-12 VIRAL120 @JimothySlime
+   196577   37198    1889   2604   0.02  2026-02 WTF2     @Kekius_Sage
+   195823   20965    1576   1077   0.01  2026-09 MUSIC    @PopBase
+   195634   13231    2000   3100   0.03  2026-08 TV       @DiscussingFilm
+   195373    9622    2547   7783   0.05  2026-04 MUSIC    @PopBase
+   195295   30754    1006   1783   0.01  2026-02 MUSIC    @PopBase
+   194925    6813     887    155   0.01  2026-09 RACE2    @manojpiece
+   194852    5014     221     41   0.00  2026-08 MOVIE    @arosa_ivan
+   194814   24911      56    563   0.00  2026-11 TEXTONLY @alienprincess36
+   194708   39181     296     72   0.00  2026-03 ANIMAL   @256Rootyherman
+   194431   19918   34398   2758   0.19  2026-03 RATIO    @BarackObama
+   194143   17851     106    275   0.00  2026-08 TV       @Ren_Kitogenn
+   193758   13905     565    455   0.01  2026-06 TV       @hypareyli2
+   193654    8448    1555   6655   0.04  2026-02 ANIMAL   @PopBase
+   193555   28960    4849   2109   0.04  2026-11 WORLD    @isaiahrmartin
+   192935   12615     999    230   0.01  2026-12 TEXTONLY @soupcanarchist
+   192885    3316     399    551   0.00  2026-07 MOVIE    @now_thats_oscar
+   192560   12738     289   1077   0.01  2026-12 VIRAL120 @evilonesobs
+   191702   83206    2214   4588   0.04  2026-03 TV       @netflix
+   191688   19308    3065   2731   0.03  2026-01 FUNNY    @comrade_casey
+   191640   10009     220    512   0.00  2026-07 WTF      @realtwspark
+   191599   11330     120    399   0.00  2026-12 VIRAL120 @it_me_christian
+   190791   19136    5735    247   0.03  2026-06 RACE2    @_6signxxx
+   190126    7712     246    397   0.00  2026-01 TV       @byIumax
+   189327    7531    2072    580   0.01  2026-08 WTF2     @catgirlprostate
+   189030   30684   52561   3157   0.29  2026-02 RATIO3   @jacksonhinkle
+   188858   16076     727    566   0.01  2026-10 MOVIE    @Lcnvart
+   188641   22347     537   1533   0.01  2026-09 ANIMAL   @yinshiren2024
+   187556   43366     168    687   0.00  2026-04 WTF2     @sugatradamus
+   187214    8995     754    205   0.01  2026-05 WTF      @Soda1_GD
+   187187    8138     207    120   0.00  2026-08 ANIMAL   @theobromic_
+   187035   37111   13713   1949   0.08  2026-04 RACE     @elonmusk
+   186747   18397     172    199   0.00  2026-12 VIRAL120 @KaneRedfist
+   186039   19479     921    811   0.01  2026-12 TEXTONLY @WeekendTwitr
+   185747   13908     127     69   0.00  2026-07 WORLD    @theoceanblooms
+   185210   11337    4239   6374   0.06  2026-08 TV       @Erling
+   184366    8424    2639   1889   0.02  2026-09 TV       @DiscussingFilm
+   183139   35222    7931    886   0.05  2026-02 RACE2    @elonmusk
+   183076    3912     558   1261   0.01  2026-07 WORLD    @anyafolders
+   182742   10148     189     69   0.00  2026-12 TEXTONLY @venusianbbyyy
+   182704   14445     240    428   0.00  2026-11 TEXTONLY @waystarroyhoe
+   182651   13333     853    151   0.01  2026-09 WTF      @JtheFrog0
+   181910   88736    1435   2478   0.02  2026-03 TV       @netflix
+   180440   27101     494    480   0.01  2026-05 WTF      @_sorrengailll
+   180425   15465     674    210   0.00  2026-02 WTF      @Chuberdunkus2
+   180143   11864     822   1688   0.01  2026-03 WORLD    @PopBase
+EXIT=0

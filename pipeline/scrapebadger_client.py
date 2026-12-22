@@ -46,11 +46,15 @@ class ScrapeBadgerClient:
         self.timeout = timeout
         self.s = session or requests.Session()
         self.s.headers.update({"x-api-key": api_key})
+        # Exact charge from the last successful call, per the X-Credits-Used header.
+        self.last_credits: int | None = None
 
     def _get(self, path: str, params: dict[str, Any] | None = None) -> dict:
         r = self.s.get(f"{self.base}{path}", params=params or {}, timeout=self.timeout)
         if not r.ok:
             raise RuntimeError(f"ScrapeBadger {path} -> HTTP {r.status_code}: {r.text[:300]}")
+        used = r.headers.get("X-Credits-Used")
+        self.last_credits = int(used) if used and str(used).isdigit() else None
         return r.json()
 
     def get_tweet(self, tweet_id: str) -> dict:
@@ -84,7 +88,9 @@ class ScrapeBadgerClient:
             if nxt_cur
             else None
         )
-        credits = (1 + len(items)) if items else 0
+        credits = self.last_credits if items else 0
+        if credits is None and items:
+            credits = 1 + len(items)
         return {
             "status": "succeeded",
             "count": len(items),
@@ -116,7 +122,9 @@ class ScrapeBadgerClient:
             if nxt_cur
             else None
         )
-        credits = (1 + len(items)) if items else 0
+        credits = self.last_credits if items else 0
+        if credits is None and items:
+            credits = 1 + len(items)
         return {
             "status": "succeeded",
             "count": len(items),

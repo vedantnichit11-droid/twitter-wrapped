@@ -1,0 +1,52 @@
+TASK: Integrate the supplied Twitter Wrapped visual assets into the EXISTING website.
+
+Live reference: https://web-dusky-six-47.vercel.app/
+
+IMPORTANT WORKFLOW
+1. First inspect the entire current project: package.json, app entry points, routes, components, styles, data files, asset conventions, and current responsive behavior. Do not start coding before understanding the existing implementation.
+2. Open the live reference URL above and compare it with the local project. The live page currently presents Twitter Wrapped 2026 with a hero, headline stats, section navigation (Global Awards, Countries, Monthly, Ratio Wins, Statistics), six award categories plus an Owner's Pick, and a searchable/filterable archive. The currently published page reports 4,785 posts, 11 countries, 2.6M peak single-post likes, and July as the most viral month. Treat the live URL as a reference snapshot; the local project/source data is authoritative if it has since changed.
+3. Inspect every image in assets/ before choosing placements. Use the descriptive filenames and the README asset map, but visually verify each image. These are designed background/artwork assets, not complete UI screens.
+4. Then implement a coherent visual upgrade that fits the website's ACTUAL current structure. Do not blindly replace the site with a new template or convert everything into a slideshow if the current product architecture does not call for that.
+
+DESIGN DIRECTION
+Build a premium editorial / campaign-like visual identity inspired by the supplied artwork: electric cyan, saturated cobalt blue, near-black, warm off-white paper, torn-paper edges, halftone dots, print grain, rough texture, geometric X motifs, oversized typography, and strong asymmetrical composition. The result should feel art-directed and intentional, not like a generic SaaS dashboard, not a grid of identical cards, and not a collection of random gradients.
+
+ASSET PLACEMENT GUIDANCE
+- 01-hero-frame-wide.webp: hero/opening area. Place the existing hero title and stats in the central safe area; keep contrast and spacing readable.
+- 02-awards-dark-x-wide.webp: dramatic awards transition or a featured award area. Avoid placing long paragraphs over the darkest/high-detail regions.
+- 03-clean-bottom-strip-wide.webp: clean stats or section background where text needs a quiet canvas.
+- 04-x-edge-frame-wide.webp: featured award or editorial section with text kept away from the strongest X artwork.
+- 05-monthly-ruler-wide.webp: monthly timeline section; align the timeline/data visualization with the ruler motif without duplicating visual ticks.
+- 06-global-map-wide.webp: countries/global section. Preserve actual country data and existing map/visualization behavior.
+- 07-x-frame-portrait.webp: portrait story/share layout or a narrow award composition.
+- 08-diagonal-x-portrait.webp: high-impact portrait transition/reveal.
+- 09-world-frame-portrait.webp: portrait country/global recap or share card.
+- 10-collage-frame-portrait.webp: portrait award/post highlight with the actual post content over the clear center.
+- 11-layered-collage-portrait.webp: use for a high-energy moment only; do not make every section visually busy.
+- 12-impact-burst-portrait.webp: major reveal, such as the most viral moment or a peak statistic.
+- 13-x-banner-wide.webp: wide transition or closing section.
+
+IMPLEMENTATION REQUIREMENTS
+- Use the existing framework, routing, components, and styling approach. Avoid introducing a new UI framework or unnecessary dependencies.
+- Put the assets in the project's established public/static assets location (for example public/images/twitter-wrapped/ if appropriate). Update paths correctly.
+- Use responsive CSS background sizing/object-fit intentionally. Wide images are 16:9; portrait artwork is approximately 4:5. Do not stretch portrait art into wide sections or crop away the important X artwork. On desktop, use wide assets where possible; on mobile/story-like panels, use portrait assets. Use appropriate focal positions per asset.
+- Keep actual headings, statistics, usernames, post text, metrics, links, and labels as HTML/text from the existing data. DO NOT bake dynamic text into images or recreate screenshots of the site. This preserves accessibility, selection, responsiveness, and data accuracy.
+- Treat artwork as supporting composition. Use subtle overlays only when required for legibility; do not cover the paper texture or flatten the artwork with opaque panels.
+- Create visual variety across sections: vary scale, alignment, background treatment, and image placement. Avoid applying the same background image or same card treatment everywhere.
+- Maintain readable contrast, sensible max-widths, spacing, responsive layouts, and keyboard accessibility.
+- Respect prefers-reduced-motion. If adding motion, keep it restrained and purposeful.
+- Do not add fake X posts, fake user avatars, fake metrics, invented countries, or placeholder award winners.
+- Do not remove existing functionality: navigation anchors, countries section, monthly section, ratio section, statistics, search, sort, award filters, archive pagination/load-more, share controls, source links, or mobile behavior.
+- Do not hardcode the current live values if the project already derives them from data. Use the existing data source and calculations.
+- Keep the archive usable and relatively restrained. The archive is a data-browsing surface, not another full-bleed poster. Artwork can be used as a section header or subtle frame, but do not compromise search/filter controls or post readability.
+- Preserve the distinction between the displayed engagement ratio and hall ratio. The published footer defines ratio = (replies + quotes) / likes and hall ratio = top reply likes / post likes. Do not conflate them or relabel one as the other.
+- Keep low-confidence/unassigned country classifications transparent; do not imply every post has a confirmed country.
+
+QUALITY CHECKS BEFORE FINISHING
+1. Run the project's existing lint/build/test commands where available and fix errors introduced by your changes.
+2. Check the page at desktop and mobile widths. Confirm no broken image paths, overflow, illegible text, or distorted artwork.
+3. Verify every navigation target and all archive interactions still work.
+4. Verify all displayed figures still come from the project's real data.
+5. Summarize exactly which files/components changed, where each supplied asset was used, and any checks run. If something could not be verified, state that clearly.
+
+Do not stop after writing a plan. Implement the changes in the existing codebase, test them, and report completion. If the live site and local code disagree, explain the discrepancy and prioritize the local source of truth rather than inventing a reconciliation.

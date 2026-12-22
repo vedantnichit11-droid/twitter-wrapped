@@ -32,11 +32,18 @@ from typing import Any
 from pydantic import ValidationError
 
 from lobstr_client import extract_items
-from schema import RatioReply, StagedMonth, Tweet, Wrapped
+from schema import QuotedTweet, RatioReply, ReplyTarget, StagedMonth, StagedTweet, Tweet, Wrapped
 
 HERE = Path(__file__).resolve().parent
 NORM_DIR = HERE / "data/normalized"
 REPLIES_DIR = HERE / "data/replies"
+# Hand-picked real posts from scrapebadger_discovery.py. Kept separate from the
+# monthly Lobstr staging so a rebuild stays deterministic without re-spending
+# credits on discovery. Every record here came from the API; review only selects.
+DISCOVERY_SELECTED = HERE / "data/discovery_selected.json"
+# Quote/reply context fetched by enrich_context.py for posts whose search result
+# carried only a quoted_status_id. Applied to months and discovery picks alike.
+CONTEXT_OVERRIDES = HERE / "data/context_overrides.json"
 OUT = HERE.parent / "web/src/data/wrapped_2026.json"
 
 MONTHS = [f"2026-{m:02d}" for m in range(1, 13)]
@@ -263,22 +270,46 @@ CONGRATS_RE = re.compile(
     re.I,
 )
 
+# Politics is out of scope for this wrapped: no elections, officials, parties or
+# war commentary, regardless of how many likes the post collected.
+POLITICAL_RE = re.compile(
+    r"\b(?:trump|biden|harris|obama|republicans?|democrats?|gop|maga|"
+    r"elections?|midterms?|congress|senate|senator|congress(?:man|woman)|"
+    r"parliament|prime minister|president|white house|supreme court|"
+    r"netanyahu|israel|palestine|gaza|hamas|putin|zelensky|kremlin|"
+    r"immigration|tariffs?|abortion|politics|political|government|"
+    r"aoc|jd vance|mamdani|hochul|rahul gandhi|narendra modi)\b",
+    re.I,
+)
+
 
 def is_routine_greeting(t: Tweet | dict) -> bool:
-    """Routine birthday wishes and congrats tweets are not wrapped-worthy moments."""
+    """Birthday wishes and congrats tweets are not wrapped-worthy, even when huge."""
     text = t.text if isinstance(t, Tweet) else str(t.get("text") or "")
     if CONGRATS_RE.search(text):
         return True
-    metrics = t.metrics if isinstance(t, Tweet) else (t.get("metrics") or {})
-    likes = int(metrics.likes if isinstance(t, Tweet) else metrics.get("likes") or 0)
-    if likes >= 100_000:
-        return False
     return bool(re.search(r"\bhappy birthday\b", text, re.I))
 
 
+def is_political(t: Tweet | dict) -> bool:
+    text = t.text if isinstance(t, Tweet) else str(t.get("text") or "")
+    if isinstance(t, Tweet):
+        quoted = t.quoted_tweet.text if t.quoted_tweet else ""
+    else:
+        quoted = str((t.get("quoted_tweet") or {}).get("text") or "")
+    return bool(POLITICAL_RE.search(text) or (quoted and POLITICAL_RE.search(quoted)))
+
+
 def is_engagement_bait(t: Tweet) -> bool:
-    """Giveaways, ads, reply farms, or an impossible reply-to-like ratio."""
-    if is_giveaway(t) or is_promo(t) or is_reply_farm(t) or is_reply_flood(t) or is_routine_greeting(t):
+    """Giveaways, ads, politics, reply farms, or an impossible reply-to-like ratio."""
+    if (
+        is_giveaway(t)
+        or is_promo(t)
+        or is_political(t)
+        or is_reply_farm(t)
+        or is_reply_flood(t)
+        or is_routine_greeting(t)
+    ):
         return True
     return t.metrics.replies >= 50_000 and t.metrics.replies >= 50 * max(t.metrics.likes, 1)
 
@@ -385,6 +416,7 @@ CURATION_BUCKETS = (
     "hall_reject",
     "award_veto",
     "award_pick",
+    "ratio_include",
 )
 
 
@@ -500,6 +532,54 @@ def tier_awards(tweets: list[Tweet], curation: dict[str, Any] | None = None, log
         used_handles.add(handle(winner))
 
 
+def load_discovery_selected() -> list[Tweet]:
+    """Validated discovery picks, already filtered by a human before this file was written."""
+    if not DISCOVERY_SELECTED.exists():
+        return []
+    try:
+        rows = json.loads(DISCOVERY_SELECTED.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        print(f"ignoring {DISCOVERY_SELECTED.name}: {e}")
+        return []
+    out: list[Tweet] = []
+    for raw in rows if isinstance(rows, list) else []:
+        if not isinstance(raw, dict):
+            continue
+        row = {k: v for k, v in raw.items() if k not in ("bucket", "ratio_score", "curated_reason")}
+        try:
+            staged = StagedTweet.model_validate(
+                {**row, "source_buckets": [f"discovery_{raw.get('bucket', 'pick')}".lower()]}
+            )
+        except ValidationError as e:
+            print(f"  discovery: dropping {row.get('id', '?')}: {e.errors()[0]['msg']}")
+            continue
+        out.append(Tweet.model_validate(staged.model_dump(mode="json", exclude={"source_buckets"})))
+    return out
+
+
+def apply_context_overrides(tweets: list[Tweet]) -> None:
+    if not CONTEXT_OVERRIDES.exists():
+        return
+    try:
+        data = json.loads(CONTEXT_OVERRIDES.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return
+    if not isinstance(data, dict):
+        return
+    by_id = {t.id: t for t in tweets}
+    for tid, ctx in data.items():
+        t = by_id.get(str(tid))
+        if t is None or not isinstance(ctx, dict):
+            continue
+        try:
+            if isinstance(ctx.get("quoted_tweet"), dict):
+                t.quoted_tweet = QuotedTweet.model_validate(ctx["quoted_tweet"])
+            if isinstance(ctx.get("in_reply_to"), dict):
+                t.in_reply_to = ReplyTarget.model_validate(ctx["in_reply_to"])
+        except ValidationError as e:
+            print(f"  context: ignoring {tid}: {e.errors()[0]['msg']}")
+
+
 def load_months(allow_partial: bool) -> tuple[list[Tweet], dict[str, int], set[str]]:
     found: list[str] = []
     tweets: dict[str, Tweet] = {}
@@ -543,6 +623,14 @@ def load_months(allow_partial: bool) -> tuple[list[Tweet], dict[str, int], set[s
                     cost = page.get("cost")
                     if isinstance(cost, dict) and isinstance(cost.get("credits"), int):
                         costs[month] = costs.get(month, 0) + cost["credits"]
+
+    # Curated discovery picks join the same pool as staged months; duplicates are
+    # ignored so a month fetch always wins over a one-off search result.
+    for t in load_discovery_selected():
+        # Curated picks win over an older monthly copy that may have been filtered
+        # as a greeting/promo. The pick has already been reviewed by a human.
+        tweets[t.id] = t
+    apply_context_overrides(list(tweets.values()))
 
     missing = [m for m in MONTHS if m not in found]
     if missing and not allow_partial:
@@ -606,6 +694,9 @@ def main() -> int:
     exclude = set(curation["archive_exclude"])
     hall_reject = set(curation["hall_reject"])
     banned = set(curation["banned_handles"])
+    # Manual ratio picks: real archive posts a reviewer wants in Ratio Wins.
+    # They add no evidence; the tag only decides which section the post appears in.
+    ratio_win_ids |= {str(tid) for tid in curation["ratio_include"]}
 
     kept: list[Tweet] = []
     seen_texts: set[str] = set()

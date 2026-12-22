@@ -31,16 +31,20 @@ export function FilterPills({
             type="button"
             onClick={() => onChange(o.key)}
             aria-pressed={active}
-            className={`inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full border px-3 py-1 text-xs transition-colors ${
+            className={`inline-flex min-h-[34px] shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3.5 py-1.5 text-xs transition-all duration-300 ${
               active
-                ? "border-neutral-900 bg-neutral-900 font-medium text-white dark:border-neutral-100 dark:bg-neutral-100 dark:text-neutral-900"
-                : "border-[#E5E5E5] bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 dark:border-[#262626] dark:bg-[#121212] dark:text-neutral-400 dark:hover:border-neutral-500 dark:hover:text-neutral-100"
+                ? "border-transparent bg-[#168DE5] font-medium text-white shadow-[0_10px_24px_-12px_rgba(22,141,229,0.95)]"
+                : "border-line bg-surface text-muted hover:border-line-strong hover:text-ink"
             }`}
           >
             {o.label}
             {typeof o.count === "number" && (
-              <span className={`font-mono text-[10px] ${active ? "opacity-60" : "text-neutral-400"}`}>
-                ({o.count})
+              <span
+                className={`font-mono text-[10px] tabular-nums ${
+                  active ? "text-white/70" : "text-muted"
+                }`}
+              >
+                {o.count}
               </span>
             )}
           </button>

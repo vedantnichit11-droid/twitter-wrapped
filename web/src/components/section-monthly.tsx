@@ -8,6 +8,8 @@ import { compact, monthLabel } from "@/lib/format";
 import { Toolbar } from "./toolbar";
 import { TweetGrid } from "./tweet-grid";
 import { EmptyState } from "./empty-state";
+import { SectionBanner } from "./section-banner";
+import { ART } from "@/lib/assets";
 
 export function SectionMonthly({
   tweets,
@@ -42,69 +44,96 @@ export function SectionMonthly({
     () => [...new Set(monthTweets.flatMap((t) => t.topics ?? []))][0],
     [monthTweets],
   );
+  const peak = Math.max(1, ...MONTHS_2026.map((m) => counts[m] ?? 0));
 
   return (
-    <section aria-labelledby="monthly-heading" className="space-y-6">
-      <div className="flex flex-wrap items-end justify-between gap-3">
-        <div>
-          <h2 id="monthly-heading" className="text-xl font-semibold tracking-tight sm:text-2xl">
-            Monthly Timeline
-          </h2>
-          <p className="mt-1 max-w-2xl text-sm text-neutral-600 dark:text-neutral-400">
-            Twelve months of discourse, one month at a time. Counts are curated posts.
-          </p>
-        </div>
-        <span className="font-mono text-[11px] text-neutral-500">
-          {monthLabel(month)} · {monthTweets.length} posts
-        </span>
-      </div>
+    <section aria-labelledby="monthly-heading" className="space-y-10">
+      <SectionBanner
+        index="03"
+        kicker="Month by month"
+        title="Monthly Timeline"
+        description="Twelve months of discourse, one month at a time. Counts are curated posts."
+        meta={
+          <>
+            {monthLabel(month)}
+            <br />
+            {monthTweets.length} posts
+          </>
+        }
+        headingId="monthly-heading"
+        art={ART.monthly}
+        className="animate-rise"
+      />
 
-      <div className="no-scrollbar -mx-1 flex gap-1 overflow-x-auto px-1">
-        {MONTHS_2026.map((m, i) => {
-          const active = m === month;
-          return (
-            <button
-              key={m}
-              type="button"
-              onClick={() => onMonth(m)}
-              aria-pressed={active}
-              className={`flex min-w-[62px] flex-1 flex-col items-center gap-0.5 rounded-md border px-2 py-1.5 transition-colors ${
-                active
-                  ? "border-neutral-900 bg-neutral-900 text-white dark:border-neutral-100 dark:bg-neutral-100 dark:text-neutral-900"
-                  : "border-[#E5E5E5] bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 dark:border-[#262626] dark:bg-[#121212] dark:text-neutral-400 dark:hover:border-neutral-500 dark:hover:text-neutral-100"
-              }`}
-            >
-              <span className="font-mono text-[11px] tracking-wide">{MONTH_LABELS[i]}</span>
-              <span
-                className={`font-mono text-[9px] tabular-nums ${
-                  active ? "opacity-60" : "text-neutral-400"
+      <div className="card animate-rise rounded-[18px] p-3">
+        <div className="no-scrollbar flex gap-1.5 overflow-x-auto">
+          {MONTHS_2026.map((m, i) => {
+            const active = m === month;
+            const count = counts[m] ?? 0;
+            return (
+              <button
+                key={m}
+                type="button"
+                onClick={() => onMonth(m)}
+                aria-pressed={active}
+                className={`group flex min-w-[68px] flex-1 flex-col items-start gap-1 rounded-[14px] border px-3 py-2.5 text-left transition-all duration-300 ${
+                  active
+                    ? "border-transparent bg-[#168DE5] text-white shadow-[0_14px_30px_-16px_rgba(22,141,229,0.95)]"
+                    : "border-line bg-surface text-muted hover:border-line-strong hover:text-ink"
                 }`}
               >
-                {counts[m] ?? 0}
-              </span>
-            </button>
-          );
-        })}
+                <span className="font-mono text-[10px] uppercase tracking-[0.16em]">
+                  {MONTH_LABELS[i]}
+                </span>
+                <span
+                  className={`font-mono text-sm tabular-nums ${
+                    active ? "text-white" : "text-ink"
+                  }`}
+                >
+                  {count}
+                </span>
+                <span
+                  aria-hidden="true"
+                  className={`mt-0.5 h-[3px] w-full overflow-hidden rounded-full ${
+                    active ? "bg-white/25" : "bg-line"
+                  }`}
+                >
+                  <span
+                    className={`block h-full rounded-full ${
+                      active ? "bg-white" : "bg-[#168DE5]/60"
+                    }`}
+                    style={{ width: `${Math.max(4, (count / peak) * 100)}%` }}
+                  />
+                </span>
+              </button>
+            );
+          })}
+        </div>
       </div>
 
-      <div className="rounded-md border border-[#E5E5E5] bg-white p-4 dark:border-[#262626] dark:bg-[#121212]">
-        <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <h3 className="text-sm font-semibold tracking-tight">{monthLabel(month)}</h3>
-          <span className="font-mono text-[10px] tabular-nums text-neutral-500">
+      <div className="card card-accent animate-rise rounded-[18px] p-6 sm:p-7" style={{ "--acc-rgb": "139, 92, 246" } as React.CSSProperties}>
+        <div className="flex flex-wrap items-baseline justify-between gap-3">
+          <div>
+            <p className="kicker text-violet">The month in review</p>
+            <h3 className="mt-2 text-2xl font-semibold tracking-[-0.025em] text-ink sm:text-[28px]">
+              {monthLabel(month)}
+            </h3>
+          </div>
+          <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
             {monthTweets.length} posts · {compact(likes)} likes
-            {topTopic ? ` · top topic: ${topTopic}` : ""}
-          </span>
+            {topTopic ? ` · ${topTopic}` : ""}
+          </p>
         </div>
-        <p className="mt-2 max-w-3xl text-sm leading-relaxed text-neutral-700 dark:text-neutral-300">
+        <p className="mt-4 max-w-3xl text-[15px] leading-relaxed text-ink">
           {summary?.summary ??
             "No editorial recap was generated for this month. The posts below are the entire argument."}
         </p>
         {summary?.trend_tags && summary.trend_tags.length > 0 && (
-          <div className="mt-2 flex flex-wrap gap-1">
+          <div className="mt-4 flex flex-wrap gap-1.5">
             {summary.trend_tags.map((tag) => (
               <span
                 key={tag}
-                className="rounded-[3px] border border-[#E5E5E5] px-1.5 py-0.5 font-mono text-[10px] text-neutral-500 dark:border-[#262626]"
+                className="rounded-full border border-line px-2.5 py-1 font-mono text-[10px] text-muted"
               >
                 {tag}
               </span>

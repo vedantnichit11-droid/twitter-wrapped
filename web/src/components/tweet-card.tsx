@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { toPng } from "html-to-image";
+import type { CSSProperties } from "react";
 import type { Tweet } from "@/lib/types";
 import { AWARD_SHORT, COUNTRY_SHORT } from "@/lib/types";
 import {
@@ -13,6 +13,8 @@ import {
   replyMultiple,
   shortDate,
 } from "@/lib/format";
+import { MediaGrid } from "@/components/media-grid";
+import { IconHeart, IconRepost, IconReply } from "@/components/twitter-icons";
 
 export function TweetCard({
   tweet,
@@ -26,17 +28,18 @@ export function TweetCard({
   variant?: "default" | "shame";
 }) {
   const cardRef = useRef<HTMLElement>(null);
-  const [openTopics, setOpenTopics] = useState(false);
   const [avatarFailed, setAvatarFailed] = useState(false);
   const [sharing, setSharing] = useState(false);
   const [shareError, setShareError] = useState<string | null>(null);
 
   const ratio = ratioOf(tweet);
   const multiple = replyMultiple(tweet);
-  const country = tweet.country_code ? COUNTRY_SHORT[tweet.country_code] : "Unassigned";
-  const confidence = tweet.country_confidence;
+  const country = tweet.country_code
+    ? `${COUNTRY_SHORT[tweet.country_code]} · ${tweet.country_confidence}`
+    : "Country unassigned";
   const award = awardKey ?? tweet.award_tags?.[0];
   const isShame = variant === "shame";
+  const topics = tweet.topics ?? [];
   const displayText =
     tweet.media_urls.length > 0 || tweet.quoted_tweet
       ? tweet.text.replace(/\s*https:\/\/t\.co\/\w+/g, "").trim()
@@ -48,11 +51,13 @@ export function TweetCard({
     setSharing(true);
     setShareError(null);
     try {
+      // Loaded on demand: the export library is never part of the first paint.
+      const { toPng } = await import("html-to-image");
       const dark = document.documentElement.classList.contains("dark");
       const dataUrl = await toPng(node, {
         pixelRatio: 2,
         cacheBust: true,
-        backgroundColor: dark ? "#121212" : "#FFFFFF",
+        backgroundColor: dark ? "#101010" : "#FFFFFF",
         filter: (n) =>
           !(n instanceof HTMLElement && n.dataset.noExport === "true"),
       });
@@ -70,11 +75,14 @@ export function TweetCard({
   return (
     <article
       ref={cardRef}
-      className={`flex h-full flex-col rounded-md border border-[#E5E5E5] bg-white p-4 transition-colors hover:border-neutral-400 dark:border-[#262626] dark:bg-[#121212] dark:hover:border-neutral-500 ${
-        isShame ? "border-l-2 border-l-red-500 dark:border-l-red-600" : ""
+      className={`card card-accent card-lift flex w-full flex-col p-4 ${
+        isShame ? "border-l-2 border-l-red-500/80" : ""
       }`}
+      style={
+        { "--acc-rgb": isShame ? "239, 68, 68" : "22, 141, 229" } as CSSProperties
+      }
     >
-      <div className="flex items-start gap-3">
+      <div className="flex items-start gap-2.5">
         {tweet.author.avatar_url && !avatarFailed ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img
@@ -85,12 +93,12 @@ export function TweetCard({
             loading="lazy"
             referrerPolicy="no-referrer"
             onError={() => setAvatarFailed(true)}
-            className="h-9 w-9 shrink-0 rounded-md border border-[#E5E5E5] object-cover dark:border-[#262626]"
+            className="h-9 w-9 shrink-0 rounded-full border border-line object-cover"
           />
         ) : (
           <span
             aria-hidden="true"
-            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-neutral-900 font-mono text-sm font-bold text-white dark:bg-neutral-100 dark:text-neutral-900"
+            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[linear-gradient(150deg,#2aa4f4,#0f6fb8)] font-mono text-xs font-bold text-white"
           >
             {monogram(tweet.author.name, tweet.author.handle)}
           </span>
@@ -98,24 +106,24 @@ export function TweetCard({
 
         <div className="flex min-w-0 flex-1 items-start justify-between gap-2">
           <div className="min-w-0">
-            <p className="truncate text-sm font-semibold leading-tight text-neutral-900 dark:text-neutral-100">
+            <p className="truncate text-sm font-semibold leading-tight text-ink">
               {tweet.author.name}
             </p>
-            <p className="mt-0.5 truncate font-mono text-xs text-neutral-500">
+            <p className="mt-0.5 truncate font-mono text-[10px] uppercase tracking-[0.1em] text-muted">
               {tweet.author.handle} · {shortDate(tweet.created_at)}
             </p>
           </div>
 
           {isShame ? (
-            <span className="shrink-0 rounded-[3px] border border-red-200 bg-red-50 px-1.5 py-0.5 font-mono text-[10px] font-medium tabular-nums text-red-700 dark:border-red-900 dark:bg-red-950/40 dark:text-red-300">
+            <span className="shrink-0 rounded-full border border-red-500/30 bg-red-500/10 px-2 py-0.5 font-mono text-[9px] tabular-nums text-red-500 dark:text-red-400">
               RATIO {formatRatio(multiple ?? ratio)}
             </span>
           ) : award ? (
-            <span className="shrink-0 rounded-[3px] bg-neutral-900 px-1.5 py-0.5 font-mono text-[10px] tracking-wide text-white dark:bg-neutral-100 dark:text-neutral-900">
+            <span className="shrink-0 rounded-full bg-[#168DE5] px-2 py-0.5 font-mono text-[9px] tracking-[0.1em] text-white">
               {AWARD_SHORT[award] ?? award.replace(/_/g, " ").toUpperCase()}
             </span>
           ) : typeof rank === "number" ? (
-            <span className="shrink-0 rounded-[3px] border border-[#E5E5E5] px-1.5 py-0.5 font-mono text-[10px] tabular-nums text-neutral-500 dark:border-[#262626]">
+            <span className="shrink-0 rounded-full border border-line px-2 py-0.5 font-mono text-[9px] tabular-nums text-muted">
               #{String(rank).padStart(2, "0")}
             </span>
           ) : null}
@@ -123,25 +131,23 @@ export function TweetCard({
       </div>
 
       {tweet.in_reply_to && (
-        <div className="mt-2.5 rounded-sm border border-[#E5E5E5] bg-neutral-50 px-2.5 py-1.5 dark:border-[#262626] dark:bg-neutral-900/50">
+        <div className="mt-2.5 rounded-[12px] border border-line bg-surface-2 px-2.5 py-2">
           <div className="flex items-center justify-between gap-2">
-            <span className="truncate font-mono text-[11px] text-neutral-500">
+            <span className="truncate font-mono text-[10px] text-muted">
               Replying to{" "}
-              <span className="font-medium text-neutral-800 dark:text-neutral-200">
-                {tweet.in_reply_to.handle}
-              </span>
+              <span className="font-medium text-ink">{tweet.in_reply_to.handle}</span>
             </span>
             <a
               href={tweet.in_reply_to.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="shrink-0 font-mono text-[10px] text-neutral-500 underline decoration-neutral-300 underline-offset-2 hover:text-neutral-900 dark:decoration-neutral-700 dark:hover:text-neutral-100"
+              className="inline-flex min-h-[28px] shrink-0 items-center font-mono text-[9px] text-blue underline-offset-2 transition-colors hover:text-blue-hover hover:underline"
             >
               Parent ↗
             </a>
           </div>
           {tweet.in_reply_to.text && (
-            <p className="mt-1 line-clamp-3 whitespace-pre-wrap break-words text-xs leading-relaxed text-neutral-600 dark:text-neutral-400">
+            <p className="mt-1 line-clamp-2 whitespace-pre-wrap break-words text-[12px] leading-relaxed text-muted">
               {tweet.in_reply_to.text}
             </p>
           )}
@@ -149,117 +155,60 @@ export function TweetCard({
       )}
 
       {displayText && (
-        <p className="mt-3 line-clamp-6 whitespace-pre-wrap break-words text-sm leading-relaxed text-neutral-800 dark:text-neutral-200">
+        <p className="mt-2.5 line-clamp-4 whitespace-pre-wrap break-words text-[14px] leading-relaxed text-ink">
           {displayText}
         </p>
       )}
 
       {tweet.media_urls.length > 0 && (
-        <div className="mt-3 grid grid-cols-2 gap-2">
-          {tweet.media_urls.slice(0, 2).map((src) => (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
-              key={src}
-              src={src}
-              alt=""
-              loading="lazy"
-              referrerPolicy="no-referrer"
-              className="aspect-[16/10] w-full rounded-sm border border-[#E5E5E5] object-cover dark:border-[#262626]"
-            />
-          ))}
-        </div>
+        <MediaGrid urls={tweet.media_urls} />
       )}
 
       {tweet.quoted_tweet && (
-        <div className="mt-3 rounded-sm border border-[#E5E5E5] bg-neutral-50 p-2.5 dark:border-[#262626] dark:bg-neutral-900/50">
+        <div className="mt-2.5 rounded-[12px] border border-line bg-surface-2 p-2.5">
           <div className="flex items-center justify-between gap-2">
-            <p className="truncate font-mono text-[11px] text-neutral-600 dark:text-neutral-400">
-              <span className="font-semibold text-neutral-900 dark:text-neutral-100">
-                {tweet.quoted_tweet.author.name}
-              </span>{" "}
+            <p className="truncate font-mono text-[9px] text-muted">
+              <span className="font-semibold text-ink">{tweet.quoted_tweet.author.name}</span>{" "}
               {tweet.quoted_tweet.author.handle}
             </p>
             <a
               href={tweet.quoted_tweet.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="shrink-0 font-mono text-[10px] text-neutral-500 underline decoration-neutral-300 underline-offset-2 hover:text-neutral-900 dark:decoration-neutral-700 dark:hover:text-neutral-100"
+              className="inline-flex min-h-[28px] shrink-0 items-center font-mono text-[9px] text-blue underline-offset-2 transition-colors hover:text-blue-hover hover:underline"
             >
               Quoted ↗
             </a>
           </div>
-          <p className="mt-1.5 line-clamp-4 whitespace-pre-wrap break-words text-xs leading-relaxed text-neutral-700 dark:text-neutral-300">
+          <p className="mt-1 line-clamp-3 whitespace-pre-wrap break-words text-[12px] leading-relaxed text-ink">
             {tweet.quoted_tweet.text}
           </p>
           {(tweet.quoted_tweet.media_urls?.length ?? 0) > 0 && (
-            <div className="mt-2 grid grid-cols-2 gap-1.5">
-              {tweet.quoted_tweet.media_urls!.slice(0, 2).map((src) => (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img
-                  key={src}
-                  src={src}
-                  alt=""
-                  loading="lazy"
-                  referrerPolicy="no-referrer"
-                  className="aspect-[16/10] w-full rounded-sm border border-[#E5E5E5] object-cover dark:border-[#262626]"
-                />
-              ))}
+            <div className="mt-2">
+              <MediaGrid urls={tweet.quoted_tweet.media_urls!} isCompact />
             </div>
           )}
         </div>
       )}
 
-      <ul className="mt-3 space-y-1 font-mono text-xs text-neutral-600 dark:text-neutral-400">
-        <li>• {compact(tweet.metrics.likes)} likes</li>
-        <li>
-          • {compact(tweet.metrics.reposts)} reposts · {compact(tweet.metrics.replies)} replies
-        </li>
-        <li>
-          • {country} · {confidence.charAt(0).toUpperCase() + confidence.slice(1)} confidence
-        </li>
-        {(tweet.topics?.length ?? 0) > 0 && (
-          <li>
-            • {tweet.topics.slice(0, 2).join(", ")}
-            {tweet.topics.length > 2 && (
-              <>
-                {" "}
-                <button
-                  type="button"
-                  onClick={() => setOpenTopics((v) => !v)}
-                  className="underline decoration-neutral-300 underline-offset-2 hover:text-neutral-900 dark:decoration-neutral-600 dark:hover:text-neutral-100"
-                  aria-expanded={openTopics}
-                >
-                  +{tweet.topics.length - 2} topics
-                </button>
-              </>
-            )}
-            {openTopics && (
-              <span className="mt-1 block pl-3 text-neutral-500 dark:text-neutral-500">
-                {tweet.topics.join(" · ")}
-              </span>
-            )}
-          </li>
-        )}
-      </ul>
-
       {tweet.ratio_reply && (
-        <div className="mt-3 border-l-2 border-l-red-500 bg-neutral-50 px-2.5 py-2 dark:bg-[#171717]">
+        <div className="mt-2.5 rounded-r-[8px] border-l-2 border-l-red-500 bg-[rgba(239,68,68,0.06)] py-1.5 pl-2.5 pr-2">
           <div className="flex items-baseline justify-between gap-2">
-            <span className="font-mono text-[9px] uppercase tracking-wider text-neutral-500">
+            <span className="font-mono text-[9px] uppercase tracking-[0.16em] text-muted">
               Top reply · unedited
             </span>
-            <span className="shrink-0 font-mono text-[10px] tabular-nums text-red-600 dark:text-red-400">
+            <span className="shrink-0 font-mono text-[9px] tabular-nums text-red-500 dark:text-red-400">
               {compact(tweet.ratio_reply.likes)} likes · {formatRatio(multiple ?? 1)}×
             </span>
           </div>
-          <p className="mt-1 whitespace-pre-wrap break-words text-sm leading-relaxed text-neutral-800 dark:text-neutral-200">
+          <p className="mt-1 line-clamp-4 whitespace-pre-wrap break-words text-[13px] leading-relaxed text-ink">
             {tweet.ratio_reply.text}
           </p>
           <a
             href={tweet.ratio_reply.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-1 inline-block font-mono text-[10px] text-neutral-600 underline decoration-neutral-300 underline-offset-2 hover:text-neutral-900 dark:text-neutral-400 dark:decoration-neutral-600 dark:hover:text-neutral-100"
+            className="mt-1 inline-block font-mono text-[9px] text-blue underline-offset-2 transition-colors hover:text-blue-hover hover:underline"
           >
             {tweet.ratio_reply.author.handle} ↗
           </a>
@@ -267,57 +216,83 @@ export function TweetCard({
       )}
 
       {tweet.editorial_roast && (
-        <div className="mt-3 border-l-2 border-neutral-900 bg-neutral-100 px-2.5 py-1.5 dark:border-neutral-100 dark:bg-[#1A1A1A]">
-          <p className="font-mono text-[9px] uppercase tracking-wider text-neutral-500">
+        <div className="mt-2.5 rounded-r-[8px] border-l-2 border-l-line-strong py-0.5 pl-2.5">
+          <p className="font-mono text-[9px] uppercase tracking-[0.16em] text-muted">
             Editorial roast
           </p>
-          <p className="mt-0.5 text-xs leading-relaxed text-neutral-700 dark:text-neutral-300">
+          <p className="mt-1 line-clamp-3 text-[12px] leading-relaxed text-ink">
             {tweet.editorial_roast}
           </p>
         </div>
       )}
 
-      <div className="mt-auto flex items-center justify-between gap-2 pt-3">
-        <span className="font-mono text-[11px] tabular-nums text-neutral-500">
-          {typeof rank === "number" ? `#${String(rank).padStart(2, "0")} · ` : ""}
-          {tweet.ratio_reply
-            ? `Top reply: ${compact(tweet.ratio_reply.likes)} likes`
-            : `Ratio: ${formatRatio(ratio)}`}
-        </span>
-        <div className="flex items-center gap-3 font-mono text-[11px]" data-no-export="true">
-          <button
-            type="button"
-            onClick={share}
-            disabled={sharing}
-            className="text-neutral-600 underline decoration-neutral-300 underline-offset-2 transition-colors hover:text-neutral-900 disabled:opacity-50 dark:text-neutral-400 dark:decoration-neutral-600 dark:hover:text-neutral-100"
-          >
-            {sharing ? "Exporting…" : "Share Card"}
-          </button>
-          {tweet.url ? (
-            <a
-              href={tweet.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-neutral-600 underline decoration-neutral-300 underline-offset-2 transition-colors hover:text-neutral-900 dark:text-neutral-400 dark:decoration-neutral-600 dark:hover:text-neutral-100"
-              title={longDate(tweet.created_at)}
-            >
-              Source on X ↗
-            </a>
-          ) : (
-            <span
-              className="text-neutral-500"
-              title="Fictional sample post — no real source on X"
-            >
-              Sample post · no source
+      <div className="mt-auto pt-3">
+        <div className="flex items-center justify-between gap-3 border-t border-line pt-2.5">
+          <div className="flex items-center gap-4">
+            {[
+              { icon: <IconHeart className="h-[18px] w-[18px]" />, value: compact(tweet.metrics.likes), label: "Likes" },
+              { icon: <IconRepost className="h-[18px] w-[18px]" />, value: compact(tweet.metrics.reposts), label: "Reposts" },
+              { icon: <IconReply className="h-[18px] w-[18px]" />, value: compact(tweet.metrics.replies), label: "Replies" },
+            ].map((s) => (
+              <div key={s.label} className="flex items-center gap-2" title={s.label}>
+                <span className="text-muted">{s.icon}</span>
+                <span className="font-mono text-[13px] tabular-nums text-ink">{s.value}</span>
+              </div>
+            ))}
+          </div>
+          {!isShame && (
+            <span className="shrink-0 font-mono text-[10px] tabular-nums text-muted">
+              ratio {formatRatio(ratio)}
             </span>
           )}
         </div>
+
+        <div className="mt-2 flex items-center justify-between gap-2">
+          <p
+            className="min-w-0 truncate font-mono text-[10px] uppercase tracking-[0.1em] text-muted"
+            title={topics.length > 0 ? topics.join(" · ") : undefined}
+          >
+            {country}
+            {topics.length > 0 ? ` · ${topics.join(" · ")}` : ""}
+          </p>
+          <div
+            className="flex shrink-0 items-center gap-3 font-mono text-[10px] tracking-normal"
+            data-no-export="true"
+          >
+            <button
+              type="button"
+              onClick={share}
+              disabled={sharing}
+              className="inline-flex min-h-[32px] items-center text-muted underline decoration-line-strong underline-offset-4 transition-colors hover:text-blue disabled:opacity-50"
+            >
+              {sharing ? "Exporting…" : "Share"}
+            </button>
+            {tweet.url ? (
+              <a
+                href={tweet.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[32px] items-center text-muted underline decoration-line-strong underline-offset-4 transition-colors hover:text-blue"
+                title={longDate(tweet.created_at)}
+              >
+                Source ↗
+              </a>
+            ) : (
+              <span className="text-muted" title="Fictional sample post — no real source on X">
+                Sample
+              </span>
+            )}
+          </div>
+        </div>
+        {shareError && (
+          <p
+            className="mt-1.5 text-right font-mono text-[9px] text-red-500 dark:text-red-400"
+            aria-live="polite"
+          >
+            {shareError}
+          </p>
+        )}
       </div>
-      {shareError && (
-        <p className="mt-1 text-right font-mono text-[10px] text-red-600 dark:text-red-400" aria-live="polite">
-          {shareError}
-        </p>
-      )}
     </article>
   );
 }

@@ -7,3 +7,5 @@ pipeline/data/rejects/*.json
 pipeline/probe_last_response.json
 node_modules/
 .next/
+
+.vercel

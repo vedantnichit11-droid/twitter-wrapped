@@ -7,7 +7,7 @@ import { SHAME_TAGS, matches, sortTweets } from "@/lib/data";
 import { compact, formatRatio, ratioOf, replyMultiple } from "@/lib/format";
 import { FilterPills } from "./filter-pills";
 import { Toolbar } from "./toolbar";
-import { TweetCard } from "./tweet-card";
+import { TweetGrid } from "./tweet-grid";
 import { EmptyState } from "./empty-state";
 
 export function SectionShame({
@@ -62,29 +62,29 @@ export function SectionShame({
           <h2 id="shame-heading" className="text-xl font-semibold tracking-tight sm:text-2xl">
             Hall of Shame
           </h2>
-          <p className="mt-1 max-w-2xl text-sm text-neutral-600 dark:text-neutral-400">
+          <p className="mt-1 max-w-2xl text-sm text-muted ">
             {hasReplies
               ? "Ranked by the top reply — how many times the most-liked reply out-liked the post. Giveaways and reply farms are excluded, because their reply count is a queue, not a verdict."
               : "Ranked by ratio — replies plus quotes divided by likes. A high score means the crowd arrived to argue, not to agree."}
           </p>
           {hasReplies && (
-            <p className="mt-1 font-mono text-[10px] text-neutral-500">
+            <p className="mt-1 font-mono text-[10px] text-muted">
               Replies reproduced unedited from X.
             </p>
           )}
         </div>
-        <span className="font-mono text-[11px] tabular-nums text-neutral-500">
+        <span className="font-mono text-[11px] tabular-nums text-muted">
           {hasReplies ? `top reply wins · ${shamed.length} posts` : `house ratio ${formatRatio(houseRatio)} · ${shamed.length} posts`}
         </span>
       </div>
 
       <div className="grid gap-3 sm:grid-cols-3">
-        <div className="rounded-md border border-[#E5E5E5] bg-white p-3 dark:border-[#262626] dark:bg-[#121212]">
-          <p className="font-mono text-[9px] uppercase tracking-wider text-neutral-500">Inducted</p>
+        <div className="rounded-[18px] card p-5 ">
+          <p className="font-mono text-[9px] uppercase tracking-wider text-muted">Inducted</p>
           <p className="mt-1 font-mono text-lg tabular-nums">{shamed.length}</p>
         </div>
-        <div className="rounded-md border border-[#E5E5E5] bg-white p-3 dark:border-[#262626] dark:bg-[#121212]">
-          <p className="font-mono text-[9px] uppercase tracking-wider text-neutral-500">
+        <div className="rounded-[18px] card p-5 ">
+          <p className="font-mono text-[9px] uppercase tracking-wider text-muted">
             Worst ratio
           </p>
           <p className="mt-1 font-mono text-lg tabular-nums text-red-600 dark:text-red-400">
@@ -93,8 +93,8 @@ export function SectionShame({
               : "—"}
           </p>
         </div>
-        <div className="rounded-md border border-[#E5E5E5] bg-white p-3 dark:border-[#262626] dark:bg-[#121212]">
-          <p className="font-mono text-[9px] uppercase tracking-wider text-neutral-500">
+        <div className="rounded-[18px] card p-5 ">
+          <p className="font-mono text-[9px] uppercase tracking-wider text-muted">
             {hasReplies ? "Top reply likes" : "Replies + quotes per like"}
           </p>
           <p className="mt-1 font-mono text-lg tabular-nums">
@@ -109,11 +109,12 @@ export function SectionShame({
       {filtered.length === 0 ? (
         <EmptyState message="No shame-inducted posts match that tag and search." />
       ) : (
-        <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-          {filtered.map((t, i) => (
-            <TweetCard key={t.id} tweet={t} variant="shame" rank={i + 1} />
-          ))}
-        </div>
+        <TweetGrid
+          tweets={filtered}
+          ranked
+          shameVariant
+          resetKey={`shame:${tag}:${sort}:${query}`}
+        />
       )}
     </section>
   );

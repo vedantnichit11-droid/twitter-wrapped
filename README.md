@@ -1,14 +1,27 @@
 # Twitter Wrapped 2026
 
-The year on X, measured. A static editorial site and data pipeline tracking 2026's most viral posts, global awards, monthly breakdowns, country recaps, and verified ratios.
+The year on X, measured. A static editorial site and data pipeline tracking 2026's most viral posts, global awards, country recaps, monthly timelines, and verified ratios.
 
 **Live site:** [getxwrapped.vercel.app](https://getxwrapped.vercel.app/)
 
-![Twitter Wrapped 2026 Hero](docs/screenshots/hero.png)
+![Twitter Wrapped 2026 — Cover](docs/screenshots/hero.png)
 
 ## Screenshots
 
-![Global Awards Section](docs/screenshots/awards.png)
+### Global Awards
+Six category winners from 2026, plus handpicked highlights and a searchable 4,782-post archive.
+
+![Global Awards](docs/screenshots/awards.png)
+
+### Ratio Wins
+Verified replies that out-liked the original post by at least 1.5x, ranked by ratio.
+
+![Ratio Wins](docs/screenshots/ratios.png)
+
+### Statistics
+Monthly post volume, engagement spikes, and the most-discussed topics across the year.
+
+![Statistics](docs/screenshots/statistics.png)
 
 ## What's in the repo
 
